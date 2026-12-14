@@ -18,8 +18,9 @@ const policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-
 app.whenReady().then(async()=>{
   Menu.setApplicationMenu(null);
   const ses=session.defaultSession;
-  ses.setPermissionRequestHandler((_wc,_name,answer)=>answer(false));
-  ses.setPermissionCheckHandler(()=>false);
+  const permitted=(wc,permission)=>permission==='fullscreen' && wc?.getURL()===base+'index.html';
+  ses.setPermissionRequestHandler((wc,name,answer)=>answer(permitted(wc,name)));
+  ses.setPermissionCheckHandler(permitted);
   ses.webRequest.onBeforeRequest({urls:['http://*/*','https://*/*','ws://*/*','wss://*/*']},
     (_details,answer)=>answer({cancel:true}));
   ses.on('will-download',event=>event.preventDefault());
