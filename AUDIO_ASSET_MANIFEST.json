@@ -1,0 +1,4306 @@
+{
+ "public/voz/es/apertura.memoria.mp3": {
+  "key": "10075c4064c1e1e2184fad034954bb9355c674e3945615fc6ef26a190ea851cd",
+  "sha256": "8764a4f2997386645543484fbf627a7663986fc9dd5f6c2af06bc8f66b3ee81d",
+  "seconds": 1.88,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.antes.mp3": {
+  "key": "2f0a837988d6fcc94ff674c1674411b9cc6773769b3cfa4e1c50c9c74df96ec0",
+  "sha256": "7b28fe6ad6965ead5ef89e65687e28847708bca613ff056faf654f5544e8d8ec",
+  "seconds": 11.91,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.canoas.mp3": {
+  "key": "58fbd6180f967d2fdb0543931b5d2d724a86035d46d41ef04b0c363e14e246f5",
+  "sha256": "681f807f231ff63f704a8acde289fdec166e69e1864d43d379aa59f47a04ed17",
+  "seconds": 7.36,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.nombres.mp3": {
+  "key": "02dccbd75560e9d894246a2a49b9ae286400607d1350961068d91ed5f7f40bca",
+  "sha256": "45d8526ac95265af84b463fadbc5207070c0a2ba533f03a0c926319362df4a92",
+  "seconds": 7.13,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.dudas.mp3": {
+  "key": "0c6ca869d8f86721ead401750583bcefb2d81fddf71f24f57c46ec60a23ee5be",
+  "sha256": "6ada72223e65cf2df1bed7cd914da3dff619de4e77eae1dc5a51b138dd28d9e0",
+  "seconds": 9.19,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.yai.mp3": {
+  "key": "482a4f516e7cdfb602872b71e18f4c470e097e4e0904d99eb43952f1f7fe666c",
+  "sha256": "d523eed6cc24f28aee27b85e852a429b79fc28f6dc9cbc8aa4f93d9d012281c6",
+  "seconds": 6.01,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.yai.voz.mp3": {
+  "key": "f02eb13363e986db3460e7db38728ebcf16e25a0e47fca5c5116782bf486c6e3",
+  "sha256": "050eb7b0a815a2a6d2257fa9904921b070e143e195ee98433246192aaefb1f8f",
+  "seconds": 3.3,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/apertura.relevo.mp3": {
+  "key": "342cd67f83159e3f051beaa30b5de0e00b0285d86c8d2b0f424ea4e7a810e000",
+  "sha256": "a2187cb483f4fb70a12c626c72be51ef921eddd08166f16f122455fdf4b673f3",
+  "seconds": 6.66,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.yuca.mp3": {
+  "key": "e3da46ca24024aabf25dd8f1b65b1869d090998fdf851c6d1ee36e7566183965",
+  "sha256": "dea98418a6c04e1a56531a277287c9cc95f68ba9239b61a2f771a93d3936d861",
+  "seconds": 9.51,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.0.mp3": {
+  "key": "4e0d10ef7b8a23c36c9d47d4c9bf80b3c5393b15277561da67a42873c35de03b",
+  "sha256": "ef24801f6a784e846d2600bd3dfad8ccc734452b5b0d40fbd25222d1671fa8e7",
+  "seconds": 6.95,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.montones.mp3": {
+  "key": "6df00998f084aa0154f4ebb65e7a4e8d22d05392d642609169fcc27cfca29004",
+  "sha256": "112da85478de2db6552fe47307fe283946491c2c220e7f6da487d088d03d7c8a",
+  "seconds": 6.78,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.0.mp3": {
+  "key": "299ca5db1fd3727896037b44b81dcc2dec1c028ada7acd55a5200bbaa9c25643",
+  "sha256": "7cd0ef355ab82c10ae375484ca748d8b94c45c74a0323c998e17c4d191af986e",
+  "seconds": 8.13,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.batey.mp3": {
+  "key": "de6d849598404bb4e8b6815d670d9f8aec9c701f1f58ae0d232c03181c4340f4",
+  "sha256": "7ddbcef3b3f9ebd5c7f2270c75fae113f78d33c0b36c0b8930ad063fbb118151",
+  "seconds": 7.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.1.mp3": {
+  "key": "a8722253fb7f7ddb389331c07a6d68e6c59bc00e65649cc696fc3a101ae2b87d",
+  "sha256": "283ba002dca99d31c354076d7dc2a4709f23b027d381cbc9d5b7c4ce73202ff8",
+  "seconds": 7.77,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.areito.mp3": {
+  "key": "d5f84145674dc2bcb6e614a7a30ca1eadeeb32f41c80a0678eaa611a63c33bf0",
+  "sha256": "a4e7a397769f44569065279578c9512ea6d91e167bc88ca9ef4cd4e6307a6bdc",
+  "seconds": 8.44,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.1.mp3": {
+  "key": "e4742f6715f639dc6c3cf49e7295170682fa0d25e8731909634719f68bcf0d67",
+  "sha256": "2f5fc0464d4566b769d8fb90187516d0995ae6a6ddf52b514af8d31082082df1",
+  "seconds": 4.97,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.rio.mp3": {
+  "key": "ea91b202632a2b9138ef8fb546667f182e89331d31e03d92fa8faf6337939d6c",
+  "sha256": "3a909e4e9768e55ee81da542a51950ed44f4acd30d8ec9f520aceb36eea20006",
+  "seconds": 8.15,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.2.mp3": {
+  "key": "b52d571caa433d83579b58e5ead2252b8d3ee76334265eae50df181ba0a6450d",
+  "sha256": "bad42936e00640941ab2c7add24ba57b57cfa29c34bbd97116bb0261bb6bcd7f",
+  "seconds": 7.77,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.2.mp3": {
+  "key": "4e012cbd2f66650dd03691adf3509ea0b95a6a33445598d1cb531b827d6e4fdc",
+  "sha256": "66a3d2527434158a9cf63f94b6c875a99fc0cf421b399fb9d329488628806bc7",
+  "seconds": 5.42,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.cueva.mp3": {
+  "key": "5b985d8ce036b0163e96f4bf328cf6a74f1346a4fc47aa88e954bb97e0f58176",
+  "sha256": "1d40c9995036d4b9def153cfad60eb6b252e0b6708cffd5e2a0f1aec2aa8ea41",
+  "seconds": 8.23,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.3.mp3": {
+  "key": "0631c8a7e98efc2dfde12ff68613576175903336bebe9d61c7bc061aee69e2ca",
+  "sha256": "8d02b6bfc051f84ee2e926c6a33d255a72e8f7410a5247e92f5ce1f58321e925",
+  "seconds": 9.64,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.origen.mp3": {
+  "key": "195c571966858ea5504f1c9d9504544be0049c62e84a26703cf7349d0bcfab05",
+  "sha256": "710870b140adf17912a5d48a4e50651a98cbaddc3dc2039dc4878b4bcd980b29",
+  "seconds": 8.36,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.3.mp3": {
+  "key": "639e166d1ed199d9a08b4c40aa09dba46e6f7d8f9f887b73c3e93cdba04bbb32",
+  "sha256": "2793d6b4fa9810a2899578c2b46f7516cb6482512acc824c11379b5b95f2a634",
+  "seconds": 8.56,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.manglar.mp3": {
+  "key": "ca764ed41638c653f753079b585f8e7694f4d4745ddfc3b7bb915c5e613bca5e",
+  "sha256": "79d886b4a267bf2d5844d111b42c53e214464f290538a1767b68095fa80430d5",
+  "seconds": 7.19,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.4.mp3": {
+  "key": "842df61b3ea13210dabb76cd48bd783c5fa7486fff73b04058dddb7070a57624",
+  "sha256": "3f6247bac5352e3c6f0b7c851a0bcd955c6b0181b0848ed35cf7fedfec3d85f9",
+  "seconds": 7.83,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.antillas.mp3": {
+  "key": "f9946967494408cfc3dc7a07d76e47d64e5425c1269c6c793bfb1930c1636ef4",
+  "sha256": "761e2af8707952463ff92505e2d489f6bf7bf781c4c5e72e226a18681b1da200",
+  "seconds": 6.19,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.4.mp3": {
+  "key": "aba106f4ffc29491845fde5647b2d43fc53d9484f50416c472f3011a46770860",
+  "sha256": "8c2067a2c8d7a24c703b2bce5dcf17d6c8ec6bd4e267c7f6b8e50cf0ab9affb4",
+  "seconds": 7.72,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.huracan.mp3": {
+  "key": "e89506df14774430d077819a89e72045fd9db77cb2be19214c319a8485140ad5",
+  "sha256": "8a07272d1540615e21d2f1136dcfd9621834cd0e60e749e7c4fe744d2984465a",
+  "seconds": 7.2,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.hallazgo.5.mp3": {
+  "key": "aa891a0f9e20fd3c7ee5e7e17da4d557d39ec0d93b4e5505343f9daf7714dfa3",
+  "sha256": "69fb3e769c8a352358ef86da2a987e710edc484caf15b30606150a23e7887f23",
+  "seconds": 9.25,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.descanso.5.mp3": {
+  "key": "0606bb47a1626fa131016270d322f29ef8d2640a78e7d25af3517e911489ad1d",
+  "sha256": "b3594aae04f9ef38b4aea39922f15bb7911d8d029f12a77071132544a338525a",
+  "seconds": 5.33,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.tormenta.mp3": {
+  "key": "0341ebe9a86d6fbfa23c8f84d1f51d3f76613e3f57a00e54dc0629d733d8e5c1",
+  "sha256": "544ccddd326ce1a38a767f49243881d58b8e9077efbe9729b85d7b0f7a21a76f",
+  "seconds": 4.76,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.calma.mp3": {
+  "key": "98424f6dbc74c251da086e6cdd9205af43989462950f612fcadaa6948e15dce6",
+  "sha256": "7145b63ad2ecf8a3924a3a087bfcb99d45f1f7587f4aa827b7a9eea5b07f5230",
+  "seconds": 3.72,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.0.mp3": {
+  "key": "c31b359cfde84d8a195691e6fe4b0b47b87d1597916d087d88229dc89351a956",
+  "sha256": "e3b9a054686af911b4b1f0af58f18d1c7d62d785c20af0b7f1a643b9ca91c858",
+  "seconds": 4.49,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.1.mp3": {
+  "key": "4d41f79bda5d6bdb497a367d7fdc5a9b668f838304d34e8bcc37d417b6618a80",
+  "sha256": "5959f92877fc9366cd8089612ff42def6e7df2e467400f1cfa41fc9cebd84de8",
+  "seconds": 5.13,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.2.mp3": {
+  "key": "0c825dd14bf5830554348c402c2d3115eac9f4a8253baee9a3acf19316050d89",
+  "sha256": "b4f5baaee7b2f0145d2bba491892d2eb56d78213ad92d2db3f9b508bd1ef888a",
+  "seconds": 3.82,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.3.mp3": {
+  "key": "59e4a89ff04be0a23adf847edc85c8a0137fa0802e3193ba745b0516d03d3cc2",
+  "sha256": "fde0f0fef8d00021887cc38100e72d231acd3ee87bfe1e306518723e3604c48c",
+  "seconds": 4.81,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.4.mp3": {
+  "key": "c48d0bc2e95914a937320dd4ad4ebe5fc90be0c464bc8a3a659f359df9e304ff",
+  "sha256": "62413dbd85f4f5910f0723906d900641ac804995980d9fb9da492b126af24226",
+  "seconds": 5.12,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.vecina.5.mp3": {
+  "key": "3e1f98061f14a47a4d691ab46dfc60051025e1306e5c966c3f5112102c8c9aae",
+  "sha256": "7b9da65842285ebf382ca63756f51fdfe1d38018101b95be3f51b8aadf7778f8",
+  "seconds": 5.07,
+  "who": "vecina",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.cierre.velas.mp3": {
+  "key": "eed3e575db7595d7636edd76badc5c9f45f66e8342cae2d63d7bd4ad73f7e196",
+  "sha256": "c5a36f7b6b904a0fe472ef89f97c20ec0fa98b64ba081186278e0f284e7290f4",
+  "seconds": 3.18,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/c01.cierre.memoria.mp3": {
+  "key": "4dcdb72091dc538d4501a59e3a61a8d62101c15c447e073667cfae563396fc0e",
+  "sha256": "f92bc9906d9bc5b8302f02c384c9ba77bc6b40b8aa8664552f245a54ae7715f9",
+  "seconds": 8.5,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/c01.cierre.vasija.mp3": {
+  "key": "8ef2f48913c04635fe7427bf2f60d4096e40a3bc8fefdbea204fd6f9e0936c6d",
+  "sha256": "42bd08314e75ab14e7ef5e28164cf665ae9755337aa49c6d2f7b8955916b125b",
+  "seconds": 5.65,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 1
+ },
+ "public/voz/es/acto.II.mp3": {
+  "key": "ee5ed2ba3db41d49b1180f6f69d7086bb30997fd3a497c42057df6ca75b4adfc",
+  "sha256": "e4b4004d80a01a924c51b4a7491a04898b7248bc4394b87e83aa8d100e7bff84",
+  "seconds": 9.32,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/acto.III.mp3": {
+  "key": "a8fc39d8bd47938c2137de8df26fe26417f043632ee546a8a09b9c7ba1e31ed1",
+  "sha256": "07d20b542620b98a8a13bc09c7f1e210e8305ef94508c97b62f57711fdf58039",
+  "seconds": 7.15,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/acto.IV.mp3": {
+  "key": "bfe34d3eb4244087e738bc30c5e76b726ab8ad15315f3bee34d3d9bb4835dee0",
+  "sha256": "ac2a28573a2bd82787480c1f73e83ca0f0e1cb8f29394f756129b54dece89135",
+  "seconds": 7.71,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/acto.V.mp3": {
+  "key": "e8cf89e497b638067dfb29ff07d53667b24d4da2dfe90f6b0196a6995555002e",
+  "sha256": "68c860474de5efd4ffbfafd25de7ae014ed7448f159c09477dbd1d56bf06b9b7",
+  "seconds": 5.06,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/acto.VI.mp3": {
+  "key": "da40033b62b16b7cdf71d217ba0700e82d9103ad9fd9bc533f7c8358c0a0455b",
+  "sha256": "3d258c036d426a9e919b15b63fcb1289eceaf2581cf5e5a038e5652dde8f6321",
+  "seconds": 7.07,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/acto.VII.mp3": {
+  "key": "ffa640975f4d0e64ad4b274f347cd5e1e2574f43c94939b31c3415412d83e176",
+  "sha256": "201485aeba84df70bd02ae8e6ebd616db41084f38e8959a65ff1910b6a463ac5",
+  "seconds": 6.62,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/c02.inicio.mp3": {
+  "key": "29d5d77fa747f808f5bfe7fd4461a609de658fd51d1c4b61ce758656d6fa743a",
+  "sha256": "366aff634e09a7cb623050a9b6f5e884a4d9d3502a41ad421f57d5d468dcfac9",
+  "seconds": 4.62,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 2
+ },
+ "public/voz/es/c02.vecino.mp3": {
+  "key": "1328a507dc830b62f653d18f8f7c484f7c413b5e72ebcdbe985d5a87e18ed927",
+  "sha256": "02491d5c09afcfb0f48b6c94ce66f56cf2e8d9ad5d812a31a2c8a8bcde7895c4",
+  "seconds": 3.72,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 2
+ },
+ "public/voz/es/c02.hallazgo.mp3": {
+  "key": "2c1ed2886ac9db9196ea9b006beb30a7bdd5a2537b0738c4f7a0a89c3ea1f4a5",
+  "sha256": "73da0e3d6084a1bfd6f0a67b82aa89f9054b8daa228c00e4d7141b0c2601f37c",
+  "seconds": 8.02,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.descanso.mp3": {
+  "key": "3967bbb0bd360b5f4b558ed2c4d21246113d84684a8e26b20f209293e0504f21",
+  "sha256": "e2bbe81363e078d2e9e1a36c750e1cc5587c3e89ab5010aa6608d9e606040d0d",
+  "seconds": 8.82,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.relevo.mp3": {
+  "key": "924af8b6c7bb03b79b53fa776295a18770904df6812c80f5f46d32a872b5c268",
+  "sha256": "c595b5aeef1bdfac8b28b93c141f01f20923377122f8a05d03a76a201664e26b",
+  "seconds": 4.42,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 2
+ },
+ "public/voz/es/c02.cierre.mp3": {
+  "key": "58b6be545ab7774d74f3e94378c39c527e2bf7624751dc598307c776a7c90bd8",
+  "sha256": "ff42f1ac60a3469e70a2ae0cb877a0c899ed1bba300cbd4e7423d5f209514274",
+  "seconds": 6.22,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c03.inicio.mp3": {
+  "key": "6028db932b3c0dea4fabbd98f964ef34716749f340c08ec6660273a5af199527",
+  "sha256": "028010f396e068c3bd7191be9cc333c1d9287f45322ce272592a53c73c2381c7",
+  "seconds": 4.9,
+  "who": "Aroa",
+  "voice": "ef_dora",
+  "chapter": 3
+ },
+ "public/voz/es/c03.vecino.mp3": {
+  "key": "ed698320bff6d725073cb0d59ce4708a2fb0121f3385ca6fb0d53aa5f94f1c26",
+  "sha256": "ae33550762fee142b9772e435ed08733ad0d07afc5408e49edcd4c2b53e30bcc",
+  "seconds": 3.92,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 3
+ },
+ "public/voz/es/c03.hallazgo.mp3": {
+  "key": "073111d85f5b4fc39ec0f136214dca499bd2ae2d3652978eed6831d8fdeb8519",
+  "sha256": "e5956ee9aa2ff66a755abce0613df27044e8d5dd62add721a2c447b6e6518024",
+  "seconds": 8.51,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/c03.descanso.mp3": {
+  "key": "e1c49e3884a86d6cd25c4ec9cda2e9f84a94625db4a10591071e6afcbc9e5113",
+  "sha256": "8159687e9520920832a93833381998eeb94323a104b08d55f58e5141e7af12f4",
+  "seconds": 15.5,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/c03.relevo.mp3": {
+  "key": "547d9bd610feb1dff6ea6e67af3dfdf29248f8ee75f473de492d7d41bc6d76e2",
+  "sha256": "e12149730e1992d5576cca2f7d387733f0b50bcf8ca69e1e1e06fe9598db9961",
+  "seconds": 4.17,
+  "who": "Aroa",
+  "voice": "ef_dora",
+  "chapter": 3
+ },
+ "public/voz/es/c03.cierre.mp3": {
+  "key": "f3eb59cba9ef4ea6de975ff22a1becfd8b9bd1f9c32dd583af99b4b05c1d1d62",
+  "sha256": "285cbb6d7b1acd9d888bcd8cab81b4aa298fd2f43bd798c38378cc1826b45eec",
+  "seconds": 13.11,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/c04.inicio.mp3": {
+  "key": "fa000527a0e2abc4d31658ab2266340d0cd02dd78cfcad1a101a37561bb141ec",
+  "sha256": "e650e1c17a57349833bed37e2ef2d1ee3ff8d7625ff75446aeb3528895e32dc9",
+  "seconds": 5.07,
+  "who": "Inés",
+  "voice": "ef_dora",
+  "chapter": 4
+ },
+ "public/voz/es/c04.vecino.mp3": {
+  "key": "abe085244c75f326b8803748682018265edbb8867880781385c0995c0b806829",
+  "sha256": "365223503f7dcfc4c7aa14201c808d83091e8a40a62a0f47a915c4e51e9cd54b",
+  "seconds": 4.11,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 4
+ },
+ "public/voz/es/c04.hallazgo.mp3": {
+  "key": "53619034bedcfa3a2eec56178fff1f02f1ea6e79eeeb2cc1e4caff736cf3597b",
+  "sha256": "3a579b91ece1d4667ae5d0d5f2b615d1e9995e9e0ba12a3e3f186267111298ee",
+  "seconds": 9.77,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/c04.descanso.mp3": {
+  "key": "4d9c6d2095368419e5e5a97b880fa8753a568856cafffa8d9bebea19de2346af",
+  "sha256": "07a5d0ac97c734e7d3d9369d754b7c0a46e48a2642b3b93c779a9d311fa9111d",
+  "seconds": 14.48,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/c04.relevo.mp3": {
+  "key": "b7a8757a40e6ca0b6956c2c6e091b8abc5eb3ff95e09e18b18c913b310c45c56",
+  "sha256": "e442caa59f9a1d0d989dfe53c00c3470d99422e75155d5d8ded76ae899275b0c",
+  "seconds": 4.3,
+  "who": "Inés",
+  "voice": "ef_dora",
+  "chapter": 4
+ },
+ "public/voz/es/c04.cierre.mp3": {
+  "key": "b408c71797ca32e1bd44173c318d19294dc6596a06d3e663912cc31f7e3dc5c9",
+  "sha256": "8cd2b008dc004ffd8b360a0a95b70fb8b46cb95244b610c6a96c1ae05f220035",
+  "seconds": 8.7,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/c05.inicio.mp3": {
+  "key": "6c37de601a52d0931b802bdacd72530b2b2c3e87a2abd85a5b8c422e48d561fd",
+  "sha256": "d2e44d7bdcefb59dc0eb1d90fc0dbbe8c19a11ad1c4eca00435cda5335ebcd6a",
+  "seconds": 5.25,
+  "who": "Tomás",
+  "voice": "em_santa",
+  "chapter": 5
+ },
+ "public/voz/es/c05.vecino.mp3": {
+  "key": "3b26a143996c7acfc6a964c7a95915c07d5605ea9d066f7d507c93594bf0e29e",
+  "sha256": "0edf8c7542a3dfe66141ca429e3182e15ab517145a28cd9cc11f0d277b856fc1",
+  "seconds": 4.22,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 5
+ },
+ "public/voz/es/c05.hallazgo.mp3": {
+  "key": "a1fd038e3387dbaeb4fc426c928f4d05e5b494fe566d607bb240f05e19148b21",
+  "sha256": "77315d6bbddb6a078507da53ed03b7fc744ace65dc6f6c51a798c1a0cbebf0ae",
+  "seconds": 5.44,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 5
+ },
+ "public/voz/es/c05.descanso.mp3": {
+  "key": "45c9aa0fbd66a6caaf081234cc2697d1b6fe3901cd767f42a05e8ffe8d85b211",
+  "sha256": "7fa4a4408ed547499822185f55630cbe4f8d792d4175787e0c0fdf23ff953cea",
+  "seconds": 8.52,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 5
+ },
+ "public/voz/es/c05.relevo.mp3": {
+  "key": "8b73dc7ae780d2917951ec29308aea6f08443569e5deb0c361edd7f90860dcf3",
+  "sha256": "b9e9f76685a87d13e90c9be93a5955e9a7ba31c8a1379ac27503ba6e6459e5ab",
+  "seconds": 4.86,
+  "who": "Tomás",
+  "voice": "em_santa",
+  "chapter": 5
+ },
+ "public/voz/es/c05.cierre.mp3": {
+  "key": "65dc6f0f43b5458869a0c58bf8d09de05bb0e6759cbea0918978605bdc427f3c",
+  "sha256": "65d38c93c545f7ec734c485423272bdcab879eb14a055d815aac2c44ddc402cd",
+  "seconds": 8.14,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 5
+ },
+ "public/voz/es/c06.inicio.mp3": {
+  "key": "3d7f0d8872ac68c87e2dc8b93278e0bb020a06a567645c42f609c0f1c78c390c",
+  "sha256": "d08e6c456a7c4f429a282de6bf6a95bfe704e5f96a7c56b34d3f2fae69be895e",
+  "seconds": 5.2,
+  "who": "Catalina",
+  "voice": "ef_dora",
+  "chapter": 6
+ },
+ "public/voz/es/c06.vecino.mp3": {
+  "key": "87e5e765ab5abb65e95e43bc311a8a5426344b1d39c4bcbe88407a47bc9fd24d",
+  "sha256": "0939376f831b7427c8c6067d460f79302bd026ac7905b60f69f733b07e37e4db",
+  "seconds": 4.93,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 6
+ },
+ "public/voz/es/c06.hallazgo.mp3": {
+  "key": "9e39ccc9b468d72395f1b0c32718d1c16417e6728abd62a9d955b95866a49a9e",
+  "sha256": "1414d9fd772f57ff2d7436c6bd4469c068d17d3f2d96691bbd2fefa1800df7c3",
+  "seconds": 7.9,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/c06.descanso.mp3": {
+  "key": "20071b8b664e9c2b29c6a62f18305027146d692740931495ec15422577a87c81",
+  "sha256": "70e49ee7685128e9b0742d2e6900c3f6831b716873eb1d8c55b4da2ef8fffee4",
+  "seconds": 7.24,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/c06.relevo.mp3": {
+  "key": "313c082db3d175dc95df4aa7ad67641f235898a3ab4314f5f6877c16472a7715",
+  "sha256": "5616a0a9387dac2893fdd40522fda486f951e448abe2788b3ccd3b1a0ff5348b",
+  "seconds": 4.15,
+  "who": "Catalina",
+  "voice": "ef_dora",
+  "chapter": 6
+ },
+ "public/voz/es/c06.cierre.mp3": {
+  "key": "b5e39454ef878ae1b10cf52296a20e53ba84d606833b5a5c5b64b10961c64377",
+  "sha256": "6d1eb216395d947f5b5b766e0a73d088519b2bd1e51ff25e212eba53363a8d21",
+  "seconds": 8.76,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/c07.inicio.mp3": {
+  "key": "f90caa9b51062696e7580ef2da716f39145c467f15b9d6175559592d9706e4b5",
+  "sha256": "3277dfa5c198fef0d127394216ecfc0fe7736eb54fa6d9cb45886e5d71200665",
+  "seconds": 5.45,
+  "who": "Simón",
+  "voice": "em_santa",
+  "chapter": 7
+ },
+ "public/voz/es/c07.vecino.mp3": {
+  "key": "e04a6a1c96dcd979c0dac1c14953b98242dedd4ac8f6bb6582ffbe1a94172b30",
+  "sha256": "7ec563f2bbdd6388242e1c238224be99fde030b1e1ef45c170407e7e8e447f69",
+  "seconds": 3.99,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 7
+ },
+ "public/voz/es/c07.hallazgo.mp3": {
+  "key": "e7ee8b3abb1acfc0351e15b84e3747189e9bc538b5ac4c5c9ecbe09398208b6f",
+  "sha256": "d5d868fe060b62c858e153bd041ddce1a3e50d77665ddd498897ea515be58cc9",
+  "seconds": 8.09,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/c07.descanso.mp3": {
+  "key": "a62ce69ef93501cc92a845ba2ba1f7c086cf12786de164fa04adf92c165cb920",
+  "sha256": "10d08721be3427ef312fbd157e1b356a1af5f6a8315ef143b1920fa97762eb2a",
+  "seconds": 8.49,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/c07.relevo.mp3": {
+  "key": "b7127c0654a1dc4d9498440744ab393b676a9cc83f19522f9d2b20f50b7f0af3",
+  "sha256": "bf86a09a36bc722a00c8f4eb1f211465c1f3c2436f2a95b045bcbdd1a7ce6661",
+  "seconds": 4.72,
+  "who": "Simón",
+  "voice": "em_santa",
+  "chapter": 7
+ },
+ "public/voz/es/c07.cierre.mp3": {
+  "key": "9cc17062e6fa63c18804a9882b85ca45dfa0f318e196b1032f394acfe1a842eb",
+  "sha256": "eafb98dcf82792b965612e378dc81332670345d9fe962acf6666e302d397491e",
+  "seconds": 10.59,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/c08.inicio.mp3": {
+  "key": "dd3a56b0e4a29cf6fd2120da75f1ede2ae8b7d457cffdcb591af16b7c1b76e8c",
+  "sha256": "ad2792ac66144e5762ccc43f6a472add47e816a16fbb4d775a0ca03a5deac12c",
+  "seconds": 5.22,
+  "who": "Solange",
+  "voice": "ef_dora",
+  "chapter": 8
+ },
+ "public/voz/es/c08.vecino.mp3": {
+  "key": "aa5c4c7bb047c6805b2a1b5f580f8b4b4d5fe89b4a81f75574545adffc44bfa5",
+  "sha256": "6bae4a870a3e6c980568e8c0741a99a29d20938194437e75b040ab71bc240068",
+  "seconds": 4.77,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 8
+ },
+ "public/voz/es/c08.hallazgo.mp3": {
+  "key": "dd1e5ed72a4a19337948dd4924aacb6559d6d9962cf756e88eef9dabc0146447",
+  "sha256": "ec40e43270628f044aeddee1f4491fcb07c03783019c9395c4e7c00a110a221e",
+  "seconds": 10.9,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 8
+ },
+ "public/voz/es/c08.descanso.mp3": {
+  "key": "dc5db303536a026af173c27c1fad38a9a11b58afcca523dac85b32be76eca515",
+  "sha256": "15d6fe00cae8846eab91eeecc7fcaa09db13969759c240af0c4bc271df4b15e9",
+  "seconds": 9.66,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 8
+ },
+ "public/voz/es/c08.relevo.mp3": {
+  "key": "c108d50d05293f2d586727227ecbb6cb6603e81e19a5b48cb40adcf15754139a",
+  "sha256": "08e42cb80ecbd2cbb22ad73ea4594b5324baac820470bfb97d388e914598898d",
+  "seconds": 3.92,
+  "who": "Solange",
+  "voice": "ef_dora",
+  "chapter": 8
+ },
+ "public/voz/es/c08.cierre.mp3": {
+  "key": "c46375c1d7476d2f4081333e6db88b5d15aac27a75b1b8af6786150e8e13fa4f",
+  "sha256": "2581f096ebb141f6d4bac629f8eff78eb8b0efd67604b8dcf8a1b83cfbb84ce8",
+  "seconds": 6.84,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 8
+ },
+ "public/voz/es/c09.inicio.mp3": {
+  "key": "45b504aba68a64d00b205826ebd4d58c36f2ac92648d2193dd0f18c51d98a975",
+  "sha256": "13f9d5363c86635bad9e83ee2fd3becb358b01b1553faa56b6c7ea221e65e729",
+  "seconds": 4.81,
+  "who": "Jacinto",
+  "voice": "em_santa",
+  "chapter": 9
+ },
+ "public/voz/es/c09.vecino.mp3": {
+  "key": "c1e14f52c57c48acf9b27bbb005c3642836ba7bd6b34d740cc7163d83580b380",
+  "sha256": "5fd2799d564011befa53a800830365d81c7ea20486b7a97ffc58014e2f9d5acd",
+  "seconds": 4.26,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 9
+ },
+ "public/voz/es/c09.hallazgo.mp3": {
+  "key": "02dd7a07bcb033290077db267f1407a94ba941b9936e613c9990c9638b937268",
+  "sha256": "58f6869bb18ea580b97409d1c85980174391807f5c7aa6ab3b17f511c7c11468",
+  "seconds": 9.55,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 9
+ },
+ "public/voz/es/c09.descanso.mp3": {
+  "key": "f711d39a8e5c088b10deb8c661887b54e29ba725b9377daa8c36d2564c710ec1",
+  "sha256": "5f2f2ea6465c6dfbc01b6710c231502e16068f5f02b6df0fbdce9613103fe32a",
+  "seconds": 8.82,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 9
+ },
+ "public/voz/es/c09.relevo.mp3": {
+  "key": "33768c512d6bdef08106ec856212d8e69a866d72c6fbad90b6e3df5e645a7008",
+  "sha256": "db84a8e250e59633154f21895879b37aacafd1adb58977ad4a999cb9eebd9dd2",
+  "seconds": 4.56,
+  "who": "Jacinto",
+  "voice": "em_santa",
+  "chapter": 9
+ },
+ "public/voz/es/c09.cierre.mp3": {
+  "key": "86a41cb2118173ac72deaecbfd3be71707b1bcd65ff8579292d353e89380d319",
+  "sha256": "03501168b4912ed87f30869378b7599b0cfdc4ba8c3bfa3b60ab50babea75ea7",
+  "seconds": 6.45,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 9
+ },
+ "public/voz/es/c10.inicio.mp3": {
+  "key": "ab2faee2b416d4d724840a942b7b2209144e9787c01557bf7597bb379f7a9f50",
+  "sha256": "c56e1d9569bbd1d4194597295bcea14a0e67746fe85bd5c95f51059b5166289a",
+  "seconds": 5.42,
+  "who": "Jacinto",
+  "voice": "em_santa",
+  "chapter": 10
+ },
+ "public/voz/es/c10.vecino.mp3": {
+  "key": "a4f2191b64ae6f65f9008e33761f40939fc63e6bffc6286641b4ef3bd82ac755",
+  "sha256": "25adb53ff4da4bee31a812770092563a976fffd7779d8e243fa02d247a6a4fef",
+  "seconds": 3.36,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 10
+ },
+ "public/voz/es/c10.hallazgo.mp3": {
+  "key": "c26f70e469f8528ea89983ffe0f940073dc0bc576202fdf5dc3f7b460550fdd6",
+  "sha256": "52b655a46523d45f3b167e0b94c36572d75c546aa713d9e8889c5dc5b96979c7",
+  "seconds": 7.82,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/c10.descanso.mp3": {
+  "key": "c8725518e1822cc1696131772290ce1517c7a884a8d134468af00d6ae282f3f4",
+  "sha256": "ff49291878e18af07abb4d947de3fd2326197499ef388f057ecf5f68d5ea42ff",
+  "seconds": 7.75,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/c10.relevo.mp3": {
+  "key": "31d57d545958fb8e2bee001fe06adc938c987a13b67102fd46d5c8ceafeaa0de",
+  "sha256": "3d85d53c530f96f410def38189fb55a29bb966b194ce25953df242942439a388",
+  "seconds": 4.68,
+  "who": "Jacinto",
+  "voice": "em_santa",
+  "chapter": 10
+ },
+ "public/voz/es/c10.cierre.mp3": {
+  "key": "653a4c6e30f85edeaa435a8d32f53f27044c7bdfb6feba09abfdec5f61d56f2d",
+  "sha256": "5b654dbe003d23736cc4641747d7085fc0342e80b6c6e6c88d0e15acb4d68ed1",
+  "seconds": 10.35,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/c11.inicio.mp3": {
+  "key": "0d08c42d99ba6edd3770cf2f7a9fe6edda5bf2626072dcf4b18ca336f423f512",
+  "sha256": "7c8673979725d8dd8f32fdc586ea527a6431e43bacb1cef24096f2fd4d20f5d1",
+  "seconds": 4.96,
+  "who": "Clara",
+  "voice": "ef_dora",
+  "chapter": 11
+ },
+ "public/voz/es/c11.vecino.mp3": {
+  "key": "5d9dd33702e38d7798b547b5c15a8db8af20989b552e901e38594e7702b2924e",
+  "sha256": "53f3dfc13917a040addd2d526af51ddd762539ae9359330df5f8a2d7355d143e",
+  "seconds": 4.97,
+  "who": "abuela",
+  "voice": "ef_dora",
+  "chapter": 11
+ },
+ "public/voz/es/c11.hallazgo.mp3": {
+  "key": "03fb2ba1a270ee12e6cb4560266ce3421a2f5bf3d46a61f2f3d82fd641188d06",
+  "sha256": "f5bf8fbe8eb3fdbb02358d892c4e85d3a4c3dc6d1c81413c914aa848b9b0f1e4",
+  "seconds": 8.73,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 11
+ },
+ "public/voz/es/c11.descanso.mp3": {
+  "key": "19c204143fb44a9d01f5c31b6ff0a993c50408fb09e232777efa73cc1933efba",
+  "sha256": "3b5d3b56316334704e43d3ca736cc571e24c1bcdaa6d6511582e48b458de9b3b",
+  "seconds": 9.73,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 11
+ },
+ "public/voz/es/c11.relevo.mp3": {
+  "key": "4256fc41710ba93feac85e743f862d4811a8a1b84a01b762572ac4811983b71c",
+  "sha256": "c237c7e96a04a62201ebfde5685d9bf5525c188068d45cdbd1f2976adcf8ee44",
+  "seconds": 4.15,
+  "who": "Clara",
+  "voice": "ef_dora",
+  "chapter": 11
+ },
+ "public/voz/es/c11.cierre.mp3": {
+  "key": "59ed68b53fa1215b20e8e209ee9039a45af51d56f3411b4b5dec20ca5d1ecde0",
+  "sha256": "da37ec5898f7ff6cbb3b91905a4116822d4b08a3548d32c72998dfed34e3fd30",
+  "seconds": 8.98,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 11
+ },
+ "public/voz/es/c12.inicio.mp3": {
+  "key": "95e43354b49db7a53d29cf9a46b110985ebacfd6bf3688960fcee2f112f54d08",
+  "sha256": "9ecbe3adb4bb617baa2a0e196810ef5623afc427d0f7a85a928ae4a6bf410756",
+  "seconds": 4.92,
+  "who": "Clara",
+  "voice": "ef_dora",
+  "chapter": 12
+ },
+ "public/voz/es/c12.vecino.mp3": {
+  "key": "8bc26e87e8eae3dcdfaa85418b91d2542d0a2a9db2a3fd292093704692d7091b",
+  "sha256": "4ac6d1ea6a1782192c07ff0f5c4802da7a7ebcf35564dc6e8ab691daa4d5f55a",
+  "seconds": 5.02,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 12
+ },
+ "public/voz/es/c12.hallazgo.mp3": {
+  "key": "87b1d09079e57ca9eaebc2563f16e6450bd49fc3ff41698ea0c626be0cbf07d4",
+  "sha256": "d56d3c1c351e0af97ef5794c66461977617f83a47ad5b544980d512f4a0e2565",
+  "seconds": 10.92,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/c12.descanso.mp3": {
+  "key": "2144a4e2f18b3658a8353c1f29cbf508ce38834932d864efbfe3903df7135005",
+  "sha256": "3dab3f8cd4a927099868bf61846606e8d38a1a4eb1aebcb2ea242c11eee81e40",
+  "seconds": 10.51,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/c12.relevo.mp3": {
+  "key": "67d6a3a7bcb0289c4fe61cbe64940e2a09ac8a627880d4eed98957bdbaf5ee83",
+  "sha256": "f024c1cbbbfd614270b513311488c3fc5050c2b820e2e29ab10cc4db0a7cdacc",
+  "seconds": 5.05,
+  "who": "Clara",
+  "voice": "ef_dora",
+  "chapter": 12
+ },
+ "public/voz/es/c12.cierre.mp3": {
+  "key": "b351cf0e7a5bf762e8ebc67496c9a6cec4d3a8d4cc5cc50840bec0ee03d8214a",
+  "sha256": "dbef5c255348fd66e01f548b7796731b111d2fdbacd67edb23e63c30f07ba227",
+  "seconds": 9.46,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/c13.inicio.mp3": {
+  "key": "8f10d57b1b25f8b86744a661fa4d798f672a8683aceccf383676daeec7d4b41e",
+  "sha256": "6390a2f060e92757435bed18282652ab63130f3bb71eb8935ed37a044476ad9d",
+  "seconds": 4.72,
+  "who": "Julián",
+  "voice": "em_santa",
+  "chapter": 13
+ },
+ "public/voz/es/c13.vecino.mp3": {
+  "key": "cf26c88ac41e070612cd978b7c51caf192c13346c1d279f51fd99e1cb3803cf3",
+  "sha256": "d17bb011b939fce0fc9dea809f8b4712e77a7d9254a9235b4a4684dd3645f830",
+  "seconds": 3.25,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 13
+ },
+ "public/voz/es/c13.hallazgo.mp3": {
+  "key": "f8ed27d7dbaa366f4514a8d3550ef1bad3e8a1df8f8120c9128fe7de155a4234",
+  "sha256": "3e85d391e6188917822befc0326aa5c50ef2eb606f4916581fe5ffeafcc71c45",
+  "seconds": 10.28,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/es/c13.descanso.mp3": {
+  "key": "7ceb31d1d199947f0341c5368e8e2c566f91cd714e049f878fc8532cac5f91c9",
+  "sha256": "74fb64093f33398e4a976b551817b850296acda3653870b19b0369e80fe5f519",
+  "seconds": 7,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/es/c13.relevo.mp3": {
+  "key": "017c38a8a8c770cc72bb5f422caae50ecf4e13fd1bb25f0b3ab35ae4a1dc3106",
+  "sha256": "d1c504176544c8857218a0cb41822c4662e129ad8b1ccba0049a5d004fcd4580",
+  "seconds": 4.9,
+  "who": "Julián",
+  "voice": "em_santa",
+  "chapter": 13
+ },
+ "public/voz/es/c13.cierre.mp3": {
+  "key": "884ed8d72dcf9b804d941aa78007c47ccaef7df7937b8a0c9d74014768a42076",
+  "sha256": "fb83a46d22c2419b2eb9f1f14fa39fb5998e58d32622f1c6e73a7cf705a560f9",
+  "seconds": 10.52,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/es/c14.inicio.mp3": {
+  "key": "2941f4ddaf5e538bd31a23320477501d8cecb78705295f243a5e3bd0b3c2644c",
+  "sha256": "c5ed416d8cafdeb85613ee6718ca95a74977cdc950a11a03ead79ff0e5f4da09",
+  "seconds": 4.82,
+  "who": "Julián",
+  "voice": "em_santa",
+  "chapter": 14
+ },
+ "public/voz/es/c14.vecino.mp3": {
+  "key": "30039b9a09661b474872e8bd0ab961dbbf266514e94ef39341a0b6089eabb707",
+  "sha256": "585bcf838ac59eae887ff7124922a2843e12dbd14cd6574db3a70a9edeea824d",
+  "seconds": 3.31,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 14
+ },
+ "public/voz/es/c14.hallazgo.mp3": {
+  "key": "cd35a5ad8ffe430e0a7b0e63d3be7d8648f705b889d9f2a8a181e8bae612a269",
+  "sha256": "721a75a8f3f29a1ab7adc546390df8709f9afccabe3f6e712c2a1cb71c1d7e41",
+  "seconds": 6.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/c14.descanso.mp3": {
+  "key": "ca9e85eed74e5473fee34f67527cfaa250e562c13d022243ddd2af46160f1b6e",
+  "sha256": "791eadea38ec3eade7c75cfd4efcbd06c070e2cab61bfc02712a4317b40b4a3f",
+  "seconds": 7.66,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/c14.relevo.mp3": {
+  "key": "74ed2ea1cfa0a9b2fd24f56dc29e761d2443fcd79ffe358dedef9366944439cd",
+  "sha256": "3cbebce88119f3854ab8129034c44dc43e12fac1d54e06d25657fa4b92a1b8e1",
+  "seconds": 5.29,
+  "who": "Julián",
+  "voice": "em_santa",
+  "chapter": 14
+ },
+ "public/voz/es/c14.cierre.mp3": {
+  "key": "acd8f2771eea8b9186796111be70d7cd3db15a078c666a6a006d114fcd407653",
+  "sha256": "0ab61dc67530e38c070ad3428e193fddc05f2e44fcc65ab5ffa1fded917f4d72",
+  "seconds": 8.17,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/c15.inicio.mp3": {
+  "key": "0cf152ba674c04a6439ce922e4b679fafba6f92ebeb08dbdc2c0c8a9e070e747",
+  "sha256": "0feac73c2ada1a0a12a8c0a63c3f6432023552565d55644bd035b0f558c6add6",
+  "seconds": 4.98,
+  "who": "Ana",
+  "voice": "ef_dora",
+  "chapter": 15
+ },
+ "public/voz/es/c15.vecino.mp3": {
+  "key": "c0ef34f0cfa824b0188069904f33cb515d63a7336f93e2a33ee38dc5ca547481",
+  "sha256": "2b075b05a61d8fe621c4ddba61dcf67b8eec3327ddf032917a12005c467b44c1",
+  "seconds": 3.53,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 15
+ },
+ "public/voz/es/c15.hallazgo.mp3": {
+  "key": "c80182e4c47cf4ba59b9b497f7101125eca71ce4deea95a0c239df0ccfb38d9f",
+  "sha256": "692ec0d3fcdb7160d7912da9a1c9057ff0aeff0b05834e9c525d1ec0964c07b7",
+  "seconds": 7,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/c15.descanso.mp3": {
+  "key": "187a6b45499c170d86c4ac73e99322141191d09317a6319af39f03f243750543",
+  "sha256": "67db15d713bde094095fd4c62ba89563151a3a133b46310a916caf72d6e7bbcb",
+  "seconds": 7.2,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/c15.relevo.mp3": {
+  "key": "cab03891d66410db72527eff698d4558cc702cb38505477bb734f90609cfe89f",
+  "sha256": "8281c8333804a3f2971c5060d046b1c485b8ded8d584ebf016a774717cfe49e3",
+  "seconds": 5.28,
+  "who": "Ana",
+  "voice": "ef_dora",
+  "chapter": 15
+ },
+ "public/voz/es/c15.cierre.mp3": {
+  "key": "1be5b0440c6c8c03b964483e9147eb0674b2cca182a0d171a354fc57db217d71",
+  "sha256": "08f8ce363309d72d14c5805c414bdbdbeabb0244945f5ec3784d04e34871e415",
+  "seconds": 9.31,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/c16.inicio.mp3": {
+  "key": "5657a14daccae5b504d22099e3f8e26ff669b09bc5d9bd260e537ab0d11a9809",
+  "sha256": "b73f661bdb508d7206067f7aa5f6b05061e56184bb0a1e68993e31d69695698f",
+  "seconds": 4.19,
+  "who": "Ana",
+  "voice": "ef_dora",
+  "chapter": 16
+ },
+ "public/voz/es/c16.vecino.mp3": {
+  "key": "361bfedee9c5c3e76a6982e1df80983e33bae0848c1b92b3c32ba15ec29b397b",
+  "sha256": "d5b044e3b1d963ff972321a952d3be65056fed8aa2bbd9607ced0c5ec369cc2e",
+  "seconds": 3.36,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 16
+ },
+ "public/voz/es/c16.hallazgo.mp3": {
+  "key": "e13e6d41f81d102e0247cad759fc9e609c4af3b1efe92e75d2ba55a7bb17c623",
+  "sha256": "def22878cd3796d65d37f50e268f0ee3547b92ecb323f3ed21fe7b8a066a3fa0",
+  "seconds": 10.11,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 16
+ },
+ "public/voz/es/c16.descanso.mp3": {
+  "key": "6d76701e8ea9de4c867fdf897e6570da17b8de464d28cca5f503210094fd0f55",
+  "sha256": "5c5a7b6723b6c98faf981aba5093fc694575c071442e1d4b5be3db57f0fe94e1",
+  "seconds": 6.2,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 16
+ },
+ "public/voz/es/c16.relevo.mp3": {
+  "key": "6dcca659c33ef55dac62813dc6ad9d08a41fe1f4cfaae35174b664553394ab76",
+  "sha256": "104f2669c9b421b123a185f4dfbc8ef00b7e5c3085f8f612a380515d02c45e00",
+  "seconds": 4.26,
+  "who": "Ana",
+  "voice": "ef_dora",
+  "chapter": 16
+ },
+ "public/voz/es/c16.cierre.mp3": {
+  "key": "e7bf725395e8efbdb46f4dba93aaa3e1979ffe2f8ad28204c008b3a55b599d18",
+  "sha256": "a044152ba858c80e69d43f80e86e69d471939a323a1ea090b84edee4aaee21bc",
+  "seconds": 6.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 16
+ },
+ "public/voz/es/c17.inicio.mp3": {
+  "key": "80d46a583ef8fc7510d49d069145710df02bff21f1a5afb4a643781fe1d77e27",
+  "sha256": "6aa43fd683fdb31d938c2d7dffa43b130a442e40630f2d611ca5a3fccb98890c",
+  "seconds": 5.2,
+  "who": "Berto",
+  "voice": "em_santa",
+  "chapter": 17
+ },
+ "public/voz/es/c17.vecino.mp3": {
+  "key": "d626d30dcdf3ce72871f96e7a71aedc6c83275d93574895ead1c84d3aa1af06c",
+  "sha256": "d0d51567f040bd1287971e42a136da3335e43dbd7db4fc8e5ca532bde58bec71",
+  "seconds": 3.67,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 17
+ },
+ "public/voz/es/c17.hallazgo.mp3": {
+  "key": "be09692a7902a168d740dcc09134d3b94a8b18bc80cebafac99839dd2752246b",
+  "sha256": "3d20497bcb669bf76f46f2359b1117077bcf81b75a31de23e9696a13585c15be",
+  "seconds": 5.32,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/c17.descanso.mp3": {
+  "key": "a76579cfc29294e21fd060f0e5b693856664e2e65465c83b12ac58bfeffd43a2",
+  "sha256": "c350ed4bc9f7dfad737e9a654cc8fe47f5f19a679be83be9179e05dc719fc921",
+  "seconds": 11.5,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/c17.relevo.mp3": {
+  "key": "4d012b5d4c51fef1d2abc97d61e13f88284187448435ccca88e7745088c5b06a",
+  "sha256": "beceddb91629f5f297490c35432e591f9d833f48de21a7e2446742a4b54fec08",
+  "seconds": 5.23,
+  "who": "Berto",
+  "voice": "em_santa",
+  "chapter": 17
+ },
+ "public/voz/es/c17.cierre.mp3": {
+  "key": "04a769e9263b662e2882da6a88360200918bbea1b54328f273aab734c38a4e65",
+  "sha256": "f86aba3318da2f8adf497e92c1ea7158b03c8312fb7266a08e9e234e24594d7d",
+  "seconds": 9.96,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/c18.inicio.mp3": {
+  "key": "5ec86f02d594642cb150af6cdbb15f86db5e67ffedde4a37b9ce350b68431d8f",
+  "sha256": "a816d2cd6da269938513239b14fac70fdbe4b9ad1c493e87c4d6730be67fb1d1",
+  "seconds": 5.05,
+  "who": "Berto",
+  "voice": "em_santa",
+  "chapter": 18
+ },
+ "public/voz/es/c18.vecino.mp3": {
+  "key": "e28803b0da36a7b43a33deb4d2f322f7dcb49f315b2b6fdade819e1311773f48",
+  "sha256": "b6c0cbf3167fa91f7cd7e62761968eea69a8ee7f6eb1b01ec5dedf494c9c59ad",
+  "seconds": 4.52,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 18
+ },
+ "public/voz/es/c18.hallazgo.mp3": {
+  "key": "87163341400c1afb651968fcb7c84b76df997adfe9f0263f8b8392b1f5a8f4b3",
+  "sha256": "fe8fc44eee05b970457f33ca1b1de013c85abfbcffc750fc27cb23b5b6a3cd56",
+  "seconds": 8.87,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 18
+ },
+ "public/voz/es/c18.descanso.mp3": {
+  "key": "de9a6dafea27113c0310384e8a0f1356f10264dde1ab5342165d5daf30790043",
+  "sha256": "3ce337094c6309ea6ca21b32952c0749b6c7c0696992ed1d889777e6e7cab5ab",
+  "seconds": 8.35,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 18
+ },
+ "public/voz/es/c18.relevo.mp3": {
+  "key": "656a8439169c15943ccb2e6f5876b919ab56fa628c867f69f74aefce274ea588",
+  "sha256": "5688e5f887c02225a8b98c5c9edf621724b1a288936e273300915d120b6e3e02",
+  "seconds": 5.28,
+  "who": "Berto",
+  "voice": "em_santa",
+  "chapter": 18
+ },
+ "public/voz/es/c18.cierre.mp3": {
+  "key": "237c7f9c8a36149d6402429d61f43633126f2b56212f0e9e57a173b9755d8247",
+  "sha256": "058345048cc69f4b47779a73f543449931fe42c5a646507d51eff5f303e3e72e",
+  "seconds": 5.71,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 18
+ },
+ "public/voz/es/c19.inicio.mp3": {
+  "key": "72f1f5cf00689731a44b559e4c65e0b3f2abe5355631f83727c1b7d5afd808b8",
+  "sha256": "9d3c33aff6db0722b2fd1739157f4f7fa8bc32841b23a395f1ef9ee8cba9d6b5",
+  "seconds": 5.09,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 19
+ },
+ "public/voz/es/c19.vecino.mp3": {
+  "key": "190e3d9fc453ac88f3819f2dab54b18bdd446654c674b3ced18e65afee71bee5",
+  "sha256": "d8be1ba3b89603d23e859bd00e9025099b3cf496425f5e5dadad33aa17a84438",
+  "seconds": 5.06,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 19
+ },
+ "public/voz/es/c19.hallazgo.mp3": {
+  "key": "a3dc12c311167df271bc7c2910dbd29272e5dfb51e550a252ba1924a08643bf5",
+  "sha256": "b574a7ba4a8871f1148a5071e4c77b0874e5a446778a5db7f1cb629cd3ba9238",
+  "seconds": 10.9,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 19
+ },
+ "public/voz/es/c19.descanso.mp3": {
+  "key": "a479915d635d38c02cd9f610ead7147a01bce5963e4b8215b93bde8870d18433",
+  "sha256": "ad38914a3081758b4b444f3905b8d320fed2fdd0735692f473d9078d98f6f99d",
+  "seconds": 7.65,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 19
+ },
+ "public/voz/es/c19.relevo.mp3": {
+  "key": "5fc4cbff9e0b69f66d994344d337927092fc4693bcb28d5172a7f12006597411",
+  "sha256": "83b8e4ed0a3d64bcf34ef0566d8263d82cc3c06901b6611ecce30296888c856c",
+  "seconds": 4.43,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 19
+ },
+ "public/voz/es/c19.cierre.mp3": {
+  "key": "22e6de1f969b77b87027c7a52d0234789dc64a93f0f09af68aeb0ca0a7ab3ad2",
+  "sha256": "731546a3694c5763588e3fcaac3683ea60c38558e5f78482d7ef70953a3a101b",
+  "seconds": 8.87,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 19
+ },
+ "public/voz/es/c20.inicio.mp3": {
+  "key": "4ea739eb61ae99f732f40c5138fd8d4c50abf7a2238d700125b222e448f08672",
+  "sha256": "e2faa99df933467c2a6aac4af5f4ae4f1f389fe9b1e641b4b06bdaa45cd9d8d7",
+  "seconds": 5.12,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 20
+ },
+ "public/voz/es/c20.vecino.mp3": {
+  "key": "0f4218297eefe1453a59524e9cdfa9c2403f08c33eaa44691a799d908568763d",
+  "sha256": "f384f03a02d08b72320f8f888bfe94fca86ff98dda01f4fb112d06c7f4b34275",
+  "seconds": 3.55,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 20
+ },
+ "public/voz/es/c20.hallazgo.mp3": {
+  "key": "ff1d9df2d1e852d1934f90c0372f063407facc619b536ebae8d1a3074b51d52f",
+  "sha256": "20ef1ee36e3d2ea102b224cc9903f6a66bf434d2dda956dbd0ea26e1e90eb59c",
+  "seconds": 8.68,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 20
+ },
+ "public/voz/es/c20.descanso.mp3": {
+  "key": "6e1f8b4500c7e4f077a3171f9a3af5f9bb504c7ea2fbcf0a15fb7422286cb4c3",
+  "sha256": "24bdf23e1100859464804b0633dd8a878b60afeba9ef5d9bff72f9c8ef17f477",
+  "seconds": 8.22,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 20
+ },
+ "public/voz/es/c20.relevo.mp3": {
+  "key": "3c10db0985236b524dcedcd6cad50c0ba9ec508fd7f552a1dc27b22d96074344",
+  "sha256": "18fb0c00533d1306ac18a38d376e27b1ba4867e716f07cb23543ace5dd5e86fe",
+  "seconds": 5.23,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 20
+ },
+ "public/voz/es/c20.cierre.mp3": {
+  "key": "fbe935151e686ba438059bf3ceab7225233a7be412f343c0a4feccb8ac60465a",
+  "sha256": "eaf94e89e52e46d025bdabff7a8131956a0b281d6bc0684fac04f6337043712f",
+  "seconds": 7.5,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 20
+ },
+ "public/voz/es/c21.inicio.mp3": {
+  "key": "8873629713acf103d0514e8bc6148eda581a5656864d83123cef005763822984",
+  "sha256": "bee8c2161e715b563c1e9024f2b4e9942ee946f73e9e11f80759857ff52052d6",
+  "seconds": 6.16,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 21
+ },
+ "public/voz/es/c21.vecino.mp3": {
+  "key": "94b894a24c391a25401c38929a44acbc7ec73a31c7b8a28e229af137b8338796",
+  "sha256": "666bcc596a6876c63d4b0b636f938f8de4a012f8db955d2358e9cc20fbe5a339",
+  "seconds": 4.63,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 21
+ },
+ "public/voz/es/c21.hallazgo.mp3": {
+  "key": "a53802a956a823c01a6df9666582fa1295a16f905c0ddf3dca5d89acf57b76a8",
+  "sha256": "cdd5f5657c99e40224ea2ad214663c90b4fa76360b496d908807ecd857ef300c",
+  "seconds": 18.81,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/c21.descanso.mp3": {
+  "key": "ebaf9fa9cf5e3cc7cf8a60a48f7a6e10c3e0b366fe93c2e38d89b358417043f6",
+  "sha256": "15d757bb27bb352e687e2e948729985087bdf05ebba312e7410320b606aba40a",
+  "seconds": 16.93,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/c21.relevo.mp3": {
+  "key": "0e9eb4f581ceeae868b11eeeac26f5f53c9cd02f0a70acb30a2b8ba4b6bcff2c",
+  "sha256": "de8faaeccc93214b852e85a9126fba9eddab421cc36a7925052de32244bf392b",
+  "seconds": 4.86,
+  "who": "Elena",
+  "voice": "ef_dora",
+  "chapter": 21
+ },
+ "public/voz/es/c21.cierre.mp3": {
+  "key": "fdb2fad3b25df25cba443ffcc246860f28799fb98c5d1c79900e88dd473a0eca",
+  "sha256": "8d8f1110f4159fc1acba835cdf9097ec45a137a6f266f82d81eb6e70f1a11d09",
+  "seconds": 13.72,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/c22.inicio.mp3": {
+  "key": "e1e21875acfd8e0c38718a251bd7c7cfe9ff15fa2ca7ba44d3b3566cbeda8a5e",
+  "sha256": "60ea217dd7ea2cac9680bd1e7b7242a86caf4676dda330f9187d178d5f803f6c",
+  "seconds": 6.21,
+  "who": "Luz",
+  "voice": "ef_dora",
+  "chapter": 22
+ },
+ "public/voz/es/c22.vecino.mp3": {
+  "key": "0482091114f89764e7dca2a88f8169e5ed0abcc9fc07678ad7acbf1c3a606c08",
+  "sha256": "2dfa074edab66c6215a684aa9bdfd845af690545bc196f92c3e9d7f598ac25d1",
+  "seconds": 4.9,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 22
+ },
+ "public/voz/es/c22.hallazgo.mp3": {
+  "key": "e9438294dac7347df1264e236da718b64853001904f59b112db8eb014a5b5fc2",
+  "sha256": "28ddd1ede04da9fffebf12fd127c06cc576c5453f6dc61b02c8fcac0aa3aa491",
+  "seconds": 9.6,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 22
+ },
+ "public/voz/es/c22.descanso.mp3": {
+  "key": "b0554dd7206428e087010f0048536046742a798c3287bca12eec1741fab0d1fb",
+  "sha256": "e31816bcb85cd1fee45e82c8355488aedf491591aef6489a4068f022c19d4d49",
+  "seconds": 12.65,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 22
+ },
+ "public/voz/es/c22.relevo.mp3": {
+  "key": "19ff50d9ea37306f76aaf1ef010009ac2b5c28791f80b0cc312e093805e38816",
+  "sha256": "23c3638e1f364b0411b962b204b0e0ed493fe9e69d686e546c6d51419356508a",
+  "seconds": 4.83,
+  "who": "Luz",
+  "voice": "ef_dora",
+  "chapter": 22
+ },
+ "public/voz/es/c22.cierre.mp3": {
+  "key": "4c530e04d61888c03ec8494bc9d14684f9bc2bd19da78b634de0078f7d6d61b5",
+  "sha256": "5e1dae47b14e191e1917e5002b14321b5f32419a85b3f840af90fb464ed90068",
+  "seconds": 13.36,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 22
+ },
+ "public/voz/es/c23.inicio.mp3": {
+  "key": "620683ed3f7f1a045fc3f2217ed978b5e8ee4bc4a76c1917133d041380c9e02d",
+  "sha256": "351d6fd9b20938157c8d786a829f34f5076b37787c85df7b1f5e018513906445",
+  "seconds": 4.94,
+  "who": "Luz",
+  "voice": "ef_dora",
+  "chapter": 23
+ },
+ "public/voz/es/c23.vecino.mp3": {
+  "key": "df9b35cf55795b37ed7fb689f8abb11a3ef911e887b20429e5a0292d6187cd61",
+  "sha256": "072ea7adb6f0baad05feced745706cef1822e948b5a8b38ceae18fbc978c18d2",
+  "seconds": 4.05,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 23
+ },
+ "public/voz/es/c23.hallazgo.mp3": {
+  "key": "a523b2b987243d2e8dc0aee474208d662f09983adbbb4f653fa1f3dbfd64cfb6",
+  "sha256": "827c0b9d915686b8775586827beefe6297d19b7e4becfab85f2080f99bca096d",
+  "seconds": 9.74,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 23
+ },
+ "public/voz/es/c23.descanso.mp3": {
+  "key": "1daac67384a332676e08238646c88860ca1c8c2c629a9d587f4e31ecfd659da7",
+  "sha256": "9823d70b3d98f1b1ae2f9c705308a65f101134fefd721061e2394b3f4c36598e",
+  "seconds": 13.13,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 23
+ },
+ "public/voz/es/c23.relevo.mp3": {
+  "key": "9343774329624dcf101877d7453621e35ea581610afe88571d77048aab5d8e53",
+  "sha256": "ca32c28327f3932fd034617cd11c49fad81ae1427125b0eabf8cead8bff8817c",
+  "seconds": 5.1,
+  "who": "Luz",
+  "voice": "ef_dora",
+  "chapter": 23
+ },
+ "public/voz/es/c23.cierre.mp3": {
+  "key": "14b130dfd8d4f03eee36ba5636c449ffc2834f5296618ef5258b34f53e9dab17",
+  "sha256": "77724c4f0591182d143a21d1c7d57ab3e6ee0a4c7b0e828e8faa764fdfd5043e",
+  "seconds": 10.79,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 23
+ },
+ "public/voz/es/c24.inicio.mp3": {
+  "key": "3598ab55fa190ec5543af7aa1216fa50404273a1c6ab6c3b6d1b1e8a83da4bb2",
+  "sha256": "bf9f96e55db6fa5e3c8d1d729ac95cfdc4c5a34595db455d94da28421a535af5",
+  "seconds": 5.88,
+  "who": "Mar",
+  "voice": "ef_dora",
+  "chapter": 24
+ },
+ "public/voz/es/c24.vecino.mp3": {
+  "key": "c1bf4c484174e31aed5a963b222f53bce0ff9275c96c5ae7b7507006d503070e",
+  "sha256": "bfc4447ae495ce912570bccd2da6f99416e89faec50e7a86908fbe281987069a",
+  "seconds": 3.73,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 24
+ },
+ "public/voz/es/c24.hallazgo.mp3": {
+  "key": "98cb05f1b8da50902338598981d9ae7cfc33847943e3ed09a1ca25094de3e022",
+  "sha256": "1ff2f3f1d5cd06bdd44d979aca0304505d463b52bc193e7a4d6bd638f55624ad",
+  "seconds": 13.73,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/c24.descanso.mp3": {
+  "key": "a4164abb8f01a048b909cc030685d9167b1f2d6c7c855f3164580669a6d36c06",
+  "sha256": "6436faa333761067c4f3a763efbc182358a22a8e8c76dcafd8eef8b676027845",
+  "seconds": 13.9,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/c24.relevo.mp3": {
+  "key": "5ef9685eabf8de1fd44c59f86ae817efbcf615d776aef5f4512d373d86682d2e",
+  "sha256": "e81c41471cedaff4a9f5a87dbb722cadafc14daa2ce71631ce042e50ffe70ae9",
+  "seconds": 5.35,
+  "who": "Mar",
+  "voice": "ef_dora",
+  "chapter": 24
+ },
+ "public/voz/es/c24.cierre.mp3": {
+  "key": "067387ae479b20d876a6830e36ac7e37ee2accc1b1d9774c6fe17e323e000d3d",
+  "sha256": "2258331443624546782bd9954422bbeb9c32d2b605ce93e7d79276438ab3f02e",
+  "seconds": 9.97,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/c25.inicio.mp3": {
+  "key": "712847dd2f8428a1e98cc0bc2d6846336406597fcaa49a27e8b6f0888a2eb1fa",
+  "sha256": "3dc2107161b7a8be3143071b06721dddbbafade8c649757206e5787bcfd69ce1",
+  "seconds": 5.19,
+  "who": "Mar",
+  "voice": "ef_dora",
+  "chapter": 25
+ },
+ "public/voz/es/c25.vecino.mp3": {
+  "key": "ac82db7085fc69960e83dde51c4f2bc429258bb1bf54851fc56034c23d054a0e",
+  "sha256": "a5383a3744da26302f5a3fd0affe9ca5425e9ddcfc68b0603e35427efd66247d",
+  "seconds": 3.2,
+  "who": "vecino",
+  "voice": "em_santa",
+  "chapter": 25
+ },
+ "public/voz/es/c25.hallazgo.mp3": {
+  "key": "0b4d04eeb5319cfbe528f62454eac5307fec0fc6a1b679b2585fe158e0c974a2",
+  "sha256": "e4e6d0aada2ac026a3bf071688332ef08fd09b87c529d9329d2a5c2f9988a5d1",
+  "seconds": 7.2,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/c25.descanso.mp3": {
+  "key": "b1d1dd6599ae99c7f1f7364caad12c5610854c5d57490769c98d1740c1b583b4",
+  "sha256": "1911c1cc0d39564dd6476d84e2251c2f65640ac072bc1d342153f03c23d88e7f",
+  "seconds": 7.08,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/c25.relevo.mp3": {
+  "key": "55c64d2d6f7b2d0f1dcffc7b347360d2128565f733201e603dbf8f79c56f90b2",
+  "sha256": "78abe5baa4776d2318dc632b2c276576e6f6844deb8d8d9165c82f380081b465",
+  "seconds": 4.72,
+  "who": "Mar",
+  "voice": "ef_dora",
+  "chapter": 25
+ },
+ "public/voz/es/c02.balanza.mp3": {
+  "key": "f2e0d72a5c5c90182efdca239b29ec0ed3466964ca47fc0736b8dd7dc166b2c2",
+  "sha256": "1be08dc659c4e914b3e1d980cf56be9c2db2c1f3831202041e184ddf773d3d06",
+  "seconds": 5.57,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.sellos.mp3": {
+  "key": "58611590481c320818d54e56facd4004762af1e2866508e1ecc7defe95fdb7b7",
+  "sha256": "fe330ed83770f01aa95ebeeadaae40c1e61eb5aff13f7e593de883682e4dc7af",
+  "seconds": 6.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/guardian.tribute.mp3": {
+  "key": "225e22a2d6b18ff286a179040a7774070d2987d9fff2dc9ac7f9431f189bf90a",
+  "sha256": "572758db5c19380cfa5afe295a9f297fd614e640df9ee4d67e848258aa452b64",
+  "seconds": 4.63,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/guardian.overseer.mp3": {
+  "key": "2bd361dcebe7abda9343f4733ded0c7fb7d73b11109782ddd9cad989635e4b03",
+  "sha256": "f7471b0ea4b6b979affb510abe71b864c5210ac1603ab48219dade05527e5820",
+  "seconds": 6.95,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/guardian.customs.mp3": {
+  "key": "040ff1df5ae12b9a2c884c4a40f8bbd5d7925ea03e4bf3946eb8d42958ddea97",
+  "sha256": "16e26644767ca04bce7bb5e54b8b7e136cb70c565a9a75cc3fff951c4f1df4fb",
+  "seconds": 5.87,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/guardian.rider.mp3": {
+  "key": "9f419b7675c2af231addf71ef40f9c541c8e646be6aeec8e76eafc0d62d755f1",
+  "sha256": "ac932bad788e8d36c17b34c7761c60ef482f8b9b2d1c07260b93a76be42fe85b",
+  "seconds": 7.35,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/guardian.patrol.mp3": {
+  "key": "cb544d748fe5efef78f3db3095c6b8b6d6d7c47a87bd43bf4387b748f30a77b4",
+  "sha256": "352bc4e3a8ca78c1509b053f002bf8554b499ec9e2239e49fb8929176f87a7c1",
+  "seconds": 6.05,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/guardian.agent.mp3": {
+  "key": "dd5dbb5581aae6014babca778fb3015b7c2b2283c82c200268a49b8ba6a6d3ae",
+  "sha256": "f02566cd91bbf18642d1607db49685d91e48456ca310a154e9863a4e1c46917a",
+  "seconds": 7.3,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/guardian.broker.mp3": {
+  "key": "138e9de7c90d16d97acec441d3ad1dadd1c16372cb5a129c48c9d7c1adf38696",
+  "sha256": "afd1ab9d25b8247bbd0d7f24146d1d615c482a50af369e19dbc698c305464267",
+  "seconds": 5.13,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/guardian.streamer.mp3": {
+  "key": "0ad1143d0bd5c2eeced7fc29187868867a8e2c446abafed33b1372997834bac0",
+  "sha256": "6dc4dabc45beaede5528db880ea900abef505d0194b206f18521e9eb4aa4cb3e",
+  "seconds": 4.06,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/guardian.despues.tribute.mp3": {
+  "key": "c004302b0d1aca8d8001cdabba6a17966f3b6e624ad0ba091ae955ccb720a7cd",
+  "sha256": "6c283ff87157928d678a3c4407c8e7f6dd4d3f1e229d30a41cc3de7fb6070b1a",
+  "seconds": 7.74,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/guardian.despues.overseer.mp3": {
+  "key": "53ff2b0e3a6a09255302bf0db72291574125fd87e7b36386ef75f3093f47a925",
+  "sha256": "a3be49ea2d5e13279c795cb1f4220e14a7c6f8de5cfebcdc465b79b188e1b35e",
+  "seconds": 6.74,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/guardian.despues.customs.mp3": {
+  "key": "003d8f3fe2ec587740833f9de36434fad8659d35ef58cbdf990e63db1a211148",
+  "sha256": "eec85adb108be03bfb3a71547839f30c1097a9a9eaba6625d6535463673a4ece",
+  "seconds": 3.97,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/guardian.despues.rider.mp3": {
+  "key": "f14329e49c202f5ae105b1f549443b5022373e37ae8b12cde9d653acf3b6da02",
+  "sha256": "bdcce5fdd66ecb61ac6222d69ac94fdc4695a85d4639f169c0a60605ede95eb9",
+  "seconds": 5.92,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/guardian.despues.patrol.mp3": {
+  "key": "f4ae277e5c31479d1856fe38e4dd605324d8349b94deac4b7871793bc82ce819",
+  "sha256": "864fea780587f9e6150fce86e44792a43631e68e8b1058f2bffcd27091c1b682",
+  "seconds": 4.98,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/guardian.despues.agent.mp3": {
+  "key": "419cc550d77852a563ff3a4eda6b2616fd718cc298664b7e26a09fe8994a7abc",
+  "sha256": "9700c6ea705972aa6cd5eadd88ce3f020fd7efdd626057a554a221220b8495f8",
+  "seconds": 7.05,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/guardian.despues.broker.mp3": {
+  "key": "7f77ba70c61f2ab8583caf7496ee4edd4a3012eec96dd92e1e720a083d8a8b9a",
+  "sha256": "27626577a1f705caf9b34d0dea0f5010ff98e175df4a6c105d8a90ba9e543e85",
+  "seconds": 5.65,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/guardian.despues.streamer.mp3": {
+  "key": "3bbb9862b333eadc37a8dbcb07c75ca3c3f87135b1bba0270d58079b3b8c88a2",
+  "sha256": "cbfda447ce9d30118378cd0f5d90664048c432739b89f98716fd9327cc2c6d51",
+  "seconds": 4.63,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/final.preguntas.mp3": {
+  "key": "35b531f25284dbdd382987a9690493bfb73de1cdb11f18021168ded079d5acfb",
+  "sha256": "a987d1eb4b5011b9f32da70fe939609e31347f32a3a51ce23df3331f7a294b5c",
+  "seconds": 6.3,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/final.memoria.mp3": {
+  "key": "3bb751add6aee8a11592aa8b68d58b977687f42ec69d885941d9dc29bdb92c28",
+  "sha256": "8764a4f2997386645543484fbf627a7663986fc9dd5f6c2af06bc8f66b3ee81d",
+  "seconds": 1.88,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/museo-0.mp3": {
+  "key": "50d118f5a3b66b77104afdc606640b48c1bac3d506fcd41258410bdca34f727d",
+  "sha256": "0e4fcb705e434cee77863ecb313fe8b967be23adda67becec4ff48458eed5ca0",
+  "seconds": 7.44,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-1.mp3": {
+  "key": "fa5615e595601c4665a9117176c3118b04ea1fa19b729cc4e6366e7e221e3c8a",
+  "sha256": "d5e9ce5bdf22aa293d1bcab50d2ce646087d840c0744b685f21ab88b2544ab8b",
+  "seconds": 8.05,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-2.mp3": {
+  "key": "fe4f2e7e815c80f6a4228ed762b251769337fbf1dd7d522180b46dc810c3bcd2",
+  "sha256": "8b0bdcef91231c8c2d5485531508bb78a1652197696f401f1e07f62afd8a7850",
+  "seconds": 8.82,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-3.mp3": {
+  "key": "3d07b0636d40176a8710ad27121792c391a8846f3cf43894d996fa604046a7a8",
+  "sha256": "37f45ce5c85ab503709def85f968d2bea795da2dbed40dd36600dede91d06540",
+  "seconds": 9.95,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-4.mp3": {
+  "key": "1cc32c202c47e248a85ad35c229d3740185f4de60a34cc2964499575f8c1f07e",
+  "sha256": "3fb17b76652918186abd95c1f1d8fdeeee147a1a9a249bba4a7ee484ec23086a",
+  "seconds": 8.54,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-5.mp3": {
+  "key": "fc913166a2df30a7f1bf79a9b43af051d31804153851cb2b6b69290699d7e6ea",
+  "sha256": "60b4bcf367e1236cfb84cdd9e65cea464ee20bf27cb207f3840c484c625b9087",
+  "seconds": 9.43,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-6.mp3": {
+  "key": "06631bbeb6c78f17dcc8333788b1437504f76edab26b59c8db8d5ffc3feb2e9f",
+  "sha256": "532e52cda2c0cf4d895f9dc447e42986fa91f25518576f0d0718573f58bbed73",
+  "seconds": 9.98,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/museo-7.mp3": {
+  "key": "80c8462110c01ae9a035ee8a27f095bc6b493d554b066819927ca7391bb190bf",
+  "sha256": "091d77aee08123d1d58d1b5c6304ec6968645c5e5e1ca7c28c95d3d58a8c01be",
+  "seconds": 9.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/museo-8.mp3": {
+  "key": "9889e21b4dec0df321cefe85bf5e347ba73195659ff5f01d330f78cb61d5c884",
+  "sha256": "78e051ca9809da1e2804bcd6d206f736a03f31e8112d7b43ba8977578f23add2",
+  "seconds": 10.87,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/museo-9.mp3": {
+  "key": "2b87d60c65f7259cfb33437d57afdce5dfe1a82d356a18d835528ef50a8fe9d5",
+  "sha256": "1c1bd8a9b2164acd1e1a5c15ab2fe324e0c8caff2aef969b7b1210fb768e8814",
+  "seconds": 9.57,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 5
+ },
+ "public/voz/es/museo-10.mp3": {
+  "key": "ada7d5dca86cd0729ac40bd7963bc2ea44d49dce1e4342c57d80c71b57894fb2",
+  "sha256": "6f999e5afd6953e1f514ede2912f14ae3a453d410dba53d087fc1c470e474d91",
+  "seconds": 8.32,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/museo-11.mp3": {
+  "key": "f5416d744090c8c63f5811667488dfce056b30de8e1a7d773c9249270aba88b4",
+  "sha256": "d59d53934034c86d86483be523cd02430aabb0017a2003aec3d1ccfd80a6dcce",
+  "seconds": 9.61,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/museo-12.mp3": {
+  "key": "0a077c5cb9b1e36fb2f1d33ec63f214606b3eb2e5380de9c8a98b9b91bf4fb3a",
+  "sha256": "f47d115cea0d3a89aae6c96016a1c2cda327752570ef1119d81c0b74c4377f89",
+  "seconds": 10.71,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 8
+ },
+ "public/voz/es/museo-13.mp3": {
+  "key": "be08880fe09fb9269735cafe441770e352054eda61a9a4b47aed38e923fb510a",
+  "sha256": "b8c99f5cec63112dc51a6cc4eddb7ca5359bc8be4d03dbd847ef7e5318cfb239",
+  "seconds": 9.57,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 9
+ },
+ "public/voz/es/museo-14.mp3": {
+  "key": "6b03b7dd8bae87153c367523d9ea28e9c9260713335a48a37785a38faa4b1b1f",
+  "sha256": "0f7474818a5c90033748d87c004c94f1a01d8e365430fa1d7be6263367ff67d3",
+  "seconds": 11.27,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/museo-15.mp3": {
+  "key": "fa3ee118e5d9cba6ceecf89ef6eb4a1e98f22474f2e579f740d5fae08bf99093",
+  "sha256": "ab207548b13ff8e94d31bbf3353f6b4be605acf7cd0dc1afa2d1a3939ce3f775",
+  "seconds": 9.25,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 11
+ },
+ "public/voz/es/museo-16.mp3": {
+  "key": "b47242cfb38b4bb6f70b74e37c38fe32cdc68823034965a42c93d0b666101007",
+  "sha256": "ec1b59936ed8c28d060283931964232e4d44193469dba4c3c38113e289ae25e9",
+  "seconds": 9.11,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/museo-17.mp3": {
+  "key": "e9832d6734a0c996648892d76a7a8d5ad5f4b9bdfd783d1343cf716c7f2ff459",
+  "sha256": "6219086fd387a0d9430d8d81f5dec0fbbb1af3c31fb63765a0c3f1fe80c46b3b",
+  "seconds": 8.9,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/es/museo-18.mp3": {
+  "key": "1278d4a63ca05c3db75ff9fc62cd9953931a7bd58c52fb1abaa30dd7b2808a65",
+  "sha256": "92586ca7e5ed2a87a1bf58fff5ad3b85dc1301ab32aeebf3f52166fbe8c16ec9",
+  "seconds": 9.53,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/museo-19.mp3": {
+  "key": "a4a172bc463dbb2a7f8d8b382359ed8727ebb8d733264a1175e22ea08b8190b4",
+  "sha256": "6e7539a0c53aea374913325398f00853103de60bf2f42f1ad40a4eefb4a7b71d",
+  "seconds": 10.15,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/museo-20.mp3": {
+  "key": "d477c1f7d247f596bc35fa57d0bdc98669bcfc767be724a126fcb3ddb5fb40fd",
+  "sha256": "d8b7ab0af6f0f0a5ab3f4c58e4931343c30bd7f90382caead414efdd9926e9cc",
+  "seconds": 9.32,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 16
+ },
+ "public/voz/es/museo-21.mp3": {
+  "key": "0c98cbfaf8cafce9017c9c27071a50c35a730aa538e4a4e81025ef2611db32f5",
+  "sha256": "a0dbcf5f02345ba8e1f42f7a4fd0625ab6aa44c407b59d3069acdeb316e1e8ef",
+  "seconds": 11.98,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/museo-22.mp3": {
+  "key": "2b5b1d0ac341fb349f580bf1567f65294379e4b774a3bffa2287702fa2482168",
+  "sha256": "14104f5b1496f465f771e26765cb4a7672c84456393aec0300777d2c00d4de43",
+  "seconds": 10.35,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 18
+ },
+ "public/voz/es/museo-23.mp3": {
+  "key": "55ab6a51beba290ae9749ab8ed65baa837f52ad74f9c1af81e81faaf75fad37f",
+  "sha256": "1c042d8e92bfa7951f1ae5782afee62e46d626ff5fdd15cd23f3dbc124ab20db",
+  "seconds": 10,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 19
+ },
+ "public/voz/es/museo-24.mp3": {
+  "key": "b8e545306a24c190238157d3a16a5d3346ef5324189676c8cb588532c4cf0ace",
+  "sha256": "489385b397952337928c87cd3968eee1c74f97e0e5abea31231e65c6d431873e",
+  "seconds": 10.2,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 20
+ },
+ "public/voz/es/museo-25.mp3": {
+  "key": "bb756d4ba9e6341b896a6eeed4d53324b2a406af50abf4454d2c7c5cc09181b2",
+  "sha256": "b55f6b283bed31a780ee1eaa30c6a82c9cf200ab150249b3c4b3775cccfa849e",
+  "seconds": 10.35,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/museo-26.mp3": {
+  "key": "1d61b6cd595945152f1ee8f8ba2ee67584b50d4518b00514fbae9ffdf032d76a",
+  "sha256": "b90007fc091a1b7b37d0c60b9b6582f6b7d252806eb74cc656803261a87102b9",
+  "seconds": 9.51,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 22
+ },
+ "public/voz/es/museo-27.mp3": {
+  "key": "a5e548ee45160773609f5d5e11c70ea4db61573b0953ffbd8c2f2e387528a690",
+  "sha256": "f01a2062b5562cb5dc4058ac6d12677b98db9baa7af79313cf182a80efce0bf5",
+  "seconds": 9.03,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 23
+ },
+ "public/voz/es/museo-28.mp3": {
+  "key": "f21c2beb9efe3cdc532d3b08a46d4bf0a7e107f755f3d2f6a8d80cbc44194a59",
+  "sha256": "a96d239741fe3b27e933b0b064c6b32235ceb05d9474a67c8b1379a8527236cd",
+  "seconds": 11.01,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/museo-29.mp3": {
+  "key": "bd801aa001aa9324498dd99ecffd9fb3e29207784c535ce3b5be885f1beb7908",
+  "sha256": "2e1c49fc235c6b04a996b56b1c0a53abddab6348a7013b46e4a1e4cc87e2d4ed",
+  "seconds": 10.08,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/es/museo-30.mp3": {
+  "key": "03be052523802f8d21c9e0b6328f1d0b09b794462b2464a955a3973ecedafdd5",
+  "sha256": "484a8f8da57714271ce36647576244c4f638e7acdd8c5cb4cafd6f154b5e1620",
+  "seconds": 8.81,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 1
+ },
+ "public/voz/es/museo-31.mp3": {
+  "key": "81a27e95d33ee4f91df4387d592875323c20629fa509617a1984d5f9e073b2cb",
+  "sha256": "8dde3700f7e9f81050d1a750a6d89ee97034319925a677c4da4428d0e12899fd",
+  "seconds": 10.02,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/museo-32.mp3": {
+  "key": "f54d960e3099dc47a9b88da001c6fbf61a304e4599b9d0251a1f032b8a315763",
+  "sha256": "b4e6775f1cbf3088a49481c4c53f48075fbbb4728bf38889440fe47f437293dc",
+  "seconds": 8.25,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/museo-33.mp3": {
+  "key": "ee68a9a1ef6ae5d66d6c14474e96742cacce3f14a0a3b62cb0dde984ed6344ea",
+  "sha256": "2816198da7daec6575c9e49b4b6cb60b80db9c1110c7aaa0c3f8ac220fbc41ae",
+  "seconds": 10.91,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/museo-34.mp3": {
+  "key": "bd8e08c69a44b531671421dcde9269a710b123bf370c84588aed30cb46cfd2a0",
+  "sha256": "d87858d2d77310efd2aef44b385dd230161cd2f618b47dc08387523b497488e4",
+  "seconds": 9.78,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 5
+ },
+ "public/voz/es/museo-35.mp3": {
+  "key": "a1e7bdc9ce12218bd26c665c9ddad107ea7b7bd6534244e8a6f1f52e8a8e5699",
+  "sha256": "43c7f2deb6fc035d0a56177dfad2fd485f3b0ae5633ed9743a087a99e87a6994",
+  "seconds": 10.21,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 6
+ },
+ "public/voz/es/museo-36.mp3": {
+  "key": "e64c63f83d27be540b7c666b44792c73b36f7aa7b058929fd353b05a57ba5496",
+  "sha256": "06bb5dec85a8f896fe41f46c83c7abfaf56319b8bae20b70ad9d32d903ba3455",
+  "seconds": 11.43,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/museo-37.mp3": {
+  "key": "7b9695fd369084ff521c36132e79a258dd8a4efd29d0e4d62940831dc51ca85b",
+  "sha256": "eab22c9575d46420b12c3851a9847ef1cfab842ba25adacb6a6098677c53da58",
+  "seconds": 10.41,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 8
+ },
+ "public/voz/es/museo-38.mp3": {
+  "key": "84357cb399f4014328bbcb7e4f8493fd6a03f54fa6ec30a70d6fa47898caf030",
+  "sha256": "98ad418fc30efec2e47c86070c4042df1264cd1dbc110c0b036b750492b61568",
+  "seconds": 9.49,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 9
+ },
+ "public/voz/es/museo-39.mp3": {
+  "key": "b95ba8c9f8366e404750ac53af79c632895c955db7f6f78155534580e2fd6210",
+  "sha256": "bff7ca43b2343bb30e4ef3e23fef2f16e546fb1beb5be524b91bea66f437395a",
+  "seconds": 10.81,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 10
+ },
+ "public/voz/es/museo-40.mp3": {
+  "key": "a6eefa8aabf6c5806a36dcc795d93805d4f1fa665a7a830d17e63e8b4f4249a6",
+  "sha256": "55b528fe65843279fcec36703f2be124092593557a2856a63b6d7fded891509f",
+  "seconds": 10.31,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 11
+ },
+ "public/voz/es/museo-41.mp3": {
+  "key": "ffa93d1605e01505af5577fc0efdf06b6a4981a2f25d9c810e2d55a457c7200b",
+  "sha256": "94dd8b268e3b437c151b42a11cd906bfca1b6843f679d2dac94a66096ae2e49f",
+  "seconds": 11.46,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/museo-42.mp3": {
+  "key": "dd44d0d77117699125576944e188e9ded394e19631f0c225b32da4af9a273fec",
+  "sha256": "b71f0a6ea5a0aaed0e88145517b4ef3034fc97899288aebe1a8f3543a9e15970",
+  "seconds": 10.22,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/es/museo-43.mp3": {
+  "key": "fe6c058eae686baaf19b280388141f2983bb4f158a61ff9edb6da940f9e95afe",
+  "sha256": "301f540655d7b1cb32f53d1ea25906ba5139fb050caafe9a83e5eda7b5ae9f0e",
+  "seconds": 11.32,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/museo-44.mp3": {
+  "key": "3edf19889ad9ee38bde37aa62ceb7fd6825bbfd33dc1084f9d06a87088f9b29f",
+  "sha256": "64c1a837d927feb2065d9ea2e1e67ced2ca10d90cff89fbe768c8e3fc155216f",
+  "seconds": 9.85,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 15
+ },
+ "public/voz/es/museo-45.mp3": {
+  "key": "a6c2959879c3b40960bec9e842dd36b207a7873a59f4bd3281b862eab3ca7fd6",
+  "sha256": "e2fb87e197dbff5e57fc18c7e91767aa56187258bf4ba1f3a0beae9169ee9850",
+  "seconds": 9.56,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 16
+ },
+ "public/voz/es/museo-46.mp3": {
+  "key": "c9d81d6e39fbffde92f3acf672544c5a0e086d6eefe2f2b5939745874ad6f3c4",
+  "sha256": "c08324c57d7fc838499aa8023c275837e7fa854436aa9cd964b8a8685adb6482",
+  "seconds": 8.6,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 17
+ },
+ "public/voz/es/museo-47.mp3": {
+  "key": "db7400a4454d58dedffa000e86b47aeaa5ab92dbf3c35969d9269ed335a90870",
+  "sha256": "3f44ed9a06491a35da50e76413c56338082b01a6dc488ca36ed1498257a4e7dc",
+  "seconds": 13.45,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 18
+ },
+ "public/voz/es/museo-48.mp3": {
+  "key": "62e53f1fa35a0b353ca182c17be9e11e4815720060dc1274cef082eede2c9769",
+  "sha256": "0bec600d817fb4e4d2bbf660c575b29b0a02dc2396702364d49928ef6f8b5155",
+  "seconds": 8.37,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 19
+ },
+ "public/voz/es/museo-49.mp3": {
+  "key": "92a1aec628ca5b48b16b89fd4256621f8a03cfb08ae5cf4a8b4d003f7207ca11",
+  "sha256": "34f10bb8c4e6049aab897f7d584717726496667431baf6cf6e29bef3b1319da1",
+  "seconds": 11.28,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 20
+ },
+ "public/voz/es/museo-50.mp3": {
+  "key": "7a70ec031b0aa893a61ec46943f2e85dd22e11e44fe46e89178a4dac15a49821",
+  "sha256": "779b4eea2d33a3191b08433e209ffbf603dc45dbf60632ae022bd5454d1767e5",
+  "seconds": 9.47,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/es/museo-51.mp3": {
+  "key": "674d178e7b152974511e9dafc09fe8695f3aa5d479942a3313b232e7217a058f",
+  "sha256": "d727326b8e237e52d23862c1c3234196f1728bbc6c50059bea16b254f54e76fa",
+  "seconds": 11.24,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 22
+ },
+ "public/voz/es/museo-52.mp3": {
+  "key": "d50cc1edd2c3d1266839a5ea307730f1aed6b84f1b98138a7c0cef72347871a0",
+  "sha256": "57e6786fd21567d7255bdab70293e43edeb904b482ff4b407058cb5f5cff3513",
+  "seconds": 9.25,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 23
+ },
+ "public/voz/es/museo-53.mp3": {
+  "key": "7a871b900521cd5e8057edea1e1905e00914c0282b9bc4a09a4faa8c4dfbf338",
+  "sha256": "db0a54b1a6d4c49545fe21a187549d62642684d32d89155414dfec92230b31fd",
+  "seconds": 9.25,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 24
+ },
+ "public/voz/es/museo-54.mp3": {
+  "key": "3ff0c833e7efc9b58ae45ae7aba682282eb2f721e0b4b64d0caa3a4718bd7e8c",
+  "sha256": "0220e6a73ae9c30b1b6a045bf00c22c665623a4e6d7bdcf0b517a15572da3610",
+  "seconds": 10.5,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 25
+ },
+ "public/voz/en/apertura.memoria.mp3": {
+  "key": "23e172cc5a2e2e82982ae7fcf8937a9dc9f7340b0722e840fd2be909082340fe",
+  "sha256": "b9664aa8518f6e46d5b799a49437c018e479a630615ef11a6a8c7d87b7c08f60",
+  "seconds": 1.47,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.antes.mp3": {
+  "key": "53503a8457f0709d86c9dcd915b31b669cae1a3f50d6bfff423220ccad53440c",
+  "sha256": "b9260122bc21f176c4b4af0363b9c2af20e16ca9f9d7bc3566cce886d9a3d061",
+  "seconds": 13.3,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.canoas.mp3": {
+  "key": "a45bdccc589108558c1a4f5f54649a76a4a032221eefef5e83daf69596db54ec",
+  "sha256": "b547e085b9fd4f543317f19e5d1a130f282aaac94a837c53497899a3414bb112",
+  "seconds": 7.32,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.nombres.mp3": {
+  "key": "0a8d25d6354850d04badb4d63715168f54158b436cee6bc63bec91e5b80911be",
+  "sha256": "60f8ffea96174c1500c69515e44ea8b656d15e8b0180dbb56aec1f2825cf18f4",
+  "seconds": 9.21,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.dudas.mp3": {
+  "key": "e715d4fc29929a695632412997dfd4301e4fac29a2a1f449fd5744058abe810f",
+  "sha256": "dfa6d24b4bffb0452f5228a41c7399efcbdb90a1a67813ff823fd43a31c797cd",
+  "seconds": 9.82,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.yai.mp3": {
+  "key": "f0bec709b80b03c27622c890e4fe2ae6514e7050de5949476eb42c0d7062347d",
+  "sha256": "ccf1ac085dae9872b705a350417c3c24ecdf9f68f74bafbaaf7600678ad90352",
+  "seconds": 7.09,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.yai.voz.mp3": {
+  "key": "dd91ea078ab71f438b1aee112ba65a4428580cc13b010f0ff3199f25720bf146",
+  "sha256": "94b347f46131be0bacad0aadc250031ccebe9c94b655937d5cfcc850f1bab0ca",
+  "seconds": 3.52,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/apertura.relevo.mp3": {
+  "key": "35803a3bece2059075cfd3a87c0b2824dd016642f5331de64a139199389bffed",
+  "sha256": "ca46b8a3117652f51be390a0b1170d077be9d5f7dcc0091e0e880157cca53321",
+  "seconds": 6.98,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.yuca.mp3": {
+  "key": "ca3668eb96b28ad031d4f6ed184995d48100f184ede90ed865c9288a450647cd",
+  "sha256": "f1d6bc631fa47da31fc81ff3254d8ee985d82fb59f9520439267c7bd9e4546ea",
+  "seconds": 10.34,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.0.mp3": {
+  "key": "c369520ffb1dce6fc74436fdcd3450f6edef3d0d1a6ddde86cb0d94fa3de9b81",
+  "sha256": "e8ed881ee241daf37ace34a09467f7604080766146cdb1636f15e896eccb1afc",
+  "seconds": 7.64,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.montones.mp3": {
+  "key": "2b2c495da168f14bc83dbb29609597dbf287fb176f7f13f8d55ce5f20b69ba78",
+  "sha256": "0d2657d43d7375f3c055418de9dcb8e2c128f9c9cc0f9c356d7203130b6ac195",
+  "seconds": 6.6,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.0.mp3": {
+  "key": "2a405b2412930a9a32f9fb16746b4da27d0599913544fa8194120127ee2c9269",
+  "sha256": "c27c3dc20807e662b25e77d6c59d69b5e42dbeba99039b09fe85b01646f35aa9",
+  "seconds": 8.69,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.batey.mp3": {
+  "key": "4c639489bdde18821f9e302d823df907a7de29f5825b8074ba9079dffd90c92e",
+  "sha256": "82b9968a36fa0f41e477a17eb87ea571778948cd6198d369834da2bd8e212338",
+  "seconds": 7.56,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.1.mp3": {
+  "key": "68adf1bcf57d3c1fb92bf161bf0b73420bdd7aa241c5da3eb449ef1bf38ea51b",
+  "sha256": "5b9923954116ee076cd8ded2eb505d8076f6c6b19a1036d41736fc77381dfd5b",
+  "seconds": 6.9,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.areito.mp3": {
+  "key": "3b100a56cfb714b714e3d15d56e1edcf55298f6b329c9922a3163f7a6f3c5c91",
+  "sha256": "0001fccdb0b95def091ac431465c2e212963a4c49cf7cb58b6741f1c6a851063",
+  "seconds": 9.65,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.1.mp3": {
+  "key": "69de819baa792e9801a2271af9c5de0e02a95a2751ef4d493d1b03396ab068d9",
+  "sha256": "58f9e87399de5cc253c572076f189379a7697d5433da8daff6cb2478e877ac2c",
+  "seconds": 5.77,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.rio.mp3": {
+  "key": "6888aa5516dcc293eaa14e53be07adb762a0502dbbd8880dfe94844d5bf2e89e",
+  "sha256": "3749aa5129ee6c486b805931afc8ca54a2dc9549fc0b00cad2e33f97b504ac45",
+  "seconds": 9.26,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.2.mp3": {
+  "key": "fb32bca19fa66140402d3eddf207c194f9a127ae8f36190e4cfca26ebd370b83",
+  "sha256": "612d707a300556c37bf107f1b842f1d3e96af50160953ba5bea9b3f99efd7475",
+  "seconds": 8.24,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.2.mp3": {
+  "key": "06389e7822f513333158023e0321fb84ce46adc70b61ee4d9410c177fd663503",
+  "sha256": "fb866c7856d8b28626e8496074d63b2706d7160fd799dbd229fbca2c71034b90",
+  "seconds": 5.57,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.cueva.mp3": {
+  "key": "220efe6e2fc9b9c8f702cede78bbb97acca70dbfc3f29e87e13333050fabab81",
+  "sha256": "2109a3aee26eb71cbd90f66a2bb1a0cb691343c8b76a0edd21dfeece835b9f3b",
+  "seconds": 8.55,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.3.mp3": {
+  "key": "06dace29e17f9f965e4c2c4fd64aeb5dbd979f6d675527a929609ec11ce0c3b1",
+  "sha256": "a0661a2e922c61168b62ed8b572dea9b3082610a9b5971264a5dfa00c1d43628",
+  "seconds": 10.09,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.origen.mp3": {
+  "key": "08aad0ef7e6955d6c4481fc396ca008725ef3bd3ae7b972a43e3cda1ef3754e6",
+  "sha256": "2e637070edfa70eb98500a83739bcf8d219d28d88a48675487657d8f7908b275",
+  "seconds": 8.75,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.3.mp3": {
+  "key": "57c68086a44063190a639e2885cfd1e0e1b495c0ac52cb4d2f06cd833f35aac3",
+  "sha256": "73bea3c8d857d0faed77a8627d302739750750d74fd840764d11274b4b957dcb",
+  "seconds": 10.68,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.manglar.mp3": {
+  "key": "85a64fd6b7e40aa1b84e2a26e7429dbb47fe307bf99b9476cf5d3a608538ea82",
+  "sha256": "d8075c7bd9325f9573c90a36bcff142f2a6846e0c9d54306c0615702aadb9b9f",
+  "seconds": 7.4,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.4.mp3": {
+  "key": "c983642b3a2af99fea44cc4752e320f4a77f0f76633eb91c559e776cf6f6a368",
+  "sha256": "c4824092648626535f5fb22dd3d004d3c25f164c1125dadc6312d9c63a819eeb",
+  "seconds": 9.02,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.antillas.mp3": {
+  "key": "c586cbebafa4a01951fea704ae9bae3471bbec01b48a7557ecb2de07b1c2e1c1",
+  "sha256": "58584ac1caedbd528ff026516466883bf1654599cc2ecf93a640c333b8df2dd2",
+  "seconds": 6.97,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.4.mp3": {
+  "key": "05fa0116f9248ee5d5122f21c5a84a97b9e08532f533aa38aa3b3ab5d1ae2e0a",
+  "sha256": "8acf75d08832845b892ca92c488b7411673dad29b8a92435caa0903fc4dfcb15",
+  "seconds": 9.52,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.huracan.mp3": {
+  "key": "d4eb711b41e0d5b0f02b526a9725e326fe454f7e3322109b9fa982ba57a163f2",
+  "sha256": "810e9b174aefb3a2fe15e329fc48c94470fd6a88d8cdede5eebde4165cda64c4",
+  "seconds": 6.26,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.hallazgo.5.mp3": {
+  "key": "694f33000636239266584bc6a9095fac0e4722b16c716c473b4751093b60147d",
+  "sha256": "fd3cc6706435105c5b14b921bcc74e56ee0f040df5a2688e7ce9eed671e04cd0",
+  "seconds": 11.23,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.descanso.5.mp3": {
+  "key": "bb26a4ef84e49191f69640748bfc0722b2ca1a6052055211e6208324631fd23c",
+  "sha256": "1c986d6e5413d0e9df8234a04fba374cebd33aa497b80b34b5df6d7b533cf7f6",
+  "seconds": 5.61,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.tormenta.mp3": {
+  "key": "b0ffcd33b833108d06080dfd63dc14ea1fd96aa03dd714f881be7148dad731bf",
+  "sha256": "740e1250f046f555cfb953b67550bf31d1255d1696ee7f9fa812f5e46aa5e52a",
+  "seconds": 5.17,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.calma.mp3": {
+  "key": "300b2faf39bcf6caacdf210062bf29145e3664b33f257eaa2d27468c89c749fc",
+  "sha256": "5c56d6324864f00e7f3cd1fb314eb80813ee286f9b3b93aad73e9d69fba02ba5",
+  "seconds": 3.61,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.0.mp3": {
+  "key": "2ae83b453b34a55fce518ab685682644bd846f63681da0597ac1c38a64c8c5a4",
+  "sha256": "67003f02c7e23e074bb20be8fb2b63d5ccc372c7de0c2e8078c4a0a519b42018",
+  "seconds": 4.41,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.1.mp3": {
+  "key": "656d7f5909e460ffcb68a2d3c4436528d8d8b161408173764476d122c6886838",
+  "sha256": "c91c9376ec40b4ded7bbb37a071c47be900bf854670c4e315a6facc0f7543d2d",
+  "seconds": 4.39,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.2.mp3": {
+  "key": "755cdbdbf7e94e7d68e2e95fcb28f84cddfa4cb925de985183e0bb755d0b50cd",
+  "sha256": "9ec43d8c5bb3166344d2c82d6025d951a0fa932842bb8abaa1f32eff8b5cceef",
+  "seconds": 3.19,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.3.mp3": {
+  "key": "fb68bbcd02d36c0c80adb0c089a11e97e3bcd5d3e3b1dfc8791020aa35333170",
+  "sha256": "1d07171d5991b3bcd73c3eafb93f1f64c24b34d27ab67c3b0e003a7e82bb16c6",
+  "seconds": 4.16,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.4.mp3": {
+  "key": "45c681ea8a83b84c486db21a526547695e359099303a1b5a291a1979c40c41c4",
+  "sha256": "631acaeb79f9084e8156528239b8d3fba6c4a7437da548696ba7b6d7857db51e",
+  "seconds": 3.07,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.vecina.5.mp3": {
+  "key": "e2c31d466a3be0fad2f2e3c4eaee98e1460c097ea307fd23f37ca7783effa164",
+  "sha256": "1abc9380081d7dc8886f19728a429848adfcc6678f2f6a7bea31254e9839a2c8",
+  "seconds": 4.75,
+  "who": "vecina",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.cierre.velas.mp3": {
+  "key": "8e8a828612ab2856c5651ab609b8c6c5049fa71d2ca6000f9c57a2271ec826d6",
+  "sha256": "9f1494ca9681bcd49fc6c528b1a33ff9d9c06c22fdd811bc0d5bb8c79509e649",
+  "seconds": 2.62,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/c01.cierre.memoria.mp3": {
+  "key": "0ca1ee162c24dbaf3705e6990f54c99e071838e78ae5021f52d57558fc640c7a",
+  "sha256": "f0cd5f07d105491c5eb42de343e93d1af62ad3ddfa79f86bf12056fb4b447722",
+  "seconds": 8.45,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/c01.cierre.vasija.mp3": {
+  "key": "d3ae951373bb087b1bc9180e0a1de5dee374187e14d22f7193ef0d38fe003e9a",
+  "sha256": "f63bc44879fe51c858af4333e7161172054e6d7fb130995f4e844c5b38e896ad",
+  "seconds": 5.47,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 1
+ },
+ "public/voz/en/acto.II.mp3": {
+  "key": "fee0088943031c05c72cc6bc69f3b0273a753034562a4e99b1a1782569dad093",
+  "sha256": "10e3ea7f187cbce566ec892f7ead9ff36b6b1523c5fdbd9eadf07005936fe630",
+  "seconds": 10.43,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/acto.III.mp3": {
+  "key": "e5725bf87e0d431c362302c7b67accec6c406adcffba55509abced999b811a2d",
+  "sha256": "853f40838fb051c1798a28bc9ac4fc889b4c3440c00d3a1be907e038c3d62111",
+  "seconds": 8.08,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/acto.IV.mp3": {
+  "key": "4cbb76120bda10e99771f1e5774d0728836dc6395576d07f96d40b9e430af0da",
+  "sha256": "b775da8c98fd59310d4e9474525388b7342ee9c0f1f78a8585abcc4496f9c7c4",
+  "seconds": 8.82,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/acto.V.mp3": {
+  "key": "3ad0710dc16a2e4a10b8fa3f8a3e6d1595b3d6ef7399a4938e4985f2e4367208",
+  "sha256": "69627cd7ef6fffcd69810f22ce924b244701bd45c87ffd72af0a6d516b242e47",
+  "seconds": 5.32,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/acto.VI.mp3": {
+  "key": "730d1cb6101e912cda76ff5e65fd1374fdf3d581aba67b9a76f00095f52fc6a6",
+  "sha256": "7bba28355116a93467eb583ea8c63d86c40f22e93c49884e982ab41ed45bae0c",
+  "seconds": 7.35,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/acto.VII.mp3": {
+  "key": "a216de73f8abf18ea275f345f10ff57720949d5035a1c10f312c37443bacca7a",
+  "sha256": "603d9f7e86242e217cb052c63331ed9339ccd2297568df0a15f932d72256b6b8",
+  "seconds": 8.99,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/c02.inicio.mp3": {
+  "key": "c2baab29d8a86f5386757d9a11cfd5e7bb74d135bebe3516ad7eaad7442a4117",
+  "sha256": "6dd78c16ab343fc5fbc10312ec8eb9a7e0178f3589b601175236b07468c2396e",
+  "seconds": 4.79,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 2
+ },
+ "public/voz/en/c02.vecino.mp3": {
+  "key": "8cfbffb139ec3d4f38f9a37306d5e096e4398fca835f60d10aaae7ea24ec331e",
+  "sha256": "954fabf0d8290a039f689dc2d3d7a74bb52698fb89b652013350980cd4a99169",
+  "seconds": 3.3,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 2
+ },
+ "public/voz/en/c02.hallazgo.mp3": {
+  "key": "6ed4c8c3bce8ee1e23310576a552d0947ab6e25294bc5b1d9b415bc0ec1b00c9",
+  "sha256": "1b8e889a4a14db66b6798f97087fbc5a35d8442b9b9f17a6ae37962d27f48d1d",
+  "seconds": 8.34,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.descanso.mp3": {
+  "key": "7b820adc9d93a0894c12a6a1996e7a8c7ea7f162b3e5d89e67f52b3042df7549",
+  "sha256": "97205d8ba9b69514f5faa408d69177d7cadd5dcca9824b160d17bbe3944dc103",
+  "seconds": 9.46,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.relevo.mp3": {
+  "key": "7741f53f00f6dfb0cb7fe719862a1e9ab91651e2d003065f74402de91932f3be",
+  "sha256": "72a1f63572f6dcc645f7c2d80064f70952535cf3e3053bf5a0505d72c8be3e3c",
+  "seconds": 4.12,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 2
+ },
+ "public/voz/en/c02.cierre.mp3": {
+  "key": "afa5ef9627d33e44393bf872c46d166c55fedca7e07201b24dcdb85da49d712e",
+  "sha256": "babffc2524a605d08e2a7bfc0fcd1a6db117a7c576f573ae6fd469c85c6aa5be",
+  "seconds": 6.1,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c03.inicio.mp3": {
+  "key": "830efd046b006bbf3dbc23dddb8f9fa13e828c2465bebb9538973a9c41215621",
+  "sha256": "63d84490be914abd11e9329e1209be2b524cb0daddb91c86a616703a45809b72",
+  "seconds": 4.46,
+  "who": "Aroa",
+  "voice": "af_heart",
+  "chapter": 3
+ },
+ "public/voz/en/c03.vecino.mp3": {
+  "key": "265139e8dd58bba245dabd8f8fd86f1ae86382362f6e605970ec6db392d64572",
+  "sha256": "46953eb578ff1df9cc51ec114cee42f37f096732c03e68bf3749092e110479b2",
+  "seconds": 2.43,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 3
+ },
+ "public/voz/en/c03.hallazgo.mp3": {
+  "key": "f5d6385e9a15721aa308f0f5c712dc4a4309fe78ebc591484df9e4c81ff73cab",
+  "sha256": "d6514ef1966a0a7078b4df38f3925728a58a2d5668337e12576bef71adcc26ce",
+  "seconds": 8.19,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/c03.descanso.mp3": {
+  "key": "2437a4f51e5bf8ded9655a616d285907cfab85605b2465cd555d1b1b3bfe440a",
+  "sha256": "050890a84a1beb3c15eef6e2606c253924c3a06f90d24dcb547a33424d6bde1d",
+  "seconds": 18.97,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/c03.relevo.mp3": {
+  "key": "bf02a08b05b5cfe241fb2db426c3e6374658e40c1ba84c70960bccdc73bcb12f",
+  "sha256": "67d2d163d2864cc642fe3668c23f4c139ab71074e9746f2acce26cd695258abe",
+  "seconds": 4.25,
+  "who": "Aroa",
+  "voice": "af_heart",
+  "chapter": 3
+ },
+ "public/voz/en/c03.cierre.mp3": {
+  "key": "f211a5be04a6362985ee18862aa46a33a9b4d2980f542a4174944c7627c2db1e",
+  "sha256": "506ea75d9355dfc88194f2f92274f533c0538c87792ac2141a7959e439d850de",
+  "seconds": 17.26,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/c04.inicio.mp3": {
+  "key": "b8f9a061b86bf127b99d1ad35fc606a6972167d5dc486fcf075f811ff30af844",
+  "sha256": "e90b19b72d1b3aefb39717b3c2c8ad85ce0cf531682b5b67ca53a8d6e672ce36",
+  "seconds": 4.78,
+  "who": "Inés",
+  "voice": "af_heart",
+  "chapter": 4
+ },
+ "public/voz/en/c04.vecino.mp3": {
+  "key": "714c584582aa650b1a0711041ec0b7399c0c66aad511c885bfab48120d93657a",
+  "sha256": "0a71169c0308eff8a2591e7f492e64429836a942f93dd800ce7b8038e20aa613",
+  "seconds": 4.26,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 4
+ },
+ "public/voz/en/c04.hallazgo.mp3": {
+  "key": "3fa6a9fe2f61b80c4c6ad5ff51b84c779ca5213cab80c392bbc939643c866226",
+  "sha256": "67e1be4681b2dc85802ccc4d51f8b9c58852a23ce52a25652dead1db5c48b9d7",
+  "seconds": 9.74,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/c04.descanso.mp3": {
+  "key": "07430c64afb533d57bc58f30f00dd89d75aa63598d6560cae25ab3bd186c3bfe",
+  "sha256": "31a1079206dae88be96e5b1f04cf210ba4ae99cac149dd8ece538ce461c41c9f",
+  "seconds": 15.4,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/c04.relevo.mp3": {
+  "key": "9fd36510db5367503aeaa91a0a6486f5f91877365ed10cf5af232dbb9dff1fc7",
+  "sha256": "a648b9ac3bb5515f36a87daa38f72dd8948ea826519f27f0397ed37d194d82b6",
+  "seconds": 3.94,
+  "who": "Inés",
+  "voice": "af_heart",
+  "chapter": 4
+ },
+ "public/voz/en/c04.cierre.mp3": {
+  "key": "2142b4e4cb3a2ec3c536584f249d0a6082025f6957f3cf984bfd5fd3f785b4e8",
+  "sha256": "9ae2cb40a4a9e5208edfcf91693d007752e5dea6354cd0e6520b37243e3ea331",
+  "seconds": 8.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/c05.inicio.mp3": {
+  "key": "903c342a3ab6ac3141c83b3c363ffe93136e3a76d74341e543009682f664d8c6",
+  "sha256": "bdda6dde835cad6764d88c61e1d73c06c622dba24eaa46414b450aa6f51d7edc",
+  "seconds": 4.95,
+  "who": "Tomás",
+  "voice": "am_fenrir",
+  "chapter": 5
+ },
+ "public/voz/en/c05.vecino.mp3": {
+  "key": "dc50261b94ff6afb59a61d1edd40b757a8361c6b854d3095059d7fec9df01b4c",
+  "sha256": "8aae9ce76e74fa3c3745cfb561fcda16bed962acf22f84317335df33940f100d",
+  "seconds": 4.33,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 5
+ },
+ "public/voz/en/c05.hallazgo.mp3": {
+  "key": "7ece933437b49a15dc43a58f427ff9eb1d38748de34fea398968e68ce6bcbb6b",
+  "sha256": "4d96661a9430a32059ed9a78d0dc0e6f679172dabaf2cbb2306909c987876b79",
+  "seconds": 6.14,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 5
+ },
+ "public/voz/en/c05.descanso.mp3": {
+  "key": "1a604782b33e932768e91c7bb66e7a7c05aad973db794d64c926018197a91275",
+  "sha256": "54665ba793d211034b286f747500f62297443525c1c8dbf3b7ab7a02b8634b32",
+  "seconds": 7.73,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 5
+ },
+ "public/voz/en/c05.relevo.mp3": {
+  "key": "afa5b9ee60e70277c55fd8d8c8668647a350bf64639e8d2fec0fd5efbd38c87a",
+  "sha256": "3d22da6596487f2ac546d35405cea1b7955368791fa958f38f63f41fb91ad923",
+  "seconds": 4.65,
+  "who": "Tomás",
+  "voice": "am_fenrir",
+  "chapter": 5
+ },
+ "public/voz/en/c05.cierre.mp3": {
+  "key": "d124420e267a05313a17d5bbeb7de3f3153bb966e9904b345e6e7be03711e3a4",
+  "sha256": "66bb116917cfbc7d3da102cf5ff6ff276a8d887bee9401ee28ca1b2d2f44a37b",
+  "seconds": 7.59,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 5
+ },
+ "public/voz/en/c06.inicio.mp3": {
+  "key": "a0317eefe52fbce941d7f2c87807eec4fa50061aa30ad78f55be7e4f7553651a",
+  "sha256": "d8cd847a9e02c86ab117d1531d91c530fb33ceb64c1b41266caed60e563ae685",
+  "seconds": 4.1,
+  "who": "Catalina",
+  "voice": "af_heart",
+  "chapter": 6
+ },
+ "public/voz/en/c06.vecino.mp3": {
+  "key": "644f22d975b4f7fc3b5d6355c889f4cb1c491b6ce73c4da4ee355542f0f3ff47",
+  "sha256": "242d6895319b52f164aadd1d761e15cbf25e5f229c8e2fdb2dbebaf9ca503e8e",
+  "seconds": 3.67,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 6
+ },
+ "public/voz/en/c06.hallazgo.mp3": {
+  "key": "bcbb7a765411e40db23a37905a74e0b9f16256a325b1b251d4d219ba1fa935cb",
+  "sha256": "a2bfbc838b0e24422ef8e9d2c6875b2e5abe319616b6583900e68438c90e2f26",
+  "seconds": 8.54,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/c06.descanso.mp3": {
+  "key": "ae4dd15d73957227f5f06a8b3e43d8fb1e56172367ced7ad0d4fcef3378afb37",
+  "sha256": "0df4759fc910f9e24c690bce03387b0083e31c5727389986c77ec27305bfeaae",
+  "seconds": 7.98,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/c06.relevo.mp3": {
+  "key": "53c84828628c85cbcae78ab119acb70da11f5a400579acd29c206980fef57920",
+  "sha256": "18a4f6ccbbc5c2376450404106fd2bf6c77121f56bdf07d8e39457f54a006fed",
+  "seconds": 4.79,
+  "who": "Catalina",
+  "voice": "af_heart",
+  "chapter": 6
+ },
+ "public/voz/en/c06.cierre.mp3": {
+  "key": "2b6ea34c86179e6a2e4d2e54ac0fba6f64bc871a63ed22bdb3d2c47da1645aee",
+  "sha256": "453febc08a10122f8b9f570e2ff139e7bb050c6ca1235fbe39116f1cef43e738",
+  "seconds": 10.73,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/c07.inicio.mp3": {
+  "key": "a1f64ff1a55d69eaf7ec07f93faa2f5ee7c8b04b3167c2dae2a9f22a8849c5a2",
+  "sha256": "a975d4e135d624f0e061611af5f6c975ebf2e4265e35f33266400df96db13195",
+  "seconds": 6.04,
+  "who": "Simón",
+  "voice": "am_fenrir",
+  "chapter": 7
+ },
+ "public/voz/en/c07.vecino.mp3": {
+  "key": "888ccd6417bc19c2a15b463c3c4be097ca848fad6d487a36c2ddd499b52b2316",
+  "sha256": "b69aa1070f937e8d5dd0e7e76f9e3bc6d7ddd3152b5e782030be9f989a18fff3",
+  "seconds": 3.27,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 7
+ },
+ "public/voz/en/c07.hallazgo.mp3": {
+  "key": "c2b7c9350f525139de114360714a20e4b028b136befbb039e2e40df1caa2a5a7",
+  "sha256": "40e8a4b0d50b70f193c951d1e3815d982c5f1e316a9dd1dd8978a1a8622aaebe",
+  "seconds": 9.12,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/c07.descanso.mp3": {
+  "key": "763d0051343544b8dcde80a8461a9244cbe2642de9a11451bf1c2a3b39c40452",
+  "sha256": "ba290ca9de2a7e78f4b98551af83d7b276ae7197ed752522351f90ff05cd7a1e",
+  "seconds": 8.66,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/c07.relevo.mp3": {
+  "key": "c4456d5c8bec865a8d991c5f5cf3c91b8e43268d5e36ce28003ce3b3220a73b2",
+  "sha256": "eeb666c1dc924ee1e35e714a2f90bf2c905f7a8bc4d326498e6f002b4cb22dc5",
+  "seconds": 4.41,
+  "who": "Simón",
+  "voice": "am_fenrir",
+  "chapter": 7
+ },
+ "public/voz/en/c07.cierre.mp3": {
+  "key": "e5e1f65965977d03fd3839a202fcac37da84dcaf286ff9d16e6a19bbea1c7829",
+  "sha256": "67a5348bacece55ef99920167a09eb1e0156fa255f97a3428cb263160a1100e0",
+  "seconds": 11.27,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/c08.inicio.mp3": {
+  "key": "a9d2c283653a36169025f89ac5ffd2855a9ad00f66c2fade158ec0d96c815047",
+  "sha256": "d92e6fbb3daa3258214cd998733fe28b239ea536e824370ce9dd58d6b76a09c3",
+  "seconds": 4.92,
+  "who": "Solange",
+  "voice": "af_heart",
+  "chapter": 8
+ },
+ "public/voz/en/c08.vecino.mp3": {
+  "key": "7ef5018eb80f7cb06006933719df22532d2ef7fed2112caa29156d52c9b1b1f0",
+  "sha256": "3cd0b15927c872c6847b0a99703c2e4dd07167a90cac93ebde2367e3692d313d",
+  "seconds": 5.37,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 8
+ },
+ "public/voz/en/c08.hallazgo.mp3": {
+  "key": "35b564554220818b4519de918a710a64b933267ae3f58e1bbd9922b70e1938e1",
+  "sha256": "54e90d1568b8852ee89b31bf632e12ae3dd4590c078937fc6c7bb14d8b27f4fa",
+  "seconds": 11.83,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 8
+ },
+ "public/voz/en/c08.descanso.mp3": {
+  "key": "1386fe4f5699cadb8b33141d6cb56776bc718573c4ffa265af594a1413dfc508",
+  "sha256": "70bc7e48273cfda634b03a0e099f4511daac7fd969857da9d7855a2d3441999c",
+  "seconds": 10.86,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 8
+ },
+ "public/voz/en/c08.relevo.mp3": {
+  "key": "7d50e068d7666699aa4e2d8b52a919436b673bf1fd853f3dd611cc46abf5a275",
+  "sha256": "2fb30a2ec249f1b7ea95716fdd2b5835b9d02f53523b47af893c664b043e1609",
+  "seconds": 4.2,
+  "who": "Solange",
+  "voice": "af_heart",
+  "chapter": 8
+ },
+ "public/voz/en/c08.cierre.mp3": {
+  "key": "107689098bc5b24635afbf37a778f4dfa5e484e9cc7158d3811df6877a18268b",
+  "sha256": "85560310abf748b48365e45b3866abff5c1366cf03f2e076284c7160b6c3cc5c",
+  "seconds": 8.36,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 8
+ },
+ "public/voz/en/c09.inicio.mp3": {
+  "key": "f082b74cf9b39e909f109494b56e85371577174026d51602607aae2961eac86b",
+  "sha256": "4283e87010127d1a6193ec697396a027913228b90335a2f7d1dd0b13160c4938",
+  "seconds": 4.87,
+  "who": "Jacinto",
+  "voice": "am_fenrir",
+  "chapter": 9
+ },
+ "public/voz/en/c09.vecino.mp3": {
+  "key": "9d7676fbd932b5e55401d2c38b93bcc452debf61bd968077b5b586c8a81a99f0",
+  "sha256": "e748924500d7570c4cd12a3359a0e9c412caca4ffe3a132070368492b1cea339",
+  "seconds": 5.54,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 9
+ },
+ "public/voz/en/c09.hallazgo.mp3": {
+  "key": "9b45222c64cfe653ca5dc9256484d2d708a304d6401f091d4be8cf07bce115ac",
+  "sha256": "a64ee8ff69353b6601e332ea2fffdd7510c82cf3bb04ac418151dcec08ddf601",
+  "seconds": 12.99,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 9
+ },
+ "public/voz/en/c09.descanso.mp3": {
+  "key": "89994f633bee311d24f3cdc50538e6d82469003b50b69cfae203509aadfa1cc0",
+  "sha256": "f803997db870a972daaf932d8de191367512465c4f38a2a072e0fb06c283322f",
+  "seconds": 10.83,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 9
+ },
+ "public/voz/en/c09.relevo.mp3": {
+  "key": "19349305a6bf48cbb3e7b3f31f2ee4a0b1ff2af95eb3797a0d826af37657e06f",
+  "sha256": "374a197f7733cf6f472478e453b507fafef265bd2e86f79a7f37eae82dfb9e73",
+  "seconds": 4.18,
+  "who": "Jacinto",
+  "voice": "am_fenrir",
+  "chapter": 9
+ },
+ "public/voz/en/c09.cierre.mp3": {
+  "key": "07d5d1a62b1c0a9a49547e2756b48249299ac0c506521cb387ca5b925e208b0c",
+  "sha256": "d1ee5c67573de9ecea050093a6fe6cb6661cd18a031cc074b3d69ec248d74cd2",
+  "seconds": 6.52,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 9
+ },
+ "public/voz/en/c10.inicio.mp3": {
+  "key": "ffb03c23899dab0ea3a6ec86c3729c5f64162c75a01d1c6210181f938487f491",
+  "sha256": "264b84c0db9786b6208232214f36c26eb498842be1eb02b517b42d9fc1d429d7",
+  "seconds": 5.49,
+  "who": "Jacinto",
+  "voice": "am_fenrir",
+  "chapter": 10
+ },
+ "public/voz/en/c10.vecino.mp3": {
+  "key": "772cc0ea6ece34d0c09cd3ded4ab586fdd282929e8da8566faceda357f6da460",
+  "sha256": "725bd75e71740aa49e519acbce5f08c138efa8425d25b5f111b7e3f2cccdb50b",
+  "seconds": 2.37,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 10
+ },
+ "public/voz/en/c10.hallazgo.mp3": {
+  "key": "2c10185ae393a27b91a1ba1a0ce56f3b01ee5f3439dc3c47d4c0f949c0679a67",
+  "sha256": "820719c81a5c62ba198986d4e46472107bf942a5a54666de915b0d263274654f",
+  "seconds": 9.28,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/c10.descanso.mp3": {
+  "key": "04b28f28a97e9d7e55d419dd1f089853a772c72d401cf010dc7aba74b5a88fe5",
+  "sha256": "60c0b8d647b1cdb8acc328055e02aea0e1706b15435ca837eed59380ada6c96f",
+  "seconds": 9.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/c10.relevo.mp3": {
+  "key": "2ad5cc8fe587bf765e17df87cf62cc1a103c794b0f39f7433cc8b1abbe9720dd",
+  "sha256": "e619b1dd3c07cdb08de74ba1c8e9e2b6412b55a2c4a942226931dd2805ed9a75",
+  "seconds": 4.25,
+  "who": "Jacinto",
+  "voice": "am_fenrir",
+  "chapter": 10
+ },
+ "public/voz/en/c10.cierre.mp3": {
+  "key": "034e7c6b74c25f4c69bf4aec6adc67f56d07a7c3a0836b25e1f730f6c6d03c96",
+  "sha256": "010d95507207b641d1387a61fa7281a5b96f41aea34ad9422f1305db778da191",
+  "seconds": 12.85,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/c11.inicio.mp3": {
+  "key": "2ae04c84d9af3862c8167bf30ffd4b3a7990fd9f8c994b144527a3696b12d9a1",
+  "sha256": "3014a8a9986b1647e6f82e3e6b78a583ed0b51f76eb60cff65333b74948468ea",
+  "seconds": 5.73,
+  "who": "Clara",
+  "voice": "af_heart",
+  "chapter": 11
+ },
+ "public/voz/en/c11.vecino.mp3": {
+  "key": "37cf1cac276f73bff3a47f31f0f8358b48074f658a2821f5a4b974bc501165f4",
+  "sha256": "be25a4123b082a2ba5b77f652beee32e2351f2b8f00baae91252b40abc295e49",
+  "seconds": 3.92,
+  "who": "abuela",
+  "voice": "af_heart",
+  "chapter": 11
+ },
+ "public/voz/en/c11.hallazgo.mp3": {
+  "key": "828977d45ccd46bdebc675f5b836fe7f9c0df8046ad2adea126f77e600770547",
+  "sha256": "c969e2f3928f176868cf7322256fc164a2a8d1552d09c1b8545f98b15fdd5ec6",
+  "seconds": 9.29,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 11
+ },
+ "public/voz/en/c11.descanso.mp3": {
+  "key": "d7015469094da8a69690ef7566b913ec7d050f0bf7968922f2d99347dd5ff9d9",
+  "sha256": "1de191a57be182c1a3dff48bba4869e336e8fd93a499e0dadb70ec324e748603",
+  "seconds": 12.07,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 11
+ },
+ "public/voz/en/c11.relevo.mp3": {
+  "key": "bae83cbc2ceddb9f77c7f6f4ef392981f86da89cfd0954489c27c8be55cf4856",
+  "sha256": "771b4ffdc75adf27b3ec573430802fa95514d29a4e1267c3f77e2c9dc9530f83",
+  "seconds": 3.99,
+  "who": "Clara",
+  "voice": "af_heart",
+  "chapter": 11
+ },
+ "public/voz/en/c11.cierre.mp3": {
+  "key": "76bdbb0f82ed48d36d215466c5ad9ea3708dfe47363b2b5286169b1e9583c04d",
+  "sha256": "72a3e4782b741a079018e823c6331d22a7ad535fab84b1979573eca10bf204a4",
+  "seconds": 10.71,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 11
+ },
+ "public/voz/en/c12.inicio.mp3": {
+  "key": "9ea6b4baa12bf46a82417fcc0953311fe3b3a9f801fd4da395fcaf38b1d642d7",
+  "sha256": "76b622fb73bdd6b29827dc01cafade9e4474d2236bc51e812030ba682c0d361d",
+  "seconds": 5.13,
+  "who": "Clara",
+  "voice": "af_heart",
+  "chapter": 12
+ },
+ "public/voz/en/c12.vecino.mp3": {
+  "key": "a0c3d8a7964c1a22b7fff73065dec578cbe8bf8c65075e1cb0a5437d3dd19f9f",
+  "sha256": "cbf3dcb6dbf31e7fcc8067c74ccb19470c0d4bca4825bbb583497362a572ddf2",
+  "seconds": 4.49,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 12
+ },
+ "public/voz/en/c12.hallazgo.mp3": {
+  "key": "78294834ec104a99384ea10823a618b67fe2a47dfbd4c9e6de7ce179a6d28899",
+  "sha256": "3f74d07c3b2f6f21f6f1801a91908437078131d78c71736ecb8bc135e0a67e36",
+  "seconds": 15.6,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/c12.descanso.mp3": {
+  "key": "1f70528027ff45e736328e9783d9120527627d1da9b489b3a539bfc68b153bcf",
+  "sha256": "47930f8f4a1c42a5545cc46e7c5d41e19a02b5c54efa4aaffcb8a2df9ef45b15",
+  "seconds": 12.48,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/c12.relevo.mp3": {
+  "key": "2d222cfbbb2e6cfd0213febe07a1ace315a8055965021531acad192b979a09e7",
+  "sha256": "45759415942cbfce28e44c5dbd590e7f7f775454bd12cee11d70f2b0bb250ecb",
+  "seconds": 5.23,
+  "who": "Clara",
+  "voice": "af_heart",
+  "chapter": 12
+ },
+ "public/voz/en/c12.cierre.mp3": {
+  "key": "9ed07ac78321b1c15369ac72b9ca613ea1cdba84ac591b215067b9c6d7a95306",
+  "sha256": "8f3fb62ed252b60c669da0dccbbd738d52ccb17cf68f38791eb9cf5974763748",
+  "seconds": 10.29,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/c13.inicio.mp3": {
+  "key": "5830c2e6c00aa67d60a19179074f0b1a9fba4159c577c05129340c7f4c820826",
+  "sha256": "76460dc6854650e4c02c58157301758714cae779ac98f61fb575bb07b3d4f95e",
+  "seconds": 4.96,
+  "who": "Julián",
+  "voice": "am_fenrir",
+  "chapter": 13
+ },
+ "public/voz/en/c13.vecino.mp3": {
+  "key": "e966333ef4a156d9f6f1cc11161fa25e9fb232c55bd7d24df9be6359eccdbe93",
+  "sha256": "4b73104cc12621b10a01a65f19bf331e5e4b6b828b5c44049be88e6019cc6e6c",
+  "seconds": 2.77,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 13
+ },
+ "public/voz/en/c13.hallazgo.mp3": {
+  "key": "c54abf64839b9b833fff7fe712b3649ba14ee72bf48fa4e181b4ae0da40b5775",
+  "sha256": "93c249c91062c7f1d4bcccf0a4c3e0f75809220e602ffa516e32fcdd3724dad5",
+  "seconds": 13.81,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/en/c13.descanso.mp3": {
+  "key": "9734485ee99685bda063ff78ee5170bdf0a6835cb02ebd207e92f5fb45ec1fbe",
+  "sha256": "0c0cc0caca76a877533cd7d6f02383af44e14462963c24c187aa17b829dd47b4",
+  "seconds": 8.49,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/en/c13.relevo.mp3": {
+  "key": "67ccb9f939b23f6511e19866c9d21b447f669f09d1a5fb7b51e9d703b9f1cdde",
+  "sha256": "32956322ca8a6d516dbfef4ff38c2a6971ca382be3b5ba983d9a9861694155e3",
+  "seconds": 4.23,
+  "who": "Julián",
+  "voice": "am_fenrir",
+  "chapter": 13
+ },
+ "public/voz/en/c13.cierre.mp3": {
+  "key": "9ef0c3367a42c39bb4e6640bdced7c943b3828128b6de6160cc7f793817bf37e",
+  "sha256": "a56eb2554ffd9bf7175d378572604e1554444daa19d3b9990acbaaae447d08f3",
+  "seconds": 12.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/en/c14.inicio.mp3": {
+  "key": "ab3fd07264a5bcc23ce94d4ed48add02d2589de23dbca3483341afaf854c9ae6",
+  "sha256": "bc13290258fccde2cd66111b24c2c8331114fcf099654eb2cfe5adf5e5c35a9b",
+  "seconds": 5.01,
+  "who": "Julián",
+  "voice": "am_fenrir",
+  "chapter": 14
+ },
+ "public/voz/en/c14.vecino.mp3": {
+  "key": "50b6e7132ef611c39c1d2a3966315cc1bc2db80d517cabbc4ecb2bd835f8f61d",
+  "sha256": "7fbe8e9a984b7774951e2ed822955f3b674f362feb1087e1e293793b0a1fe4b0",
+  "seconds": 3.22,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 14
+ },
+ "public/voz/en/c14.hallazgo.mp3": {
+  "key": "3aef5ecb20114cbb91556489b355c6a4d96d3022d13e8445c3062e8a8e287cf4",
+  "sha256": "fe7d07961df9a495249edd09ed326c89ede89aa1524e9feed951679754136787",
+  "seconds": 5.87,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/c14.descanso.mp3": {
+  "key": "218ce5c68888183858a843af4c0503aaf39fd302836bdae963e8d512ec0d5593",
+  "sha256": "7835726fb11ffefb03a1c4ceda1e494bed21fc7470b288fb9c43d407f14afea3",
+  "seconds": 8.75,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/c14.relevo.mp3": {
+  "key": "e1d2362fbfd2edf1a826d904a1abd08c1af47827127e2c028fcac2395f75201d",
+  "sha256": "b6afb9bfe6f23ae729e411175bbac2a69ed6a479a2822b762097984d54bbd27f",
+  "seconds": 4.75,
+  "who": "Julián",
+  "voice": "am_fenrir",
+  "chapter": 14
+ },
+ "public/voz/en/c14.cierre.mp3": {
+  "key": "fdd3a44a26071dabe28fcb47bd52cf5e42e077d2622431482241a91ecbc07717",
+  "sha256": "62f2b8befedd8481b503ebfe1ac3b2a20e8276a76484644d12363d84c6ed3275",
+  "seconds": 8.6,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/c15.inicio.mp3": {
+  "key": "061d1ae326591d9fea65e25f823156a04cace831729c610ea4ee7bb36f0b39ea",
+  "sha256": "b29ff5214d9d41271a105728d26a588d15659359e24b97624a577525fa8dfa89",
+  "seconds": 5.56,
+  "who": "Ana",
+  "voice": "af_heart",
+  "chapter": 15
+ },
+ "public/voz/en/c15.vecino.mp3": {
+  "key": "1bc538c31294888565e377d15e6a95d3e6bcd358415c36e2c9ec6367433ee7f4",
+  "sha256": "9a9589e79082e5defa1c2c93f56247290a2eaad84695f79cfc51e6bf87df821b",
+  "seconds": 2.97,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 15
+ },
+ "public/voz/en/c15.hallazgo.mp3": {
+  "key": "4f5617bb78778d9b27e0848b59908989289d5223707acdcb15563221bacf159d",
+  "sha256": "19eb787e550c118b417ff632d68c2c6cccd079b0bc5c278d65d0bdb9e79a98d8",
+  "seconds": 6.8,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/c15.descanso.mp3": {
+  "key": "e491c825bf3cef5942877d5b1114ca5c69b514d8e2654b2f43ff7d9341fe1a66",
+  "sha256": "2e5c75c6c3a59677d828604f2cfd03a8fa8c9a378e20197fc66b44231cdb69d6",
+  "seconds": 7.96,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/c15.relevo.mp3": {
+  "key": "e9a7b117abb4b5c54299e7a57fa8b8586bd0aa547d744608fdf783eb3a5f5c0f",
+  "sha256": "79b55d6e5e66e7695920cd97d7a7c3c5cf280a223d146c977c2d9b53ec3cfb6d",
+  "seconds": 5.65,
+  "who": "Ana",
+  "voice": "af_heart",
+  "chapter": 15
+ },
+ "public/voz/en/c15.cierre.mp3": {
+  "key": "64ff223edc2aba188764d0c14af81578452284ea73e52c51c9b4d2534088e11f",
+  "sha256": "34cecbf48eb1c0c312adfa627698ca744a2f3e1d78cfebeb4a234015edaff4fc",
+  "seconds": 9.07,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/c16.inicio.mp3": {
+  "key": "99d29823328319045b21b8351d822ff012b7c27d5ae082e959cbc19ae2834ec1",
+  "sha256": "3ceb03e8b41bbe71f338b103e532dc5f5126b84eabc41dbc06774b99990e1dcb",
+  "seconds": 3.75,
+  "who": "Ana",
+  "voice": "af_heart",
+  "chapter": 16
+ },
+ "public/voz/en/c16.vecino.mp3": {
+  "key": "280fb400fd2d68a37042494ccba3444bd1c93e3a395a4bc665f2298640695804",
+  "sha256": "ea579f05a40e5f1ed5d4d6e709cc720bedf46a4b1dcd64067d6d72cd7e61bde9",
+  "seconds": 2.49,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 16
+ },
+ "public/voz/en/c16.hallazgo.mp3": {
+  "key": "e7dec05037de79703696ebd8bc82dcfbeb57e2c87dbb1ec3b13af52defd162bc",
+  "sha256": "f2bea553052f61ab7f2f0cd2688c3fb8d4c864584034fba168613814e512b7ca",
+  "seconds": 12.57,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 16
+ },
+ "public/voz/en/c16.descanso.mp3": {
+  "key": "dcd642e086e64732b82ce6b3fefd52fa86d51000f99a48d87e00ad46ce85da22",
+  "sha256": "67219128d3f71d091b94331524a5aa72a11f012c184d171494bb3a7a642566aa",
+  "seconds": 6.45,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 16
+ },
+ "public/voz/en/c16.relevo.mp3": {
+  "key": "e8ab1a5f67676cb79c7556fed456db57798b58be8fb747f969b286bb3c80ae3c",
+  "sha256": "b1a760d678949c6aae73c5b1726e2e4b74a86f5c50433fc6ca4dfea2bd21a27a",
+  "seconds": 4.72,
+  "who": "Ana",
+  "voice": "af_heart",
+  "chapter": 16
+ },
+ "public/voz/en/c16.cierre.mp3": {
+  "key": "2236e2bf892e3a8db7819f04924c242ea5078d56714118ec1c6342671e853c3f",
+  "sha256": "169ce61d174b266a7e8077660f911c3c122c2e0cf117e275312672c8e2e89ef9",
+  "seconds": 5.38,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 16
+ },
+ "public/voz/en/c17.inicio.mp3": {
+  "key": "6ae4a1065deb79898374a5c87702c5dadf7f0725092b0a9a1cdffb7f598af630",
+  "sha256": "07673a09a9eac952eb28a62de52dfe7fe0f1271f112f79b5edfdf0e1284f8188",
+  "seconds": 5.98,
+  "who": "Berto",
+  "voice": "am_fenrir",
+  "chapter": 17
+ },
+ "public/voz/en/c17.vecino.mp3": {
+  "key": "5334ef50c171e67862c83a31f424bdbdf9e1468120198c9ac2edc9d3a5c7f9bb",
+  "sha256": "b5f7878a98728cc45f8a34225c894cde97f686499efd0ad1d3659026bf604f3c",
+  "seconds": 3.18,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 17
+ },
+ "public/voz/en/c17.hallazgo.mp3": {
+  "key": "8df0c907984b6ab0b713907d6cb1e5b6e164efc4f2866aa017b6046d1c81b9b8",
+  "sha256": "49c5dd5cb84789768ff47b76a873c02d7d44d17a7cebba920e45d2e6bf4ba1ce",
+  "seconds": 4.38,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/c17.descanso.mp3": {
+  "key": "1c248a5b4e5e162f2e75581ff7e8a62eb446edce1dd8f6c33e892a1ce52be860",
+  "sha256": "21d121786b8e0865b7dab556efc36054a17f002d2b94953c7a942e55dfd0cfed",
+  "seconds": 12.98,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/c17.relevo.mp3": {
+  "key": "35c36441cb78279827ab891577dcf396780a97c05c42db7c1fe266506c6c0c92",
+  "sha256": "f112f4c9e30e2a13491eeaef898ea45983c7aeacfdb303202dde9c15a90b839e",
+  "seconds": 4.3,
+  "who": "Berto",
+  "voice": "am_fenrir",
+  "chapter": 17
+ },
+ "public/voz/en/c17.cierre.mp3": {
+  "key": "4b76ae499b2adb51e3e46744259e374b2e742f9729f143423a1196b0a24f5024",
+  "sha256": "3c4a2df552f5a6eb3e309ee7e0481c3e17051e60cea0fd34e40eb1ea622b9d1b",
+  "seconds": 11.44,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/c18.inicio.mp3": {
+  "key": "7fe3548235313cadab77eedcb813f1bef21f7083774a20dddf296b3604746af5",
+  "sha256": "d44150fb8d5ae8138c3e36c7da75ba387368b03d18ea9072322e9d8a8fbf8159",
+  "seconds": 4.41,
+  "who": "Berto",
+  "voice": "am_fenrir",
+  "chapter": 18
+ },
+ "public/voz/en/c18.vecino.mp3": {
+  "key": "3a27eb19ab2077c9ee11463b6a62b3fcdef07c3dcf0e8e80d0dfb6b707b04835",
+  "sha256": "85415200e54706584cb1d88cc3333a63398d78062c5b1e502cd210b9e58cb8ce",
+  "seconds": 4.1,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 18
+ },
+ "public/voz/en/c18.hallazgo.mp3": {
+  "key": "2301e95b13daee742556c92a7306d55f23987b2cb5d23b9fec69aa344d77b8a9",
+  "sha256": "afa43a23b3bb92c32e92ced1789fc7aacdcb51f456a8a1b4754c9453200bc504",
+  "seconds": 9.8,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 18
+ },
+ "public/voz/en/c18.descanso.mp3": {
+  "key": "fd06d5652262d8f196d5fec0fe199a3441137910b4255a7f871108b3d994d80c",
+  "sha256": "7c6348672a2eca0e109f60195de64ced68dfab028229afacd9ce96bc54ca20cd",
+  "seconds": 9.96,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 18
+ },
+ "public/voz/en/c18.relevo.mp3": {
+  "key": "6d06e7b649c52b01fe8d97d72b13f5c89c428e25eb82895f84fe7cd10a7eab46",
+  "sha256": "3fe5bfccabceabffcab359144786821b17078ea031b0e1e69bc621502eaf8892",
+  "seconds": 5.4,
+  "who": "Berto",
+  "voice": "am_fenrir",
+  "chapter": 18
+ },
+ "public/voz/en/c18.cierre.mp3": {
+  "key": "b67d94af3a728205a08e2db218d209fcb29e1aa2a73faa44f9d6e85491a8c7f5",
+  "sha256": "12cab5e8d3589116311fbeab43b24f058fc4202755df161fbf8907b2aab58c49",
+  "seconds": 6.43,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 18
+ },
+ "public/voz/en/c19.inicio.mp3": {
+  "key": "221b121519155db9b8516cc88aa5924a8e5ed46062d524936f2a90de1d5f0d97",
+  "sha256": "d296d8eacf39f64a569fb7257ddf9592f019a313ece4fdd5ab8e2532fa29ae24",
+  "seconds": 4.54,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 19
+ },
+ "public/voz/en/c19.vecino.mp3": {
+  "key": "113d343de470fd5228742fff12af8c56a8f597310bd11002fe64a0d96ebd66fd",
+  "sha256": "4bb92351997d2ff39ed01a45e75e2e914ebf1a0e1255e47d682bdf83a6ed23db",
+  "seconds": 5.71,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 19
+ },
+ "public/voz/en/c19.hallazgo.mp3": {
+  "key": "101efab7d40b8bd1b7de6f9ceafdab26dc364384139cf39b2aa81e45ee8db90b",
+  "sha256": "09683d49de91531ef9d70d3be07dab8386468c0803603d79af884ccf2bba322f",
+  "seconds": 12.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 19
+ },
+ "public/voz/en/c19.descanso.mp3": {
+  "key": "93d28a1f453d6c57df651a809157839174c48298dcea2bca284d34ea5b1f74f7",
+  "sha256": "4703e6819faf611f90a397ab11e664037b8c254919e8fe16b7b1643dcee597c9",
+  "seconds": 8.92,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 19
+ },
+ "public/voz/en/c19.relevo.mp3": {
+  "key": "32aac0951930c7f43e15dc42c3acf9018e6f684c898dbdb8fbe91b6b66b17914",
+  "sha256": "20cd99cdf0efd5916b21decd6d2dc74f9b1a233f61ab986a5e2df193f18bf777",
+  "seconds": 5.33,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 19
+ },
+ "public/voz/en/c19.cierre.mp3": {
+  "key": "2e9eb5f1345b8e25feccbedc0f1d8c581883ee681ff9460a4f306f7f26545e19",
+  "sha256": "d9071e53f98478f89823577eff033134458dddc4a644aa3e240debc4a33c3d6d",
+  "seconds": 10.71,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 19
+ },
+ "public/voz/en/c20.inicio.mp3": {
+  "key": "5e2ae9bb2ce7973b021d5fb7a110145b5b722247d7b1a4685a1cbb7724cfab3c",
+  "sha256": "3fa313d7b2a939858c30dc26317879363f68bb509cff1fcd7ae340187fbddbc0",
+  "seconds": 4.16,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 20
+ },
+ "public/voz/en/c20.vecino.mp3": {
+  "key": "572a18d3a77b98d2add1ef7a31dadb51222291b83ac747ce57335c88b466ca97",
+  "sha256": "ff508777c255dcf7da0886670d036c0e08a29da6665bd82b23b40ce9fcf18308",
+  "seconds": 3.6,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 20
+ },
+ "public/voz/en/c20.hallazgo.mp3": {
+  "key": "a89df26a0d2befb715160350db8f7d2072dea66fcbb6902aee9588b2e9f6be1c",
+  "sha256": "01114bd1ab9ccff6a576ef3110efbeb0f65a596a8d2bfd9801b20b3a1a4ff125",
+  "seconds": 9.79,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 20
+ },
+ "public/voz/en/c20.descanso.mp3": {
+  "key": "cf0a5a872029d1de1abbec30e78bd27ebafb1de5ce9ea28f36e1d066ae7a75d6",
+  "sha256": "ef874e717554df3d2b9e4f070db76662aefb204ad3dd62baf760b4d1360e0a7d",
+  "seconds": 7.29,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 20
+ },
+ "public/voz/en/c20.relevo.mp3": {
+  "key": "8f2f8e8a7a3ba986a455c0db6faf66de87edc3308aed2b4d384ce5d0bf939808",
+  "sha256": "b01193ed1cc9202fd17f812ae838c3edb93260191521d8ae7b157af0d111d9e8",
+  "seconds": 5,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 20
+ },
+ "public/voz/en/c20.cierre.mp3": {
+  "key": "12eb3fedaa7c1d64b593dfbe95491164c732e938bf7c1d0d9ecc9c4c2c1b6a35",
+  "sha256": "3f5ae664eb08cf7d8044f564c84da3dcdd42af844eb371a6e36d8faf4fc03b6b",
+  "seconds": 8.41,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 20
+ },
+ "public/voz/en/c21.inicio.mp3": {
+  "key": "5caa6b293735efe2faf93624a9d329170188700fae912ceedeffb5d3aa2c1829",
+  "sha256": "c6db18c59b0184eaf1306b7adf57b949687cc14e7a641c9b156a03c5c3d9d614",
+  "seconds": 5.87,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 21
+ },
+ "public/voz/en/c21.vecino.mp3": {
+  "key": "09b159f9d5f67bb34927adf7aeff0ad0f6bebfe3d9a8bf843788c5a548d3ed05",
+  "sha256": "caeb0baa5eee831813f857d6b71437130452d7d2eefbebad2a6382228e7c3dcd",
+  "seconds": 4.66,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 21
+ },
+ "public/voz/en/c21.hallazgo.mp3": {
+  "key": "bd18f49214d2cda504f7483e7976deac8481883956f08bffd6ad62b62a82dc11",
+  "sha256": "53b9c1020d1690ecaa8815a07f7ece7f7c27ca339652bdb61300a14c661a0254",
+  "seconds": 20.64,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/c21.descanso.mp3": {
+  "key": "22df756cccfaa4148024c17a88ede220ad458ff5ce68d14d0b2cc1dc98dd6cec",
+  "sha256": "bf399f73f8279696edb0aa08d246e0dee62786136f5fb05a9112e3795fe5f463",
+  "seconds": 19.95,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/c21.relevo.mp3": {
+  "key": "8d19e8d9a3c529155cb57caaf53e8959066948313b1d29624ef5f061242bc51e",
+  "sha256": "33c60b515ab3300b464df3218973d0645be985b824b26dd42d838b2f190bb50c",
+  "seconds": 4.19,
+  "who": "Elena",
+  "voice": "af_heart",
+  "chapter": 21
+ },
+ "public/voz/en/c21.cierre.mp3": {
+  "key": "02c9a9658d9cf4e4dcb1865e11a621f8538191661a22659014ce14390ae7bed2",
+  "sha256": "d2b0bcf7655d03d894256703db925c51088cabd2a6e18403ecc9bcc0fbc7f9e3",
+  "seconds": 15.37,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/c22.inicio.mp3": {
+  "key": "5eb5dd550c2856971565690afa7fa6bd1a9d4ff91be2db4ecfb0df7b1210f049",
+  "sha256": "f6d65281ecd77d211fc8e65f0c3674f4fe21e7193c4d2ee3a3e5c7325c3f540d",
+  "seconds": 6.61,
+  "who": "Luz",
+  "voice": "af_heart",
+  "chapter": 22
+ },
+ "public/voz/en/c22.vecino.mp3": {
+  "key": "f561914bb2af35b335be88f2f2feed445960f0dd1392fabae00b3714869d958f",
+  "sha256": "f89013716590da5d40f9b201f1a1588502a603307ef9fa7f12b2a1246293e768",
+  "seconds": 4.95,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 22
+ },
+ "public/voz/en/c22.hallazgo.mp3": {
+  "key": "5cfba8ce91baeb5fcd6ac784febcef309acfba3d014efbefd0ef17d45e23e378",
+  "sha256": "b17fe7e37738facca886bf16f2776773e44cedeec72bc012a42e3c228ba44aa9",
+  "seconds": 11.94,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 22
+ },
+ "public/voz/en/c22.descanso.mp3": {
+  "key": "1536be092d0229800e24f235422fa2d31c016574f17856e5f1c1e83aa2264f53",
+  "sha256": "ac45943aee737d7e6b752784db264aebdc3ea544d581f021f91480b05aa10a27",
+  "seconds": 15.83,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 22
+ },
+ "public/voz/en/c22.relevo.mp3": {
+  "key": "5a50f888c9ef9eaffa553fad51faad1f31d4bf0c4f177141993c860a0b3555dd",
+  "sha256": "88d1f0f2c659d30c16992ed2f7fd01bfa75493ce68b90de06fa0c709a0cae9b0",
+  "seconds": 4.77,
+  "who": "Luz",
+  "voice": "af_heart",
+  "chapter": 22
+ },
+ "public/voz/en/c22.cierre.mp3": {
+  "key": "9e5c66459f58da70f9e86003eaa90897f7d10d58fc22e3a32bd4154383c863e4",
+  "sha256": "45e0e7c9db07b6bc2b67dbdfbe1d8b22d3782599993c0a14f7f42fbe32952d16",
+  "seconds": 14.88,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 22
+ },
+ "public/voz/en/c23.inicio.mp3": {
+  "key": "6709d0b22cde70e6b99f5d3a6d3a161135f475ed9b72692111673954f9e69b80",
+  "sha256": "df56f5693b3e5b518c3c92cca6b6471f6ecc294f1330615e3512785b340d91d1",
+  "seconds": 4.34,
+  "who": "Luz",
+  "voice": "af_heart",
+  "chapter": 23
+ },
+ "public/voz/en/c23.vecino.mp3": {
+  "key": "d210ab8105e37da41fed54eaaf36a33d763694ee57ca12a9a020a3c41e2de8ad",
+  "sha256": "8691b85539365ec995704874d8712bcac297e17605da978eed5d8c27c864ac92",
+  "seconds": 4.07,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 23
+ },
+ "public/voz/en/c23.hallazgo.mp3": {
+  "key": "d7a69b4fa322851bfd1f1ddf0c0d375dbe3e047ecbf5f9f23e1355e08bcfb40b",
+  "sha256": "b251b31893bafd3d5b34c44db3b35f6e08c0c1087e66574e29b711678095dbbc",
+  "seconds": 10.28,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 23
+ },
+ "public/voz/en/c23.descanso.mp3": {
+  "key": "75be2af4b1e7623e59b34d981c69c6fe1692c62982e7f91e02e78a774ba20780",
+  "sha256": "f006a5cfb652786852542b1deb741a4b9823702840dc158e66dfd0909a820b0f",
+  "seconds": 15.84,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 23
+ },
+ "public/voz/en/c23.relevo.mp3": {
+  "key": "e95d3f0b1bdbd106bec335d51994181b35e200d287b2262658cbe9f000907833",
+  "sha256": "e4dedae1f3928d76d4520fc3e842088558f1b9bd230d132b65aa6fb631a9f975",
+  "seconds": 5.37,
+  "who": "Luz",
+  "voice": "af_heart",
+  "chapter": 23
+ },
+ "public/voz/en/c23.cierre.mp3": {
+  "key": "b55d0270b0dc9b1e9729725f4b08c7b53aac3e6911c8f57b487e95e795e9666c",
+  "sha256": "471cbb2dd70f656624a42dbe76f07708972e5e41cc3f7d8e94b42ed3a5830ff8",
+  "seconds": 13.84,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 23
+ },
+ "public/voz/en/c24.inicio.mp3": {
+  "key": "8db5c3c618cb7dc4f5dfa08ce8cb9c208de4e9cecb9dcb2217e3085923fe7b67",
+  "sha256": "a6ae5985639f085c9bdbe8874ec923ebf676f066bc36b2c80d52c34e58452493",
+  "seconds": 5.39,
+  "who": "Mar",
+  "voice": "af_heart",
+  "chapter": 24
+ },
+ "public/voz/en/c24.vecino.mp3": {
+  "key": "e29afbd20da7d61116d61215b3a349d400867c1cc6579bfbb810db11a10dd301",
+  "sha256": "55a66d63f2f0531e84bf336b3660db0227b2f153982976e99a35e21e466135a6",
+  "seconds": 3.51,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 24
+ },
+ "public/voz/en/c24.hallazgo.mp3": {
+  "key": "04f602915a68305b112b38e0a54d0b04ba260de5756995cf2c3062f6f8243e24",
+  "sha256": "2fb29e8b2722de3d36f2ee46fe78cc4187cac8905fd1ed593385288d2ffd8ba4",
+  "seconds": 18.03,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/c24.descanso.mp3": {
+  "key": "4b5bf2ed02165f51da80075348ba07cc7d7f712bc5702b8cea19ac2083ad75a2",
+  "sha256": "2a63e24f5a725a3764e3b238e3227d4574e61fcb6d2793f3b52b797a4d406f80",
+  "seconds": 16.1,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/c24.relevo.mp3": {
+  "key": "9db1854fffc0f858e3785c12334f9d368d4bd0632ec39a7bdd2b6843018a1787",
+  "sha256": "dc419f0e8a09d68aef19f618e6c2ebefa839a54d7d1821728c951c0a9ebb68b6",
+  "seconds": 5.79,
+  "who": "Mar",
+  "voice": "af_heart",
+  "chapter": 24
+ },
+ "public/voz/en/c24.cierre.mp3": {
+  "key": "c37bbe9ebc9bf08714337ad6f5af68dbe5959d68a3f88bc2be1c7430687eae74",
+  "sha256": "09ed27daec767b48319965a313e2fbb67dd37db815eec5909aebdbe68857f738",
+  "seconds": 11.82,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/c25.inicio.mp3": {
+  "key": "835d783940ba6782aa8cb863c6ffe91b4e76df792fb4e4ad20f22243bf755b45",
+  "sha256": "deb01d285d3dc4570607ba494dd34bbe87a47dc3b0f380aa252b9799b67e91e1",
+  "seconds": 4.91,
+  "who": "Mar",
+  "voice": "af_heart",
+  "chapter": 25
+ },
+ "public/voz/en/c25.vecino.mp3": {
+  "key": "89a64e4785db57ec07ffdc990422e4e1e8980410ec1617f56bb473dbaed394be",
+  "sha256": "dba6669582f65af983b63056a27955b0aa217dc3de07348f5bcacb96630b8905",
+  "seconds": 3.54,
+  "who": "vecino",
+  "voice": "am_fenrir",
+  "chapter": 25
+ },
+ "public/voz/en/c25.hallazgo.mp3": {
+  "key": "49579cc9bbbd9ea1627df7f40bc4f2fbc5f3f967bdd1f97d278f245350e16f81",
+  "sha256": "69f011da58ce87b89109a40ea7d191ff5541e7436ce2563d53892262f9fa73d5",
+  "seconds": 8.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/c25.descanso.mp3": {
+  "key": "8857bbccd554529b1a7de5a44aa95f7d7c8f4371d4af36c24f95f712536903d6",
+  "sha256": "c5a0120c5f3d84c7c8b42571e2c79707acb37b779c24bd6f3a83ee3147af8e27",
+  "seconds": 9.12,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/c25.relevo.mp3": {
+  "key": "63baf5bbcaf4fd041d7d280d49525709ee837e35a76c0f33d6a93fdf6d94da27",
+  "sha256": "fab6da2b197e571535a0a396f4cdd2a879f65aeeeb2e6906dae4b513961601cc",
+  "seconds": 4.53,
+  "who": "Mar",
+  "voice": "af_heart",
+  "chapter": 25
+ },
+ "public/voz/en/c02.balanza.mp3": {
+  "key": "0810e6c236fd917bd575727da907f5c22e7272b47f97cb3ef2b53494a87de3a9",
+  "sha256": "1dabcb201e20777e27084044e369a31b6784b50fac38ef42f076b42738f69f19",
+  "seconds": 5.54,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.sellos.mp3": {
+  "key": "07540cd1ddbc968f8af3be5a1f4dfda84327ed2f09f07807c6f2bc7d5512c78a",
+  "sha256": "4f8e09e7cb228bbb24b3442d64b4887a7debd60a7732abb6eab2d040db222544",
+  "seconds": 7.02,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/guardian.tribute.mp3": {
+  "key": "d29c6e71692c86697eed98ccb52d735f5111b030bf77f9ab58c9aa873d671ade",
+  "sha256": "e736f339aaeba1f8e4abdc5eea3501a5393b0c08342090e5be994e6b8c2c6e8d",
+  "seconds": 4.89,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/guardian.overseer.mp3": {
+  "key": "3db443b55340c7710cf83ce142e418c16c648d70cc0b0b1264d36494856cd561",
+  "sha256": "e4f9ed37e6ad380943a85f2788ec7d204c3c5e279ec4aa2e61c69261bb4cf007",
+  "seconds": 6.79,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/guardian.customs.mp3": {
+  "key": "f7027a8b7a9e6a3519714d4e8489ffd8fc38d9aedf7a9b4000be9a40cc96512e",
+  "sha256": "992fba43eae9ce5c2b1aa1b5e19e495151a2d6b97c80b119ffde5378758b7a12",
+  "seconds": 6.28,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/guardian.rider.mp3": {
+  "key": "5ce89031293dbf59a85b19406d33044c351a5d6ed978f6e9bcfd81384bf2478d",
+  "sha256": "61a8e240c13313dd8d35fc8b9c0c078ce10de8d248ae9f7330b0f09e2c7937ff",
+  "seconds": 7.44,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/guardian.patrol.mp3": {
+  "key": "9e3cb3d752e7b2b5677a54354e869c71537fa1953ad7f593a9a6d71ee00871b0",
+  "sha256": "fa176dedb17f90b8a3f6e924de861dc736dd2e6e58df66fb0edcce655c834a5b",
+  "seconds": 5.89,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/guardian.agent.mp3": {
+  "key": "1d69bf517d74ccf8eb15502d6a0b5ba75e4380933dc072ed606743cc0aa2554c",
+  "sha256": "ed04ab97f55409371f9c9c7f0e8dfb54dbe56d272c88ae2e3a770e64486cd8ed",
+  "seconds": 7.28,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/guardian.broker.mp3": {
+  "key": "93eebc2661cb0bac33aef0ea496c1c8da4d11cbe863db31fde89655fbdd779d9",
+  "sha256": "1a1f21c8a08f5c417c645b82fce2bc67072fd370844355555b8cf9a020fee58f",
+  "seconds": 4.98,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/guardian.streamer.mp3": {
+  "key": "64214912519fd0f7e050ba04e255a28c18db924fb1a0421ef97bfbdf8963dda3",
+  "sha256": "9ccf63accf9b5a24a5ab8756aba3db7e50e1b3ee1644bb458ef65e7e6af703d3",
+  "seconds": 4.64,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/guardian.despues.tribute.mp3": {
+  "key": "559af748c815b1732bb957fa3c752855dc87740a3eb137ea6ddb1df9378b481d",
+  "sha256": "a1a3b2fe578981d1c4acb414de662843a083b38057db02bca17d44873c563cfe",
+  "seconds": 7.5,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/guardian.despues.overseer.mp3": {
+  "key": "411c0707871811b36ee02be11476008fdcaa60f088f1a9d90a270504ae1ef645",
+  "sha256": "9d03488b76fab53372c7af7bb92cb997e825680c0cd9a79c49988a2a39cc363b",
+  "seconds": 9.22,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/guardian.despues.customs.mp3": {
+  "key": "05038ea00840ce3a2da54f7ce3820d9d64ffa1cb1c9b7d91c1848d6f397b9fc6",
+  "sha256": "cdd91342160a1043ebae91382c7cf9e8e7270182753dd1b23f4239934f78f7a7",
+  "seconds": 4.03,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/guardian.despues.rider.mp3": {
+  "key": "e704c40931e69d6252032d6ae9e53a47ae92d0f2afb25d27136f203b953c07b3",
+  "sha256": "6d3b90f260098e1a2505979167a6a3552b59a3fe74a0641243f5e7bf5b8f9c6a",
+  "seconds": 5.89,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/guardian.despues.patrol.mp3": {
+  "key": "8ebb64c2cece63a98f26b7013fd85725a7dd2401f8a178557b4196988b13563d",
+  "sha256": "2d47c3ae21c22aa3c216cb98893da76f4bf3bf56005c8371c09179a000d7a3e2",
+  "seconds": 4.17,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/guardian.despues.agent.mp3": {
+  "key": "af847af37920b65ac21c5725fc3eddde6671cf42e3d8c2c977042dc5d9bf3624",
+  "sha256": "60473e5737aa52ed1b8322b86880a2b937bb69a6c13077920adb10a61ecf9fc9",
+  "seconds": 6.29,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/guardian.despues.broker.mp3": {
+  "key": "e8e06f4ae12bf1f729a852f06e24a847ec6716b372d1399ad87861d35d076fc9",
+  "sha256": "a68c073107f44111bac262a7080e77bbeab95c2f16604a1d10fd9aae28200feb",
+  "seconds": 5.58,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/guardian.despues.streamer.mp3": {
+  "key": "2dfb1d26ede50bc049bec7e929d53e37008b82aee8f2691dcbd5d18a5b2584e6",
+  "sha256": "64b14c1bb03daa62cb2c09fd1c6986f8dd7153bce8540eaef794c953d93e91d1",
+  "seconds": 5.27,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/final.preguntas.mp3": {
+  "key": "d915b16409a1442a59a8ca65516ce94b8eaadd224d413692b623cd796583c05a",
+  "sha256": "d2027ef2c64a822e919c28fbcaab7ea86a7986b7a6fa93b513a834233d8c8cc5",
+  "seconds": 7.22,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/final.memoria.mp3": {
+  "key": "33b73a0411896341b0482c52c909576df284da9065c90d098e68e4cf22476896",
+  "sha256": "b9664aa8518f6e46d5b799a49437c018e479a630615ef11a6a8c7d87b7c08f60",
+  "seconds": 1.47,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/museo-0.mp3": {
+  "key": "887ca0226b60b17f6cdd3135e824832dc6f1d15dca89b489c68edef60514be90",
+  "sha256": "6599af01b839bb699a2f05e46f3be91683797265dd7ac16507b37d935af170b5",
+  "seconds": 6.9,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-1.mp3": {
+  "key": "d915093c45f773cab919e8991d46bfc7e163d36614e4b265ae8401480a2c2264",
+  "sha256": "538ac682917fbb770f4c329a0e0a90e307b78f9a05ee67ccb1f541867b23aff6",
+  "seconds": 8.01,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-2.mp3": {
+  "key": "09ff5e734af380bb7345867c56dc2085d20f7e4f91214d99808d07f2eaa48016",
+  "sha256": "0c7700b1236ea552596ba24e06091db6d74d5e82756489450d6406b7e0f0c7f6",
+  "seconds": 7.74,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-3.mp3": {
+  "key": "92cb17e31d7d0628320c237e36d437be3c4d814fd9d056d4b9f5f6de8387690f",
+  "sha256": "926c84f95aea4d48594a16809012387416f0e93234a29a10130bfd6bd1a63fa1",
+  "seconds": 12.27,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-4.mp3": {
+  "key": "5ed852be3adf1469519247bf5d7ca379f2d8aeb8d784d78a9676e9ab31d4a90c",
+  "sha256": "ca5602e3fdb5ffcb120928ea04f56a5586f68f9b60e7bd2d439ed991fce76d05",
+  "seconds": 8.55,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-5.mp3": {
+  "key": "5221dc74e07c6f47959e1f86a28c48fcaa0fc3fdd08fa49922f0cb3cd0597546",
+  "sha256": "9589f64de3a1677e244a0e07d6294f271b02ba09f2e4ab73bae53a9f60a911ed",
+  "seconds": 10.69,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-6.mp3": {
+  "key": "1a040078bd4d021ade25deefac30893eb860ce84da4e830ba36ddf4465f1ecbc",
+  "sha256": "c36076da88f974bcf86cbafec3c0cda25b7ad3658a5c84f0a9dce3a292770208",
+  "seconds": 10.62,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/museo-7.mp3": {
+  "key": "5f596a43e9b7fd78af73948b1c6842b9b1b696eb333b01cadd79894a9dfb4efe",
+  "sha256": "5de61bd4b65656122f89b1ea8357abd3ad23e99f279f106904834cf2fe89b41c",
+  "seconds": 10.46,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/museo-8.mp3": {
+  "key": "94960e2c42019cfcc3ba2aad0ba98d2e2b77cb6c5ac1a912f43e6c12041cc97f",
+  "sha256": "ce6ba4da7186aa0cba6fb6f3726fa7815c7820df9210e16f51afb926597cc252",
+  "seconds": 11.82,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/museo-9.mp3": {
+  "key": "03f2340880c783ee55facfe32be704a561b0ddc567120e3e06cbd32cef19566b",
+  "sha256": "77628f4d6d1595dc4c0944f8d0778fd344714fb5c0ade7c93e160dd28562019d",
+  "seconds": 11.3,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 5
+ },
+ "public/voz/en/museo-10.mp3": {
+  "key": "977a40ed05ee030018d8421c917bcf981794641e2005be50c405d1d443b72a7f",
+  "sha256": "a707d50087944f77876efa23c5fc11befda041b85211c8a63c029036fd3ac620",
+  "seconds": 9.68,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/museo-11.mp3": {
+  "key": "ca840fe77f98d12978c939760ce4b3cd77265975803aa707ffd1e41ce77afaec",
+  "sha256": "143e292f5c96ce31a781a3c8d680adc06a0e5b2fa92c154565bef3261f85e668",
+  "seconds": 10.21,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/museo-12.mp3": {
+  "key": "02c1f0a113bb963e84e7eaf645df5f77802e9135c24802a3f50481843a589e76",
+  "sha256": "bafec8333973079b06c7322a716bda99df728c88cfef9b08b114c4de4777d59f",
+  "seconds": 11.67,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 8
+ },
+ "public/voz/en/museo-13.mp3": {
+  "key": "51c59f98617af140a99d2945fb7cbfeef4cb8edb61b0d87af922b3792ad418b7",
+  "sha256": "66b72add90dc8187b4244dbdbb25497e662eea340bfc185ebaf4b5facd1d70ef",
+  "seconds": 12.43,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 9
+ },
+ "public/voz/en/museo-14.mp3": {
+  "key": "7af0f5f271301c0b1d1b9d1d25f23bb54e89c62376f94b955f792bd4db46e112",
+  "sha256": "47751edd22c5bec3b9d5d790b4238473a1b65281f61168bc5158ed0099e37218",
+  "seconds": 13.3,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/museo-15.mp3": {
+  "key": "ec21a9034963ca73adbb87e8b082df6e96d6559ecb4a063d783794de62e8aa18",
+  "sha256": "46254138747d239b05e72cc1ea448b074d7f95bb02219e3ec7d71261641cbcc0",
+  "seconds": 10.19,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 11
+ },
+ "public/voz/en/museo-16.mp3": {
+  "key": "00dd44b11c89429cd29612344aad039cb22223961ee1676156424cc95c0963f6",
+  "sha256": "4848e7b68e4a781948ccca29863a68ea61105fadebed579d131e81a02627e9ff",
+  "seconds": 10.04,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/museo-17.mp3": {
+  "key": "1b444319a1704139550126d698dc335d8f3e3b8b2e9aacba7729be2a5d7bf8ba",
+  "sha256": "5061503a41260ecb88af016ed341ee7eba77c1cb1819301038ae3965d3bee6c4",
+  "seconds": 11.56,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/en/museo-18.mp3": {
+  "key": "4e18c4eb5853706dcfade32c93ab22fad9af18521a9b93443928efe37e5bcd27",
+  "sha256": "9743d250beecca6132a37d7f0046eae3e7e2cd29cf1125d52c6d3a0ff12a7a0e",
+  "seconds": 9.97,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/museo-19.mp3": {
+  "key": "ecbe20444a16a15d540869396b425bc2e0c862804806bec05f7c8e8bc1e22a09",
+  "sha256": "f7e2d833df700d688e22703fe1e0ac4f274e662dc1063b04c100c1a937e7c29c",
+  "seconds": 11.61,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/museo-20.mp3": {
+  "key": "c652d536e4a2145c11042ebfcab0729cfdf44d73408f955b6d5572965d46a5fd",
+  "sha256": "d2f8e3b1b78c4bf991245465ad7c04457fecf14f37a1d137f6ecca9ecf92ca43",
+  "seconds": 8.3,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 16
+ },
+ "public/voz/en/museo-21.mp3": {
+  "key": "c44fa76dbb8915aea31d0c22097d6a6c4ca331bbe629bf337502991b273a3272",
+  "sha256": "6610bb406d96dada33a97b9da9823d15bd1769e514facee68bd899526869b345",
+  "seconds": 13.73,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/museo-22.mp3": {
+  "key": "eddab6120eb513052e9f91c74b16d7c1362b9c3225311c4b9f426e6772361834",
+  "sha256": "ba1322222b540ceaad74d7e229412897fc120138ee8fe80e7e5cb89f288b9fbf",
+  "seconds": 10.34,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 18
+ },
+ "public/voz/en/museo-23.mp3": {
+  "key": "bc2f8f0998eb3856a73c1e3a743c6b6068c00065938245710a4824b784ccc8ac",
+  "sha256": "ffe2eddb1a72ee6b06d0293c0fcf2611908f61d1b168d9f77b4e46171c7a99cc",
+  "seconds": 11.37,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 19
+ },
+ "public/voz/en/museo-24.mp3": {
+  "key": "a77a559e65e3449fd576c53193b8c5caaa4a52bd70a70da3921ca7033f7d8e51",
+  "sha256": "992f2e8381106ab8feab08f455ead60fc9c76f4273334c219fe91803844d79a4",
+  "seconds": 10.58,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 20
+ },
+ "public/voz/en/museo-25.mp3": {
+  "key": "8891038866b1ddbb2a04c87bfbfd51a87ed7f653bdf846b8ced956d636628b7e",
+  "sha256": "b794bda6efaa120102cee23fbcca29f32ee0322171f3dc046500621d4e5fa52d",
+  "seconds": 10.2,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/museo-26.mp3": {
+  "key": "49e582cb59cfc7c2247149661a4a076af83a02864478adf4a224617d20a012a5",
+  "sha256": "29c0d6da3b9dcfe4612e98f4fb724006861dce7986199b2b84c5423820b568c0",
+  "seconds": 12.46,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 22
+ },
+ "public/voz/en/museo-27.mp3": {
+  "key": "7cd35736dc8895b6e7079a40aed7fdadd402e93b8924491dc5c91b18b271973b",
+  "sha256": "4604c2bd1d1f6d91ba19734a0baea2f197298197c7c2b3edc5c734cfd247363c",
+  "seconds": 8.58,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 23
+ },
+ "public/voz/en/museo-28.mp3": {
+  "key": "09aad01bf6fb0503a957abd9a0acefaf5453f353e72954dc1b1049adf9e15738",
+  "sha256": "032152b0da6d13f30e9ccc7a079c27af57a653cd742ba35d7c51ee4df70ee274",
+  "seconds": 12.46,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/museo-29.mp3": {
+  "key": "47103234a17c36d3888ef013c9667bac9b097e8fac44a4a5fd9cab1a57f15420",
+  "sha256": "50ff8a625128e12142c51f6a1b275c49f871e6f2ad23dd3f4b337f05376d7312",
+  "seconds": 11.32,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/en/museo-30.mp3": {
+  "key": "13416729fb8e042322f8dac73571e204112acae6553a77347da118500d92a3ee",
+  "sha256": "955c79b0bedeb6774e220f044e32e7a8ea5d91744bc4a87201d9cc47d7b3b2fb",
+  "seconds": 8.78,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 1
+ },
+ "public/voz/en/museo-31.mp3": {
+  "key": "45eaefa3bb25e612857916ec36e52154c103449048bb0ecd62bdca91bae66109",
+  "sha256": "0bd88f49b6009ae888590faf96484d7ddd3b175274f443b0a5b31ecad4740cce",
+  "seconds": 11.4,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/museo-32.mp3": {
+  "key": "ae53e8671ec532fe065337434f5344e5b25eef297b2882e0c6e8148490dc56ca",
+  "sha256": "7df7ea2b9d86351a006a43d6fb0e7f009593fc630d58338af8b16862ec725f26",
+  "seconds": 9.69,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/museo-33.mp3": {
+  "key": "b71c96708dabb937c49470234960103e95aff028de7af9d94403d15b764b7038",
+  "sha256": "1d7b2098fdd699653c8c7609467c613573ce0920b050e096ff592fb3b423aee6",
+  "seconds": 11.8,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/museo-34.mp3": {
+  "key": "277f1774eeecf06821be704a85133160cf6c4a265c853084f4f5dacab9368434",
+  "sha256": "c3a7ade40bc4bacb4055d4c3220d677e05623e3e74be474df0ed7cd31f9d24ac",
+  "seconds": 11.06,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 5
+ },
+ "public/voz/en/museo-35.mp3": {
+  "key": "00ef5cb1b248c6c37c27c0a1e1bb476f5e102e7e2cc031a87a76e6e8792100b0",
+  "sha256": "9de103fbb56ad521b77ce6816e309639e8144d2e67347c52cb1af747bce393b4",
+  "seconds": 10.91,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 6
+ },
+ "public/voz/en/museo-36.mp3": {
+  "key": "3c296df798faa79526f3b0d0e266cf56c5a25a166a02d4499adb58a550655db9",
+  "sha256": "2d5b16601955f0a798d88a6a67b36eb19309d81537ed4fdd3b74730536cb5f6e",
+  "seconds": 13.26,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/museo-37.mp3": {
+  "key": "853f25744bd552d2c43aad0e6c4a9d0839a2528ada763714740048670c3dcbcb",
+  "sha256": "aa6a49fefe496224adfbb2d0337c44175f51ac3dfb0d66ac28f3c08932094927",
+  "seconds": 11.63,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 8
+ },
+ "public/voz/en/museo-38.mp3": {
+  "key": "2ce122ce9e3c07b282a88071ebef65ea403ba299ebc09bb37f908bf8f018911e",
+  "sha256": "a5c6731de82ce209f84ee9af90db9afaaac71a79e76ebfff9e1c611e3c5c8570",
+  "seconds": 11.04,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 9
+ },
+ "public/voz/en/museo-39.mp3": {
+  "key": "43133161b8b682446f94cab07b543f9875ddf8388bee274d8cd98b4169757c59",
+  "sha256": "94c98f8f04a118da9b55499a6cc7275d23800ac07663909127148e0d0ff0ea30",
+  "seconds": 10.66,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 10
+ },
+ "public/voz/en/museo-40.mp3": {
+  "key": "1adf1103c384a9f928c65fad15de2ef67aa5b32fc363e43fa66bb6a703c90da4",
+  "sha256": "7789a21198832bfb415fe9fd0578cca89e4a7b8e49829132c1825b3b0a34f8ba",
+  "seconds": 9.72,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 11
+ },
+ "public/voz/en/museo-41.mp3": {
+  "key": "7e483a2e1a9a9f2507ef4fdccc36da2f91a849b301222682a37c9dc2a024a9d1",
+  "sha256": "ab118f70459a355d239cb755a7b288a2f8ccd8bcdb4dca3e54dfdd48f0e1a607",
+  "seconds": 12.27,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/museo-42.mp3": {
+  "key": "642ead27d532ed0c9c25199cf6274194e4f636bd9fa6577904de83bad305b6b0",
+  "sha256": "94bc48da994839cbb0fbf84c3b28261c5f33f5c86973a82ca9ae5391f6f46ada",
+  "seconds": 10.4,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/en/museo-43.mp3": {
+  "key": "4e89f6f35aace0e6064ccab870b4b78c5d527b3f2686a7a33b334f57c28749e6",
+  "sha256": "a97665a83edf430ce0be751c19d80ea9fb2ffcc79904a2cbf480a9ba8cfaf7f8",
+  "seconds": 12.74,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/museo-44.mp3": {
+  "key": "30d95cde261f78fbd4f671220ad5a7f8ffdb54f570217a949b80ac962c253d39",
+  "sha256": "89866222c18c1318966a6a0c5fb36d5301b62262a485c00dbcfdbb2f8638413e",
+  "seconds": 10.46,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 15
+ },
+ "public/voz/en/museo-45.mp3": {
+  "key": "a8466b9017cbe4d439d2c42c8a54fc544284fbe3633049c55b065100152136dc",
+  "sha256": "37f3144dc47e42d4cf06081c130f01a2b6af0f61b2dfd9e49b96eeda03e75a16",
+  "seconds": 8.24,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 16
+ },
+ "public/voz/en/museo-46.mp3": {
+  "key": "9a81d5b52d564912921533f188429dce094954ce3795ee05a064bdfba23eb9b3",
+  "sha256": "ee4eac9cf740646cc87807591c2e38a06957829dac16b4104691fe4ac11a5e08",
+  "seconds": 9.27,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 17
+ },
+ "public/voz/en/museo-47.mp3": {
+  "key": "2b291580245779a743bf803f1c14a880d55b0c037eb505cfda96661aaf767d40",
+  "sha256": "148b846fca97f3d492e1d0fb1a3ee3ce014ba4fc70755a0ad297acc9c6068826",
+  "seconds": 14.8,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 18
+ },
+ "public/voz/en/museo-48.mp3": {
+  "key": "1757548137afbc9f9b4284ed5a8af8b1234752cac78dc62ce10d70a98589f47b",
+  "sha256": "0593bb5a374e7edc5a63007d85b1108ec8f5fd857602088849f7d2eaece1f985",
+  "seconds": 9.13,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 19
+ },
+ "public/voz/en/museo-49.mp3": {
+  "key": "47b5302038e78a45f2f0ddb555aa2bf762cd85ea656ba1cba320282e07c1ff98",
+  "sha256": "ceb3bf7a73f2d492beaafd326239f0db084897f1dfda65602647fb1c51784585",
+  "seconds": 11.7,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 20
+ },
+ "public/voz/en/museo-50.mp3": {
+  "key": "d955caf0d806faa31130340549e05959799650ba268d0b186120b6f155206f5f",
+  "sha256": "bf0c3b5139bd7d438e44fca092bc813afdc5c73e026554bb58d861955d2b5643",
+  "seconds": 11.06,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
+ },
+ "public/voz/en/museo-51.mp3": {
+  "key": "02bf26b53faa88ce7651d7bc6d218e7bbad2d9217f3b48ebb64cfc8a52ccae89",
+  "sha256": "0a9c848139f38e1e92c85bcc6da2634b464ea1840f404e17cdf7dd8fd5db2d74",
+  "seconds": 12.93,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 22
+ },
+ "public/voz/en/museo-52.mp3": {
+  "key": "fea5309f4a104f75d66af0a407fb70fb7157c0d6d4cb5e8fcacb9023558c9f44",
+  "sha256": "dd692b365943469f4db09efe809ce04237e7879fcc009bc15c26af7e049654e0",
+  "seconds": 9.06,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 23
+ },
+ "public/voz/en/museo-53.mp3": {
+  "key": "f9a5b5996d05d230c6802c1bc22b2196c9601a9fe82b8e0f6fc88bbb2570a719",
+  "sha256": "2f5c640bca4fc41e8f3d90cdf1f900717ab586bcf35ca15b289dc157866be1db",
+  "seconds": 9.85,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 24
+ },
+ "public/voz/en/museo-54.mp3": {
+  "key": "2d4ecd345f1186184570a1d506c5bf3e092e7f29c9e84178e595e86f72012b4b",
+  "sha256": "823390a10b4129d540fe63a343b43c836f1fd1cef00342c9849e15b9e9ceaaaf",
+  "seconds": 12.76,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 25
+ },
+ "public/voz/es/c02.costa.0.mp3": {
+  "key": "afb400407f174ff0809fb39062150c50290883924a86df01feb22120ab9bceaf",
+  "sha256": "36bda29e831d48d7a8ed9c0bb0f6f5741e252d0581ea6fb74d715a0a195de4db",
+  "seconds": 7.39,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.costa.1.mp3": {
+  "key": "65a830ddadc41386c9481eae12fa1e45c3c8ac7fb595b9b2b82bb29017dde4ba",
+  "sha256": "4a7948d1e2c3a09ede89858fc75ea4ce91ef521f02736256a48eba01db5b7f52",
+  "seconds": 7.72,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.costa.2.mp3": {
+  "key": "13fa784e0dda304b038d3680b8460486c3f454a28354524da73b2edb71ec353c",
+  "sha256": "7c75854d309b9ffdded917bd31b788b2191d305664b9a4396e62737ab9c4ce12",
+  "seconds": 7.22,
+  "who": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c02.costa.3.mp3": {
+  "key": "c14ce2efa791a73c81f1fa03048c2b701db7e94a2688cdb4a44f178fa9cf8329",
+  "sha256": "032588fca9c27b277ec5460f7bd71d7bc503e7d521957176bd59b644e71f7f3b",
+  "seconds": 5.61,
+  "who": "Yaí",
+  "voice": "ef_dora",
+  "chapter": 2
+ },
+ "public/voz/en/c02.costa.0.mp3": {
+  "key": "5b3ff22a9eb2329267c25449a82fce37f9032880edddc270f0fab50ae3c95b93",
+  "sha256": "cba0c238ac9d1791d182f19ace4a42c34b502ea2968c49333aa4f45eb668e8a1",
+  "seconds": 9,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.costa.1.mp3": {
+  "key": "5394ea719e0fb09772607018ec668cba75cc0a903963f4f64b8e0f25fda39ac2",
+  "sha256": "17f02ff9bb4c22c84fda02f111cf2a3b314f344be518a05faf45dcfbba64bbf7",
+  "seconds": 8.26,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.costa.2.mp3": {
+  "key": "c32efb3a0261485a53dbbec12a8802783028f3dd719747c3b1cf60095d5c6b0b",
+  "sha256": "d97ec29d84a0ee650e2d51fd9f4cdf9cb3a516640e29cea60a9483f1ccd1acc9",
+  "seconds": 8.1,
+  "who": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c02.costa.3.mp3": {
+  "key": "1d59f0140060f8cdbd0b8b24293b90b1ad33b5b224961b1d3fa34dada6a50cdd",
+  "sha256": "78910cb6ae8d25ede45b450451dbe68ae760d61e9d15375197aecc8275adb34c",
+  "seconds": 5.33,
+  "who": "Yaí",
+  "voice": "af_heart",
+  "chapter": 2
+ }
+}

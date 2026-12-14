@@ -103,6 +103,7 @@
       }
       .actions button { width: calc(var(--pad) * 1.25); height: calc(var(--pad) * 1.25); border-radius: 50% !important; }
       .actions [data-key="throw"] { background: rgba(206, 17, 38, 0.35) !important; margin-bottom: calc(var(--pad) * 0.6); }
+      .actions [data-key="strike"] { background: rgba(255, 179, 71, 0.32) !important; margin-bottom: calc(var(--pad) * 1.1); }
       .actions [data-key="jump"] { background: rgba(255, 210, 63, 0.3) !important; }
       #pad button.on { background: rgba(255, 255, 255, 0.6) !important; transform: scale(0.94); }
       #source {
@@ -178,7 +179,8 @@
           <button data-key="down" aria-label="Abajo">&#9660;</button>
         </div>
         <div class="actions">
-          <button data-key="dash" aria-label="Impulso">C</button>
+          <button data-key="dash" aria-label="Impulso, mantén para correr">C</button>
+          <button data-key="strike" aria-label="Atacar con el arma">V</button>
           <button data-key="throw" aria-label="Lanzar">B</button>
           <button data-key="jump" aria-label="Saltar">A</button>
         </div>

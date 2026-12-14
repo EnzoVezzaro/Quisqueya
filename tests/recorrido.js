@@ -1,15 +1,34 @@
+import {canBoard} from '../src/conuco.js';
 const buttons={R:'right',L:'left',U:'up',D:'down',C:'dash',J:'jump'};
 const traces=[
   "RJ50 RJ50 D20 RJ50 RJ50 D20 RJ50 RJ50 RJ50 RJ50 RU30 D20 RJU45 RJ50 RJ50 R10 D20 RJU45 RC25 RJU45 RJ50 RJU45 RJU45 RJ50 RU30 D20 RJU45 RJ50 RJU45 RJU45 RC25 RC25 RJ50 RJ30 J25 RJ30 D20 RJ50 RJ50 R45",
   "RJ50 RJ50 RJ50 RJ50 RJ30 RC25 RJ50 RJU45 RJ50 RJ30 RCU17 RJ50 RJ50 RJU45 RJ50 RJ30 RJ50 RJU45 RJ50 RJU45 RJ50 RJU45 RJ30 RJ50 RJ50 RJ30 RJ50 RJU45 RJ50 RJ50 RJ50 RJ50 RJ30 RJ50 RJU45 RJ50 RJ50 RJ30 R45",
-  "RJ50 R45 RJ50 R45 RJ50 RC25 R45 RJ50 RJ50 R45 RC25 RJ50 R20 RC25 RC25 RJ50 R45 RJ50 RC25 R20 RJU45 RJ30 RJ50 RC25 R45 RJ50 RJ50 R45 RJ50 RC25 RJU45 R45 RJ50 RJ50 R45 R45",
+  "RJ50 R45 RJ50 R45 RJ50 RC25 R45 RJ50 RJ50 R45 RC25 RJ50 R20 RC25 RC25 RJ50 R45 RJ50 RC25 R20 RJU45 RJ30 RJ50 RC25 R55 RJ50 RJ50 R45 RJ50 RC25 RJU45 R45 RJ50 RJ50 R45 R45",
   "RJ50 RJ50 RJ50 RJ50 RJ50 RC25 RC25 RJU45 R20 RJU45 RJ50 RC25 RJU45 RJ50 RJU45 RJ50 RJ50 RJU45 RC25 RJU45 RJ50 RJ50 R45 RJ50 RJ50 R45 RJ30 RJ50 RJ50 R5 R10 D20 L10 RJ50 RJ30 RJU45 RJ50 R45 RJU45 RC25 RJ50 RJU45 RJ50 RJ50 R45 RJ50 RJ50 R20",
-  "RJ50 RJ50 R45 R45 RC25 RJ30 RJ50 R45 RJ50 RC25 RC25 R45 RC25 R45 RJU45 RC25 RJ50 R45 RJ50 RJ50 R45 RC25 R45 RC25 R45 R45 R45 RC25 RJ50 RJ50 R45 RJ50 RC25 R45 RJ50 R45",
+  null, // Mangroves use the position of each boat and marker.
   "RJ50 RJ50 RJ50 RJ50 J25 R20 RC25 RJ50 RJU45 RJ50 RJ50 R20 RJ50 RJU45 RC25 RJ50 RJU45 RJ50 RJU45 RJU45 RC25 RJU45 RJ30 J25 D20 J25 R20 RC25 RJU45 RC25 RJ50 RJ50 RJ50 RJU45 RC25 RJ50 RJ50 R20 RJ50 RJ50 R55 180",
 ];
 
 
+// Stop below the archive, jump vertically and return to the same canoe.
+function* mangroveKeys(g){
+  let jumped=false;
+  for(let i=0;i<2200;i++){
+    const p=g.p,x=p.x+9,keys=new Set();
+    const below=x>905&&x<990&&!(g.archive&16);
+    if(below&&!jumped&&p.boat&&Math.abs(p.vx)<5)jumped=true;
+    if(jumped&&p.vy<=0&&!(g.archive&16))keys.add('jump');
+    else if(canBoard(g)&&p.vy>=0&&(jumped||g.canoe.x>=x))keys.add('throw');
+    if(!below&&(!jumped||p.boat))keys.add('right');
+    if(jumped&&p.boat&&g.archive&16)jumped=false;
+    if(p.boat&&g.goals.some(q=>!(g.bits&q.bit)&&q.x-x<70&&q.x>=x))keys.add('dash');
+    yield keys;
+    if(x>g.area.cols*32-25)return;
+  }
+}
+
 export function* runKeys(zone,g) {
+  if(zone===4)return yield* mangroveKeys(g);
   for(const token of traces[zone].split(' ')) {
     const [,codes,count]=token.match(/^([RLUDCJ]*)(\d+)$/);
     const held=new Set(['throw',...[...codes].map(key=>buttons[key])]);
@@ -24,7 +43,11 @@ export function* runKeys(zone,g) {
       }
       // Keep the original path on revisits. An extra air dash overshoots the last plot.
       if(tick===1&&g.p.second&&!g.p.air&&!g.p.onGround)held.delete('dash');
-      yield new Set(held);
+      const keys=new Set(held);
+      // Release a charged pulse on the approach to a river fish.
+      if(zone===2 && g.p.swim && g.power>=1 && g.threats.some(q=>
+        q.aquatic && !q.dead && q.x>g.p.x && q.x-g.p.x<140))keys.delete('throw');
+      yield keys;
     }
   }
 }

@@ -17,12 +17,12 @@ _Cassá · pp. 14–18_
 In canoes carved from a single trunk they crossed to the neighboring islands, carrying people, goods and news.  
 _Rouse · The Tainos (1992)_
 
-**MEMORY** · `apertura.nombres` · Fact · OPENING · P100 · verified  
-Before Europeans called it La Española, before a border divided Haiti and the Dominican Republic, this island already had its people, cultures and history. The earliest chronicles preserved Indigenous names such as Ayití, Bohío and Quisqueya.  
+**MEMORY** · `apertura.nombres` · Fact · OPENING · P100 · to verify  
+What did the people who lived here call their island? European chroniclers wrote down several names. Ayití, Bohío and Quisqueya.  
 _Pedro Mártir · Décadas III, VII  /  Colón · primer viaje_
 
-**MEMORY** · `apertura.dudas` · Interpretation · OPENING · P100 · verified  
-Ayití, mountainous land, is the best documented name. Bohío also meant house. Quisqueya appears only in Peter Martyr: “mother of all lands” is a traditional reading.  
+**MEMORY** · `apertura.dudas` · Interpretation · OPENING · P100 · to verify  
+The chroniclers disagreed. Some have interpreted Quisqueya as “mother of all lands.” What the name originally meant is still open to debate.  
 _Pedro Mártir · Décadas III, VII  /  Balcácer, Diario Libre (2012)_
 
 **MEMORY** · `apertura.yai` · Fiction · OPENING · P100  
@@ -37,10 +37,10 @@ What she plants and keeps will pass from hand to hand for more than five hundred
 ## Act titles
 
 **MEMORY** · `acto.II` · Interpretation · ACT_STARTED · P90 · to verify  
-What came by sea would change the island forever: its people, its languages, its land and its name.
+The ships brought tribute, the encomienda and disease. They also brought enslaved Africans, and a colonial society that would last for centuries.
 
 **MEMORY** · `acto.III` · Interpretation · ACT_STARTED · P90 · to verify  
-What followed was an island shared by force: two colonies, two languages and a border no one had drawn yet.
+What followed was an island shared by force: two colonies, two languages and a border that moved more than once.
 
 **MEMORY** · `acto.IV` · Interpretation · ACT_STARTED · P90 · to verify  
 After centuries of rule from elsewhere, one generation set out to found a state of its own. Founding it was easier than keeping it.
@@ -49,10 +49,10 @@ After centuries of rule from elsewhere, one generation set out to found a state 
 The Republic survived. Now the question changed: who would govern it, and for whom.
 
 **MEMORY** · `acto.VI` · Interpretation · ACT_STARTED · P90 · to verify  
-After decades of fear, the ballot box decided again. Democracy, however, had to be defended every day.
+After decades of fear, the ballot box decided again. Power, however, still had owners beyond the ballot.
 
 **MEMORY** · `acto.VII` · Interpretation · ACT_STARTED · P90 · to verify  
-Bread and circuses. A screen switched on, a distracted neighborhood and a building that is never finished. This part is satire; the questions are not.
+Bread and circuses. A screen switched on, a distracted neighborhood and a building that is never finished. What follows is satire.
 
 ## Chapter I · Act I · The ancestral island · Yaí
 
@@ -101,7 +101,7 @@ The word canoe reached Spanish from these islands, like hammock, barbecue and ma
 _Tejera · Palabras indígenas (1935)_
 
 **MEMORY** · `c01.cueva` · Interpretation · LOCATION_DISCOVERED · P60 · to verify  
-The island’s caves still hold paintings and carvings on the rock. We do not know for sure what they said; we know someone wanted to leave a mark.  
+The island’s caves still hold paintings and carvings on the rock. No one knows for sure what they said. Someone wanted them there.  
 _Florida Museum · Caribbean Archaeology_
 
 **MEMORY** · `c01.hallazgo.3` · Interpretation · HISTORICAL_ARTIFACT_FOUND · P70 · to verify  
@@ -146,7 +146,7 @@ Across the sea, though no one on the island knew it yet, someone was fitting out
 What follows is fiction: a way to tell how a village protected itself together.
 
 **MEMORY** · `c01.calma` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-The storm passed. In the island’s memory, surviving a hurricane was never one person’s work.
+The storm passed. No family could have weathered it alone.
 
 **NEIGHBOR** · `c01.vecina.0` · Fiction · HISTORICAL_CHARACTER_MET · P80  
 Yesterday we lost the riverside crop. Yaí, help me plant the next one.
@@ -170,7 +170,8 @@ The river is rising! Warn the families on the hills before you return to the bea
 The sea was still at dawn. Then we saw the sails.
 
 **MEMORY** · `c01.cierre.memoria` · Interpretation · CHAPTER_COMPLETED · P100 · to verify  
-The world we have just met was about to be transformed. Its people would face changes whose consequences are still part of our history.
+Within a few years came compulsory tribute, the encomienda and epidemics. The island Yaí knew would never be the same.  
+_Cassá · pp. 21–25_
 
 **YAÍ** · `c01.cierre.vasija` · Fiction · CHAPTER_COMPLETED · P100  
 I leave this vessel to my daughter. When they ask who lived here, let her tell them what we did together.
@@ -205,6 +206,21 @@ _Cassá · pp. 21–25_
 **MEMORY** · `c02.sellos` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 Breaking the scales is fiction. The real burden lasted years and drove many families into the hills.
 
+**MEMORY** · `c02.costa.0` · Fact · CHAPTER_INTRO · P100 · to verify  
+In December 1492, Columbus’s expedition reached an island inhabited by Indigenous communities.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**MEMORY** · `c02.costa.1` · Fact · CHAPTER_INTRO · P100 · to verify  
+After the Santa María ran aground, Taíno neighbors helped salvage its cargo. The Spanish established La Navidad.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**MEMORY** · `c02.costa.2` · Fact · CHAPTER_INTRO · P100 · to verify  
+The second voyage brought settlers, artisans and clergy. Farther east on the north coast, La Isabela was founded.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**YAÍ** · `c02.costa.3` · Fiction · CHAPTER_INTRO · P100  
+I have to warn the families. I can gather amber in the hills or carry food across the bay.
+
 ## Chapter III · Act II · Conquest and transformation · Aroa
 
 **AROA** · `c03.inicio` · Fiction · CHAPTER_STARTED · P80  
@@ -218,21 +234,21 @@ The Bahoruco ranges were steep and few knew their passes. That knowledge of the 
 _Cassá · pp. 46–50_
 
 **MEMORY** · `c03.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
-The encomienda assigned Indigenous people to colonists who were meant to instruct them and demanded their labor in return. In practice, it was forced labor.  
+The encomienda assigned Indigenous people to colonists who were meant to instruct them and demanded their labor in return. In practice, it was forced labor. Enriquillo, cacique of Bahoruco, led the resistance that brought peace in 1533.  
 _Cassá · pp. 46–50_
 
 **AROA** · `c03.relevo` · Fiction · CHAPTER_COMPLETED · P100  
 I’ll leave a sign at the foot of the hill. You can see it from the cane fields, too.
 
 **MEMORY** · `c03.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
-By the time peace came to Bahoruco, the Taíno population had fallen drastically. Colonists were already looking to Africa for labor.  
+In 1503, the Spanish executed Anacaona, cacica of Jaragua. By the time peace came to Bahoruco, the Taíno population had fallen drastically and colonists were already looking to Africa for labor.  
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.tribute` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-This collector is a symbolic figure. The tribute he stands for was real.
+The game invented this collector. The tribute he takes is in the chronicles.
 
 **MEMORY** · `guardian.despues.tribute` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Beating one collector did not undo the system. What wore it down were the people who took refuge in the hills and resisted.
+One collector fell and another came. The system wore down as families took refuge in the hills and resisted.
 
 ## Chapter IV · Act II · Conquest and transformation · Inés
 
@@ -247,7 +263,7 @@ The people brought by force from Africa arrived with nothing. What they kept, na
 _Cassá · pp. 52–60_
 
 **MEMORY** · `c04.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
-This island’s sugar mills were among the first in the Americas. Their sugar went to Europe; enslaved people did the work.  
+This island’s sugar mills were among the first in the Americas. Their sugar went to Europe; enslaved people did the work. In the 16th century, Sebastián Lemba, enslaved and escaped, led a maroon rebellion.  
 _Cassá · pp. 52–60_
 
 **INÉS** · `c04.relevo` · Fiction · CHAPTER_COMPLETED · P100  
@@ -258,10 +274,10 @@ In time, the island’s sugar lost its market and many mills closed. The colony 
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.overseer` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The overseer is a symbolic figure. He stands for those who enforced other people’s labor by force.
+This overseer is invented. The mills had many like him, hired to impose the work by force.
 
 **MEMORY** · `guardian.despues.overseer` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Beating one overseer did not close the mill. What changed the colony were people who fled, resisted and remembered.
+With another overseer, the mill kept grinding. The colony was changed, little by little, by those who fled to the hills and resisted.
 
 ## Chapter V · Act II · Conquest and transformation · Tomás
 
@@ -272,7 +288,7 @@ They are sending us south and burning what we leave. First I have to gather the 
 Take the key. Even if they burn the house, someone should remember where it stood.
 
 **MEMORY** · `c05.hallazgo` · Interpretation · HISTORICAL_ARTIFACT_FOUND · P70 · to verify  
-A key without a house opens nothing. Still, whoever keeps it remembers where they were taken from.
+A key without a house opens nothing. Still, whoever keeps it remembers where it came from.
 
 **MEMORY** · `c05.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
 Spanish ships came rarely, so the north traded with the Dutch, English and French. The Crown’s answer was to empty it.  
@@ -328,14 +344,14 @@ _Dubois · Avengers of the New World_
 The ledger tells me what a cow is worth. Who writes down the herder’s story?
 
 **MEMORY** · `c07.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
-While the west piled up plantations and enslaved people, the east remained a land of ranches and few inhabitants. That difference would shape what came next.  
+While the west piled up plantations and enslaved people, the east remained a land of ranches and few inhabitants. That difference would weigh on the wars that followed.  
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.customs` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The inspector is invented. The customs houses, permits and stamps that changed with every government were not.
+The inspector is invented. The permits and stamps that changed with every government existed.
 
 **MEMORY** · `guardian.despues.customs` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-One stamp more or less did not move the border. But every crossing was a reminder that people lived on both sides.
+The border stayed where it was, with people living on both sides.
 
 ## Chapter VIII · Act III · A divided island · Solange
 
@@ -369,7 +385,7 @@ Yesterday this permit got me through. Today they want a new stamp. Who runs the 
 Three flags in my lifetime and not one new road. Let’s see which stamp they want today.
 
 **MEMORY** · `c09.hallazgo` · Fact · HISTORICAL_ARTIFACT_FOUND · P70 · to verify  
-In 1801, Toussaint Louverture unified the island and declared slavery abolished in the east, though not for long.  
+In 1801, Toussaint Louverture, leader of the revolution in Saint-Domingue, unified the island and declared slavery abolished in the east, though not for long.  
 _Moya Pons · Manual de historia dominicana_
 
 **MEMORY** · `c09.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
@@ -410,7 +426,7 @@ _Cassá · Historia de la RD_
 This boss is fiction. The montoneras, armed bands serving a strongman, marked decades of the country’s life.
 
 **MEMORY** · `guardian.despues.rider` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Strongmen came and went; the towns remained. Every armed feud left fields unplanted.
+Every feud between strongmen left fields unplanted, and the towns had to start over.
 
 ## Chapter XI · Act III · A divided island · Clara
 
@@ -431,7 +447,7 @@ _Cassá · Historia de la RD_
 Grandmother taught me to preserve words. Now I’ve been asked to spread them.
 
 **MEMORY** · `c11.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
-In 1843, a revolt overthrew Boyer in Haiti. In the east, the Trinitarios saw their chance.  
+In 1843, a revolt overthrew Boyer in Haiti. In the east, the Trinitarios, the independence group, saw their chance.  
 _Cassá · Historia de la RD_
 
 ## Chapter XII · Act IV · Birth of a republic · Clara
@@ -443,11 +459,11 @@ Three copies of the manifesto, three routes. If one street closes, there are sti
 Duarte is in exile, but his ideas aren’t. The copies go out tonight.
 
 **MEMORY** · `c12.hallazgo` · Fact · HISTORICAL_ARTIFACT_FOUND · P70 · to verify  
-La Trinitaria, founded in 1838 by Juan Pablo Duarte and other young people, organized in secret.  
+La Trinitaria, founded in 1838 by Juan Pablo Duarte and other young people, organized in secret. Duarte, a young man from Santo Domingo, wanted an independent country.  
 _Cassá · Historia de la RD_
 
 **MEMORY** · `c12.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
-The Republic was born at war. For years, the governments of Santana and Báez took turns while the country defended its border.  
+The Republic was born at war. For years, the governments of Pedro Santana and Buenaventura Báez, two rival strongmen, took turns while the country defended its border.  
 _Moya Pons · Manual de historia dominicana_
 
 **CLARA** · `c12.relevo` · Fiction · CHAPTER_COMPLETED · P100  
@@ -477,7 +493,7 @@ _Moya Pons · Manual de historia dominicana_
 We’re trading with the port again. I want to know where the customs money goes.
 
 **MEMORY** · `c13.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
-The Restoration brought back sovereignty, but left a ruined country divided among strongmen.  
+The Restoration brought back sovereignty, but left a ruined country divided among strongmen. Gregorio Luperón, a young Restoration general, would become president years later.  
 _Cassá · Historia de la RD_
 
 ## Chapter XIV · Act V · Power and resistance · Julián
@@ -527,7 +543,7 @@ The occupation ended in 1924 with an elected government. But the weapons stayed 
 _Metz · Country Studies_
 
 **MEMORY** · `guardian.patrol` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The patrol is symbolic. The surveillance and curfews of this period were real.
+This patrol is invented. The surveillance and curfews of this period are documented.
 
 **MEMORY** · `guardian.despues.patrol` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 No patrol could watch every road. The letters kept arriving.
@@ -541,7 +557,7 @@ They locked the hall. I know a courtyard big enough for the whole neighborhood.
 They say the meeting is off. I say it’s moving.
 
 **MEMORY** · `c16.hallazgo` · Fact · HISTORICAL_ARTIFACT_FOUND · P70 · to verify  
-Horacio Vásquez governed from 1924. When he extended his term, he opened a crisis that Trujillo, head of the army, exploited.  
+Horacio Vásquez governed from 1924. When he extended his term, he opened a crisis that Rafael Leonidas Trujillo, head of the army, exploited.  
 _Metz · Country Studies_
 
 **MEMORY** · `c16.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
@@ -575,14 +591,14 @@ _Metz · Country Studies_
 For years I hid our letters. Now I dream of seeing our names in print.
 
 **MEMORY** · `c17.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
-In November 1960, the regime murdered the Mirabal sisters. Six months later, Trujillo died in an ambush.  
+In November 1960, the regime murdered the Mirabal sisters, opponents of the dictatorship. Six months later, Trujillo died in an ambush.  
 _Metz · Country Studies_
 
 **MEMORY** · `guardian.agent` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 This chief informer is invented. The regime’s informer networks existed and destroyed many lives.
 
 **MEMORY** · `guardian.despues.agent` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Fear works while each person believes they are alone. Networks of trust weaken it.
+The informers counted on each person feeling alone. A network of trusted neighbors shut them out.
 
 ## Chapter XVIII · Act V · Power and resistance · Berto
 
@@ -597,7 +613,7 @@ After Trujillo’s death, exiles returned and parties and newspapers appeared. F
 _Metz · Country Studies_
 
 **MEMORY** · `c18.descanso` · Fact · SAFE_ZONE_ENTERED · P40 · to verify  
-The 1963 Constitution expanded rights. Seven months after taking office, Bosch was overthrown in a military coup.  
+Juan Bosch, the first elected president after the dictatorship, promoted the 1963 Constitution. Seven months into his term, a military coup overthrew him.  
 _Metz · Country Studies_
 
 **BERTO** · `c18.relevo` · Fiction · CHAPTER_COMPLETED · P100  
@@ -680,7 +696,7 @@ _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
 The fixer is fiction. Trading votes for favors has a name: patronage.
 
 **MEMORY** · `guardian.despues.broker` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-A promise repeated is not a finished building. Counting, comparing and asking are also resistance.
+Repeating a promise does not finish a building. Someone has to count, compare and ask.
 
 ## Chapter XXII · Act VI · Democracy under watch · Luz
 
@@ -752,10 +768,10 @@ The government presented the 2025 agreement as technical, limited and temporary.
 _AP, 26/11/2025  /  Info TDN, 13/5/2026_
 
 **MEMORY** · `guardian.streamer` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The influencer is satire. Attention turned into a business is not.
+The influencer is satire. The business of selling attention exists.
 
 **MEMORY** · `guardian.despues.streamer` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Switching off a screen solves nothing on its own. But it gives back a minute to think.
+Switching off the screen does not build the hospital. It gives you a minute to think about it.
 
 ## Chapter XXV · Act VII · Bread and circuses · Mar
 
@@ -766,7 +782,7 @@ Another live show! While everyone watches the screen, I’ll look for the hospit
 The show’s starting! Sit down, they’re giving away fridges today.
 
 **MEMORY** · `c25.hallazgo` · Fiction · HISTORICAL_ARTIFACT_FOUND · P70  
-This hospital does not exist; the scene is satire. But the question is real: what happens to a promise when the cameras go off?
+This hospital does not exist, the scene is satire. One question remains: what happens to a promise when the cameras go off?
 
 **MEMORY** · `c25.descanso` · Interpretation · SAFE_ZONE_ENTERED · P40 · to verify  
 Bread and circuses: the Romans already knew the formula. A screen that is switched on does not always let you see what happens outside.  
@@ -778,7 +794,7 @@ I switched off the screen. Tomorrow we meet again. What would you do with what w
 ## Ending
 
 **MEMORY** · `final.preguntas` · Interpretation · CAMPAIGN_COMPLETED · P100 · to verify  
-Five hundred years later, the questions change shape, but they are still waiting for someone to ask them.
+In 2026, Mar’s hospital is still on paper. In the neighborhood, people still ask about it.
 
 **MEMORY** · `final.memoria` · Interpretation · CAMPAIGN_COMPLETED · P100 · to verify  
 This land remembers.

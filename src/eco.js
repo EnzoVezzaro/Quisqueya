@@ -1,14 +1,15 @@
 import {fx,loop} from './estampas.js';
 import {generations} from './generaciones.js';
+import {aimHand} from './eraArt.js';
 
 // The pose sheet has a shared foot anchor. Charge/release change the arms
 // without stopping the run cycle or changing the player's collision box.
 export function pose(g){
-  const {p,power,cast,clock}=g;
+  const {p,power,clock}=g,cast=g.cast||g.swing;
   if(!power&&!cast)return -1;
   const phase=cast?cast.age/cast.duration:0;
   if(!p.onGround&&!p.boat)return cast?8:7;
-  if(Math.abs(p.vx)>20&&!p.boat)return (cast?17:9)+Math.floor(clock*12)%4;
+  if(Math.abs(p.vx)>20&&!p.boat)return (cast?17:9)+Math.floor(p.runStep/16);
   if(cast)return phase<.11?4:phase<.78?5:6;
   return power<.09?0:power<.18?1:2+Math.floor(clock*5)%2;
 }
@@ -102,7 +103,11 @@ export function palms(c,x,feet,g,frame,color,reduced){
   if(!cast)return;
   const u=cast.age/cast.duration;
   if(u>.72)return;
-  const px=x+face*(frame===4?16:24),py=feet-(swim?12:25);
+  const [ax,ay]=cast.aim||[face,0];
+  // Aimed casts glow at the swung hand; level ones at the usual reach.
+  const hand=swim?null:aimHand(g.zone,frame,face,cast.aim);
+  const px=hand?x+hand[0]:x+face*(frame===4?16:24),py=hand?feet+hand[1]:feet-(swim?12:25)+ay*18;
+  const heading=Math.atan2(ay,ax);
   const strength=1-u/.72,r=(7+9*cast.power)*strength;
   glow(c,px,py,r*1.48,color);
   circle(c,px,py,Math.max(1,r*.42),white);
@@ -112,7 +117,7 @@ export function palms(c,x,feet,g,frame,color,reduced){
     const a=i*.45,dist=(12+29*u)*(1+cast.power*.5);
     for(let j=0;j<5;j++){
       const d=dist-j*2;
-      dot(c,px+face*Math.cos(a)*d,py+Math.sin(a)*d,2,j<3?color:white);
+      dot(c,px+Math.cos(heading+a)*d,py+Math.sin(heading+a)*d,2,j<3?color:white);
     }
   }
   c.restore();
@@ -131,10 +136,52 @@ export function drawEcho(c,a,x,color,reduced,t){
   }
   const speed=Math.hypot(a.vx,a.vy)||1;
   const dx=a.vx/speed,dy=a.vy/speed;
+  if(a.skim){
+    const floor=a.y+r;
+    c.fillStyle=color;c.fillRect(Math.round(x)-6,floor-2,12,2);
+    if(!reduced)for(let i=0;i<5;i++){
+      const u=(t*5+i*.2)%1;
+      dot(c,x-dx*(6+u*26),floor-2-7*Math.sin(u*Math.PI),2,i%2?color:white);
+    }
+  }
   if(!reduced)for(let i=6;i>0;i--){
     const d=i*r*.57;
     circle(c,x-d*dx,a.y-d*dy,r*(1-i*.13),color+(i>3?'65':'ac'));
   }
   glow(c,x,a.y,r*1.7,color);
-  fx(c,a.id,loop(t,16),x,a.y,Math.round(r*2.7),dx<0?-1:1);
+  // Turn the echo's art along its flight when it is aimed up or down.
+  c.save();c.translate(x,a.y);c.scale(dx<0?-1:1,1);c.rotate(Math.atan2(dy,Math.abs(dx)));
+  fx(c,a.id,loop(t,16),0,0,Math.round(r*2.7),1);
+  c.restore();
+}
+
+export function echoEnd(c,e,cam,color,reduced,t){
+  const u=e.age/.28,k=1-u,r=e.radius;
+  c.save();
+  c.globalAlpha=k;
+  if(e.side===undefined){
+    // The last active frame anchors the collapse, including its trailing tail.
+    const x=e.x-cam;
+    drawEcho(c,{...e,radius:e.id===3?r:Math.max(1,r*k)},x,color,reduced,t);
+    if(!reduced&&e.id!==3)for(let i=0;i<8;i++){
+      const angle=i*2.4,d=r*(.6+u*(1+i%3));
+      dot(c,x+Math.cos(angle)*d,e.y+Math.sin(angle)*d-8*u,1+Math.round(k*2),i%3?color:white);
+    }
+  }else{
+    // Local y=0 is the surface. All fragments fan out on the exposed side.
+    c.translate(Math.round(e.x-cam),Math.round(e.y));
+    if(e.side)c.rotate(-e.side*Math.PI/2);
+    const width=Math.round(r*(1+u*1.8));
+    c.fillStyle=color;c.fillRect(-width,-3,2*width,3);
+    c.fillStyle=white;c.fillRect(-width/2,-2,width,2);
+    circle(c,0,-r*k*.65,r*k*.65,color);
+    if(!reduced)for(let i=-5;i<=5;i++){
+      const h=(r+10)*(.52+.43*Math.sin(i*17+1))*(1-Math.abs(i)*.08);
+      const y=2+h*(k*.42+3*u*k);
+      const x=i*(1+u*(r*.55+2));
+      dot(c,x,-y,Math.ceil(3*k),i%2?color:white);
+      if(u<.5)dot(c,x*.65,-y*.55,2,color);
+    }
+  }
+  c.restore();
 }

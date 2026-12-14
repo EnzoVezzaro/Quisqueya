@@ -4,9 +4,10 @@
 //
 // Rules, in order:
 //  · One primary line at a time. Lines are split into subtitle cues of at
-//    most two short rows; a cue is the natural point where a line may stop.
-//  · Combat and boss fights hold ordinary lines (hidden, clock stopped) and
-//    resume them after a short calm. Boss lines and story lines still play.
+//    most two short rows. A voiced line lasts as long as its clip and its
+//    cues follow the clip's clock; nothing cuts a line once it has started.
+//  · No new line starts while the voice channel is still busy (w.busy).
+//  · Combat and boss fights delay new optional lines. Active lines continue.
 //  · New optional lines never start mid-jump, and wait for a rest between
 //    them so the narrator does not chatter.
 //  · A line plays once per campaign. Optional lines expire when the player
@@ -14,10 +15,11 @@
 //  · Density decides the lowest priority that may speak. Lines left out stay
 //    readable in the Archive transcript.
 import {script,P,words} from './guion.js';
+import {lengths} from './vozDuracion.js';
 
 export const DENSITY=[P.ambient,P.environment,P.character];
 export const densityNames=[['Historia','History'],['Equilibrada','Balanced'],['Juego','Gameplay']];
-const GAP=1.2,CHATTER=8,CALM=.7,TTL=16;
+const GAP=1.2,CHATTER=8,TTL=16;
 
 // Sentences joined while they fit, long ones broken at a pause, then a word.
 export function split(text,max=84){
@@ -54,9 +56,20 @@ function breakLong(s,max){
 }
 // Reading time: about fifteen characters a second, never a flash.
 export const cueTime=text=>Math.min(7,Math.max(1.8,text.length/15+.6));
+// Seconds for each cue of a line: its clip shared by length, or reading time.
+export function timings(id,texts,lang,table=lengths){
+  const clip=table[lang?'en':'es']?.[id];
+  if(!clip)return texts.map(cueTime);
+  const total=texts.reduce((n,t)=>n+t.length,0)||1;
+  return texts.map((t,i)=>clip*t.length/total+(i===texts.length-1?.25:0));
+}
+const lineTimes=(d,a)=>{
+  let t=0;
+  a.ends=timings(a.line.id,a.cues,a.lang,d.lengths).map(x=>t+=x);
+};
 
-export function createDirector({lines=script,heard=[],density=1}={}){
-  return {lines,heard:new Set(heard),skipped:new Set(),density,queue:[],active:null,
+export function createDirector({lines=script,heard=[],density=1,table=lengths}={}){
+  return {lines,lengths:table,heard:new Set(heard),skipped:new Set(),density,queue:[],active:null,
     rest:0,chatter:0,dirty:false,replayStory:false,log:[]};
 }
 const matches=(l,event,ctx)=>l.on===event&&(l.role?l.role===ctx.role:l.zone===undefined||l.zone===ctx.zone);
@@ -74,7 +87,8 @@ function enqueue(d,l,ctx){
   d.queue.push({line:l,wait:0,zone:ctx.zone??l.zone,place:ctx.place||null});
   return true;
 }
-// w = {mode, zone, x (px), combat, boss, airborne, lang}
+// w = {mode, zone, x (px), combat, boss, airborne, lang,
+//      busy (voice channel in use), clip ({id, time} of the playing clip)}
 export function update(d,dt,w){
   if(w.mode!=='play')return;
   const tile=w.x/32;
@@ -82,40 +96,39 @@ export function update(d,dt,w){
     if(l.on==='LOCATION_DISCOVERED'&&l.zone===w.zone&&tile>=l.at[0]&&tile<=l.at[1])enqueue(d,l,{zone:w.zone,place:l.at});
   d.queue=d.queue.filter(p=>{
     p.wait+=dt;
-    if(p.zone!==w.zone)return false;
-    if(p.line.priority>=P.character)return true;
+    if(p.zone!==w.zone||p.line.priority<DENSITY[d.density])return false;
+    if(p.line.boss&&!w.boss)return false;
     if(p.place&&(tile<p.place[0]-4||tile>p.place[1]+14))return false;
+    if(p.line.priority>=P.character)return true;
     return p.wait<(p.line.ttl??TTL);
   });
   d.chatter=Math.max(0,d.chatter-dt);
   const a=d.active;
   if(a){
-    if(a.zone!==w.zone)return finish(d,false);
-    const blocked=!a.line.boss&&a.line.priority<P.story&&(w.combat||w.boss);
-    if(blocked){a.held=true;a.calm=0;return;}
-    if(a.held){a.calm+=dt;if(a.calm<CALM)return;a.held=false;}
+    if(a.zone!==w.zone){d.active=null;return;}
     if(a.lang!==w.lang){
-      a.cues=split(words(a.line,w.lang));a.lang=w.lang;a.index=Math.min(a.index,a.cues.length-1);a.t=0;
+      a.cues=split(words(a.line,w.lang));a.lang=w.lang;a.elapsed=0;lineTimes(d,a);
     }
-    a.t+=dt;
-    if(a.t>=cueTime(a.cues[a.index])){
-      a.index++;a.t=0;
-      const urgent=d.queue.some(p=>p.line.priority>=a.line.priority+20);
-      if(a.index>=a.cues.length||urgent)finish(d,a.index>=a.cues.length);
-    }
+    a.elapsed=w.clip?.id===a.line.id?Math.max(a.elapsed,w.clip.time):a.elapsed+dt;
+    const i=a.ends.findIndex(e=>a.elapsed<e);
+    if(i<0&&!(w.clip?.id===a.line.id))return finish(d,true);
+    a.index=i<0?a.cues.length-1:i;
+    a.t=a.elapsed-(a.index?a.ends[a.index-1]:0);
     return;
   }
   d.rest-=dt;
-  if(d.rest>0)return;
+  if(d.rest>0||w.busy)return;
   const ready=d.queue.filter(p=>eligible(d,p.line,w)).sort((x,y)=>y.line.priority-x.line.priority||y.wait-x.wait);
   if(!ready.length)return;
   const next=ready[0];
   d.queue.splice(d.queue.indexOf(next),1);
-  d.active={line:next.line,zone:next.zone,lang:w.lang,cues:split(words(next.line,w.lang)),index:0,t:0,held:false,calm:0};
+  d.active={line:next.line,zone:next.zone,lang:w.lang,cues:split(words(next.line,w.lang)),index:0,t:0,elapsed:0};
+  lineTimes(d,d.active);
 }
 function eligible(d,l,w){
-  if(w.boss)return !!l.boss;
-  if(w.combat)return l.priority>=P.story;
+  if(w.respawn)return false;
+  if(w.boss)return !!l.boss&&!w.intense;
+  if(w.combat||w.precision)return false;
   if(w.airborne&&l.priority<P.character)return false;
   return l.priority>=P.discovery||d.chatter<=0;
 }
@@ -127,12 +140,12 @@ function finish(d,complete){
   if(l.priority<P.discovery)d.chatter=CHATTER;
   d.active=null;
 }
-// The cue on screen, or null while nothing speaks or a line is held.
+// The cue on screen, or null while nothing speaks.
 export function current(d){
   const a=d.active;
-  if(!a||a.held)return null;
+  if(!a)return null;
   const text=a.cues[a.index];
-  return {line:a.line,text,index:a.index,count:a.cues.length,t:a.t,length:cueTime(text)};
+  return {line:a.line,text,index:a.index,count:a.cues.length,t:a.t,length:a.ends[a.index]-(a.index?a.ends[a.index-1]:0)};
 }
 // Cinematics show their own cues; they only record what was seen.
 export function mark(d,id){

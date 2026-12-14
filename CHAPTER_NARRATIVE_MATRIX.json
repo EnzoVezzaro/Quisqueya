@@ -171,13 +171,19 @@
         ],
         "BOSS_DEFEATED": [
           "c02.sellos"
+        ],
+        "CHAPTER_INTRO": [
+          "c02.costa.0",
+          "c02.costa.1",
+          "c02.costa.2",
+          "c02.costa.3"
         ]
       },
-      "lineCount": 9,
+      "lineCount": 13,
       "kinds": {
-        "hecho": 4,
+        "hecho": 7,
         "lectura": 2,
-        "ficcion": 3
+        "ficcion": 4
       },
       "passage": [
         "c02.relevo",

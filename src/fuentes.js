@@ -36,9 +36,20 @@ export function setupSources(dialog){
   const status=dialog.querySelector('[role=status]');
   const back=dialog.querySelector('#source-back'),copy=dialog.querySelector('#source-copy');
   back.onclick=()=>dialog.close();
-  // Let native link/button activation and text selection bypass gameplay.
+  // Keyboard inside the dialog: arrows move between the three buttons,
+  // Z, Enter or Space press the focused one, Tab works natively. These keys
+  // never reach the game; X and Esc still close it (antes.js).
+  const order=[back,link,copy];
   dialog.onkeydown=e=>{
-    if(e.key==='Enter'||e.key===' '||e.ctrlKey||e.metaKey)e.stopPropagation();
+    const at=order.indexOf(document.activeElement);
+    const step={ArrowLeft:-1,ArrowUp:-1,ArrowRight:1,ArrowDown:1}[e.key];
+    if(step){
+      e.preventDefault();e.stopPropagation();
+      order[at<0?1:(at+step+order.length)%order.length].focus();
+    }else if(e.key==='Enter'||e.key===' '||e.key==='z'||e.key==='Z'){
+      e.stopPropagation();
+      if(at>=0){e.preventDefault();order[at].click();}
+    }else if(e.key==='Tab'||e.ctrlKey||e.metaKey)e.stopPropagation();
   };
   return function showSource(s){
     const entry=sourceEntry(s);
@@ -71,6 +82,7 @@ export function setupSources(dialog){
         pick('Enlace seleccionado. Usa Ctrl+C, ⌘C o mantén pulsado para copiar.','Link selected. Use Ctrl+C, ⌘C or long press to copy.');
     };
     dialog.showModal();
+    link.focus();
     dialog.scrollTop=0;
     url.scrollTop=0;
   };

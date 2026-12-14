@@ -1,4 +1,6 @@
+import {duckFrame,drop} from './agacharse.js';
 import {tune} from './tuning.js';
+import {packArms} from './equipo.js';
 // Fictional echoes. Only ordinary supplies enter the workshop.
 export const catalog=[
   ['Pulso','Pulse',0,[2,0,0],'Carga un eco que atraviesa obstáculos.','Charge a piercing echo.'],
@@ -9,9 +11,10 @@ export const catalog=[
   ['Relámpago','Lightning',26,[12,9,6],'Cruza la pantalla y encadena golpes.','Crosses the screen and chains hits.'],
   ['Tejido','Weave',0,[2,0,0],'Un corazón más por nivel.','One extra heart per rank.'],
   ['Brisa','Breeze',2,[3,2,0],'Recupera el impulso antes.','Shorter dash cooldown.'],
-  ['Destello','Glimmer',6,[5,4,2],'Carga el pulso más rápido.','Charge your pulse faster.']
+  ['Destello','Glimmer',6,[5,4,2],'Carga el pulso más rápido.','Charge your pulse faster.'],
+  ['Salto doble','Double jump',8,[5,3,2],'Un segundo salto en el aire.','A second jump in midair.']
 ];
-export const colors=['#7bfbe0','#65c9ff','#ffcf59','#ff9687','#b19dff','#fff4b7','#ff7665','#9bec87','#ffc051'];
+export const colors=['#7bfbe0','#65c9ff','#ffcf59','#ff9687','#b19dff','#fff4b7','#ff7665','#9bec87','#ffc051','#8ff0ff'];
 export const chapter=z=>Math.max(1,z-4);
 const clamp=(v,max)=>Math.min(max,Math.max(0,v|0));
 export function pack(raw,zone) {
@@ -20,7 +23,7 @@ export function pack(raw,zone) {
   const weapon=raw?.weapon|0,charm=raw?.charm|0;
   return {undertow:zone>=6||!!raw?.undertow,current:zone>6||!!raw?.current,wind:!!raw?.wind,rank,stock:[0,1,2].map(i=>clamp(raw?.stock?.[i],999)),
     weapon:weapon>=0&&weapon<6&&rank[weapon]&&zone>=catalog[weapon][2]?weapon:0,
-    charm:charm>=6&&rank[charm]&&zone>=catalog[charm][2]?charm:-1,food:clamp(raw?.food,9)};
+    charm:charm>=6&&rank[charm]&&zone>=catalog[charm][2]?charm:-1,food:clamp(raw?.food,9),...packArms(raw,zone)};
 }
 export const price=(gear,i)=>catalog[i][3].map(n=>n*(1+gear.rank[i])+gear.rank[i]);
 export const maxHP=g=>5+(g.gear.charm===6?g.gear.rank[6]:0);
@@ -42,8 +45,65 @@ export function earn(g,material,count=1) {
   g.gear.stock[material]=Math.min(999,g.gear.stock[material]+count);
   g.drop={material,count,time:1.5};
 }
-export function echoes(g,dt,held,emit) {
+// Land threats are anchored at their feet, fish at the waterline.
+// Keep the two-pixel idle bob cosmetic for reduced motion.
+export const targetY=h=>h.y+(h.aquatic?19:-18);
+
+// Trace the lower edge of a descending echo across tile tops. Ledges let
+// rising shots through. A horizontal shot can also hit a raised terrace.
+export function terrainContact(tiles,a,oldX,oldY){
+  const r=a.radius;
+  if(a.y>oldY){
+    const top=Math.ceil(oldY/32)*32;
+    if(a.y+r>=top){
+      const u=Math.max(0,(top-r-oldY)/(a.y-oldY));
+      const x=oldX+(a.x-oldX)*u;
+      const tile=tiles[top/32]?.[Math.floor(x/32)];
+      if(tile==='#'||(tile==='='&&!a.pearlGuide))return {x,y:top,side:0};
+    }
+  }
+  // Rising shots stop under solid rock; ledges still let them through.
+  if(a.y<oldY){
+    const row=Math.floor((a.y-r)/32);
+    if(tiles[row]?.[Math.floor(a.x/32)]==='#'&&tiles[row+1]?.[Math.floor(a.x/32)]!=='#')
+      return {x:a.x,y:(row+1)*32,side:0};
+  }
+  const dir=Math.sign(a.vx),front=a.x+dir*r;
+  const col=Math.floor(front/32),row=Math.floor(a.y/32);
+  if(dir&&tiles[row]?.[col]==='#'&&tiles[row]?.[col-dir]!=='#')
+    return {x:(dir>0?col:col+1)*32,y:a.y,side:dir};
+}
+
+// Arrow keys aim the release in eight directions. With none held the echo
+// follows the runner's facing, and Down alone on the ground stays a low,
+// level crouch shot.
+export function aimOf(p,keys){
+  const ax=+keys.has('right')-keys.has('left'),ay=+keys.has('down')-keys.has('up');
+  if(!ax&&!ay)return [p.face,0];
+  if(!ax&&ay>0&&p.onGround&&!p.swim)return [p.face,0];
+  const n=Math.hypot(ax,ay);
+  return [ax/n,ay/n];
+}
+// One hit on a land or water threat, from an echo or a weapon. A defeated
+// threat drops and fades (classic action defeat, no blood) and pays out.
+export function strikeThreat(g,h,damage,heavy,emit){
+  h.stun=heavy?.85:.6;h.hp-=damage;
+  h.impact=g.clock;h.heavy=heavy;h.knock=Math.sign(h.x+(h.offset||0)-g.p.x-9)||1;
+  if(heavy)g.stop=Math.max(g.stop||0,.05);
+  emit(heavy?'critical':'impact');
+  if(h.hp>0)return;
+  h.dead=true;h.toss=null;h.attack=null;h.bolt=null;h.aiming=false;h.defeatedAt=g.clock;g.cleared|=h.bit;
+  // A caught thief drops what he took, and a little more.
+  if(h.loot){earn(g,2,h.loot+1);h.loot=0;emit('recover');}
+  if(h.elite){
+    for(let i=0;i<3;i++)earn(g,i,3);
+    emit('rare');
+  }else {earn(g,(h.x/32|0)%3);emit('loot');}
+}
+export function echoes(g,dt,held,emit,keys=new Set()) {
   const p=g.p,b=g.gear,id=b.weapon,r=b.rank[id];
+  // Residual light never participates in damage or deflections.
+  g.echoEnds=(g.echoEnds||[]).filter(e=>(e.age+=dt)<.28);
   if(g.cast){
     g.cast.age+=dt;
     if(held||g.cast.age>=g.cast.duration)g.cast=null;
@@ -57,45 +117,60 @@ export function echoes(g,dt,held,emit) {
     if(before<1&&g.power===1)emit('charge');
   }else if(g.power>0){
     const full=g.power>=1,half=g.power>=.5;
-    g.cast={age:0,duration:full ? .36 : .28,face:p.face,power:g.power,id};
+    const [ux,uy]=aimOf(p,keys);
+    g.cast={age:0,duration:full ? .36 : .28,face:p.face,power:g.power,id,aim:[ux,uy]};
     // Shots clear the leading palm immediately. Repique expands from the body.
-    const spawn=(dir,dy=0)=>g.shots.push({id,x:p.x+9+(id===3?0:dir*14),y:p.y+(p.swim?28:16),life:full?1.2:.8,
-      vx:dir*(id===5?700:half?395:330),vy:dy,radius:(full?14:half?9:5)+r,damage:r+Math.floor(id/2)+(full?3:half?1:0),full,half,hits:new Set()});
-    spawn(p.face);
-    if(id===1)spawn(-p.face);
-    if(id===2){spawn(p.face,150);spawn(p.face,-150);}
+    const speed=id===5?700:half?395:330,base=p.y+(p.swim?28:16+drop[duckFrame(p)]);
+    const spawn=(vx,vy)=>{
+      const n=Math.hypot(vx,vy)||1;
+      // Aimed releases leave from the raised or lowered hands.
+      const lift=uy?p.face*6:0,reach=uy<0?20:14;
+      g.shots.push({id,x:p.x+9+(id===3?0:lift+vx/n*14),y:base+(id===3?0:vy/n*reach),life:full?1.2:.8,
+        vx,vy,radius:(full?14:half?9:5)+r,damage:r+Math.floor(id/2)+(full?3:half?1:0),full,half,hits:new Set()});
+    };
+    spawn(ux*speed,uy*speed);
+    if(id===1)spawn(-ux*speed,-uy*speed);
+    // Estrella fans out across the aim: the side shots lean 150 px/s apart.
+    if(id===2)for(const side of [1,-1])spawn(ux*speed-uy*150*side,uy*speed+ux*150*side);
     g.power=0;emit(full?'chargedShot':'quickShot');
   }
   g.shots=g.shots.filter(a=>{
+    if(a.arm!=null)return true; // Weapon missiles move in armas.js.
+    if(a.life<=0)return false;
     if(a.id===3){a.radius+=dt*260;a.life=Math.min(a.life,.55);}
     else {
       if(a.id>=4){
         let near=450;
         for(const h of g.threats){
           if(h.dead||a.hits.has(h))continue;
-          const dx=h.x+(h.offset||0)-a.x,dy=h.y-18-a.y,d=Math.hypot(dx,dy);
+          const dx=h.x+(h.offset||0)-a.x,dy=targetY(h)-a.y,d=Math.hypot(dx,dy);
           if(d>=near||d<1)continue;
           near=d;
           a.vx=dx/d*(a.id===5?700:360);a.vy=dy/d*(a.id===5?700:360);
         }
       }
+      const oldX=a.x,oldY=a.y;
       a.x+=a.vx*dt;a.y+=a.vy*dt;
+      const contact=terrainContact(g.area.tiles,a,oldX,oldY);
+      if(contact){
+        g.echoEnds.push({...contact,id:a.id,radius:a.radius,age:0});
+        emit('thud');
+        return false;
+      }
+      // Low, charged shots skim the floor instead of clipping through it.
+      const floor=Math.ceil(a.y/32)*32;
+      const tile=g.area.tiles[floor/32]?.[Math.floor(a.x/32)];
+      a.skim=!a.vy&&a.y+a.radius>=floor&&(tile==='#'||tile==='=');
+      if(a.skim)a.y=floor-a.radius;
     }
     for(const h of g.threats){
-      if(h.dead||a.hits.has(h)||Math.hypot(h.x+(h.offset||0)-a.x,h.y-18-a.y)>a.radius+17)continue;
-      a.hits.add(h);h.stun=a.full?.85:.6;h.hp-=a.damage;
-      h.impact=g.clock;h.heavy=a.full;
-      if(a.full)g.stop=Math.max(g.stop||0,.05);
-      emit(a.full?'critical':'impact');
-      if(h.hp<=0){
-        h.dead=true;h.toss=null;h.defeatedAt=g.clock;g.cleared|=h.bit;
-        if(h.elite){
-          for(let i=0;i<3;i++)earn(g,i,3);
-          emit('rare');
-        }else {earn(g,(h.x/32|0)%3);emit('loot');}
-      }
+      if(h.dead||a.hits.has(h)||Math.hypot(h.x+(h.offset||0)-a.x,targetY(h)-a.y)>a.radius+17)continue;
+      a.hits.add(h);strikeThreat(g,h,a.damage,a.full,emit);
       if(!a.full&&a.id!==3&&a.id!==5)return false;
     }
-    return (a.life-=dt)>0;
+    a.life-=dt;
+    if(a.life>0)return true;
+    g.echoEnds.push({id:a.id,x:a.x,y:a.y,vx:a.vx,vy:a.vy,radius:a.radius,age:0});
+    return false;
   });
 }

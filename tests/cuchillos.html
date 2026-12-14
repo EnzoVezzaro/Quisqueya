@@ -1,0 +1,28 @@
+<!doctype html><base href="../"><meta charset="utf-8"><title>Quisqueya · Cuchillos</title>
+<style>body{margin:0;background:#345}canvas{image-rendering:pixelated;display:block}header{color:white;font:11px monospace;padding:6px;white-space:pre}</style><header>         Salida      Vuelo      Extensión   Recoger     Salto       Carrera     Agachado</header><canvas width="640" height="810"></canvas>
+<script type=module>
+import {loadEraArt,fanActor} from '../src/eraArt.js'
+import {loadArt} from '../src/ancestralArt.js'
+import {loadArms,wielded,missile,strike} from '../src/armas.js'
+import {fanPose} from '../src/cuchillos.js'
+import {generations,eraCast} from '../src/generaciones.js'
+import {create} from '../src/conuco.js'
+import {areas} from '../src/isla.js'
+await Promise.all([loadEraArt(),loadArt(),loadArms()])
+const c=document.querySelector('canvas').getContext('2d')
+for(let i=0;i<15;i++){
+ const z=generations.indexOf(i),y=i*54+51
+ c.fillStyle=i%2?'#507083':'#608899';c.fillRect(0,y-50,640,54)
+ c.fillStyle='white';c.fillText(eraCast[z],2,y-21)
+ for(const [j,age] of [.016,.083,.16,.24,.05,.05,.08].entries()){
+ const x=77+80*j,face=j===5?-1:1,duck=j===6?4:0,frame=j===5?17:j===4?8:5
+ const g=create(areas[0],z);g.gear.arm=16;g.gear.arms|=1<<16;g.threats=[];g.p.face=face;g.p.y=160;g.p.onGround=j!==4;g.p.duckTime=duck ? .2 : 0
+ strike(g,.001,new Set(j===4?['strike','up']:['strike']),new Set(),()=>{})
+ const s=g.swing;s.age=age
+ const p=fanPose(z,s,frame,duck,false)
+ fanActor(c,z,x,y,face,frame,duck,p)
+ wielded(c,g,x,y,p.hand,false)
+ if(j<2)for(const a of g.shots)missile(c,{...a,y:y-24+a.vy*age,life:.7-age},x+14+a.vx*age,0,false)
+ }
+}
+</script>

@@ -10,6 +10,8 @@ import {script,acts,actOf,P,speakerName,words} from '../src/guion.js';
 import {split,cueTime} from '../src/narrador.js';
 import {reel,opening,arrival,passage,ending} from '../src/cinematica.js';
 import {eraCast} from '../src/generaciones.js';
+import {casting} from './voice-jobs.mjs';
+import {lengths} from '../src/vozDuracion.js';
 
 const root=fileURLToPath(new URL('..',import.meta.url));
 const GENERATED='Archivo generado por `node tools/narrativa.mjs` desde [src/guion.js](../src/guion.js) y [src/cinematica.js](../src/cinematica.js). No lo edites a mano.';
@@ -23,6 +25,7 @@ const json=v=>JSON.stringify(v,null,2)+'\n';
 // The events the game sends to the director, who emits them and what they mean.
 const events={
   OPENING:{source:'cinematica.js · opening',when:'Partida nueva, antes del primer control'},
+  CHAPTER_INTRO:{source:'antes.js · coastVoice, tarjetas de 1492',when:'Cinemática de entrada al capítulo II, una línea por tarjeta'},
   CHAPTER_STARTED:{source:'antes.js · tarjeta de capítulo → juego',when:'Tras la tarjeta de capítulo de II–XXV'},
   ACT_STARTED:{source:'cinematica.js · arrival / passage',when:'Plano de título de acto al cruzar su primer capítulo'},
   LOCATION_DISCOVERED:{source:'narrador.js · rango de casillas (at)',when:'Yaí entra en el tramo de un lugar del capítulo I'},
@@ -75,7 +78,7 @@ function reelTable(name,shots){
 
 function cinematicMarkdown(){
   const out=['# QUISQUEYA · Guiones de cinemáticas','','> '+GENERATED,'',
-    'Los tiempos se calculan con el texto de cada idioma (`cueTime`: entre 1,8 y 7 s por subtítulo, más pausas). Cuando existan grabaciones, la duración medida de cada clip sustituirá esa estimación. Z adelanta al siguiente subtítulo, C salta la cinemática, Esc pausa. La apertura puede repetirse desde el Archivo (capítulo 01, ABAJO, C).','',
+    'Cada línea dura lo que su clip de voz (src/vozDuracion.js), repartido entre sus subtítulos según su longitud; una línea sin clip usa el tiempo de lectura (`cueTime`: entre 1,8 y 7 s por subtítulo). Hay pausas entre líneas. Z adelanta al siguiente subtítulo, C salta la cinemática, Esc pausa. La apertura puede repetirse desde el Archivo (capítulo 01, ABAJO, C).','',
     reelTable('Apertura · partida nueva',opening),
     reelTable('Llegada · fin del capítulo I',arrival)];
   for(let z=6;z<29;z++)out.push(reelTable(`Relevo · capítulo ${roman(chapterOf(z))} → ${roman(chapterOf(z+1))} · ${eraCast[z]} → ${eraCast[z+1]}`,passage(z)));
@@ -128,7 +131,7 @@ function schema(){
     rules:[
       'One line at a time; 1.2 s between lines; chatter below priority 70 waits 8 s after the previous line.',
       'Lines below 80 do not start while airborne; during combat only lines ≥ 90 start; during a boss only boss lines.',
-      'A line that is speaking pauses during combat (unless boss or ≥ 90) and resumes after 0.7 s of calm.',
+      'Combat delays new optional lines. Active narration and discovery audio continue playing.',
       'Optional and location lines expire after 16 s or when the player leaves the place; story lines wait.',
       'A line at least 20 above the current one interrupts it at the end of a subtitle.',
       'Heard lines are stored in localStorage quisqueya.voces.v1 and never repeat, except when replaying chapters from the timeline or holding the action key on a neighbor.',
@@ -157,9 +160,10 @@ function continuity(){
 function audio(){
   return {
     generatedBy:'tools/narrativa.mjs',
-    status:'Sin grabar. No hay audio de voz en el juego: todo se muestra como subtítulo. No se usa voz sintética.',
-    format:{container:'ogg',codec:'opus',sampleRate:48000,loudness:'-16 LUFS integrated, -1 dBTP',path:'public/audio/voz/{lang}/{id}.ogg'},
-    lines:script.flatMap(l=>['es','en'].map((lang,i)=>({id:l.id,lang,voice:l.who,file:`public/audio/voz/${lang}/${l.id}.ogg`,estimatedSeconds:seconds(l,i),status:'sin grabar',performer:null,synthetic:false})))
+    status:'Voz sintética provisional (Kokoro-82M, Apache-2.0) generada con tools/voces.mjs. Se sustituirá por intérpretes dominicanos (CHARACTER_VOICE_DIRECTION.md).',
+    format:{container:'mp3',codec:'mp3',sampleRate:24000,channels:1,bitRate:'48k',loudness:'-16 LUFS integrated, -1.5 dBTP',path:'public/voz/{lang}/{id}.mp3'},
+    lines:script.flatMap(l=>['es','en'].map((lang,i)=>({id:l.id,lang,voice:l.who,kokoro:casting(l.who,i).voice,file:`public/voz/${lang}/${l.id}.mp3`,
+      seconds:lengths[lang][l.id]??null,estimatedSeconds:seconds(l,i),status:lengths[lang][l.id]?'sintética':'sin generar',performer:null,synthetic:true})))
   };
 }
 

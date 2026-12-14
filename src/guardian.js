@@ -13,7 +13,7 @@ import {leadRole} from './pasos.js';
 export const families=[
   {id:'colonia',from:7,to:11,attacks:['barrels','bales','rush']},
   {id:'montonera',from:12,to:17,attacks:['volley','mortar','rush']},
-  {id:'vigilancia',from:18,to:23,attacks:['beam','pulse','letters']},
+  {id:'vigilancia',from:18,to:23,attacks:['hat','stomp','letters']},
   {id:'campana',from:24,to:28,attacks:['flyers','megaphone','caravan']}
 ];
 const titles={
@@ -56,9 +56,12 @@ const floor=320;
 // The leader paces this stretch between attacks.
 const post=end=>[end-250,end-140];
 
-function sequence(f,phase){
+// Each leader also has a move of their own role, saved for the last defense.
+export const signatures={tribute:'coins',overseer:'whip',customs:'seal',rider:'lances',
+  patrol:'baton',agent:'revolver',broker:'cash',streamer:'ring'};
+export function sequence(f,phase,role){
   const [a,b,c]=f.attacks;
-  return [[a],[b,a],[c,b,a]][phase];
+  return [[a],[b,a],[signatures[role],c,a]][phase];
 }
 
 // Hazards are planned during the warning so the arena can show them first.
@@ -82,12 +85,17 @@ function plan(name,b,g,end){
     case 'volley':[[0,0],[0,1,0],[1,0,1,0]][phase].forEach((high,i)=>shot(i*.58,!!high,'ball'));break;
     // Cannonballs aimed where the player stands.
     case 'mortar':for(let i=0;i<2+phase;i++)list.push({kind:'drop',look:'ball',delay:i*.55,aim:true,y:-30,vy:420*speed,answer:'move'});break;
-    // A night search with a hand lamp: hide low, or climb above the beam.
-    case 'beam':list.push({kind:'beam',look:'beam',delay:0,from:b.x-30,to:left,time:0,span:2.1/speed,answer:'duck'});break;
-    // Radio calls carry along the ground.
-    case 'pulse':for(let i=0;i<=phase;i++)roll(i*.7,'ring',26,22,280);break;
+    case 'hat':{
+      const x=b.x-25,lowCast=phase===2;
+      list.push({kind:'hat',look:'hat',delay:0,x,y:lowCast?311:286,from:x,to:left-22,
+        time:0,span:1.34/(speed+.09*phase),lowCast,lowCatch:phase===1,answer:lowCast?'jump':'duck'});
+      break;
+    }
+    case 'stomp':
+      for(let i=0;i<=phase;i++)roll(i*1.02,'dust',22,15,260);
+      break;
     // Confiscated letters thrown back down.
-    case 'letters':[px,px+120,px-120].slice(0,1+phase).forEach((x,i)=>drop(i*.22,x,'letter'));break;
+    case 'letters':[px,px+120,px-120].slice(0,1+phase).forEach((x,i)=>drop(.32+i*.22,x,'letter'));break;
     // Leaflets flutter down; the spacing always leaves a gap.
     case 'flyers':{
       const n=2+phase,gap=(right-left)/n;
@@ -97,8 +105,69 @@ function plan(name,b,g,end){
     case 'megaphone':[[0],[0,1],[1,0,0]][phase].forEach((high,i)=>shot(i*.62,!!high,'wave'));break;
     // A motorcycle caravan rides through the plaza.
     case 'caravan':sweep('caravan');break;
+    // Signature moves, one per period role.
+    // The collector's tribute in gold rains into marked lanes.
+    case 'coins':[px,px-96,px+96,px-192].slice(0,3).forEach((x,i)=>drop(i*.2,x,'coin'));break;
+    // The overseer's whip cracks low along the yard, twice.
+    case 'whip':for(let i=0;i<2;i++)roll(i*.7,'crack',16,14,430);break;
+    // The inspector's wax seal stamps down where the player stands.
+    case 'seal':for(let i=0;i<2;i++)list.push({kind:'drop',look:'seal',delay:i*.7,aim:true,y:-30,vy:460*speed,answer:'move'});break;
+    // The militia boss's riders hurl lances from the hill.
+    case 'lances':[px,px+110,px-110].forEach((x,i)=>drop(.1+i*.25,x,'lance'));break;
+    // The patrol chief's baton skids across the floor.
+    case 'baton':for(let i=0;i<2;i++)roll(i*.55,'baton',20,12,360);break;
+    // The informer's revolver: low, high, low.
+    case 'revolver':[0,1,0].forEach((high,i)=>shot(i*.42,!!high,'bullet'));break;
+    // The fixer showers banknotes; the spacing always leaves a gap.
+    case 'cash':{
+      const n=3,gap=(right-left)/n;
+      for(let i=0;i<n;i++)list.push({kind:'flutter',look:'cash',delay:i*.3,x0:left+gap*(i+.5),x:left+gap*(i+.5),y:-20,vy:140*speed,t:0,answer:'move'});
+      break;
+    }
+    // The influencer's ring light rolls a wave of glare along the plaza.
+    case 'ring':for(let i=0;i<2;i++)roll(i*.6,'ring',14,16,380);break;
   }
   return list;
+}
+
+// A full echo trades the stored charge for an early opening and one free hit.
+// The hat only changes height outside the playable strip, with a warning beat.
+function flyHat(h,b,g,dt,emit,harm,keys){
+  if(h.deflected){
+    h.deflected+=dt;
+    const u=Math.min(1,h.deflected/h.travelTime);
+    h.x=h.contactX+(b.x-h.contactX)*u;
+    h.y=h.contactY+(b.y-h.contactY)*u-24*Math.sin(Math.PI*u);
+    if(u<1)return true;
+    b.countered=true;b.flash=.16;g.stop=.07;emit('bossHit');
+    return false;
+  }
+  h.time+=dt;
+  const turn=h.time-h.span,wait=h.lowCast||h.lowCatch ? .62 : .32;
+  if(turn>=0&&!h.returning){
+    h.returning=true;
+    h.answer=h.lowCatch?'jump':'duck';
+    emit('hatTurn');
+  }
+  const u=h.returning?1-Math.max(0,turn-wait)/h.span:h.time/h.span;
+  // Ease into the turn and float visibly just outside the player's reach.
+  const edge=(1-u)/.15;
+  const travel=u>.85?1-.15*edge*edge*(2-edge):u;
+  const arc=Math.max(0,Math.min(1,turn/wait));
+  h.x=h.from+(h.to-h.from)*travel;
+  h.y=286+25*(h.lowCast?1-arc:h.lowCatch?arc:0)-6*Math.sin(Math.PI*arc);
+  if(u<=0)return false;
+  const counter=g.shots.find(a=>a.full&&a.life>0&&Math.hypot(a.x-h.x,a.y-h.y)<a.radius+10);
+  if(counter){
+    counter.life=0;
+    h.contactX=h.x;h.contactY=h.y;
+    h.travelTime=Math.max(.16,(b.x-h.x)/840);
+    h.deflected=dt;g.stop=.06;emit('reflect');
+    return true;
+  }
+  const p=g.p,feet=p.y+40,duck=p.onGround&&keys.has('down');
+  if(Math.abs(p.x+9-h.x)<21&&feet>h.y-4&&p.y+(duck?13:0)<h.y+5)harm(h.x);
+  return true;
 }
 
 export function guardianStep(g,dt,emit,harm,keys){
@@ -117,7 +186,10 @@ export function guardianStep(g,dt,emit,harm,keys){
   const before=b.x;
   const rushing=b.hazards.find(h=>h.look==='rush');
   if(rushing)b.x=rushing.x;
-  else if(b.state==='intro'||b.state==='rest'||b.state==='warn'||b.state==='attack'){
+  else if(b.family.id==='vigilancia'){
+    // Retreat to a fixed throwing mark. Both feet plant before the wind-up.
+    if(b.state==='intro')b.x=end-140-54*Math.sin(Math.PI*Math.min(1,b.age/1.8));
+  }else if(b.state==='intro'||b.state==='rest'||b.state==='warn'||b.state==='attack'){
     // Pace the post, always ending each step facing the player.
     const [a,z]=post(end);
     b.x+=b.dir*55*dt;
@@ -130,18 +202,25 @@ export function guardianStep(g,dt,emit,harm,keys){
   function enter(state){
     b.state=state;b.age=0;
     if(state==='warn'){
-      b.attack=sequence(b.family,b.phase)[b.index];
+      b.countered=false;
+      b.windup=telegraph[difficulty];
+      b.attack=sequence(b.family,b.phase,b.role)[b.index];
       b.pending=plan(b.attack,b,g,end);
       emit('warning');
     }
-    if(state==='open'){b.hits=0;emit('guardOpen');}
+    if(state==='open'){b.hits=b.countered?1:0;emit('guardOpen');}
   }
   if(b.state==='intro'&&b.age>1.8)enter('warn');
   if(b.state==='warn'&&b.age>telegraph[difficulty]){
-    b.state='attack';b.age=0;emit('thunder');
+    b.state='attack';b.age=0;
+    if(b.attack==='letters')emit('paper');
+    else if(b.family.id!=='vigilancia')emit('thunder');
   }
   if(b.state==='attack'){
     for(const h of b.pending.filter(h=>h.delay<=b.age)){
+      if(h.look==='dust'){b.stompAt=b.age;emit('guardStomp');}
+      if(h.look==='hat')emit('hatCast');
+      if(h.look==='letter')emit('paper');
       if(h.aim)h.x=Math.max(end-580,Math.min(end-180,px));
       if(h.kind==='roll'||h.kind==='shot')h.x=b.x-20;
       if(h.look==='rush')h.x=b.x;
@@ -150,12 +229,11 @@ export function guardianStep(g,dt,emit,harm,keys){
     b.pending=b.pending.filter(h=>h.delay>b.age);
     if(!b.pending.length&&!b.hazards.length){
       b.index++;
-      if(b.index<sequence(b.family,b.phase).length)enter('warn');
+      if(b.index<sequence(b.family,b.phase,b.role).length)enter('warn');
       else enter('open');
     }
   }
   // Hazards update in every state so a volley always finishes cleanly.
-  const grounded=p.onGround&&feet>=floor-1;
   b.hazards=b.hazards.filter(h=>{
     if(h.kind==='roll'||h.kind==='sweep'||h.kind==='shot'){
       h.x+=h.vx*dt;
@@ -177,24 +255,30 @@ export function guardianStep(g,dt,emit,harm,keys){
       if(Math.hypot(px-h.x,py-h.y)<22)harm(h.x);
       return h.y<floor+10;
     }
-    if(h.kind==='beam'){
-      h.time+=dt;
-      h.x=h.from+(h.to-h.from)*Math.min(1,h.time/h.span);
-      const hidden=keys.has('down')&&grounded&&Math.abs(p.vx)<60;
-      if(Math.abs(px-h.x)<30&&feet>floor-6&&!hidden)harm(h.x);
-      return h.time<h.span;
-    }
+    if(h.kind==='hat')return flyHat(h,b,g,dt,emit,harm,keys);
     return false;
   });
   if(rushing&&!b.hazards.includes(rushing))b.x=end-140;
   // Bumping into the leader hurts, except while staggered.
   if(b.state!=='open'&&b.state!=='down'&&Math.abs(px-b.x)<18&&feet>floor-46)harm(b.x);
+  // Outside the opening, hits glance off with a spark: wait for the stun.
+  if(b.state!=='open'&&b.state!=='down'&&b.state!=='break'){
+    for(const a of g.shots){
+      if(a.hits.has(b)||Math.abs(a.x-b.x)>a.radius+16||Math.abs(a.y-b.y)>a.radius+26)continue;
+      a.hits.add(b);
+      if(!a.full)a.life=0;
+      b.glance={x:a.x,y:a.y,age:0};
+      emit('clink');
+    }
+  }
+  if(b.glance&&(b.glance.age+=dt)>.25)b.glance=null;
+  b.knock=Math.max(0,(b.knock||0)-dt);
   if(b.state==='open'){
     for(const a of g.shots){
       if(a.hits.has(b)||Math.abs(a.x-b.x)>a.radius+16||Math.abs(a.y-b.y)>a.radius+26)continue;
       a.hits.add(b);
       if(!a.full)a.life=0;
-      b.hits+=a.full?3:a.half?2:1;b.flash=.16;
+      b.hits+=a.full?3:a.half?2:1;b.flash=.16;b.knock=.18;
       g.stop=a.full?.07:.035;
       emit(a.full?'critical':'bossHit');
       if(b.hits>=needed[difficulty]){
@@ -222,13 +306,20 @@ export function guardianHint(g,lang){
   const b=g.guardian;
   const lines={
     jump:['¡Salta!','Jump!'],stay:['Quédate en el suelo','Stay on the ground'],
-    move:['Sal de la franja roja','Leave the red lane'],duck:['Abajo para esconderte · o sube','Hold down to hide · or climb'],
+    move:['Sal de la franja roja','Leave the red lane'],
     ledge:['¡Sube a una cornisa!','Get on a ledge!']
   };
   if(b.state==='intro')return ['Observa sus señales','Watch for the tells'][lang];
-  if(b.state==='open')return ['¡Está aturdido! Dispárale','Stunned! Shoot now'][lang];
+  if(b.state==='open')return b.countered?['¡Desvío! · Sigue atacando','Deflected! · Keep attacking'][lang]:['¡Está aturdido! Dispárale','Stunned! Shoot now'][lang];
   if(b.state==='break')return ['¡Retrocede!','Pushed back!'][lang];
   if(b.state==='down')return ['¡Se rinde!','Defeated!'][lang];
   const h=b.hazards[0]||b.pending[0];
+  if(h?.kind==='hat'){
+    if(h.deflected)return ['¡Desvío!','Deflected!'][lang];
+    if(h.answer==='jump')return h.returning?['¡Vuelve bajo! · Salta','Low return! · Jump'][lang]
+      :['¡Rasante! · Salta cuando se acerque','Low throw! · Jump as it nears'][lang];
+    if(h.returning&&h.lowCast)return ['¡Vuelve alto! · Agáchate','High return! · Duck'][lang];
+    return ['Agáchate o desvía con un eco cargado','Duck or deflect with a charged echo'][lang];
+  }
   return h?lines[h.answer][lang]:['Carga X','Charge X'][lang];
 }

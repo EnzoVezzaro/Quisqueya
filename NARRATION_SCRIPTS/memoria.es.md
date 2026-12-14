@@ -17,12 +17,12 @@ _Cassá · pp. 14–18_
 En canoas talladas de un solo tronco cruzaban el mar hacia las islas vecinas. Llevaban personas, productos y noticias.  
 _Rouse · The Tainos (1992)_
 
-**LA MEMORIA** · `apertura.nombres` · Hecho · OPENING · P100 · cotejado  
-Antes de que los europeos la llamaran La Española, antes de que una frontera separara Haití y la República Dominicana, esta isla ya tenía habitantes, culturas e historia. Las primeras crónicas conservaron nombres indígenas como Ayití, Bohío y Quisqueya.  
+**LA MEMORIA** · `apertura.nombres` · Hecho · OPENING · P100 · por cotejar  
+¿Cómo llamaban a la isla quienes vivían aquí? En las crónicas europeas quedaron varios nombres. Ayití, Bohío y Quisqueya.  
 _Pedro Mártir · Décadas III, VII  /  Colón · primer viaje_
 
-**LA MEMORIA** · `apertura.dudas` · Interpretación · OPENING · P100 · cotejado  
-Ayití, tierra montañosa, es el nombre mejor documentado. Bohío también quería decir casa. Quisqueya solo aparece en Pedro Mártir: «madre de todas las tierras» es una interpretación tradicional.  
+**LA MEMORIA** · `apertura.dudas` · Interpretación · OPENING · P100 · por cotejar  
+Los cronistas no siempre estuvieron de acuerdo. A Quisqueya se le ha dado el sentido de «madre de todas las tierras». Su significado original sigue en discusión.  
 _Pedro Mártir · Décadas III, VII  /  Balcácer, Diario Libre (2012)_
 
 **LA MEMORIA** · `apertura.yai` · Ficción · OPENING · P100  
@@ -37,10 +37,10 @@ Lo que ella siembre y guarde pasará de mano en mano durante más de quinientos 
 ## Títulos de acto
 
 **LA MEMORIA** · `acto.II` · Interpretación · ACT_STARTED · P90 · por cotejar  
-Lo que llegó por el mar cambiaría la isla para siempre: su gente, sus lenguas, su tierra y su nombre.
+Los barcos trajeron el tributo, la encomienda y las enfermedades. También trajeron africanos esclavizados y una sociedad colonial que duraría siglos.
 
 **LA MEMORIA** · `acto.III` · Interpretación · ACT_STARTED · P90 · por cotejar  
-Lo que siguió fue una isla compartida a la fuerza: dos colonias, dos lenguas y una frontera que nadie había trazado todavía.
+Lo que siguió fue una isla compartida a la fuerza: dos colonias, dos lenguas y una frontera que se movió más de una vez.
 
 **LA MEMORIA** · `acto.IV` · Interpretación · ACT_STARTED · P90 · por cotejar  
 Después de siglos de gobiernos ajenos, una generación decidió fundar un Estado propio. Fundarlo fue más fácil que sostenerlo.
@@ -49,10 +49,10 @@ Después de siglos de gobiernos ajenos, una generación decidió fundar un Estad
 La República sobrevivió. Ahora la pregunta era otra: quién la gobernaría, y para quién.
 
 **LA MEMORIA** · `acto.VI` · Interpretación · ACT_STARTED · P90 · por cotejar  
-Tras décadas de miedo, las urnas volvieron a decidir. La democracia, sin embargo, había que defenderla todos los días.
+Tras décadas de miedo, las urnas volvieron a decidir. El poder, sin embargo, siguió teniendo dueños fuera de la papeleta.
 
 **LA MEMORIA** · `acto.VII` · Interpretación · ACT_STARTED · P90 · por cotejar  
-Pan y circo. Una pantalla encendida, un barrio distraído y una obra que nunca termina. Esta parte es sátira; las preguntas, no.
+Pan y circo. Una pantalla encendida, un barrio distraído y una obra que nunca termina. Lo que sigue es sátira.
 
 ## Capítulo I · Acto I · La isla ancestral · Yaí
 
@@ -101,7 +101,7 @@ La palabra canoa llegó al español desde estas islas, igual que hamaca, barbaco
 _Tejera · Palabras indígenas (1935)_
 
 **LA MEMORIA** · `c01.cueva` · Interpretación · LOCATION_DISCOVERED · P60 · por cotejar  
-En las cuevas de la isla todavía se ven pinturas y grabados en la roca. No sabemos con certeza qué decían; sí sabemos que alguien quiso dejar una marca.  
+En las cuevas de la isla todavía se ven pinturas y grabados en la roca. Nadie sabe con certeza qué decían. Alguien quiso dejarlas ahí.  
 _Florida Museum · Caribbean Archaeology_
 
 **LA MEMORIA** · `c01.hallazgo.3` · Interpretación · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -140,13 +140,13 @@ Una guaíza es una pequeña cara tallada en concha o piedra. Se suele interpreta
 _The Met · 317825_
 
 **LA MEMORIA** · `c01.descanso.5` · Interpretación · SAFE_ZONE_ENTERED · P40 · por cotejar  
-Al otro lado del mar, nadie en la isla lo sabía todavía, alguien preparaba barcos.
+Al otro lado del mar, mientras nadie en la isla lo sabía todavía, alguien preparaba barcos.
 
 **LA MEMORIA** · `c01.tormenta` · Ficción · BOSS_ENCOUNTER_STARTED · P90  
 Lo que sigue es ficción: una manera de contar cómo una aldea se protegía unida.
 
 **LA MEMORIA** · `c01.calma` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Pasó el temporal. En la memoria de la isla, sobrevivir a un huracán nunca fue cosa de una sola persona.
+Pasó el temporal. Ninguna familia lo habría aguantado sola.
 
 **VECINA** · `c01.vecina.0` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Ayer perdimos la cosecha del río. Yaí, ¿me ayudas a plantar la próxima?
@@ -170,7 +170,8 @@ La marea está cambiando. Abre paso entre las raíces para las familias que vien
 El mar amaneció en calma. Entonces vimos las velas.
 
 **LA MEMORIA** · `c01.cierre.memoria` · Interpretación · CHAPTER_COMPLETED · P100 · por cotejar  
-El mundo que acabamos de conocer estaba a punto de transformarse. Sus habitantes enfrentarían cambios cuyas consecuencias todavía forman parte de nuestra historia.
+En pocos años llegarían el tributo obligatorio, la encomienda y las epidemias. La isla que Yaí conocía no volvería a ser la misma.  
+_Cassá · pp. 21–25_
 
 **YAÍ** · `c01.cierre.vasija` · Ficción · CHAPTER_COMPLETED · P100  
 A mi hija le dejo esta vasija. Cuando le pregunten quién vivía aquí, que cuente lo que hicimos juntas.
@@ -205,6 +206,21 @@ _Cassá · pp. 21–25_
 **LA MEMORIA** · `c02.sellos` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Romper la balanza es ficción. La carga real duró años y empujó a muchas familias hacia los montes.
 
+**LA MEMORIA** · `c02.costa.0` · Hecho · CHAPTER_INTRO · P100 · por cotejar  
+En diciembre de 1492, la expedición de Colón llegó a una isla habitada por comunidades indígenas.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**LA MEMORIA** · `c02.costa.1` · Hecho · CHAPTER_INTRO · P100 · por cotejar  
+Tras el naufragio de la Santa María, vecinos taínos ayudaron a rescatar la carga. Los españoles establecieron La Navidad.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**LA MEMORIA** · `c02.costa.2` · Hecho · CHAPTER_INTRO · P100 · por cotejar  
+En el segundo viaje llegaron colonos, artesanos y religiosos. Más al este, en la costa norte, se fundó La Isabela.  
+_Cassá · pp. 21–25  /  Florida Museum_
+
+**YAÍ** · `c02.costa.3` · Ficción · CHAPTER_INTRO · P100  
+Tengo que avisar a las familias. Por las lomas puedo recoger ámbar. Por la bahía puedo llevar comida.
+
 ## Capítulo III · Acto II · Conquista y transformación · Aroa
 
 **AROA** · `c03.inicio` · Ficción · CHAPTER_STARTED · P80  
@@ -218,21 +234,21 @@ Las sierras del Bahoruco eran escarpadas y pocos conocían sus pasos. Ese conoci
 _Cassá · pp. 46–50_
 
 **LA MEMORIA** · `c03.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
-La encomienda repartía a las personas indígenas entre colonos que debían instruirlas y, a cambio, exigían su trabajo. En la práctica, fue trabajo forzado.  
+La encomienda repartía a las personas indígenas entre colonos que debían instruirlas y, a cambio, exigían su trabajo. En la práctica, fue trabajo forzado. Enriquillo, cacique del Bahoruco, dirigió la resistencia que llevó a la paz de 1533.  
 _Cassá · pp. 46–50_
 
 **AROA** · `c03.relevo` · Ficción · CHAPTER_COMPLETED · P100  
 Dejo una señal al pie de la loma. Desde los cañaverales también se ve.
 
 **LA MEMORIA** · `c03.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
-Cuando llegó la paz del Bahoruco, la población taína se había reducido drásticamente. Los colonos ya buscaban mano de obra en África.  
+En 1503, los españoles ejecutaron a Anacaona, cacica de Jaragua. Cuando llegó la paz del Bahoruco, la población taína se había reducido drásticamente y los colonos ya buscaban mano de obra en África.  
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.tribute` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-Este cobrador es una figura simbólica. El tributo que representa, en cambio, fue real.
+A este cobrador lo inventó el juego. El tributo que cobra está en las crónicas.
 
 **LA MEMORIA** · `guardian.despues.tribute` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Vencer a un cobrador no deshacía el sistema. Lo que lo desgastó fue la gente que se refugió en el monte y resistió.
+Caía un cobrador y llegaba otro. El sistema se fue desgastando con las familias que se refugiaron en el monte y resistieron.
 
 ## Capítulo IV · Acto II · Conquista y transformación · Inés
 
@@ -247,7 +263,7 @@ Las personas traídas a la fuerza desde África llegaron sin pertenencias. Lo qu
 _Cassá · pp. 52–60_
 
 **LA MEMORIA** · `c04.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
-Los ingenios de esta isla estuvieron entre los primeros de América. Su azúcar viajaba a Europa; el trabajo lo hacían personas esclavizadas.  
+Los ingenios de esta isla estuvieron entre los primeros de América. Su azúcar viajaba a Europa; el trabajo lo hacían personas esclavizadas. En el siglo XVI, Sebastián Lemba, esclavizado y fugado, dirigió una rebelión de cimarrones.  
 _Cassá · pp. 52–60_
 
 **INÉS** · `c04.relevo` · Ficción · CHAPTER_COMPLETED · P100  
@@ -258,10 +274,10 @@ Con el tiempo, el azúcar de la isla perdió mercado y muchos ingenios cerraron.
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.overseer` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-El mayoral es una figura simbólica. Resume a quienes hacían cumplir, a la fuerza, el trabajo ajeno.
+Este mayoral es inventado. En los ingenios hubo muchos como él, encargados de imponer el trabajo por la fuerza.
 
 **LA MEMORIA** · `guardian.despues.overseer` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Ganarle a un mayoral no cerraba el ingenio. Lo que cambió la colonia fue gente que huyó, resistió y recordó.
+Con otro mayoral, el ingenio siguió moliendo. A la colonia la fueron cambiando quienes huían al monte y resistían.
 
 ## Capítulo V · Acto II · Conquista y transformación · Tomás
 
@@ -272,7 +288,7 @@ Nos mandan al sur y queman lo que dejamos. Antes de irme tengo que reunir a los 
 Llévate la llave. Aunque quemen la casa, que alguien recuerde dónde estaba.
 
 **LA MEMORIA** · `c05.hallazgo` · Interpretación · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
-Una llave sin casa no abre nada. Aun así, quien la guarda recuerda de dónde lo sacaron.
+Una llave sin casa no abre nada. Aun así, quien la guarda recuerda de dónde la sacaron.
 
 **LA MEMORIA** · `c05.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
 Los barcos de España llegaban pocas veces, y el norte comerciaba con holandeses, ingleses y franceses. La Corona respondió despoblándolo.  
@@ -328,14 +344,14 @@ _Dubois · Avengers of the New World_
 La cuenta dice cuánto vale una res. ¿Dónde se escribe la historia de quien la cuida?
 
 **LA MEMORIA** · `c07.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
-Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguía siendo tierra de hatos y pocos habitantes. Esa diferencia marcaría lo que vino después.  
+Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguía siendo tierra de hatos y pocos habitantes. Esa diferencia pesaría en las guerras que vinieron.  
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.customs` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-El inspector es inventado. Las aduanas, los permisos y los sellos que cambiaban con cada gobierno no lo fueron.
+El inspector es inventado. Los permisos y sellos que cambiaban con cada gobierno existieron.
 
 **LA MEMORIA** · `guardian.despues.customs` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Un sello más o menos no movía la frontera. Pero cada cruce recordaba que había gente viviendo a ambos lados.
+La frontera seguía en su sitio, con gente viviendo a ambos lados.
 
 ## Capítulo VIII · Acto III · Una isla dividida · Solange
 
@@ -369,7 +385,7 @@ Ayer pasé con este permiso. Hoy me exigen otro sello. ¿Quién manda en el puer
 Tres banderas en mi vida y ni un camino nuevo. A ver qué sello piden hoy.
 
 **LA MEMORIA** · `c09.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
-En 1801, Toussaint Louverture unificó la isla y declaró abolida la esclavitud en el este, por poco tiempo.  
+En 1801, Toussaint Louverture, líder de la revolución en Saint-Domingue, unificó la isla y declaró abolida la esclavitud en el este, por poco tiempo.  
 _Moya Pons · Manual de historia dominicana_
 
 **LA MEMORIA** · `c09.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
@@ -410,7 +426,7 @@ _Cassá · Historia de la RD_
 Este jefe es ficción. Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.
 
 **LA MEMORIA** · `guardian.despues.rider` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Los caudillos pasaban; los pueblos quedaban. Cada pleito armado dejaba campos sin sembrar.
+Cada pleito entre caudillos dejaba campos sin sembrar, y a los pueblos les tocaba volver a empezar.
 
 ## Capítulo XI · Acto III · Una isla dividida · Clara
 
@@ -431,7 +447,7 @@ _Cassá · Historia de la RD_
 Abuela me enseñó a guardar palabras. Hoy me piden que las haga circular.
 
 **LA MEMORIA** · `c11.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
-En 1843, una revuelta derrocó a Boyer en Haití. En el este, los trinitarios vieron su oportunidad.  
+En 1843, una revuelta derrocó a Boyer en Haití. En el este, los trinitarios, el grupo independentista, vieron su oportunidad.  
 _Cassá · Historia de la RD_
 
 ## Capítulo XII · Acto IV · El nacimiento de una república · Clara
@@ -443,11 +459,11 @@ Tres copias del manifiesto, tres caminos. Si se cierra una calle, aún quedan do
 Duarte está en el exilio, pero sus ideas no. Esta noche se reparten las copias.
 
 **LA MEMORIA** · `c12.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
-La Trinitaria, fundada en 1838 por Juan Pablo Duarte y otros jóvenes, se organizó en secreto.  
+La Trinitaria, fundada en 1838 por Juan Pablo Duarte y otros jóvenes, se organizó en secreto. Duarte, un joven de Santo Domingo, quería un país independiente.  
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `c12.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
-La República nació en guerra. Durante años, los gobiernos de Santana y de Báez se alternaron mientras el país defendía su frontera.  
+La República nació en guerra. Durante años, los gobiernos de Pedro Santana y Buenaventura Báez, dos caudillos rivales, se alternaron mientras el país defendía su frontera.  
 _Moya Pons · Manual de historia dominicana_
 
 **CLARA** · `c12.relevo` · Ficción · CHAPTER_COMPLETED · P100  
@@ -477,7 +493,7 @@ _Moya Pons · Manual de historia dominicana_
 Volvemos a comerciar con el puerto. Quiero saber adónde van los cobros de la aduana.
 
 **LA MEMORIA** · `c13.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
-La Restauración devolvió la soberanía, pero dejó un país arruinado y dividido entre caudillos.  
+La Restauración devolvió la soberanía, pero dejó un país arruinado y dividido entre caudillos. Gregorio Luperón, joven general restaurador, sería presidente años después.  
 _Cassá · Historia de la RD_
 
 ## Capítulo XIV · Acto V · Poder y resistencia · Julián
@@ -527,7 +543,7 @@ La ocupación terminó en 1924 con un gobierno electo. Pero las armas quedaron e
 _Metz · Country Studies_
 
 **LA MEMORIA** · `guardian.patrol` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-La patrulla es simbólica. La vigilancia y los toques de queda de esta época fueron reales.
+Esta patrulla es inventada. La vigilancia y los toques de queda de esta época están documentados.
 
 **LA MEMORIA** · `guardian.despues.patrol` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Ninguna patrulla podía vigilar todos los caminos. Las cartas siguieron llegando.
@@ -541,7 +557,7 @@ Cerraron el salón. Conozco un patio donde todavía cabe el barrio entero.
 Dicen que la reunión se suspende. Yo digo que se muda.
 
 **LA MEMORIA** · `c16.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
-Horacio Vásquez gobernó desde 1924. Cuando prolongó su mandato, abrió una crisis que Trujillo, jefe del Ejército, aprovechó.  
+Horacio Vásquez gobernó desde 1924. Cuando prolongó su mandato, abrió una crisis que Rafael Leonidas Trujillo, jefe del Ejército, aprovechó.  
 _Metz · Country Studies_
 
 **LA MEMORIA** · `c16.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
@@ -575,14 +591,14 @@ _Metz · Country Studies_
 Durante años escondí las cartas. Ahora sueño con ver nuestros nombres en la imprenta.
 
 **LA MEMORIA** · `c17.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
-En noviembre de 1960, el régimen asesinó a las hermanas Mirabal. Seis meses después, Trujillo murió en una emboscada.  
+En noviembre de 1960, el régimen asesinó a las hermanas Mirabal, opositoras a la dictadura. Seis meses después, Trujillo murió en una emboscada.  
 _Metz · Country Studies_
 
 **LA MEMORIA** · `guardian.agent` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 Este jefe de calieses es inventado. Las redes de informantes del régimen existieron y destruyeron muchas vidas.
 
 **LA MEMORIA** · `guardian.despues.agent` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-El miedo funciona mientras cada persona se cree sola. Las redes de confianza lo debilitan.
+Los calieses contaban con que cada persona se sintiera sola. Una red de vecinos de confianza les cerraba el paso.
 
 ## Capítulo XVIII · Acto V · Poder y resistencia · Berto
 
@@ -597,7 +613,7 @@ Tras la muerte de Trujillo volvieron los exiliados y surgieron partidos y perió
 _Metz · Country Studies_
 
 **LA MEMORIA** · `c18.descanso` · Hecho · SAFE_ZONE_ENTERED · P40 · por cotejar  
-La Constitución de 1963 amplió derechos. Siete meses después de asumir, Bosch fue derrocado por un golpe militar.  
+Juan Bosch, primer presidente electo tras la dictadura, impulsó la Constitución de 1963. Siete meses después de asumir, un golpe militar lo derrocó.  
 _Metz · Country Studies_
 
 **BERTO** · `c18.relevo` · Ficción · CHAPTER_COMPLETED · P100  
@@ -680,7 +696,7 @@ _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
 El operador es ficción. El intercambio de votos por favores tiene nombre: clientelismo.
 
 **LA MEMORIA** · `guardian.despues.broker` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Una promesa repetida no es una obra terminada. Contar, comparar y preguntar también es resistir.
+Repetir una promesa no termina una obra. Alguien tiene que contar, comparar y preguntar.
 
 ## Capítulo XXII · Acto VI · Democracia vigilada · Luz
 
@@ -752,10 +768,10 @@ El Gobierno presentó el acuerdo de 2025 como técnico, limitado y temporal. La 
 _AP, 26/11/2025  /  Info TDN, 13/5/2026_
 
 **LA MEMORIA** · `guardian.streamer` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-El influencer es sátira. La atención convertida en negocio, no.
+El influencer es sátira. El negocio de vender atención existe.
 
 **LA MEMORIA** · `guardian.despues.streamer` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Apagar una pantalla no resuelve nada por sí solo. Pero devuelve un minuto para pensar.
+Apagar la pantalla no levanta el hospital. Da un minuto para pensar en él.
 
 ## Capítulo XXV · Acto VII · Pan y circo · Mar
 
@@ -766,7 +782,7 @@ Apagar una pantalla no resuelve nada por sí solo. Pero devuelve un minuto para 
 ¡Ya empieza el show! Siéntate, que hoy regalan neveras.
 
 **LA MEMORIA** · `c25.hallazgo` · Ficción · HISTORICAL_ARTIFACT_FOUND · P70  
-Este hospital no existe; la escena es sátira. Pero la pregunta es real: ¿qué pasa con una promesa cuando se apagan las cámaras?
+Este hospital no existe, la escena es sátira. Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?
 
 **LA MEMORIA** · `c25.descanso` · Interpretación · SAFE_ZONE_ENTERED · P40 · por cotejar  
 Pan y circo: los romanos ya conocían la fórmula. Una pantalla encendida no siempre deja ver lo que pasa afuera.  
@@ -778,7 +794,7 @@ Apagué la pantalla. Mañana volvemos a reunirnos. ¿Qué harías tú con lo que
 ## Final
 
 **LA MEMORIA** · `final.preguntas` · Interpretación · CAMPAIGN_COMPLETED · P100 · por cotejar  
-Quinientos años después, las preguntas cambian de forma, pero siguen esperando a alguien que las haga.
+En 2026, el hospital de Mar sigue en planos. En el barrio todavía hay quien pregunta por él.
 
 **LA MEMORIA** · `final.memoria` · Interpretación · CAMPAIGN_COMPLETED · P100 · por cotejar  
 Esta tierra tiene memoria.

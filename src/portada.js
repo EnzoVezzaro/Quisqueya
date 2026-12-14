@@ -1,110 +1,101 @@
-// Coordinates in the 682 × 384 cover, before the title crop.
-// Each strip meets the unchanged painting at both ends.
-const {sin,round}=Math;
-const clamp=n=>Math.max(0,Math.min(1,n));
+import {surfFrames} from './bahia.js';
+import {painters,lockCount,blossom} from './portadaSprites.js';
 
-function breeze(c,img,t){
-  const wind=sin(t*1.8)+.44*sin(t*3.1);
-  // The roots, cheek, beads and arm stay fixed. Two parts of each
-  // lock catch the same gust at slightly different times.
-  for(let x=607;x<664;x++){
-    const u=(x-607)/57;
-    const phase=t*2.65-u*3.3;
-    const top=19,mid=79,low=108+round(u*43),end=123+round(u*61);
-    const a=round(u*u*(4.6*sin(phase)+1.8*sin(phase*1.7)+wind));
-    const b=round(u*u*(3.8*sin(phase-1.3)+1.7*wind));
-    if(!a&&!b)continue;
-    c.drawImage(img,x,top,1,mid-top,x,top,1,mid-top+a);
-    c.drawImage(img,x,mid,1,low-mid,x,mid+a,1,low-mid+b-a);
-    c.drawImage(img,x,low,1,end-low,x,low+b,1,end-low-b);
+// Rasterize each indexed pose once. Every subsequent draw is an integer,
+// one-to-one blit. No part of the painting is sampled by the sprite artists.
+const sheets=new Map();
+function sprite(c,name,pose,x=0,y=0,mirror=false){
+  const key=name+':'+pose+':'+mirror;
+  let tile=sheets.get(key);
+  if(!tile){
+    const frame=painters[name](pose);
+    const {w,h,rgba}=frame;
+    const bitmap=document.createElement('canvas');
+    bitmap.width=w;bitmap.height=h;
+    if(mirror){
+      for(let row=0;row<h;row++)for(let j=0;j<Math.floor(w/2);j++){
+        const a=4*(row*w+j),b=4*(row*w+w-1-j);
+        for(let k=0;k<4;k++){
+          const v=rgba[a+k];rgba[a+k]=rgba[b+k];rgba[b+k]=v;
+        }
+      }
+    }
+    bitmap.getContext('2d').putImageData(new ImageData(rgba,w,h),0,0);
+    tile={bitmap,x:mirror?1-frame.x-w:frame.x,y:frame.y};
+    sheets.set(key,tile);
   }
-  // Hanging leaves above the sunset. The outer boundaries fall in open sky.
-  for(let y=5;y<60;y++){
-    const dx=round((y-5)/57*(3*wind+1.5*sin(t*2.3-y*.063)));
-    const start=y<32?354:366;
-    if(dx)c.drawImage(img,start,y,416-start,1,start+dx,y,416-start,1);
-    if(y<37){
-      const drift=round(y/37*(2.4*wind+sin(t*2.7-y*.08)));
-      if(drift)c.drawImage(img,416,y,46,1,416+drift,y,46,1);
+  c.drawImage(tile.bitmap,x+tile.x,y+tile.y);
+}
+
+// A lowered bill ends 18 pixels ahead and one below the breast.
+const perch=blossom.x-18,level=blossom.y-1;
+const flight=[
+  [0,397,-21],[.38,421,58],[.79,465,103],[1.12,485,91],[1.45,488,94],
+  [1.77,485,91],[2.08,483,95],[2.42,498,77],[2.75,500,81],
+  [3.14,522,42],[3.42,542,37],[3.62,547,40],
+  [3.9,perch,level],[4.28,perch,level],[4.48,perch-4,level-2],
+  [4.69,perch,level],[5.04,perch,level],[5.32,535,33],
+  [5.65,503,62],[5.91,487,69],[6.1,485,65],[6.38,462,96],
+  [6.68,425,105],[7.07,397,68],[7.44,350,-21]
+];
+const drinks=[3.9,4.69];
+function visitor(draw,t){
+  const j=flight.findIndex(([time])=>time>t);
+  if(j<1)return;
+  const a=flight[Math.max(0,j-2)],b=flight[j-1],d=flight[j],e=flight[Math.min(flight.length-1,j+1)];
+  const u=(t-b[0])/(d[0]-b[0]);
+  // Interpolate the flight anchor only. Wing frames are always whole cels.
+  const at=i=>Math.round(b[i]+.5*u*(d[i]-a[i]+u*(2*a[i]-5*b[i]+4*d[i]-e[i]+u*(3*(b[i]-d[i])+e[i]-a[i]))));
+  const wing=Math.floor(t*36)%9;
+  for(const start of drinks){
+    const age=t-start;
+    if(age>=-.21&&age<.54){
+      // Hold contact without spline overshoot while the bird drinks.
+      if(age>=0&&age<.34)draw('sip',wing+9,perch,level);
+      else draw('sip',wing,at(1),at(2));
+      return;
     }
   }
+  if(t>=5.91&&t<6.05)draw('bank',t<5.98?0:1,at(1),at(2));
+  else draw('hummingbird',wing,at(1),at(2),t>=6.05);
 }
 
-function coast(c,img,t){
-  // One-pixel rows along the foam, bounded by the headland and paddle.
-  for(let y=190;y<230;y++){
-    const left=y<195?458-(y-190)*10:y<201?413-(y-195)*8:360+Math.max(0,y-216)*6;
-    const right=y<196?498:482;
-    const wave=sin(t*2.6-y*.64)+.58*sin(t*1.6-y*.27);
-    const dx=round(2.4*wave*sin(Math.PI*(y-190)/40));
-    if(dx)c.drawImage(img,left+dx,y,right-left,1,left,y,right-left,1);
+const beat=[0,1,2,3,4,3,2,1,2,2,2,2,2,2,2,2];
+export function coverPoses(draw,time){
+  const t=time%12;
+  draw('surf',Math.floor(time*15)%surfFrames);
+  draw('leaves',Math.floor(time*8)%18);
+  draw('bough',Math.floor(time*9+6)%18);
+  draw('hair',Math.floor(time*11)%lockCount);
+  const feeding=drinks.find(start=>t>=start&&t<start+.34);
+  draw('hibiscus',feeding?(t-feeding<.12?2:1):0);
+  let gaze=t>1.1&&t<6.4?1:0;
+  for(const start of [1.76,5.42,8.92,9.24]){
+    const age=t-start;
+    if(age>=0&&age<.17)gaze=age<.04||age>.115?2:3;
   }
-  // Broken bands of sunlight in the shallows, blue water and river bend.
-  for(const [x,y,w,h,tint] of [
-    [373,194,30,29,'#fff8ad'],[444,197,66,24,'#d0fffa'],[339,249,14,12,'#ffe8a0']
-  ]){
-    c.fillStyle=tint;
-    for(let i=0;i<h;i++){
-      const phase=t*2.8+i*4.17+x;
-      const light=Math.max(0,sin(phase))**3;
-      if(light<.08)continue;
-      const center=x+sin(i*17.3)*w*.46+3*sin(t*1.9+i*.3);
-      const span=Math.max(1,round((2+w*.16)*light));
-      c.globalAlpha=.72*light;
-      c.fillRect(round(center-span/2),y+i,span,1);
-    }
-  }
-  c.globalAlpha=1;
-}
-
-function sunset(c,t){
-  // Long swells of light on the horizon and a short glint on the shell.
-  const halo=c.createRadialGradient(378,139,13,378,139,78);
-  halo.addColorStop(0,'#ffed8c');
-  halo.addColorStop(1,'#ff963000');
-  c.globalAlpha=.16+.085*sin(t*1.32)+.035*sin(t*2.42);
-  c.fillStyle=halo;
-  c.fillRect(300,61,156,156);
-  const shine=Math.max(0,Math.cos(t*1.14-2))**32;
-  c.globalAlpha=shine*.78;
-  c.fillStyle='#fff9c9';
-  c.fillRect(580,83,1,5);
-  c.fillRect(578,85,5,1);
-  c.globalAlpha=1;
-}
-
-function flock(c,t){
-  // The flock disappears into the distance before it reaches Yaí.
+  draw('eye',gaze);
+  const shine=(time+2.9)%5;
+  if(shine<.4)draw('shell',Math.floor(shine*20));
+  // Far birds glide between short groups of beats, leaving the foreground
+  // to the hummingbird for the first half of the scene.
   for(let i=0;i<3;i++){
-    const u=((t+3.8-i*.85)%15)/10;
-    if(u>=1)continue;
-    const x=round(325+189*u),y=round(112-37*u+sin(u*7+i)*5+i*4);
-    const beat=sin(t*9-i*2)*clamp(2*sin(t*1.8+i));
-    const spread=i===1?4:5;
-    c.globalAlpha=.88*clamp(Math.min(u,1-u)*7);
-    c.fillStyle='#372038';
-    c.fillRect(x-1,y,3,1);
-    for(let j=1;j<=spread;j++){
-      const lift=round(1.7*sin(j*Math.PI/spread)+beat*j*.55);
-      c.fillRect(x-j,y-lift,1,2);
-      c.fillRect(x+j,y-lift,1,2);
-    }
+    const age=t-5.25-i*.32;
+    if(age<0||age>=5.7)continue;
+    const u=age/5.7;
+    const x=Math.round(318+211*u);
+    const y=Math.round(96-20*u-95*u*u*u+4*Math.sin(u*7+i)+i*4);
+    draw('gull',beat[Math.floor(age*12)%beat.length],x,y);
   }
+  visitor(draw,t);
 }
 
-// Render behind the menu gradient. Reduced motion uses the exact original.
 export function drawCover(c,img,time,reduced){
-  const width=img.width*384/img.height;
   c.save();
-  c.translate(-round((width-640)*.56),0);
+  c.translate(-Math.round((img.width-640)*.56),0);
   c.imageSmoothingEnabled=false;
-  c.drawImage(img,0,0,width,384);
-  if(!reduced){
-    const t=Math.floor(time*20)/20;
-    breeze(c,img,t);
-    coast(c,img,t);
-    sunset(c,t);
-    flock(c,t);
-  }
+  c.drawImage(img,0,0);
+  if(reduced)sprite(c,'hibiscus',0);
+  else coverPoses((...args)=>sprite(c,...args),time);
   c.restore();
 }

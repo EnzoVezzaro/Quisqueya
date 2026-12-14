@@ -1,16 +1,59 @@
+import {artFile} from './artFiles.js';
 // Stamps are anchored on the ground. Small effects sit on their center pixel.
 import {drawArt} from './ancestralArt.js';
+import {bikeLights} from './vehiculos.js';
 import {rows} from './pasos.js';
-let stamps,effects,memories,cast;
+import {enemyGear} from './ataquesArt.js';
+let stamps,effects,memories,cast,gourd,gold,paddler;
 export async function loadStamps(){
   stamps=new Image();effects=new Image();
-  stamps.src='./assets/objetos.png';
-  effects.src='./assets/destellos.png';
+  stamps.src='./assets/'+artFile('objetos');
+  effects.src='./assets/'+artFile('destellos');
   memories=new Image();
-  memories.src='./assets/museo.png';
+  memories.src='./assets/'+artFile('museo');
   cast=new Image();
-  cast.src='./assets/pasos.png';
-  await Promise.all([stamps.decode(),effects.decode(),memories.decode(),cast.decode()]);
+  cast.src='./assets/'+artFile('pasos');
+  gourd=new Image();
+  gourd.src='./assets/'+artFile('higuero');
+  gold=new Image();
+  gold.src='./assets/'+artFile('oro');
+  paddler=new Image();
+  paddler.src='./assets/'+artFile('remera');
+  await Promise.all([stamps.decode(),effects.decode(),memories.decode(),cast.decode(),gourd.decode(),gold.decode(),paddler.decode()]);
+}
+// Yaí kneeling in a canoe (tools/remera.py). Cell 0 is her body cut at the
+// hips; cells 1-4 are her arms and nahe paddle through one stroke. hip is the
+// y of the canoe's near gunwale: her hips sit on it. part 'body' goes between
+// the hull's interior and its near side, 'arms' in front of the near side.
+const PADDLER={w:348,h:300,hip:150,anchor:.548,height:48/275};
+export function remera(c,x,hip,face=1,stroke=0,part='body'){
+  if(!paddler)return;
+  // Same rounding as drawArt's standing frames, so boarding keeps her size.
+  const k=PADDLER.height,cell=part==='body'?0:1+(((stroke%4)+4)%4);
+  const h=Math.round(PADDLER.h*k),w=Math.round(h*PADDLER.w/PADDLER.h);
+  c.save();
+  c.translate(Math.round(x),Math.round(hip-PADDLER.hip*k));
+  if(face<0)c.scale(-1,1);
+  c.imageSmoothingEnabled=true;c.imageSmoothingQuality='medium';
+  c.drawImage(paddler,cell*PADDLER.w,0,PADDLER.w,PADDLER.h,-Math.round(w*PADDLER.anchor),0,w,h);
+  c.restore();
+}
+// A dried higüero gourd tied as a net float (tools/higuero.py). Its waterline
+// is row 72 of each 96 px cell, so y is the water surface.
+export function higuero(c,x,y,size=40,t=0){
+  const k=size/96,frame=Math.floor(Math.max(0,t)*3)%4;
+  c.save();
+  c.imageSmoothingEnabled=false;
+  // Only the part above the waterline: the water itself is the scene's.
+  c.drawImage(gourd,frame*96,0,96,71,Math.round(x-48*k),Math.round(y-72*k),Math.round(96*k),Math.round(71*k));
+  c.restore();
+}
+// River gold for Chapter II (tools/oro.py), anchored on its base like stamp().
+export function oro(c,x,y,size=48){
+  c.save();
+  c.imageSmoothingEnabled=size<96;
+  c.drawImage(gold,0,0,96,96,Math.round(x-size/2),Math.round(y-size+1),size,size);
+  c.restore();
 }
 export function stamp(c,id,x,y,size=96,face=1,height=size){
   c.save();
@@ -56,6 +99,10 @@ export function trim(c,x,y,w,h){
   }
   c.restore();
 }
+// Native head pixels from the actor's standing cel, including the brim.
+export function actorHead(c,row,x,y){
+  c.drawImage(cast,86,row*52+2,21,13,x-10,y,21,13);
+}
 export function figure(c,id,x,y,face,scale=1){
   c.save();
   c.translate(Math.round(x),Math.round(y));
@@ -69,32 +116,54 @@ export function figure(c,id,x,y,face,scale=1){
 // village are different people from the traveler on that leg.
 export function companion(c,z,x,y,friend,t){
   const role=[0,1,2,3,3,2][z-6];
-  const pose=!t||friend.water?0:friend.jump?5:1+loop(t,12,4);
+  const pose=!t||friend.water||friend.still?0:friend.jump?5:1+loop(t,12,4);
   figure(c,48+role*6+pose,x,y,friend.face);
 }
 
+// The thief's pose follows his jump: crouch on the ground, tuck while
+// rising, stretch at the top, crouch again to land.
+function leap(q){
+  const h=q.floor-q.y,rising=h>(q.lastHeight??0);
+  q.lastHeight=h;
+  if(q.stun)return 0;
+  return h<10?(rising?0:3):h<48?(rising?1:3):2;
+}
 // Match the protagonists' 64 × 52 frame and foot anchor. Steps follow
 // distance so an actor who stops to turn doesn't run in place.
 export function encounterArt(c,q,z,x,y,t,cam,watching=false){
-  const ax=Math.round(x+q.offset),feet=Math.round(y);
+  // A hit knocks the figure back a few pixels and flashes it white.
+  const since=t&&q.impact!==undefined?t-q.impact:9;
+  const ax=Math.round(x+q.offset+(since<.2?(q.knock||0)*7*(1-since/.2):0)),feet=Math.round(y);
   const row=rows[q.role];
-  const frame=!t||q.stun||q.bracing||q.aiming||q.pattern===3?1:q.pattern===2?loop(t,8,4):Math.floor(q.stride/11)%4;
+  const lunging=q.attack?.kind==='lunge'&&q.attack.phase==='strike';
+  const frame=q.role==='ratero'?leap(q):lunging?2:!t||q.stun||q.bracing||q.aiming||q.attack||q.pattern===3?1:q.pattern===2?loop(t,8,4):Math.floor(q.stride/11)%4;
   if(ax>-48&&ax<688){
     if(q.pattern!==2){
       c.fillStyle='#0a0c2355';
       c.fillRect(ax-13,feet-2,26,3);
     }
-    if(q.bracing){
+    if(q.role==='moto'&&!q.falling){
+      motorcycle(c,ax,feet,q.facing,q.stride,!!t&&!q.stun&&q.pattern!==3&&!q.bracing);
+    }else if(q.bracing){
       c.save();c.translate(ax,feet);c.scale(1,.92);
       figure(c,row*4+frame,0,0,q.facing);c.restore();
     }else figure(c,row*4+frame,ax,feet,q.facing);
-    if(q.stun)fx(c,10,Math.min(7,Math.max(0,Math.floor((.6-q.stun)*14))),ax,y-22);
-    if(q.elite){
+    if(since<.1){
+      c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.75;
+      figure(c,row*4+frame,ax,feet,q.facing);c.restore();
+    }
+    if(z>=6&&!q.falling)enemyGear(c,q,ax,feet,t,cam);
+    // Wounded patrols show what they have left.
+    if(!q.elite&&!q.falling&&q.maxHp>1&&q.hp<q.maxHp)
+      for(let i=0;i<q.maxHp;i++)bead(c,ax+(i-(q.maxHp-1)/2)*7,feet-58,'#d0543a',i<q.hp);
+    if(q.stun&&!q.falling)fx(c,10,Math.min(7,Math.max(0,Math.floor((.6-q.stun)*14))),ax,y-22);
+    if(q.falling){/* Defeated: no markers. */}
+    else if(q.elite){
       const max=Math.floor(z/6)+4;
       for(let i=0;i<max;i++)bead(c,ax+(i-(max-1)/2)*9,y-57,'#d0543a',i<q.hp);
       if(q.pulse<.6)fx(c,14,2,ax,y-72,48);
     }else if(!watching){
-      const top=[41,36,35,51][row-8]??55;
+      const top=row===rows.ratero?46:[41,36,35,51][row-8]??55;
       fx(c,15,1,ax,y-top);
     }
   }
@@ -138,4 +207,14 @@ export function memoryArt(c,id,x,y,size){
   c.imageSmoothingEnabled=false;
   c.drawImage(memories,id%10*64,(id/10|0)*64,64,64,Math.round(x-size/2),Math.round(y-size/2),size,size);
   c.restore();
+}
+
+export function motorcycle(c,x,y,face,distance,moving){
+  const frame=moving?Math.floor(Math.abs(distance)/9)%4:1;
+  const bounce=moving&&frame%2?1:0;
+  c.save();c.translate(Math.round(x),Math.round(y));
+  c.scale(1,1-bounce/40);
+  figure(c,rows.moto*4+frame,0,0,face);
+  c.restore();
+  bikeLights(c,x,y,face,distance,moving);
 }

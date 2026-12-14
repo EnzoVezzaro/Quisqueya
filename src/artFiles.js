@@ -5,5 +5,5 @@
 export const backdrops=['batey','colonia','patria','mill','tower','llegada',
   'isla-cave','isla-mangle','isla-storm','origen'];
 export const sheets=['terrain','ledges','yai','yucayeque','vortice'];
-const webp=new Set([...backdrops,...sheets]);
+const webp=new Set([...backdrops,...sheets,...'armas balanza cornisas destellos era-icons generaciones museo objetos pasos vecinos'.split(' ')]);
 export const artFile=name=>name+(name.startsWith('bg_')?'.jpg':webp.has(name)?'.webp':'.png');

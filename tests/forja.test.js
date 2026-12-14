@@ -58,6 +58,8 @@ test('Cada eco se carga y sale al soltar. El guiado sigue el desplazamiento',()=
   for(let i=0;i<6;i++){
     const g=create(areas[0],29);
     g.gear.stock=[99,99,99];craft(g,i);
+    // Keep the original tracking angle with both endpoints above ground.
+    g.p.y=210;
     const target={x:g.p.x+16,offset:95,y:g.p.y+99,hp:3,bit:1};
     g.threats=[target];
     for(let n=0;n<70;n++)echoes(g,1/60,true,()=>{});

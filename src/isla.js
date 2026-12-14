@@ -104,12 +104,17 @@ export const areas=[
 ];
 
 const art={};
+export const dawnPanorama=()=>art.dawn;
 const files=Object.fromEntries(Object.entries({batey:'batey',court:'bg_batey',falls:'bg_hills',
   cave:'isla-cave',mangle:'isla-mangle',storm:'isla-storm',
   dawn:'llegada',soil:'terrain',bamboo:'ledges'}).map(([key,name])=>[key,artFile(name)]));
 
-export async function loadWorldArt() {
-  await Promise.all(Object.entries(files).map(async ([key,file])=>{
+const pending=new Map(), retryAt=new Map();
+function loadScene(key){
+  if(art[key]||!Object.hasOwn(files,key))return;
+  if(pending.has(key))return pending.get(key);
+  const file=files[key];
+  const task=(async()=>{
     const pic=new Image();
     pic.src='./assets/'+file;
     await pic.decode();
@@ -129,11 +134,24 @@ export async function loadWorldArt() {
     } else if(soil) c.drawImage(pic,0,0,2172,237,0,0,512,56);
     else c.drawImage(pic,0,0,out.width,H);
     art[key]=out;
-  }));
+  })().finally(()=>pending.delete(key));
+  pending.set(key,task);
+  return task;
+}
+
+export function loadWorldArt(){
+  // The opening starts at the falls. Keep its first shot and the playable garden ready.
+  return Promise.all(['falls','batey','soil','bamboo','dawn'].map(loadScene));
+}
+
+export function requestIsland(key){
+  if(!art[key]&&!(Date.now()<retryAt.get(key)))
+    return loadScene(key)?.catch(()=>retryAt.set(key,Date.now()+15000));
 }
 
 function panorama(c,key,cam,time,life=true) {
-  const img=art[key];
+  requestIsland(key);
+  const img=art[key]||art.batey;
   if(!img) return;
   const x=Math.floor(cam*.24)+(key==='falls'?0:Math.round((img.width-W)/2));
   for(let n=Math.floor(x/img.width); n*img.width<x+W;n++) {
@@ -236,7 +254,8 @@ export function atmosphere(c,cam,time,storm=false,cave=false) {
 
 // A window onto a chapter I panorama, at half scale, for menus.
 export function islandScenery(c,key,x,y,w,h) {
-  const img=art[key];
+  requestIsland(key);
+  const img=art[key]||art.batey;
   if(!img)return false;
   const sw=Math.min(img.width,w*2),sx=Math.round((img.width-sw)/2);
   c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';

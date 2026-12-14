@@ -8,9 +8,11 @@ const options = [
   ['reduced', 'Menos movimiento y destellos', 'Less motion and flashing'],
   ['musicLevel', 'Música', 'Music'],
   ['sfxLevel', 'Efectos', 'Sound effects'],
+  ['voiceLevel', 'Narrador y museo', 'Narrator and museum'],
+  ['dialogueLevel', 'Personajes', 'Dialogue'],
   ['jump', 'Saltar', 'Jump', 'Z'],
   ['throw', 'Eco / acción', 'Echo / interact', 'X'],
-  ['dash', 'Impulso', 'Dash', 'C']
+  ['dash', 'Impulso / mantén para cargar carrera', 'Dash / hold to charge sprint', 'C']
 ];
 export const optionCount = options.length;
 const setting = key => 'origen.' + (key === 'reduced' ? 'motion' : key);
@@ -28,8 +30,8 @@ export function initOptions(s, store) {
   s.narration = ['0','1','2'].includes(narration) ? Number(narration) : 1;
   const motion = read('reduced');
   if (motion === '0' || motion === '1') s.reduced = motion === '1';
-  for (const key of ['musicLevel','sfxLevel']) {
-    const level = Number(read(key) || '1');
+  for (const key of ['musicLevel','sfxLevel','voiceLevel','dialogueLevel']) {
+    const level = Number(read(key) ?? (key==='dialogueLevel'?read('voiceLevel'):null) ?? '1');
     s[key] = level >= 0 && level <= 1 ? level : 1;
   }
   const actions = options.filter(row => row[3]).map(row => row[0]);
@@ -76,12 +78,12 @@ export function drawOptions(s, {panel, rect, text, pick, gold, sea, cream}) {
   ];
   const hints = [
     [
-      pick('Más protección tras golpes, jefes más lentos. El vacío no cuesta.',
-           'More protection after hits, slower bosses. Pits cost nothing.'),
-      pick('El reto previsto: los golpes y caídas cuestan un corazón.',
-           'The intended challenge: hits and pits cost a heart.'),
-      pick('Jefes más rápidos y aguantan más. Menos protección tras un golpe.',
-           'Faster, tougher bosses. Less protection after hits.')
+      pick('Más protección y jefes lentos. Cada caída cuesta medio corazón.',
+           'More protection and slower bosses. Falls cost half a heart.'),
+      pick('Cada golpe cuesta un corazón y cada caída, medio corazón.',
+           'Hits cost one heart. Falls cost half a heart.'),
+      pick('Jefes rápidos y fuertes. Menos protección. Caída: medio corazón.',
+           'Faster, tougher bosses. Less protection. Falls cost half a heart.')
     ][s.difficulty],
     pick('Avisos, pistas y subtítulos más grandes durante el juego.',
          'Larger notices, hints and subtitles during play.'),
@@ -97,8 +99,12 @@ export function drawOptions(s, {panel, rect, text, pick, gold, sea, cream}) {
          'No shake, flashes or animated particles.'),
     pick('Volumen de la música. M la silencia en cualquier momento.',
          'Music volume. M mutes it at any time.'),
-    pick('Volumen de la guía del Museo y los efectos del juego.',
-         'Volume of the Museum guide and game sound effects.')
+    pick('Volumen de los efectos del juego.',
+         'Volume of game sound effects.'),
+    pick('Narración sintética. A 0% se conservan los subtítulos.',
+         'Synthetic narration. Subtitles remain visible at 0%.'),
+    pick('Voces de los personajes. Los subtítulos siguen visibles.',
+         'Character voices. Subtitles remain visible.')
   ];
   const keyHint = s.keyBusy
     ? pick('Tecla ocupada o inválida. Usa otra letra o número.',
@@ -112,12 +118,13 @@ export function drawOptions(s, {panel, rect, text, pick, gold, sea, cream}) {
   rect(0,0,640,384,'#011125c9');
   panel(23,10,594,364);
   text(pick('AJUSTES','SETTINGS'),47,28,14,gold,'left');
+  text('v'+__GAME_VERSION__,320,31,9,sea);
   text(pick('VOLVER','BACK'),589,30,10,sea,'right');
   options.forEach(([key,es,en,fixed],i) => {
-    const y = 52 + i * 25, on = i === s.cursor;
+    const y = 52 + i * 23, on = i === s.cursor;
     const highlight = on ? gold : cream;
-    rect(41,y,558,23,on ? '#215665' : '#102b40');
-    rect(41,y,4,23,on ? gold : i<4 ? sea : i<6 ? '#ff9860' : '#9cbfff');
+    rect(41,y,558,21,on ? '#215665' : '#102b40');
+    rect(41,y,4,21,on ? gold : i<4 ? sea : i<8 ? '#ff9860' : '#9cbfff');
     text(pick(es,en),60,y+7,10,highlight,'left');
     let value;
     if (fixed) {

@@ -1,8 +1,9 @@
+import {artFile} from './artFiles.js';
 import {fx,loop,stamp,bead} from './estampas.js';
 let sheet;
 export async function loadScales(){
   sheet=new Image();
-  sheet.src='./assets/balanza.png';
+  sheet.src='./assets/'+artFile('balanza');
   await sheet.decode();
 }
 

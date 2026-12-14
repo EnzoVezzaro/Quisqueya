@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "test": "node --test tests/*.test.js",
-    "release:check": "vite build && npm test && node tools/release-check.mjs"
+    "release:check": "npm run voice:check && vite build && npm test && node tools/release-check.mjs",
+    "art:sprites": "python3 tools/web-art.py --sprites",
+    "voice:check": "node tools/voces.mjs --check && node tools/narrativa.mjs --check"
   },
   "devDependencies": {
     "vite": "^5.4.0"

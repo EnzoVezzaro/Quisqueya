@@ -5,10 +5,17 @@ let master = null;
 let musicBus = null;
 let sfxBus = null;
 let mix={musicLevel:1,sfxLevel:1};
+let speaking=false;
+const musicGain=()=>musicOn?mix.musicLevel*(speaking?.23:.55):0;
+export function duckMusic(on){
+  if(on===speaking)return;
+  speaking=on;
+  if(musicBus)musicBus.gain.setTargetAtTime(musicGain(),ctx.currentTime,on?.045:.22);
+}
 export function mixAudio(s){
   mix={musicLevel:s.musicLevel,sfxLevel:s.sfxLevel};
   if(!musicBus)return;
-  musicBus.gain.setTargetAtTime(musicOn?.55*mix.musicLevel:0,ctx.currentTime,.04);
+  musicBus.gain.setTargetAtTime(musicGain(),ctx.currentTime,.04);
   sfxBus.gain.setTargetAtTime(.9*mix.sfxLevel,ctx.currentTime,.04);
 }
 let noiseBuf = null;
@@ -35,7 +42,7 @@ export function unlockAudio() {
     master.gain.value = 0.55;
     master.connect(ctx.destination);
     musicBus = ctx.createGain();
-    musicBus.gain.value = musicOn ? 0.55*mix.musicLevel : 0;
+    musicBus.gain.value = musicGain();
     musicBus.connect(master);
     sfxBus = ctx.createGain();
     sfxBus.gain.value = 0.9*mix.sfxLevel;
@@ -59,7 +66,7 @@ export function toggleMusic() {
   } catch {
     /* private mode: preference just isn't remembered */
   }
-  if (musicBus) musicBus.gain.setTargetAtTime(musicOn ? 0.55*mix.musicLevel : 0, ctx.currentTime, 0.05);
+  if (musicBus) musicBus.gain.setTargetAtTime(musicGain(), ctx.currentTime, 0.05);
   return musicOn;
 }
 
@@ -99,9 +106,15 @@ function noise(dur, { vol = 0.05, freq = 6000, q = 1, type = 'highpass', at = nu
 const midi = (n) => 440 * Math.pow(2, (n - 69) / 12);
 
 export const sfx = {
+  hatCast:()=>{noise(.25,{type:'bandpass',freq:2200,vol:.19});tone(780,.22,{type:'sine',slide:230,vol:.105});},
+  hatTurn:()=>[460,680].forEach((f,i)=>tone(f,.14,{type:'triangle',slide:f*1.28,vol:.11,at:ctx&&ctx.currentTime+.09*i})),
+  guardStomp:()=>{tone(138,.28,{type:'sine',slide:42,vol:.29});noise(.24,{type:'lowpass',freq:1100,vol:.32});},
+  paper:()=>noise(.16,{type:'bandpass',freq:3800,vol:.18}),
   warning:()=>[180,265,360].forEach((f,i)=>tone(f,.21,{type:'triangle',slide:f*1.18,vol:.18,at:ctx&&ctx.currentTime+i*.13})),
   thunder:()=>{noise(.66,{freq:420,type:'lowpass',vol:.34});tone(125,.48,{type:'sine',slide:38,vol:.27});},
   dash: () => { noise(.15,{freq:2800,vol:.09}); tone(430,.13,{type:'triangle',slide:115}); },
+  launch:()=>{noise(.22,{type:'bandpass',freq:1300,vol:.1});tone(300,.2,{type:'triangle',vol:.09,slide:820});},
+  sprint:()=>{noise(.2,{type:'bandpass',freq:1700,vol:.07});tone(470,.15,{type:'triangle',vol:.065,slide:940});},
   chargeHalf:()=>tone(330,.12,{type:'triangle',vol:.09,slide:560}),
   charge:()=>[660,990].forEach((f,i)=>tone(f,.16,{type:'triangle',vol:.15,at:ctx&&ctx.currentTime+i*.07})),
   impact:()=>tone(295,.065,{type:'square',vol:.055,slide:121}),
@@ -166,6 +179,14 @@ export const sfx = {
   bossDie: () => [196, 165, 131, 98, 65].forEach((f, i) => tone(f, 0.3, { type: 'sawtooth', vol: 0.08, at: ctx && ctx.currentTime + i * 0.18 })),
   pause: () => tone(660, 0.08, { vol: 0.05 }),
   select: () => tone(880, 0.08, { vol: 0.05, slide: 1320 }),
+  swing: () => noise(0.12, { vol: 0.09, freq: 1700, type: 'bandpass', q: 1.4 }),
+  gunshot: () => { noise(0.18, { vol: 0.2, freq: 900, type: 'lowpass' }); tone(140, 0.12, { type: 'square', vol: 0.07, slide: 50 }); },
+  bowshot: () => tone(220, 0.14, { type: 'triangle', vol: 0.09, slide: 520 }),
+  rocket: () => { noise(0.4, { vol: 0.12, freq: 700, type: 'bandpass', q: 0.8 }); tone(90, 0.35, { type: 'sawtooth', vol: 0.06, slide: 220 }); },
+  boom: () => { noise(0.6, { vol: 0.32, freq: 500, type: 'lowpass' }); tone(70, 0.5, { type: 'sine', vol: 0.3, slide: 30 }); },
+  clang: () => { tone(1250, 0.2, { type: 'square', vol: 0.05, slide: 900 }); tone(1870, 0.16, { type: 'triangle', vol: 0.05 }); },
+  flash: () => { tone(1800, 0.25, { type: 'sine', vol: 0.06, slide: 600 }); noise(0.2, { vol: 0.05, freq: 5000 }); },
+  clink: () => tone(1500, 0.05, { type: 'triangle', vol: 0.04, slide: 1100 }),
 };
 
 // ---------- music ----------

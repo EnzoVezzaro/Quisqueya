@@ -4,9 +4,10 @@
 // the large-text option and name the speaker every time.
 import {areas,drawWorld,drawArrival,drawVista} from './isla.js';
 import {drawArt} from './ancestralArt.js';
-import {eraActor,eraBackground,eraCast} from './eraArt.js';
-import {memoryArt,fx,loop} from './estampas.js';
+import {eraActor,eraBackground,eraCast,eraNeighbor,eraPlatform} from './eraArt.js';
+import {memoryArt,fx,loop,stamp} from './estampas.js';
 import {speakerName,actOf,linesFor,words} from './guion.js';
+import {chapters as chapterRecords} from './libro.js';
 import {current,DENSITY} from './narrador.js';
 import {at} from './cinematica.js';
 
@@ -33,12 +34,14 @@ const fighting=g=>g.boss||g.guardian&&g.guardian.state!=='free'||g.scales&&g.sca
 export function narrationBox(h,s){
   const cue=current(s.voice);
   if(!cue)return;
-  const {c,text,rect,panel}=h,size=s.large?12:10,lead=size+7;
-  const lines=rows(cue.text,s.large?36:42);
+  const storm=!!s.g.boss;
+  const {c,text,rect,panel}=h,size=s.large?12:10,lead=size+(storm?3:7);
+  const lines=rows(cue.text,storm?Math.floor(550/size):s.large?36:42);
   const {name,tag,color}=label(h,cue.line);
   const w=Math.min(600,Math.max(300,Math.max(...lines.map(l=>l.length))*size+44,(name.length+tag.length)*7+60));
-  const high=24+lines.length*lead;
-  const y=s.touch||fighting(s.g)?86:384-high-8,x=Math.round(320-w/2);
+  const high=(storm?20:24)+lines.length*lead;
+  const y=storm?(s.touch?77:342-high):s.touch||fighting(s.g)?86:384-high-8;
+  const x=Math.round(320-w/2);
   c.save();
   if(cue.index===0&&!s.reduced)c.globalAlpha=clamp(cue.t*7);
   panel(x,y,w,high);
@@ -46,7 +49,7 @@ export function narrationBox(h,s){
   text(name,x+16,y+8,7,color,'left');
   if(tag)text(tag,x+16+name.length*7,y+8,7,'#9db8c4','left');
   if(cue.count>1)for(let i=0;i<cue.count;i++)rect(x+w-14-(cue.count-1-i)*8,y+10,5,3,i<=cue.index?color:'#375066');
-  lines.forEach((l,i)=>text(l,320,y+22+i*lead,size,cream));
+  lines.forEach((l,i)=>text(l,320,y+(storm?18:22)+i*lead,size,cream));
   c.restore();
 }
 
@@ -101,14 +104,24 @@ function art(h,s,shot,t,time,open=0){
       break;
     }
     case 'handoff':handoff(h,s,time);break;
-    case 'ending':
-      h.scene();
-      h.rect(0,0,640,384,'#061726c0');
-      h.panel(70,62,500,170);
-      h.text(h.pick('LA ASAMBLEA','THE ASSEMBLY'),320,84,16,gold);
-      h.wrap(h.pick('Mar y el barrio publicaron las cuentas del hospital. La obra sigue detenida. Mañana toca exigir respuestas.','Mar and her neighbors published the hospital accounts. Construction is still stalled. Tomorrow they will demand answers.'),320,124,440,10);
-      h.wrap(h.pick('¿Quién vigila el presupuesto cuando se apagan las cámaras?','Who watches the budget when the cameras go dark?'),320,192,440,9,sea);
+    case 'ending':{
+      // Keep the same desk and neighbours from the last playable assembly.
+      // Both lines share one camera move, paced by their localized audio.
+      const span=s.reel.shots[1].end;
+      const u=s.reduced?1:clamp(s.time/span);
+      const width=s.areas[29].cols*32;
+      eraBackground(c,29,(width-640)*(.95+.05*u),time,width);
+      eraPlatform(c,29,0,258,640,true);
+      const walk=s.reduced?1:clamp(s.time/1.7);
+      eraNeighbor(c,29,204,258,1,time,-1);
+      eraNeighbor(c,29,250,258,1,time,0);
+      eraNeighbor(c,29,423,258,-1,time,1);
+      eraActor(c,29,Math.round(505-walk*130),258,-1,walk<1?'run':'idle',time);
+      stamp(c,15,312,259,96);
+      h.rect(0,46,640,39,'#041224c0');
+      h.text(h.pick('El barrio publicó las cuentas del hospital','The neighborhood published the hospital accounts'),320,60,10,cream);
       break;
+    }
     case 'cover':{
       const a=s.cover,w=a.width*384/a.height;
       c.drawImage(a,-(w-640)*(.3+.3*t),0,w,384);
@@ -120,11 +133,12 @@ function art(h,s,shot,t,time,open=0){
 // One generation hands the archive to the next over the area they leave.
 function handoff(h,s,time){
   const g=s.g,z=g.zone,pass=eraCast[z]!==eraCast[z+1];
-  h.scene();
+  eraBackground(h.c,z,s.cam,time,g.area.cols*32);
   h.rect(0,0,640,384,'#031626c9');
   h.text(g.area.name[h.lang],320,150,15,gold);
   h.text(pass?eraCast[z]+h.pick(' deja el archivo a ',' passes the archive to ')+eraCast[z+1]:h.pick('La comunidad avanza contigo','The community moves with you'),320,184,10);
-  h.text('>  '+s.areas[z+1].name[h.lang],320,222,11,sea);
+  const next=chapterRecords[z-4]?.date;
+  h.text('>  '+s.areas[z+1].name[h.lang]+(next?'   ·   '+next:''),320,222,11,sea);
   if(pass){
     eraActor(h.c,z,253,126,1,'idle',time);
     eraActor(h.c,z+1,387,126,-1,'idle',time);
@@ -200,6 +214,9 @@ function paginate(list){
   return pages;
 }
 export const voicePages=s=>paginate(blocks(s)).length;
+export function transcriptPage(s){
+  return (paginate(blocks(s))[s.voicePage-1]||[]).filter(b=>b.open).map(b=>b.line);
+}
 export function drawTranscript(h,s){
   const list=blocks(s),pages=paginate(list),{text,rect,pick}=h;
   const heard=list.filter(b=>b.heard).length;
@@ -209,6 +226,7 @@ export function drawTranscript(h,s){
   for(const b of pages[s.voicePage-1]||[]){
     const {name,tag,color}=label(h,b.line);
     const status=b.heard?'':!b.open?pick('  · aún no','  · not yet'):b.line.priority<DENSITY[s.voice.density]?pick('  · omitida por densidad','  · left out by density'):pick('  · sin escuchar','  · not heard');
+    if(s.reading===b.line.id)rect(53,y,3,b.height-4,gold);
     text(name,64,y,7,b.heard?color:'#7fa6b4','left');
     text(tag+status,64+name.length*7,y,7,'#7f99a6','left');
     y+=12;

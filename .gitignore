@@ -53,3 +53,17 @@ __pycache__/
 /public/assets/rivales.png
 /public/assets/robots.png
 /public/assets/title.jpg
+
+/voice-masters/
+!/VOICE_REGISTRY.json
+!/AUDIO_ASSET_MANIFEST.json
+!/PRONUNCIATION_DICTIONARY.json
+!/VOICE_REFERENCE_SOURCES.json
+!/VOICE_GENERATION_PIPELINE.md
+!/TTS_MODEL_BENCHMARK.md
+!/VOICE_QA_REPORT.md
+!/VOICE_CASTING_BIBLE.md
+!/VOICE_LICENSES.md
+!/audicion/
+/audicion/*
+!/audicion/local/

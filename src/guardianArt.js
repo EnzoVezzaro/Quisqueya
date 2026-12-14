@@ -1,6 +1,10 @@
-import {fx,loop,stamp,figure,bead} from './estampas.js';
+import {guardPose,flyingHat,dustFront} from './ataquesVigilancia.js';
+import {fx,loop,stamp,figure,bead,motorcycle} from './estampas.js';
 import {rows} from './pasos.js';
 import {guarded,needed} from './guardian.js';
+import {drawWeapon} from './armas.js';
+import {enemyGear} from './ataquesArt.js';
+import {styles} from './ataques.js';
 
 // The leader and every prop come from the approved era cast (pasos.png) and
 // object stamps (objetos.png), at the protagonists' own 64 × 52 frame scale.
@@ -23,7 +27,7 @@ function chevrons(c,x,y,t){
 }
 function shadow(c,x,w=26){c.fillStyle='#0a0c2355';c.fillRect(Math.round(x-w/2),floor-2,w,3);}
 
-function hazard(c,h,cam,t,b){
+function hazard(c,h,cam,t){
   const x=Math.round(h.x-cam);
   switch(h.look){
     case 'barrel':
@@ -46,31 +50,67 @@ function hazard(c,h,cam,t,b){
       c.fillStyle='#ff5b4f2e';c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
       figure(c,rows.paper*4+loop(t+h.x0,8,4),x,h.y+24,1);break;
     case 'caravan':
-      shadow(c,x,44);figure(c,rows.moto*4+loop(t,12,4),x,floor,-1);break;
+      shadow(c,x,44);motorcycle(c,x,floor,-1,-h.x,!!t);break;
     case 'rush':break;
-    case 'ring':
-      c.lineWidth=3;
-      for(const [i,r] of [8,15,22].entries()){
-        c.strokeStyle=['#ffffff','#9ffcf0','#4ff7e0aa'][i];
-        c.beginPath();c.arc(x+r,floor-2,r,Math.PI*.98,Math.PI*1.5);c.stroke();
-      }
-      break;
+    case 'dust':dustFront(c,x,floor,t);break;
     case 'wave':
       c.strokeStyle='#ffe2a8';c.lineWidth=3;
       for(const r of [8,14,20]){c.beginPath();c.arc(x+r,h.y,r,2.2,4.1);c.stroke();}
       break;
-    case 'beam':{
-      // The hand lamp's light falls on the floor in a soft cone.
-      const hx=b.x-cam-14,hy=floor-30;
-      c.fillStyle='#fff2a066';
-      c.beginPath();c.moveTo(hx,hy-3);c.lineTo(x-30,floor);c.lineTo(x+30,floor);c.lineTo(hx,hy+3);c.closePath();c.fill();
-      c.fillStyle='#fffbe0aa';
-      c.beginPath();c.moveTo(hx,hy-1);c.lineTo(x-12,floor);c.lineTo(x+12,floor);c.lineTo(hx,hy+1);c.closePath();c.fill();
-      c.fillStyle='#fff6c0';c.fillRect(x-30,floor-4,60,4);
-      c.fillStyle='#ffe066';c.fillRect(hx-4,hy-3,6,6);
+    case 'hat':if(!h.deflected)shadow(c,x,20);break;
+    // Signature moves.
+    case 'coin':
+      lane(c,x,t);
+      for(let i=0;i<3;i++){
+        const y=Math.round(h.y-i*9);
+        c.fillStyle='#1a0f1c';c.beginPath();c.arc(x+(i-1)*4,y,6,0,7);c.fill();
+        c.fillStyle=Math.floor(t*12+i)%2?'#ffd34a':'#e8a92e';c.beginPath();c.arc(x+(i-1)*4,y,5,0,7);c.fill();
+        c.fillStyle='#fff4c2';c.fillRect(x+(i-1)*4-2,y-3,2,2);
+      }
+      break;
+    case 'crack':{
+      c.strokeStyle='#fff4c2';c.lineWidth=2;c.beginPath();
+      for(let i=0;i<=6;i++)c.lineTo(x+i*5,floor-4-(i%2?7:0)-Math.sin(t*40+i)*2);
+      c.stroke();
+      c.fillStyle='#d9c3a088';c.fillRect(x-4,floor-4,40,4);
       break;
     }
+    case 'seal':
+      lane(c,x,t);
+      c.fillStyle='#1a0f1c';c.beginPath();c.arc(x,h.y,13,0,7);c.fill();
+      c.fillStyle='#b3261e';c.beginPath();c.arc(x,h.y,12,0,7);c.fill();
+      c.fillStyle='#e2574c';c.beginPath();c.arc(x-2,h.y-2,7,0,7);c.fill();
+      c.fillStyle='#7d1712';c.fillRect(x-4,h.y-1,8,2);c.fillRect(x-1,h.y-4,2,8);
+      break;
+    case 'lance':lane(c,x,t);drawWeapon(c,8,x,h.y,1,Math.PI/2);break;
+    case 'baton':
+      shadow(c,x,18);
+      c.save();c.translate(x,floor-10);c.rotate(t*18);
+      c.fillStyle='#1a0f1c';c.fillRect(-12,-3,24,6);c.fillStyle='#3a3046';c.fillRect(-11,-2,22,4);
+      c.fillStyle='#8a7aa0';c.fillRect(-11,-2,4,4);c.restore();
+      break;
+    case 'bullet':
+      c.fillStyle='#ffcf5966';c.fillRect(x,h.y-1,18,2);
+      c.fillStyle='#fff4c2';c.fillRect(x-3,h.y-2,5,4);
+      break;
+    case 'cash':
+      c.fillStyle='#ff5b4f2e';c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
+      c.save();c.translate(x,h.y);c.rotate(Math.sin(t*6+h.x0)*.6);
+      c.fillStyle='#1a0f1c';c.fillRect(-9,-5,18,10);c.fillStyle='#5fa35a';c.fillRect(-8,-4,16,8);
+      c.fillStyle='#d8e8b0';c.fillRect(-2,-4,4,8);c.restore();
+      break;
+    case 'ring':
+      c.fillStyle='#fff4c2';c.fillRect(x-2,floor-16,4,16);
+      c.fillStyle='#ffcf5966';c.fillRect(x-10,floor-10,20,10);
+      c.strokeStyle='#fff4c2';c.lineWidth=2;c.beginPath();c.ellipse(x,floor-3,14,4,0,0,7);c.stroke();
+      break;
   }
+}
+
+// The charged echo's aura would hide the brim just as it clears the player.
+export function guardForeground(c,b,cam,reduced){
+  if(b?.attack!=='hat')return;
+  for(const h of b.hazards)flyingHat(c,b,h,Math.round(h.x-cam),reduced);
 }
 
 // Mega Man–style vertical health: three defenses, each split into hits.
@@ -93,10 +133,11 @@ export function guardianArt(c,g,cam,t,reduced){
   if(!b||b.state==='free')return;
   const row=rows[b.role];
   const x=Math.round(b.x-cam),state=b.state;
+  const posed=b.family.id==='vigilancia'&&['warn','attack','open'].includes(state);
   let frame=Math.floor(b.stride/11)%4;
   if(state==='warn'||state==='open')frame=1;
   shadow(c,x,30*SCALE);
-  if(state==='warn'&&!reduced&&Math.floor(t*12)%2)fx(c,15,1,x,floor-58*SCALE,44);
+  if(!posed&&state==='warn'&&!reduced&&Math.floor(t*12)%2)fx(c,15,1,x,floor-58*SCALE,44);
   if(state==='down'){
     // Knocked flat: a quarter turn keeps the pixel grid intact.
     c.save();c.globalAlpha=Math.max(0,1-Math.max(0,b.age-1.2)/.7);
@@ -104,10 +145,27 @@ export function guardianArt(c,g,cam,t,reduced){
     if(!reduced)fx(c,10,Math.min(7,Math.floor(b.age*6)),x,floor-30,56);
   }else{
     const jitter=b.flash>0&&!reduced?Math.round(3*Math.sin(b.flash*70)):0;
-    const knock=state==='open'?3:0;
+    const knock=(state==='open'?3:0)+Math.round((b.knock||0)*40);
     if(state==='open'&&Math.floor(t*8)%2){c.save();c.shadowColor=teal;c.shadowBlur=10;}
-    figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);
+    if(posed)guardPose(c,b,x+jitter+knock,floor);
+    else figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);
     if(state==='open'&&Math.floor(t*8)%2)c.restore();
+    if(b.flash>.08&&!posed){
+      c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.7;
+      figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);c.restore();
+    }
+    // The leader carries the role's period weapon and raises it on the tell.
+    if(!posed&&styles[b.role]){
+      const kind=styles[b.role].kind;
+      const attack=state==='warn'?{kind,phase:'wind',t:b.age,wind:b.windup||1}:state==='attack'?{kind,phase:'strike',t:Math.min(b.age,.15),wind:1}:null;
+      enemyGear(c,{role:b.role,facing:b.face,attack,floor},x+jitter+knock,floor,reduced?0:t,cam);
+    }
+    if(b.glance){
+      const u=b.glance.age/.25,gx=Math.round(b.glance.x-cam),gy=Math.round(b.glance.y);
+      c.fillStyle='#fff4c2';c.globalAlpha=1-u;
+      for(let i=0;i<6;i++){const a=i*1.05,d=4+u*12;c.fillRect(Math.round(gx+Math.cos(a)*d)-1,Math.round(gy+Math.sin(a)*d)-1,2,2);}
+      c.globalAlpha=1;
+    }
     if(state==='open'){
       if(!reduced)fx(c,10,loop(t,10),x,floor-58,40);
       const need=needed[g.difficulty??1];
@@ -116,8 +174,8 @@ export function guardianArt(c,g,cam,t,reduced){
     if(state==='break'&&!reduced)fx(c,10,Math.min(7,Math.floor(b.age*7)),x,floor-28,60);
   }
   // Warnings first, then live hazards on top.
-  if(state==='warn')for(const h of b.pending){
-    if(h.kind==='roll')chevrons(c,x-30,floor-16,t);
+  if(state==='warn'||state==='attack'&&b.attack==='letters')for(const h of b.pending){
+    if(h.kind==='roll'&&h===b.pending[0])chevrons(c,x-30,floor-16,t);
     if(h.kind==='shot')chevrons(c,x-30,h.y,t);
     if(h.kind==='sweep'){
       const end=g.area.cols*32;
@@ -126,9 +184,8 @@ export function guardianArt(c,g,cam,t,reduced){
       for(const lx of [end-480-cam,end-304-cam]){c.beginPath();c.moveTo(lx-7,240);c.lineTo(lx+7,240);c.lineTo(lx,232);c.fill();}
     }
     if(h.kind==='drop'&&h.x!==undefined)lane(c,Math.round(h.x-cam),t);
-    if(h.kind==='beam'){c.fillStyle='#fff2a0aa';c.fillRect(x-24,floor-32,10,4);}
     if(h.kind==='flutter'){c.fillStyle=red;c.fillRect(Math.round(h.x0-cam)-3,44,6,6);}
   }
-  for(const h of b.hazards)hazard(c,h,cam,t,b);
+  for(const h of b.hazards)hazard(c,h,cam,t);
   healthBar(c,g,b);
 }

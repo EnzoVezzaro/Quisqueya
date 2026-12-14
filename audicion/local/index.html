@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quisqueya · Sala de escucha</title>
+<style>
+:root{color-scheme:dark;--gold:#ffce77;--mint:#89e7d1}
+body{max-width:830px;margin:auto;padding:4vw;background:#081d2b;color:#f9f2de;font:17px/1.5 system-ui}
+h1{font:2.4em Georgia;margin:.3em 0}h2{font-size:1.1em;color:var(--gold)}header{letter-spacing:.12em;font-size:.76em;color:var(--mint)}
+article{border-top:1px solid #365260;padding:1rem 0}label{display:block;color:var(--mint);font-size:.85em}audio{width:100%;margin-top:.4rem}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem}p{max-width:62ch}
+</style>
+<header>QUISQUEYA · AUDICIÓN LOCAL</header>
+<h1>La Memoria y el reparto</h1>
+<p>Pruebas sintéticas de Kokoro. Las candidatas se escuchan aquí y quedan fuera del juego. Al iniciar una toma se detiene la anterior.</p>
+<main></main>
+<script type="module">
+const element=(parent,tag,text)=>{
+ const node=document.createElement(tag)
+ if(text)node.textContent=text
+ parent.append(node)
+ return node
+}
+function compare(title,words,tracks){
+ const row=element(document.querySelector('main'),'article')
+ element(row,'h2',title)
+ element(row,'p',words)
+ const list=element(row,'section')
+ for(const [name,url] of tracks){
+   const audio=element(element(list,'label',name),'audio')
+   audio.controls=true
+   audio.preload='none'
+   audio.src=url
+   audio.onplay=()=>document.querySelectorAll('audio').forEach(other=>{if(audio!==other)other.pause()})
+ }
+}
+compare('La Memoria · Español','Esta tierra tiene memoria. En canoas talladas de un solo tronco cruzaban el mar hacia las islas vecinas.',['em_alex','ef_dora','em_santa'].map(id=>[id,id+'.mp3']))
+compare('La Memoria · Inglés','This land remembers. In canoes carved from a single trunk they crossed the sea to neighboring islands.',['am_michael','af_heart'].map(id=>[id,id+'.mp3']))
+for(const t of await (await fetch('./tomas.json')).json()){
+ compare(t.who,t.text,[['Juego','/voz/es/'+t.id+'.mp3'],['Candidata',t.id+'.mp3']])
+}
+</script>
+</html>

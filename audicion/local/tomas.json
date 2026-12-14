@@ -1,0 +1,236 @@
+[
+  {
+    "who": "Yaí",
+    "id": "c02.relevo",
+    "voice": {
+      "ef_dora": 0.92,
+      "em_alex": 0.08,
+      "em_santa": 0
+    },
+    "lang": "es",
+    "text": "Aroa, hija, guarda esta vasija. Te enseñaré la ruta que lleva al monte.",
+    "speed": 1,
+    "out": "voice-masters/test-6e10087c6d627476c791b1e5bbc67edf9eb4245a952c3b929e8532b817cae04b.wav"
+  },
+  {
+    "who": "vecina",
+    "id": "c01.vecina.5",
+    "voice": {
+      "ef_dora": 0.78,
+      "em_alex": 0.04,
+      "em_santa": 0.18
+    },
+    "lang": "es",
+    "text": "¡El río está creciendo! Avisa a las familias de las lomas antes de volver a la playa.",
+    "speed": 1,
+    "out": "voice-masters/test-d44d24dfc07ed432750714053b96c4a56470a32b7a89707e8876caefba51bcc5.wav"
+  },
+  {
+    "who": "vecino",
+    "id": "c25.vecino",
+    "voice": {
+      "ef_dora": 0.08,
+      "em_alex": 0.23,
+      "em_santa": 0.69
+    },
+    "lang": "es",
+    "text": "¡Ya empieza el show! Siéntate, que hoy regalan neveras.",
+    "speed": 1,
+    "out": "voice-masters/test-2da5ec2470e61ecf2e0c2d089ce1b436047366e302d8f9e7d9e3b8da1145bfb9.wav"
+  },
+  {
+    "who": "Aroa",
+    "id": "c03.relevo",
+    "voice": {
+      "ef_dora": 0.84,
+      "em_alex": 0.16,
+      "em_santa": 0
+    },
+    "lang": "es",
+    "text": "Dejo una señal al pie de la loma. Desde los cañaverales también se ve.",
+    "speed": 1,
+    "out": "voice-masters/test-2cbacac9410506eb3096cc30bbbc96f6d333b0341a7112580094d77070cc91b2.wav"
+  },
+  {
+    "who": "Inés",
+    "id": "c04.relevo",
+    "voice": {
+      "ef_dora": 0.82,
+      "em_alex": 0.08,
+      "em_santa": 0.1
+    },
+    "lang": "es",
+    "text": "Voy a bordar los demás nombres. Si nos separan, sabremos a quién buscar.",
+    "speed": 1,
+    "out": "voice-masters/test-81a61f5f36eca7062ca6f3adfabc819291966fab5e25bc3f7adddd365a6ad6e4.wav"
+  },
+  {
+    "who": "Tomás",
+    "id": "c05.relevo",
+    "voice": {
+      "ef_dora": 0.04,
+      "em_alex": 0.42,
+      "em_santa": 0.54
+    },
+    "lang": "es",
+    "text": "No sé quién volverá a la costa. Voy a dibujar el camino antes de que se me olvide.",
+    "speed": 1,
+    "out": "voice-masters/test-fb9b28127906debf21443d7e6be312979022fa432f856347d561eabb3fdc216b.wav"
+  },
+  {
+    "who": "Catalina",
+    "id": "c06.relevo",
+    "voice": {
+      "ef_dora": 0.75,
+      "em_alex": 0.2,
+      "em_santa": 0.05
+    },
+    "lang": "es",
+    "text": "Marco la entrada en la carta. Alguien del hato viene a buscar noticias.",
+    "speed": 1,
+    "out": "voice-masters/test-87d57ae6b9c72790819417635ac9084c7e8d18ff4d822198ad384dd37e08e2d8.wav"
+  },
+  {
+    "who": "Simón",
+    "id": "c07.relevo",
+    "voice": {
+      "ef_dora": 0.02,
+      "em_alex": 0.14,
+      "em_santa": 0.84
+    },
+    "lang": "es",
+    "text": "La cuenta dice cuánto vale una res. ¿Dónde se escribe la historia de quien la cuida?",
+    "speed": 1,
+    "out": "voice-masters/test-e0350c30ae1733ba5ffaedad62b56816cbd861f9116636b16b9a7fe2cff177d6.wav"
+  },
+  {
+    "who": "Solange",
+    "id": "c08.relevo",
+    "voice": {
+      "ef_dora": 0.88,
+      "em_alex": 0.02,
+      "em_santa": 0.1
+    },
+    "lang": "es",
+    "text": "Mando una copia al puerto del este. Quiero saber qué leyes rigen allá.",
+    "speed": 1,
+    "out": "voice-masters/test-ee73ef6995c9df4fa7dce009f3edfa3aae355ddb44ad9d574e8ec7e00005cd47.wav"
+  },
+  {
+    "who": "Jacinto",
+    "id": "c10.relevo",
+    "voice": {
+      "ef_dora": 0.06,
+      "em_alex": 0.54,
+      "em_santa": 0.4
+    },
+    "lang": "es",
+    "text": "Guardo este papel junto a la carta de una abuela que todavía espera su libertad.",
+    "speed": 1,
+    "out": "voice-masters/test-9fa07319d08e778b77b8363177363972926ce0860d7e5a586ce4d4c8e7431725.wav"
+  },
+  {
+    "who": "Clara",
+    "id": "c12.relevo",
+    "voice": {
+      "ef_dora": 0.72,
+      "em_alex": 0.12,
+      "em_santa": 0.16
+    },
+    "lang": "es",
+    "text": "Envío la última copia a la sierra. Allí también se decidirá el futuro de la República.",
+    "speed": 1,
+    "out": "voice-masters/test-0922a6a8dc3ca89b8a243baee483e131c5d36919e2307233b2b11205d9965d85.wav"
+  },
+  {
+    "who": "abuela",
+    "id": "c11.vecino",
+    "voice": {
+      "ef_dora": 0.66,
+      "em_alex": 0.06,
+      "em_santa": 0.28
+    },
+    "lang": "es",
+    "text": "Yo tenía doce años cuando lo leyeron en la plaza. Siéntate, que te lo cuento.",
+    "speed": 0.9,
+    "out": "voice-masters/test-7b644f8b4b03d47c7cb4add65376e86e0ad4998956caab1f89a94d9ec939d840.wav"
+  },
+  {
+    "who": "Julián",
+    "id": "c14.relevo",
+    "voice": {
+      "ef_dora": 0.07,
+      "em_alex": 0.33,
+      "em_santa": 0.6
+    },
+    "lang": "es",
+    "text": "Le dejo las cuentas a Ana. Ella conoce a las familias que esperan noticias en el ingenio.",
+    "speed": 1,
+    "out": "voice-masters/test-09c4d62b9d3766046a8303f4694a1ebbb4809903173062f6f28b2e092dd670c4.wav"
+  },
+  {
+    "who": "Ana",
+    "id": "c16.relevo",
+    "voice": {
+      "ef_dora": 0.74,
+      "em_alex": 0.26,
+      "em_santa": 0
+    },
+    "lang": "es",
+    "text": "Berto, guarda esta carta. Por primera vez he tenido miedo de firmarla.",
+    "speed": 1,
+    "out": "voice-masters/test-3fd407016e940e1500836f6f529cb2653df79332e25121336ed33e4c75b7d7f6.wav"
+  },
+  {
+    "who": "Berto",
+    "id": "c18.relevo",
+    "voice": {
+      "ef_dora": 0.12,
+      "em_alex": 0.08,
+      "em_santa": 0.8
+    },
+    "lang": "es",
+    "text": "Elena se lleva las primeras hojas. Su voz en la radio llega más lejos que mi imprenta.",
+    "speed": 1,
+    "out": "voice-masters/test-48d83b2af5b133c4dc68384ef34ebb5b0fa08fa6124318961c5cd4c2ef9a58cc.wav"
+  },
+  {
+    "who": "Elena",
+    "id": "c21.relevo",
+    "voice": {
+      "ef_dora": 0.9,
+      "em_alex": 0.1,
+      "em_santa": 0
+    },
+    "lang": "es",
+    "text": "Luz me pide que salgamos de la cabina. Hay barrios enteros que nunca salen al aire.",
+    "speed": 1,
+    "out": "voice-masters/test-5f098b32e6c2be5784930d306b5fa416b5600ed25d69c871b9c23a60ee209a37.wav"
+  },
+  {
+    "who": "Luz",
+    "id": "c23.relevo",
+    "voice": {
+      "ef_dora": 0.8,
+      "em_alex": 0.2,
+      "em_santa": 0
+    },
+    "lang": "es",
+    "text": "Mar, guarda el original. Una foto de estas páginas puede circular sin fecha ni contexto.",
+    "speed": 1,
+    "out": "voice-masters/test-aa3af7b951b1797f759c97eb190c3b96c15fa040f50c7ba370fdbeb39f8282ac.wav"
+  },
+  {
+    "who": "Mar",
+    "id": "c25.relevo",
+    "voice": {
+      "ef_dora": 0.86,
+      "em_alex": 0.09,
+      "em_santa": 0.05
+    },
+    "lang": "es",
+    "text": "Apagué la pantalla. Mañana volvemos a reunirnos. ¿Qué harías tú con lo que sabemos?",
+    "speed": 1,
+    "out": "voice-masters/test-148a496dad049467646f6fc2184500b4a9d3b44a7d7615ce456734846354868e.wav"
+  }
+]

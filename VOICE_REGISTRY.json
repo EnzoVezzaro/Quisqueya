@@ -1,0 +1,331 @@
+{
+  "model": "Kokoro-82M v1.0 fp16",
+  "synthetic": true,
+  "status": "provisional",
+  "reference": null,
+  "cloning": false,
+  "profiles": {
+    "memoria": {
+      "chapters": [
+        1,
+        2,
+        6,
+        12,
+        14,
+        21,
+        25,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_alex",
+        "speed": 0.96
+      },
+      "en": {
+        "voice": "am_michael",
+        "speed": 0.96
+      }
+    },
+    "Yaí": {
+      "chapters": [
+        1,
+        2
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "vecina": {
+      "chapters": [
+        1
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "vecino": {
+      "chapters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Aroa": {
+      "chapters": [
+        3
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Inés": {
+      "chapters": [
+        4
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Tomás": {
+      "chapters": [
+        5
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Catalina": {
+      "chapters": [
+        6
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Simón": {
+      "chapters": [
+        7
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Solange": {
+      "chapters": [
+        8
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Jacinto": {
+      "chapters": [
+        9,
+        10
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Clara": {
+      "chapters": [
+        11,
+        12
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "abuela": {
+      "chapters": [
+        11
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 0.9
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 0.9
+      }
+    },
+    "Julián": {
+      "chapters": [
+        13,
+        14
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Ana": {
+      "chapters": [
+        15,
+        16
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Berto": {
+      "chapters": [
+        17,
+        18
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "em_santa",
+        "speed": 1
+      },
+      "en": {
+        "voice": "am_fenrir",
+        "speed": 1
+      }
+    },
+    "Elena": {
+      "chapters": [
+        19,
+        20,
+        21
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Luz": {
+      "chapters": [
+        22,
+        23
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    },
+    "Mar": {
+      "chapters": [
+        24,
+        25
+      ],
+      "approvedSample": null,
+      "es": {
+        "voice": "ef_dora",
+        "speed": 1
+      },
+      "en": {
+        "voice": "af_heart",
+        "speed": 1
+      }
+    }
+  }
+}

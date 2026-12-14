@@ -21,7 +21,7 @@ test('Cada ficha tiene un recorrido de luz y dos locuciones',()=>{
   assert.equal(new Set(details.map(path=>path.join())).size,collection.length);
   for(const {id} of collection){
     assert.ok(details[id].length===6&&details[id].every(n=>n>=0&&n<64));
-    for(const lang of ['es','en'])assert.ok(statSync('public/guia/'+lang+id+'.mp3').size>3500);
+    for(const lang of ['es','en'])assert.ok(statSync('public/voz/'+lang+'/museo-'+id+'.mp3').size>3500);
   }
 });
 test('Las 25 comparaciones requieren las dos piezas de su capítulo',()=>{

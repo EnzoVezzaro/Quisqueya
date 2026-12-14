@@ -1,3 +1,4 @@
+import {roadDust} from './vehiculos.js';
 import { TILE, VIEW_W, VIEW_H } from './levels.js';
 import { drawHeroIntro, image, sprite, spriteFlash } from './assets.js';
 import { ENEMY } from './enemies.js';
@@ -273,6 +274,7 @@ export function drawPatana(ctx, tr, camX, t) {
     }
     return;
   }
+  roadDust(ctx,tr.x-camX+tr.w/2,tr.y+tr.h,-1,tr.w/2-12,tr.x);
   sprite(ctx, 'patana', tr.x - camX + tr.w / 2, tr.y + tr.h + 4 + (Math.floor(t * 20) % 2));
 }
 
@@ -348,6 +350,8 @@ export function drawEnemies(ctx, enemies, camX, t) {
     const name = d.frames[Math.floor(e.anim * d.fps) % d.frames.length];
     const opts = { flip: e.facing > 0, rot: e.dying > 0 ? Math.PI : 0 };
     const feet = (e.type === 'S' ? -4 + 4*Math.sin(e.anim*9) : 0) + e.y + e.h + (d.feet ?? 1) + (d.vehicle ? Math.floor(e.anim * 8) % 2 : 0); // vehicles rattle
+    if((d.vehicle||e.type==='T')&&!e.dying&&e.vx)
+      roadDust(ctx,x,e.y+e.h,e.facing,e.w/2-5,e.x);
     sprite(ctx, name, x, feet, opts);
     if (e.flash > 0) spriteFlash(ctx, name, x, feet, opts);
   }

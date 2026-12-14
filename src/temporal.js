@@ -13,6 +13,8 @@ export const refuge=end=>({x:end-350,y:184});
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 // Meet the turtle inside a patch of calm water. The safe bank changes
 // between waves. Both the on-screen prompt and the input use this check.
+export const rescueX=g=>g.area.cols*32-[337,400,206,405][g.round];
+export const rescueRadius=g=>[91,65,52][g.difficulty??1];
 export function inReach(g){
   const w=g.wave,x=g.p.x+9;
   return !!w && Math.abs(x-w.safeX)<=w.radius && Math.abs(x-w.x)<=w.reach && g.p.y>=133;
@@ -43,8 +45,8 @@ export function stormStep(g,dt,pressed,emit,harm){
       if(phase>=2)b.targets.push(px+(px>end-300?-168:168));
     }
     if(state==='wave'){
-      g.wave={x:dir>0?end-594:end-12,dir,safeX:end-[337,400,206,405][phase],
-        radius:[91,65,52][difficulty],reach:[114,88,74][difficulty]};
+      g.wave={x:dir>0?end-594:end-12,dir,safeX:rescueX(g),
+        radius:rescueRadius(g),buffer:0,reach:[114,88,74][difficulty]};
       emit('wave');
     }
     if(state==='open'){
@@ -94,8 +96,11 @@ export function stormStep(g,dt,pressed,emit,harm){
     }
     for(const a of g.shots){
       // A charged shot bends slightly to reach the pearl from either ledge.
-      if(a.full && Math.abs(a.x-b.x)<175 && (b.x-a.x)*a.vx>0)
+      if(a.full && Math.abs(a.x-b.x)<175 && (b.x-a.x)*a.vx>0){
+        // The pearl can pull the echo through the one-way canoe ledge.
+        a.pearlGuide=true;
         a.vy=clamp((b.y-a.y)*6,-225,225);
+      }
       if(Math.hypot(a.x-b.x,a.y-b.y)>a.radius+24)continue;
       g.shots.splice(g.shots.indexOf(a),1);
       b.hit=.19;b.hits+=a.full?3:a.half?2:1;
@@ -110,10 +115,14 @@ export function stormStep(g,dt,pressed,emit,harm){
     const w=g.wave;
     w.x+=dt*dir*(218+phase*31)*[.79,1,1.1][difficulty];
     const gap=Math.abs(px-w.x);
-    if(inReach(g)&&pressed.has('throw')){
+    // Accept a slightly early tap inside the marked water, never a held
+    // action from a previous wave. The turtle must still reach the player.
+    const sheltered=Math.abs(px-w.safeX)<=w.radius&&p.y>=133;
+    w.buffer=!sheltered?0:pressed.has('throw')?.14:Math.max(0,w.buffer-dt);
+    if(inReach(g)&&w.buffer>0){
       enter('open');return;
     }
-    if(gap<22&&py>222)harm(w.x);
+    if(!sheltered&&gap<22&&py>222)harm(w.x);
     if(w.x>end+30||w.x<end-630){
       g.wave=null;enter('miss');
     }

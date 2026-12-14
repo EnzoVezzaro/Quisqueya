@@ -1,3 +1,4 @@
+import {artFile} from './artFiles.js';
 import {cascade} from './molinos.js';
 import {backdropLife} from './fondos.js';
 
@@ -47,7 +48,7 @@ const CELL_W=48,CELL_H=64,STRIDE=[1,4,2,3];
 let townsfolk;
 function sheet(){
   if(townsfolk===undefined)townsfolk=typeof Image==='undefined'?null:
-    Object.assign(new Image(),{src:'./assets/vecinos.png'});
+    Object.assign(new Image(),{src:'./assets/'+artFile('vecinos')});
   return townsfolk?.complete&&townsfolk.naturalWidth?townsfolk:null;
 }
 

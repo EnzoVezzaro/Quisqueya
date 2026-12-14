@@ -93,10 +93,10 @@ export function cue(g,lang,touch){
     bolt:['¡Sal de la franja roja!','Get out of the red strip!'],
     sweep:[jump+' Salta o sube al tablón',jump+' Jump or get on a platform'],
     fan:[fired?'C · Cruza las chispas':'Mira por dónde salen las chispas',fired?'C · Dash through sparks':'Watch the sparks'],
-    wave:near?[key+' ¡Ahora! Mantenlo para cargar',key+' Now! Hold to charge']:['En la luz turquesa, pulsa '+key+' al pasar','Stand in teal, press '+key+' as it passes'],
+    wave:near?['¡Pulsa '+key+' ahora! Mantén para cargar',key+' Now! Hold to charge']:['En la luz, pulsa '+key+' al pasar la tortuga','Stand in teal, press '+key+' as it passes'],
     open:g.power>=1?['Suelta '+key+' al núcleo o usa C en la canoa','Release '+key+' at core or dash into canoe']:
       ['Carga '+key+' hacia el núcleo o C en la canoa','Charge '+key+' at core or dash into canoe'],
-    miss:['Vuelve la ola. Inténtalo otra vez','Another wave. Try again'],
+    miss:['Espera en la luz y pulsa '+key+' al pasar la tortuga','Wait in the light. Press '+key+' as the turtle passes'],
     break:method==='paddle'?['¡A bordo! +2 conchas','Aboard! +2 shells']:['¡Corriente rota! +2 ámbar','Current broken! +2 amber'],
     calm:['¡Contramarea! C devuelve orbes','Undertow! C reflects orbs']
   };

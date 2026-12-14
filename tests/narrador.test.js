@@ -74,17 +74,18 @@ test('No se repite: muertes, recargas y eventos duplicados',()=>{
   assert.equal(emit(again,'TEST',{zone:0,replay:true}),1);
 });
 
-test('El combate pausa la narración y la retoma con calma; la de jefe sí suena',()=>{
+test('El combate y los jefes dejan terminar la frase en curso y retrasan las opcionales',()=>{
   const d=createDirector({lines:[line('a',70),line('jefe',90,{boss:true,on:'BOSS'})]});
   emit(d,'TEST',{zone:0});
-  run(d,1);
-  assert.equal(current(d).line.id,'a');
+  run(d,.3);
   const before=d.active.t;
-  run(d,3,{...calm,combat:true});
-  assert.equal(current(d),null);
-  assert.equal(d.active.t,before);
-  run(d,1);
+  run(d,.4,{...calm,combat:true,airborne:true});
   assert.equal(current(d).line.id,'a');
+  assert.ok(current(d).t>before);
+  run(d,.4,{...calm,boss:true});
+  assert.equal(current(d).line.id,'a');
+  run(d,1,{...calm,boss:true});
+  assert.deepEqual(d.log,[{id:'a',complete:true}]);
   const d2=createDirector({lines:[line('jefe',90,{boss:true,on:'BOSS'}),line('b',70)]});
   emit(d2,'BOSS',{zone:0});emit(d2,'TEST',{zone:0});
   assert.deepEqual(run(d2,6,{...calm,boss:true}),['jefe']);
@@ -109,18 +110,44 @@ test('Lo opcional no empieza en el aire y caduca si el jugador se aleja',()=>{
   assert.equal(story.queue.length,1,'story lines wait');
 });
 
-test('Una línea urgente corta a una opcional al final de su frase, no a mitad',()=>{
-  const d=createDirector({lines:[line('larga',40,{es:'Primera frase bastante larga para ocupar un cue entero de subtítulo. Segunda frase igual de larga que la anterior para otro cue.'}),line('urgente',90,{on:'URG'})],density:0});
+test('Una línea urgente espera a que la anterior termine: nada se corta',()=>{
+  const d=createDirector({lines:[line('larga',40,{es:'Primera frase bastante larga para ocupar un cue entero de subtítulo. Segunda frase igual de larga que la anterior para otro cue.'}),line('urgente',90,{on:'URG'})],density:0,table:{es:{},en:{}}});
   emit(d,'TEST',{zone:0});
   run(d,.5);
   emit(d,'URG',{zone:0});
-  const cue=current(d);
-  assert.equal(cue.line.id,'larga');
-  run(d,cue.length-cue.t-.1);
+  run(d,5.5);
   assert.equal(current(d).line.id,'larga');
-  run(d,3);
-  assert.equal(d.log[0].id,'larga');assert.equal(d.log[0].complete,false);
+  assert.equal(current(d).index,1,'la segunda frase también se oye');
+  run(d,6);
+  assert.equal(d.log[0].id,'larga');assert.equal(d.log[0].complete,true);
   assert.equal(current(d)?.line.id,'urgente');
+});
+
+test('Una línea con voz dura lo que su audio y sus subtítulos siguen el reloj del clip',()=>{
+  const d=createDirector({lines:[line('voz',80,{es:'Primera frase corta. Segunda frase un poco más larga que la primera para partir.'})],table:{es:{voz:10},en:{}}});
+  emit(d,'TEST',{zone:0});
+  update(d,1/30,calm);
+  assert.equal(current(d).line.id,'voz');
+  // Mientras el clip carga (tiempo 0) el subtítulo espera.
+  for(let i=0;i<60;i++)update(d,1/30,{...calm,busy:true,clip:{id:'voz',time:0}});
+  assert.equal(current(d).index,0);assert.ok(current(d).t<.01);
+  update(d,1/30,{...calm,busy:true,clip:{id:'voz',time:9}});
+  assert.equal(current(d).index,current(d).count-1);
+  // El clip sigue sonando más allá de lo previsto: la línea no termina antes.
+  update(d,1/30,{...calm,busy:true,clip:{id:'voz',time:11}});
+  assert.equal(current(d).line.id,'voz');
+  update(d,1/30,calm);
+  assert.equal(current(d),null);
+  assert.equal(d.log[0].complete,true);
+});
+
+test('Ninguna línea nueva empieza mientras el canal de voz está ocupado',()=>{
+  const d=createDirector({lines:[line('a',80)],table:{es:{},en:{}}});
+  emit(d,'TEST',{zone:0});
+  run(d,2,{...calm,busy:true});
+  assert.equal(current(d),null);
+  run(d,.1);
+  assert.equal(current(d).line.id,'a');
 });
 
 test('Densidad: Juego deja solo diálogo e historia; lo omitido se registra',()=>{
@@ -178,4 +205,32 @@ test('Los guiones y manifiestos narrativos coinciden con el guion del juego', as
 
 test('Cada línea presentada como hecho cita una fuente', ()=>{
   assert.deepEqual(script.filter(l=>l.kind==='hecho'&&!l.src).map(l=>l.id),[]);
+});
+
+test('No se arrastra una conversación del poblado a otra zona ni se inicia en un salto difícil',()=>{
+  const d=createDirector({lines:[line('vecina',80)]});
+  emit(d,'TEST',{zone:0,place:[2,6]});
+  run(d,1,{...calm,precision:true});
+  assert.equal(current(d),null);
+  run(d,1,{...calm,x:32*30});
+  assert.equal(d.queue.length,0);
+  assert.equal(d.heard.size,0);
+});
+
+test('Un jefe ya derrotado no se presenta después de la lucha',()=>{
+  const d=createDirector({lines:[line('intro',90,{boss:true})]});
+  emit(d,'TEST',{zone:0});
+  run(d,1,{...calm,boss:true,intense:true});
+  run(d,3);
+  assert.equal(d.heard.size,0);
+  assert.equal(current(d),null);
+});
+
+test('El cambio de idioma reinicia el reloj de la línea y respeta la nueva duración',()=>{
+  const d=createDirector({lines:[line('turno',80)],table:{es:{turno:8},en:{turno:3}}});
+  emit(d,'TEST',{zone:0});
+  run(d,5);
+  update(d,1/60,{...calm,lang:1});
+  assert.equal(current(d).text,'turno en.');
+  assert.ok(d.active.elapsed<.1);
 });

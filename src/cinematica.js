@@ -1,10 +1,10 @@
 // Cinematic timeline. A reel is a list of shots; each shot names its art and
 // the script lines spoken over it. Timing is computed from the text of the
 // current language, so Spanish and English reels can differ in length without
-// any hard-coded seconds. Recorded narration can later replace cueTime with
-// the measured length of each clip (NARRATION_AUDIO_MANIFEST.json).
+// any hard-coded seconds. A voiced line lasts exactly as long as its clip
+// (src/vozDuracion.js), shared among its subtitles by length.
 import {byId,words,opensAct,actOf} from './guion.js';
-import {split,cueTime} from './narrador.js';
+import {split,timings} from './narrador.js';
 
 const BREATH=.35;
 export function reel(shots,lang){
@@ -16,12 +16,14 @@ export function reel(shots,lang){
     for(const id of shot.lines||[]){
       const line=byId.get(id);
       if(!line)throw new Error('Unknown line '+id);
-      for(const text of split(words(line,lang))){
+      const texts=split(words(line,lang)),lineStart=t,first=cues.length;
+      for(const [i,d0] of timings(id,texts,lang).entries()){
         // A title card holds long enough to be read twice.
-        const d=shot.title?Math.max(3.8,cueTime(text)):cueTime(text);
-        cues.push({id,line,text,start:t,end:t+d,shot:out.length});
+        const d=shot.title?Math.max(3.8,d0):d0;
+        cues.push({id,line,text:texts[i],start:t,end:t+d,shot:out.length,lineStart});
         t+=d;
       }
+      for(const c of cues.slice(first))c.lineEnd=t;
       t+=BREATH;
     }
     t=Math.max(t+(shot.tail??.6),start+(shot.min??0));
@@ -76,7 +78,7 @@ export function passage(z){
   return shots;
 }
 export const ending=[
-  {art:'ending',lines:['c25.relevo'],lead:1},
-  {art:'ending',lines:['final.preguntas']},
+  {art:'ending',label:['FICCIÓN · 2026 · LA ASAMBLEA','FICTION · 2026 · THE ASSEMBLY'],lines:['c25.relevo'],lead:1},
+  {art:'ending',label:['FICCIÓN · 2026 · LA ASAMBLEA','FICTION · 2026 · THE ASSEMBLY'],lines:['final.preguntas']},
   {art:'cover',lines:['final.memoria'],title:true,lead:1.2,tail:2.4}
 ];

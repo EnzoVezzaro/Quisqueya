@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {areas} from '../src/isla.js';
-import {create, update, serialize} from '../src/conuco.js';
+import {create, update, serialize, canBoard} from '../src/conuco.js';
 import {surface} from '../src/travesia.js';
 
 // Input traces sampled at 60 Hz with normal gravity and damage enabled.
 // Each token holds its listed actions for N ticks, releasing jump and dash
 // on the final tick so consecutive jumps create real rising edges.
-// X stays down. No state is injected between the spawn and the exit.
+// X stays down except when boarding in the mangroves. No state is injected between the spawn and the exit.
 import {runKeys} from './recorrido.js';
 for(const [zone,area] of areas.entries()) {
   test(area.name[0]+' · seis objetivos, archivo, control y salida',()=>{
@@ -86,19 +86,90 @@ test('Desde el descanso del manglar se puede remar o nadar bajo las raíces',()=
         previous=held;
       }
     }
+    for(let i=0;i<300&&!canBoard(g);i++)hold(1);
+    hold(1,'throw');
+    assert.ok(g.p.riding);
     if(dive) {
+      const moored=g.canoe.x;
       hold(130,'down');
       assert.ok(g.p.swim && g.p.y>surface(g.area,g.p.x+9));
       hold(30);
+      assert.ok(g.p.swim&&!g.p.riding);
+      assert.equal(g.canoe.x,moored);
     } else {
       hold(88);
       hold(10,'dash');
       assert.ok(g.p.boat && g.p.y+40===surface(g.area,g.p.x+9));
       hold(23);
+      hold(10,'dash');
+      assert.equal(g.bits,15);
     }
-    hold(10,'dash');
-    assert.equal(g.bits,15);
     assert.equal(g.health,5);
-    assert.ok(g.p.boat);
+    assert.equal(g.p.boat,!dive);
   }
+});
+
+// Move from the entrance past the first red fish without changing state.
+function passFish(action,zone=2) {
+  const g=create(areas[zone],zone),events=[];
+  let last=new Set();
+  for(let i=0;i<355;i++){
+    const held=new Set(['right']);
+    if(zone===4&&canBoard(g))held.add('throw');
+    if(action==='throw'&&i>=199&&i<212)held.add('throw');
+    if(action==='down'&&i>=222)held.add('down');
+    const pressed=new Set([...held].filter(key=>!last.has(key)));
+    update(g,1/60,held,pressed,event=>events.push(event));
+    last=held;
+  }
+  return {g,events};
+}
+
+test('El pez rojo hiere una sola vez al cruzarlo nadando',()=>{
+  const {g,events}=passFish();
+  assert.equal(events.filter(e=>e==='hit').length,1);
+  assert.equal(g.health,4);
+  assert.ok(g.p.x>g.threats[0].x+g.threats[0].offset);
+});
+
+test('Soltar X a flote elimina al pez rojo y conserva la captura de pesca',()=>{
+  const {g,events}=passFish('throw');
+  assert.ok(events.includes('quickShot'));
+  assert.ok(g.threats[0].dead);
+  assert.equal(g.health,5);
+  assert.equal(g.bits,1);
+  assert.ok(create(areas[2],2,serialize(g)).threats[0].dead);
+});
+
+test('Se puede pasar bajo el pez buceando o por encima en canoa',()=>{
+  for(const [action,zone] of [['down',2],[null,4]]){
+    const {g,events}=passFish(action,zone);
+    assert.ok(g.p.x>g.threats[0].x+24);
+    assert.ok(!g.threats[0].dead);
+    assert.ok(!events.includes('hit'));
+    assert.ok(zone===4?g.p.boat:g.p.swim);
+  }
+});
+
+test('La canoa exige una pulsación nueva y queda en el agua al saltar',()=>{
+  const g=create(areas[4],4),events=[];
+  let last=new Set();
+  function tick(...keys){
+    const held=new Set(keys);
+    update(g,1/60,held,new Set(keys.filter(k=>!last.has(k))),e=>events.push(e));
+    last=held;
+  }
+  for(let i=0;i<120&&!g.p.swim;i++)tick('right','throw');
+  assert.ok(g.p.swim&&!g.p.boat);
+  tick();
+  events.length=0;
+  for(let i=0;i<15;i++)tick('throw');
+  tick();
+  assert.ok(g.p.boat);
+  assert.equal(g.power,0);
+  assert.ok(!events.includes('quickShot'));
+  const x=g.canoe.x;
+  for(let i=0;i<65;i++)tick('right','jump');
+  assert.equal(g.canoe.x,x);
+  assert.ok(!g.p.riding&&g.p.x>x+64);
 });

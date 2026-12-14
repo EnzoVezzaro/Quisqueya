@@ -66,3 +66,18 @@ test('Malla GLB · movimiento, transparencia, centro y encuadre en ambos giros',
     assert.notDeepEqual(pixels,first);
   }
 });
+
+test('Una pulsación justo antes de que llegue la tortuga se conserva en el refugio',()=>{
+  const g=arena(),events=[];
+  let tapped=false;
+  for(let i=0;i<420&&!events.includes('rescue');i++){
+    const w=g.wave,keys=new Set();
+    if(!tapped&&w&&w.x>=g.p.x+9-w.reach-18){
+      assert.ok(w.x<g.p.x+9-w.reach);
+      keys.add('throw');tapped=true;
+    }
+    update(g,1/60,keys,keys,e=>events.push(e));
+  }
+  assert.ok(tapped&&events.includes('rescue'));
+  assert.equal(g.round,0);
+});

@@ -1,17 +1,19 @@
+import {duckActor,legs} from './agacharse.js';
 import {drawMill} from './molinos.js';
+import {bridgeVehicle} from './vehiculos.js';
 import {distantLife,flight} from './vida.js';
 import {stamp} from './estampas.js';
 import {artFile} from './artFiles.js';
 import {drawArt} from './ancestralArt.js';
 
-import {atmosphere,terrain,ledge} from './isla.js';
+import {atmosphere,terrain,ledge,dawnPanorama} from './isla.js';
 import {sceneryPlan as chapters,generations} from './generaciones.js';
 export {eraCast} from './generaciones.js';
 
 const W=640,H=384;
 const scenery = new Map();
 const surfaces=[];
-let cast,icons,ledges;
+let cast,icons,ledges,tank;
 let loading;
 
 async function read(file) {
@@ -36,14 +38,32 @@ function crop(img,x,y,w,h,dw,dh,key=false) {
   return tile;
 }
 
+// Only retain the latest three historical scenes. The island already owns llegada.
+const pending=new Map();
+const retryAt=new Map();
+export function requestPanorama(zone){
+  const name=chapters[zone-6]?.[0];
+  if(!name||name==='llegada'||scenery.has(name)||Date.now()<retryAt.get(name))return;
+  if(pending.has(name))return pending.get(name);
+  const task=read(artFile(name)).then(img=>{
+    const canvas=crop(img,0,0,img.width,img.height,Math.round(H*img.width/img.height),H);
+    scenery.set(name,canvas);
+    if(scenery.size>3)scenery.delete(scenery.keys().next().value);
+    retryAt.delete(name);
+  }).catch(()=>{
+    retryAt.set(name,Date.now()+15000);
+  }).finally(()=>pending.delete(name));
+  pending.set(name,task);
+  return task;
+}
+function panorama(zone){
+  requestPanorama(zone);
+  return scenery.get(chapters[zone-6]?.[0])||dawnPanorama();
+}
+
 async function prepare() {
-  const names=[...new Set(chapters.map(c=>c[0]))];
-  await Promise.all(names.map(async name=>{
-    const img=await read(artFile(name));
-    scenery.set(name,crop(img,0,0,img.width,img.height,Math.round(H*img.width/img.height),H));
-  }));
   const [walls,beams,actors,marks]=await Promise.all(['terrain','ledges','generaciones','era-icons'].map(name=>read(artFile(name))));
-  ledges=await read(artFile('cornisas'));
+  [ledges,tank]=await Promise.all([read(artFile('cornisas')),read('tanque.png')]);
   cast=actors;
   icons=marks;
   // Natural ground is supplied by the opening chapter.
@@ -84,14 +104,96 @@ function cell(c,index,x,feet,face,top=0,bottom=52) {
   c.restore();
 }
 
-export function echoActor(c,z,x,y,face,frame) {
+export function crouchActor(c,z,x,y,face,frame,release){
+  duckActor(c,cast,generations[z],x,y,face,frame,release);
+}
+
+// Aimed casts: lift the outstretched arms out of a cast cell and swing them
+// from the shoulder. The arms are the pixels in the reaching band that lie
+// beyond the body's front edge: the idle pose's for the later generations,
+// the torso just below the band for Yaí, whose idle hands meet at the chest.
+const splits=new Map();
+function armSplit(index,row){
+  if(splits.has(index))return splits.get(index);
+  const sheet=document.createElement('canvas');
+  sheet.width=64;sheet.height=104;
+  const k=sheet.getContext('2d',{willReadFrequently:true});
+  k.drawImage(cast,index%8*64,Math.floor(index/8)*52,64,52,0,0,64,52);
+  if(row)k.drawImage(cast,0,Math.floor(row/8)*52,64,52,0,52,64,52);
+  const px=k.getImageData(0,0,64,104).data;
+  const solid=(x,y)=>px[(y*64+x)*4+3]>0;
+  const front=(y,from=0)=>{for(let x=63;x>=0;x--)if(solid(x,y+from))return x;return -1;};
+  const reach=[];
+  for(let y=6;y<=30;y++)reach[y]=front(y);
+  const far=Math.max(...reach.slice(6));
+  const band=[];
+  for(let y=6;y<=30;y++)if(reach[y]>=far-5)band.push(y);
+  const top=band[0]-1,bottom=band.at(-1)+1;
+  let edge=-1;
+  if(row)for(let y=top;y<=bottom;y++)edge=Math.max(edge,front(y,52));
+  else for(let y=bottom+1;y<=bottom+3;y++)edge=Math.max(edge,front(y));
+  const pivotX=edge+1,pivotY=top+2;
+  const body=document.createElement('canvas'),arm=document.createElement('canvas');
+  body.width=arm.width=64;body.height=arm.height=52;
+  const bk=body.getContext('2d'),ak=arm.getContext('2d');
+  bk.drawImage(sheet,0,0,64,52,0,0,64,52);
+  ak.drawImage(sheet,0,0,64,52,0,0,64,52);
+  // Keep only the band beyond the pivot in the arm; cut it from the body.
+  const w=64-pivotX,h=bottom-top+1;
+  bk.clearRect(pivotX,top,w,h);
+  ak.clearRect(0,0,64,top);ak.clearRect(0,bottom+1,64,52);ak.clearRect(0,top,pivotX,h);
+  let handY=0,count=0;
+  for(const y of band)if(reach[y]>=far-1){handY+=y;count++;}
+  const split={body,arm,pivotX,pivotY,hand:[far,handY/count]};
+  splits.set(index,split);
+  return split;
+}
+// Arms swing up to vertical and down to 50 degrees, past which they would
+// cross the body; the echo itself still flies along the full aim.
+const armAngle=aim=>Math.max(-Math.PI/2,Math.min(.87,Math.atan2(aim[1],Math.abs(aim[0]))));
+const aims=aim=>aim&&aim[1]!==0;
+function aimedCell(c,index,row,x,feet,face,aim,bottom=52){
+  const s=armSplit(index,row);
+  c.save();
+  c.translate(Math.round(x),Math.round(feet));
+  if(face<0)c.scale(-1,1);
+  c.imageSmoothingEnabled=false;
+  c.drawImage(s.body,0,0,64,bottom,-32,-50,64,bottom);
+  c.translate(s.pivotX-32,s.pivotY-50);
+  c.rotate(armAngle(aim));
+  c.drawImage(s.arm,-s.pivotX,-s.pivotY);
+  c.restore();
+}
+function castCell(z,frame){
+  const row=generations[z]*8;
+  const casting=(frame>=4&&frame<=6)||frame===8||frame>=17;
+  if(!casting)return null;
+  return row===0?(frame<7?frame:5):row+7;
+}
+// Where the leading hand ends up for an aimed cast, from the feet pivot.
+export function aimHand(z,frame,face,aim){
+  return aims(aim)?handAt(z,frame,face,aim):null;
+}
+// The leading hand of any cast pose, level or aimed, from the feet pivot.
+export function handAt(z,frame,face,aim){
+  const index=castCell(z,frame);
+  if(index==null||!cast)return null;
+  const s=armSplit(index,generations[z]*8),a=aims(aim)?armAngle(aim):0;
+  const dx=s.hand[0]-s.pivotX,dy=s.hand[1]-s.pivotY;
+  const hx=s.pivotX+Math.cos(a)*dx-Math.sin(a)*dy,hy=s.pivotY+Math.sin(a)*dx+Math.cos(a)*dy;
+  return [(hx-32)*face,hy-50];
+}
+
+export function echoActor(c,z,x,y,face,frame,aim) {
   const row=generations[z]*8;
   const casting=(frame>=4&&frame<=6)||frame===8||frame>=17;
   const flying=frame===7||frame===8;
   const upper=row+(row===0?(frame<7?frame:casting?5:2):casting?7:6);
+  const aimed=casting&&aims(aim);
   if(frame<7){
     const lean=row===0?0:[2,1,0,0,-2,0,-2][frame];
-    cell(c,upper,x+lean*face,y,face);
+    if(aimed)aimedCell(c,upper,row,x+lean*face,y,face,aim);
+    else cell(c,upper,x+lean*face,y,face);
     return;
   }
   const step=(frame-9)%4;
@@ -103,7 +205,8 @@ export function echoActor(c,z,x,y,face,frame) {
     drawArt(c,flying?'jump':'run',x,y,48,face,step/12);
     c.restore();
   }else cell(c,row+(flying?5:1+step),x,y,face,cut);
-  cell(c,upper,x,y-bob,face,0,31);
+  if(aimed)aimedCell(c,upper,row,x,y-bob,face,aim,31);
+  else cell(c,upper,x,y-bob,face,0,31);
 }
 
 const airborne={dash:0,fall:1,climb:2};
@@ -211,7 +314,7 @@ function detail(c,kind,cam,t) {
 
 // A window onto the chapter's panorama, at half scale, for menus.
 export function eraScenery(c,z,x,y,w,h) {
-  const plan=chapters[z-6],img=plan&&scenery.get(plan[0]);
+  const plan=chapters[z-6],img=plan&&panorama(z);
   if(!img)return false;
   const sw=Math.min(img.width,w*2),sx=Math.round((img.width-sw)*plan[1]);
   c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
@@ -222,7 +325,8 @@ export function eraScenery(c,z,x,y,w,h) {
 
 export function eraBackground(c,z,cam,t,worldWidth) {
   const [file,focus,,kind]=chapters[z-6];
-  const img=scenery.get(file);
+  const img=panorama(z);
+  if(img===dawnPanorama()&&file!=="llegada"){c.drawImage(img,0,0);return;}
   if(!img)return;
   c.save();
   c.imageSmoothingEnabled=false;
@@ -232,6 +336,7 @@ export function eraBackground(c,z,cam,t,worldWidth) {
   c.drawImage(img,-left,0);
   c.save();c.translate(-left,0);
   drawMill(c,img,file,t);
+  if(file==='bg_puente')bridgeVehicle(c,tank,t);
   distantLife(c,file,t,img);
   c.restore();
   flight(c,file,t,left);
@@ -284,5 +389,55 @@ export function eraPlatform(c,z,x,y,width,ground) {
     c.drawImage(beam,251,0,21,20,x+width-cap,y,cap,20);
   }
   c.fillStyle=light;c.fillRect(x,y,width,2);
+  c.restore();
+}
+
+// Cut each costume once. The overlap at the hinge closes the seam as
+// the forearm turns. Keep the original lower-body animation throughout.
+const fanCells=new Map();
+function fanLayers({hero,rig}){
+  if(fanCells.has(hero))return fanCells.get(hero);
+  const [px,,top,bottom]=rig;
+  const tile=document.createElement('canvas');
+  tile.width=128;tile.height=52;
+  const k=tile.getContext('2d'),sx=(hero?7:5)*64;
+  k.drawImage(cast,sx,hero*52,64,52,0,0,64,52);
+  k.drawImage(tile,px-1,top,65-px,bottom-top,64+px-1,top,65-px,bottom-top);
+  k.clearRect(px+1,top,63-px,bottom-top);
+  fanCells.set(hero,tile);
+  return tile;
+}
+export function fanActor(c,z,x,y,face,frame,duck,pose){
+  const {hero,rig,angle,reach,lift,tuck}=pose;
+  const row=hero*8,air=frame===8,step=(frame-17)%4;
+  const cut=duck>1?32:31;
+  if(duck>1){
+    c.save();c.translate(Math.round(x),Math.round(y));c.scale(face,1);
+    legs(c,hero,duck);c.restore();
+  }else if(!duck&&(air||frame>=17)){
+    const start=cut+lift;
+    if(hero)cell(c,row+(air?5:1+step),x,y,face,start);
+    else{
+      c.save();c.beginPath();c.rect(x-36,y-50+start,72,23);c.clip();
+      drawArt(c,air?'jump':'run',x,y,48,face,air?0:step/12);c.restore();
+    }
+  }else cell(c,row+(hero?7:5),x,y,face,cut);
+  if(tuck){
+    cell(c,row+(hero?6:2),x,y+lift,face,0,cut);
+    return;
+  }
+  const tile=fanLayers(pose),[px,py]=rig;
+  c.save();c.imageSmoothingEnabled=false;
+  c.translate(Math.round(x)+reach*face,Math.round(y)+lift);c.scale(face,1);
+  // Anchor the belt to the legs even when the shoulders lean forward.
+  c.drawImage(tile,0,0,64,py,-32,-50,64,py);
+  c.save();
+  const waist=cut-50;
+  const shear=reach/(cut-py);
+  c.transform(1,0,-shear,1,waist*shear-reach,0);
+  c.drawImage(tile,0,py,64,cut-py,-32,py-50,64,cut-py);
+  c.restore();
+  c.translate(px-32,py-50);c.rotate(angle);
+  c.drawImage(tile,64,0,64,52,-px,-py,64,52);
   c.restore();
 }

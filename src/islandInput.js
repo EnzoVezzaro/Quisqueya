@@ -1,5 +1,5 @@
 import {held,pressed,press,release,bindTouchPad,isTouch} from './input.js';
-const map=['jump','throw','dash','next','prev',null,null,null,'pause','start',null,null,'up','down','left','right'];
+const map=['jump','throw','dash','next','prev','strike',null,null,'pause','start',null,null,'up','down','left','right'];
 let last=new Set(),blocked=false;
 export function setup(canvas,tap) {
   bindTouchPad(document.getElementById('pad'));

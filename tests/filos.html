@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><base href="../"><meta charset="utf-8">
+<title>Quisqueya · Animaciones de combate</title>
+<style>
+body{background:#0a162e;color:#fff2cc;font:14px system-ui;margin:8px}
+button,select{font:inherit;padding:5px;margin:2px}
+canvas{display:block;margin-top:6px;width:min(100%,960px);image-rendering:pixelated}
+</style>
+<select aria-label="Arma"></select><button>Pausar</button>
+<label><input type="checkbox" checked> Cámara lenta</label>
+<canvas width="640" height="1045"></canvas>
+<script type="module">
+import {loadEraArt,fanActor} from '../src/eraArt.js'
+import {loadArt} from '../src/ancestralArt.js'
+import {loadArms,wielded,missile,strike} from '../src/armas.js'
+import {ranged,strokes,weaponPose} from '../src/cuchillos.js'
+import {generations,eraCast} from '../src/generaciones.js'
+import {arms} from '../src/equipo.js'
+import {create} from '../src/conuco.js'
+import {areas} from '../src/isla.js'
+const select=document.querySelector('select'),button=document.querySelector('button')
+const slow=document.querySelector('input'),c=document.querySelector('canvas').getContext('2d')
+for(const id of arms.keys())select.add(new Option(arms[id][0],id))
+select.value='14'
+let paused=false,time=0,last=0
+button.onclick=()=>{paused=!paused;button.textContent=paused?'Reanudar':'Pausar'}
+await Promise.all([loadEraArt(),loadArt(),loadArms()])
+const rows=Array.from({length:15},(_,i)=>{
+  const z=generations.indexOf(i),g=create(areas[0],z)
+  g.gear.arm=16;g.gear.arms|=1<<16;g.threats=[];g.p.face=1;g.p.y=160
+  strike(g,.001,new Set(['strike']),new Set(),()=>{})
+  return g
+})
+function paint(now){
+  if(!paused)time+=Math.min(50,now-last)/(slow.checked?4:1)
+  last=now
+  const id=+select.value,duration=ranged[id]?.[0]??(id===16 ? .3 : .26)
+  c.clearRect(0,0,640,1045)
+  c.fillStyle='#ffe5a1';c.font='12px system-ui'
+  for(const [i,label] of ['En vivo','Inicio','Extensión','Recogida','Salto','Carrera','Agachado'].entries())c.fillText(label,62+i*82,16)
+  for(const [i,g] of rows.entries()){
+    const y=i*68+89
+    c.fillStyle=i%2?'#344865':'#263955';c.fillRect(0,y-66,640,68)
+    c.fillStyle='white';c.fillText(eraCast[g.zone],2,y-18)
+    const phases=[time/(duration*1000)%1,ranged[id] ? 0 : .13,strokes[id]?.[2][0]??ranged[id]?.[1]??.19,.88,.38,.5,.45]
+    for(const [j,u] of phases.entries()){
+      const x=80+82*j,face=j===5?-1:1,duck=j===6?4:0,frame=j===5?17:j===4?8:5
+      const s=g.swing={id,face,aim:j===4?[.707,-.707]:[face,0],duration,age:u*duration}
+      const p=weaponPose(g.zone,s,frame,duck,false)
+      if(id===16&&j<=2&&s.age<.094)for(const a of g.shots){
+        missile(c,{...a,y:y-24+a.vy*s.age,life:.7-s.age},x+14+a.vx*s.age,0,false)
+      }
+      fanActor(c,g.zone,x,y,face,frame,duck,p)
+      wielded(c,g,x,y,p.hand,false,p)
+    }
+  }
+  requestAnimationFrame(paint)
+}
+requestAnimationFrame(paint)
+</script></html>

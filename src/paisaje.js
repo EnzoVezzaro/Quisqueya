@@ -1,31 +1,36 @@
+import {duckFrame,drop} from './agacharse.js';
 import {collection,owned,companionId,selected,countPieces,comparison} from './museo.js';
 import {present,reveal} from './vitrina.js';
 import {speakingPiece} from './vozMuseo.js';
-import {courier,contact,lookout,carried,handoff} from './carta.js';
+import {courier,contact,lookout,handoff} from './carta.js';
 import {drawCover} from './portada.js';
 import {scaleArt,scaleHint} from './tributoArt.js';
 import {destination} from './visitas.js';
 import {surface} from './travesia.js';
 import {stormArt,cue} from './tempestArt.js';
-import {guardianArt} from './guardianArt.js';
+import {guardianArt,guardForeground} from './guardianArt.js';
 import {quemaArt} from './quemaArt.js';
 import {lampArt} from './vigilanciaArt.js';
 import {guardianHint,guardianName,needed} from './guardian.js';
-import {memoryArt,stamp,fx,trim,loop,encounterArt,companion,bead} from './estampas.js';
-import {pose,aura,palms,focusLight,drawEcho} from './eco.js';
+import {memoryArt,stamp,fx,trim,loop,encounterArt,companion,bead,higuero,remera} from './estampas.js';
+import {pose,aura,palms,focusLight,drawEcho,echoEnd} from './eco.js';
+import {weaponPose} from './cuchillos.js';
+import {stowed,wielded,missile,effects,armourLayer,dress,weaponIcon,armorIcon,itemArt} from './armas.js';
+import {arms,armors,kinds,shelf,weaponOf,armorOf,owns,wears} from './equipo.js';
+import {weaponRects} from './armasAtlas.js';
 import {emblem} from './insignias.js';
-import {catalog,chapter,price,colors,maxHP} from './forja.js';
+import {catalog,chapter,price,colors,maxHP,targetY} from './forja.js';
 import {records,sourceEntry} from './fuentes.js';
 import {finds,talents} from './legado.js';
-import {inReach} from './temporal.js';
-import {echoActor,eraIcon,eraCast,eraActor,eraBackground,eraPlatform,eraNeighbor,eraScenery} from './eraArt.js';
+import {inReach,rescueX,rescueRadius} from './temporal.js';
+import {fanActor,handAt,crouchActor,echoActor,eraIcon,eraCast,eraActor,eraBackground,eraPlatform,eraNeighbor,eraScenery} from './eraArt.js';
 import {network,hint,goalInfo,challenge} from './siglos.js';
 import {drawArt} from './ancestralArt.js';
 import {drawWorld,drawArrival,drawLand,islandScenery} from './isla.js';
-import {missions,nearest} from './conuco.js';
+import {missions,nearest,canBoard} from './conuco.js';
 import {drawOptions} from './opciones.js';
 import {drawReel,narrationBox,drawTranscript,voicePages} from './escenas.js';
-import {actOf,opensAct} from './guion.js';
+import {actOf,opensAct,byId,coastCards} from './guion.js';
 import {drawFaces} from './rostrosVista.js';
 import {chapterFaces,forZone} from './rostros.js';
 import {people} from './rostrosData.js';
@@ -103,6 +108,76 @@ function panelPlate(x,y,w,h) {
   rect(x+1,y,w-2,1,'#2b5266');rect(x+1,y+h-1,w-2,1,'#0e2636');
   trim(c,x,y,w,h);
 }
+// Side plates under the HUD share the top strip's ink and gold corners:
+// an icon well, a small gold label and the state in its own colour.
+const amber='#ff9162';
+function iconWell(x,y,color){
+  rect(x,y,20,20,'#030d18');
+  rect(x,y,20,1,'#1d3d50');rect(x,y+19,20,1,'#020810');
+  rect(x+1,y+1,1,18,color+'55');
+}
+function glyph(kind,x,y,color,lost){
+  c.fillStyle=color;
+  const px=(a,b,w=1,h=1)=>c.fillRect(x+a,y+b,w,h);
+  if(kind==='letter'){
+    px(2,4,12,9);c.fillStyle='#030d18';px(3,5,10,7);c.fillStyle=color;
+    for(let i=0;i<5;i++){px(3+i,5+i);px(12-i,5+i);}
+    c.fillStyle=lost?'#5b2a33':'#e0453a';px(7,9,3,2);
+  }else if(kind==='relay'){
+    px(3,2,10,2);px(3,13,10,2);
+    for(let i=0;i<4;i++){px(4+i,4+i,8-2*i,1);px(4+i,12-i,8-2*i,1);}
+  }else if(kind==='escort'){
+    px(3,3,3,3);px(2,7,5,6);px(10,4,3,3);px(9,8,5,5);
+  }else if(kind==='verify'){
+    // A phone with a check on its screen: verify before forwarding.
+    px(4,0,8,16);c.fillStyle='#030d18';px(5,2,6,11);c.fillStyle=color;px(7,14,2,1);
+    px(5,8);px(6,9);px(7,10);px(8,9);px(9,8);px(10,7);px(10,6);
+  }else{
+    // An eye for public attention: outline, light sclera, iris and pupil.
+    const span=[[5,6],[3,10],[2,12],[1,14],[1,14],[2,12],[3,10],[5,6]];
+    span.forEach(([a,n],i)=>px(a,4+i,n,1));
+    c.fillStyle=cream;
+    span.slice(1,-1).forEach(([a,n],i)=>px(a+1,5+i,n-2,1));
+    c.fillStyle=color;px(6,5,4,6);c.fillStyle='#030d18';px(7,6,2,4);
+    c.fillStyle='#ffffff';px(7,6);
+  }
+  if(lost){c.fillStyle=red;for(let i=0;i<14;i++)c.fillRect(x+1+i,y+1+i,2,1);}
+}
+function bonusPlate(g,lang,t){
+  const a=g.link,label=challenge(g,lang),lost=!a.clean;
+  const color=lost?red:a.watched?amber:sea;
+  const w=Math.max(150,label.length*8+44),x=10,y=94;
+  panelPlate(x,y,w,32);
+  iconWell(x+5,y+6,color);
+  const shake=a.watched&&!lost?Math.round(Math.sin(t*38)):0;
+  glyph(a.kind,x+7+shake,y+8,color,lost);
+  text(lang?'BONUS':'BONO',x+31,y+5,7,gold,'left');
+  text(label,x+31,y+15,8,color,'left');
+  // A thin track along the bottom: the relay's time or the letter's exposure.
+  const share=lost?0:a.kind==='relay'?a.seconds/7:a.kind==='letter'?1-Math.min(1,a.exposure/.76):1;
+  if(a.kind==='relay'||a.kind==='letter'){
+    rect(x+31,y+27,w-37,2,'#0b2233');
+    rect(x+31,y+27,Math.round((w-37)*share),2,share<.35?red:color);
+  }
+}
+function focusPlate(focus,lang,t){
+  const x=10,y=130,w=150,low=focus<35;
+  const color=low?red:sea;
+  panelPlate(x,y,w,32);
+  iconWell(x+5,y+6,color);
+  glyph('focus',x+7,y+8,low&&Math.floor(t*4)%2?amber:color,false);
+  text(lang?'FOCUS':'ATENCIÓN',x+31,y+5,7,gold,'left');
+  text(String(Math.floor(focus)),x+w-13,y+5,7,cream,'right');
+  // Twenty segments of five points each, the last one partly lit.
+  for(let i=0;i<20;i++){
+    const sx=x+31+i*5,fill=Math.max(0,Math.min(1,(focus-i*5)/5));
+    rect(sx,y+16,4,9,'#0b2233');
+    if(fill>0){
+      rect(sx,y+16+Math.round(9*(1-fill)),4,Math.round(9*fill),color);
+      rect(sx,y+16+Math.round(9*(1-fill)),4,1,'#e8fff9');
+    }
+  }
+}
 function keycap(x,y,key,label) {
   rect(x,y,11,11,'#0e3442');rect(x+1,y+1,9,8,'#164c58');rect(x,y+10,11,1,'#020a12');
   text(key,x+6,y+2,7,cream);
@@ -176,8 +251,8 @@ function pauseMenu(s) {
     if(icon==='face'&&s.newFaces&&!on)bead(c,x+316,mid,'#3fcfc0',true);
   });
   // Controls as key caps, as in the top bar.
-  const keys=touch?[['A',pick('SALTA','JUMP')],['C',pick('IMPULSO','DASH')],['B',pick('ACCIÓN','ACTION')]]
-    :[['Z',pick('SALTA','JUMP')],['C',pick('IMPULSO','DASH')],['X',pick('ACCIÓN','ACTION')],['P',pick('SEGUIR','RESUME')]];
+  const keys=touch?[['A',pick('SALTA','JUMP')],['C',pick('IMPULSO','DASH')],['B',pick('ACCIÓN','ACTION')],['V',pick('ARMA','WEAPON')]]
+    :[['Z',pick('SALTA','JUMP')],['C',pick('IMPULSO','DASH')],['X',pick('ACCIÓN','ACTION')],['V',pick('ARMA','WEAPON')],['P',pick('SEGUIR','RESUME')]];
   let kx=320-keys.reduce((w,[,l])=>w+28+l.length*7,0)/2;
   for(const [k,l] of keys){keycap(kx,340,k,l);kx+=28+l.length*7;}
 }
@@ -236,8 +311,33 @@ const jewel=['#a9e278','#8adfff','#ffb434','#fc765a'];
 function gem(x,y,i,size=1){
   stamp(c,2+i,x,y+8,25);
 }
+const kindName={melee:['Cuerpo a cuerpo','Melee'],thrust:['Estocada larga','Long thrust'],arrow:['Flecha en arco','Arcing arrow'],bolt:['Virote recto','Straight bolt'],
+  shot:['Disparo','Shot'],spread:['Tres balines','Three pellets'],rocket:['Cohete · explota','Rocket · explodes'],fan:['Tres cuchillos','Three knives']};
+// The icon sheet holds nine echo slots; the double-jump charm draws its own.
+function echoIcon(c,j,x,y,side=16){
+  if(j<9)return eraIcon(c,j,x,y,side);
+  const u=side/16;
+  c.save();c.fillStyle=colors[j];
+  for(const dy of [1,6]){
+    c.beginPath();
+    c.moveTo(x-5*u,y+dy*u);
+    c.lineTo(x,y+(dy-4)*u);
+    c.lineTo(x+5*u,y+dy*u);
+    c.lineTo(x,y+(dy-2)*u);
+    c.closePath();c.fill();
+  }
+  c.restore();
+}
+function forgeTabs(s){
+  [pick('ECOS','ECHOES'),pick('ARMAS','WEAPONS'),pick('ARMADURAS','ARMOUR')].forEach((label,j)=>{
+    const x=40+j*82,on=j===(s.tab|0);
+    rect(x,64,79,19,on?'#f6cd6a':'#0c2234');
+    if(on)rect(x,82,79,1,'#9a4a24');
+    text(label,x+40,69,8,on?navy:cream);
+  });
+}
 function forge(s){
-  const b=s.g.gear,i=s.cursor,item=catalog[i],rank=b.rank[i],cost=price(b,i);
+  const b=s.g.gear,tab=s.tab|0,z=s.g.zone,list=shelf(tab,z),i=list[s.cursor]??list[0];
   rect(0,0,640,384,'#011125c9');panel(23,14,594,356);
   text(pick('FORJA','FORGE'),47,33,15,gold,'left');
   for(let j=0;j<4;j++){
@@ -245,34 +345,65 @@ function forge(s){
     gem(x,37,j,2);text(material(j)+' '+(j===3?b.food:b.stock[j]),x+13,34,9,jewel[j],'left');
   }
   rect(41,59,557,1,'#266275');
-  catalog.forEach((it,j)=>{
-    const y=67+j*28,on=j===i;
-    rect(40,y,241,25,on?'#215665':'#102b40');
-    rect(40,y,3,25,colors[j]);
-    const active=j===b.weapon||j===b.charm;
-    eraIcon(c,j,56,y+12,16);
-    text((active?'* ':'  ')+it[lang],70,y+8,10,on?gold:cream,'left');
-    text(s.g.zone<it[2]?'--':b.rank[j]?'Lv'+b.rank[j]:'+',259,y+8,9,active?sea:gold,'right');
+  forgeTabs(s);
+  const status={visit:pick('Visita · forja en la campaña','Visit · forge in story mode'),ready:pick('¡Equipado!','Equipped!'),short:pick('Faltan materiales','Missing materials'),
+    locked:pick('Sigue la historia','Advance the story'),max:pick('Al máximo','Max level'),off:pick('Armadura guardada','Armour removed')};
+  rect(302,251,146,44,'#175960');rect(455,251,139,44,'#78452b');
+  rect(42,328,554,1,'#266275');
+  text(pick('E VOLVER  ·  < > PESTAÑAS  ·  X eco  ·  V arma','E BACK  ·  < > TABS  ·  X echo  ·  V weapon'),320,344,9,gold);
+  if(tab===0)return echoShelf(s,b,i,status);
+  const weapon=tab===1,table=weapon?arms:armors,worn=weapon?weaponOf(b,z):armorOf(b,z);
+  list.forEach((j,row)=>{
+    const y=88+row*26,on=j===i,mine=weapon?owns(b,j):wears(b,j);
+    rect(40,y,241,23,on?'#215665':'#102b40');
+    rect(40,y,3,23,j===worn?gold:'#3f7186');
+    if(weapon)weaponIcon(c,j,58,y+11,28);else armorIcon(c,j,58,y+11,20);
+    const label=(j===worn?'* ':'  ')+table[j][lang];
+    text(label,76,y+7,Math.min(9,Math.floor(150/label.length)),on?gold:cream,'left');
+    text(j===worn?pick('EN USO','ON'):mine?pick('TUYA','OWNED'):'+',272,y+7,8,j===worn?sea:mine?cream:gold,'right');
   });
-  text(i<6?pick('ARMA DE ECO','ECHO WEAPON'):pick('TALISMÁN','CHARM'),448,74,9,sea);
+  if(!list.length)text(pick('Nada de esta época','Nothing from this era'),160,100,9,cream);
+  if(i===undefined)return;
+  const item=table[i],mine=weapon?owns(b,i):wears(b,i);
+  text(weapon?pick('ARMA DE LA ÉPOCA','WEAPON OF THE ERA'):pick('ARMADURA DE LA ÉPOCA','ARMOUR OF THE ERA'),448,92,9,sea);
+  if(weapon){const [,,w,h]=weaponRects[i];itemArt(c,false,i,449,h>20?133:128,Math.max(w,h)>24?2:3);}else itemArt(c,true,i,449,129,2);
+  text(item[lang],449,155,12,gold);
+  wrap(item[(weapon?5:6)+lang],449,178,293,8);
+  const info=weapon?kindName[kinds[i].kind][lang]+' · '+pick('daño ','damage ')+(kinds[i].dmg+Math.floor(z/10)):pick('Absorbe ','Absorbs ')+item[4]+pick(' golpes',' hits');
+  text(info,449,210,9,cream);
+  if(!mine)item[weapon?4:5].forEach((n,j)=>{gem(353+j*77,229,j,2);text('×'+n,382+j*77,225,10,n>b.stock[j]?red:cream);});
+  else text(i===worn?pick('Equipada','Equipped'):pick('En tu inventario','In your inventory'),449,226,10,gold);
+  text(!mine?pick('Z FORJAR','Z FORGE'):!weapon&&i===worn?pick('Z QUITAR','Z REMOVE'):pick('Z EQUIPAR','Z EQUIP'),375,268,10);
+  text(pick('< > PESTAÑA','< > TAB'),524,268,10,gold);
+  text(status[s.feedback]||(s.visit?status.visit:null)||pick('* En uso · un arma y una armadura','* Equipped · one weapon, one armour'),448,306,8,sea);
+}
+function echoShelf(s,b,i,status){
+  const item=catalog[i],rank=b.rank[i],cost=price(b,i);
+  catalog.forEach((it,j)=>{
+    const y=88+j*22,on=j===i;
+    rect(40,y,241,20,on?'#215665':'#102b40');
+    rect(40,y,3,20,colors[j]);
+    const active=j===b.weapon||j===b.charm;
+    echoIcon(c,j,56,y+10,16);
+    text((active?'* ':'  ')+it[lang],70,y+6,9,on?gold:cream,'left');
+    text(s.g.zone<it[2]?'--':b.rank[j]?'Lv'+b.rank[j]:'+',259,y+6,9,active?sea:gold,'right');
+  });
+  text(i<6?pick('ARMA DE ECO','ECHO WEAPON'):pick('TALISMÁN','CHARM'),448,92,9,sea);
   for(let j=0;j<12;j++){
     const a=j*Math.PI/6+(s.reduced?0:s.time*.5);
-    rect(447+Math.cos(a)*32,119+Math.sin(a)*22,3,3,colors[i]);
+    rect(447+Math.cos(a)*32,124+Math.sin(a)*22,3,3,colors[i]);
   }
-  if(i<6)fx(c,i,s.reduced?0:loop(s.time,12),449,119,52);
-  else eraIcon(c,i,449,119,32);
+  if(i<6)fx(c,i,s.reduced?0:loop(s.time,12),449,124,52);
+  else echoIcon(c,i,449,124,32);
   text(item[lang]+'  '+rank+'/3',449,155,12,colors[i]);
   wrap(item[4+lang],449,180,293,9);
   const locked=s.g.zone<item[2];
   if(locked)text(pick('Abre en ','Opens in ')+(item[2]<6?pick('zona ','area ')+num(item[2]+1):pick('cap. ','ch. ')+num(chapter(item[2]))),449,222,10,gold);
   else if(rank===3)text(pick('NIVEL MÁXIMO','MAX LEVEL'),449,222,10,gold);
   else cost.forEach((n,j)=>{gem(353+j*77,225,j,2);text('×'+n,382+j*77,221,10,n>b.stock[j]?red:cream);});
-  rect(302,251,146,44,'#175960');rect(455,251,139,44,'#78452b');
   text(rank?pick('Z EQUIPAR','Z EQUIP'):pick('Z FORJAR','Z FORGE'),375,268,10);
   text(pick('X MEJORAR','X UPGRADE'),524,268,10,gold);
-  const status={visit:pick('Visita · forja en la campaña','Visit · forge in story mode'),ready:pick('¡Equipado!','Equipped!'),short:pick('Faltan materiales','Missing materials'),locked:pick('Sigue la historia','Advance the story'),max:pick('Al máximo','Max level')};
-  text(status[s.feedback]||(s.visit?status.visit:null)||pick('* En uso · un arma y un talismán','* Equipped · one weapon and one charm'),448,306,8,sea);
-  rect(42,328,554,1,'#266275');text(pick('E  VOLVER    ·    X carga y suelta un eco','E  BACK    ·    Hold X and release for an echo'),320,344,10,gold);
+  text(status[s.feedback]||(s.visit?status.visit:null)||pick('* En uso · un eco y un talismán','* Equipped · one echo and one charm'),448,306,8,sea);
 }
 function timeline(s){
   const i=s.index,z=i?i+5:0,a=sourceEntry(s),t=s.reduced?0:s.time;
@@ -320,21 +451,20 @@ function timeline(s){
 
 // Fictional framing is visually separated from the dated historical captions.
 function coastIntro(s){
-  const t=s.reduced?0:s.time,cut=Math.min(3,Math.floor(s.time/7.5));
-  const card=[
-    ['DICIEMBRE DE 1492','DECEMBER 1492','En diciembre de 1492, la expedición de Colón llegó a una isla habitada por comunidades indígenas.','In December 1492, Columbus’s expedition reached an island inhabited by Indigenous communities.'],
-    ['LA NAVIDAD','LA NAVIDAD','Tras el naufragio de la Santa María, vecinos taínos ayudaron a rescatar la carga. Los españoles establecieron La Navidad.','After the Santa María ran aground, Taíno neighbors helped salvage its cargo. The Spanish established La Navidad.'],
-    ['1493 · LA ISABELA','1493 · LA ISABELA','En el segundo viaje llegaron colonos, artesanos y religiosos. Más al este, en la costa norte, se fundó La Isabela.','The second voyage brought settlers, artisans and clergy. Farther east on the north coast, La Isabela was founded.'],
-    ['FICCIÓN · YAÍ','FICTION · YAÍ','Tengo que avisar a las familias. Por las lomas puedo recoger ámbar. Por la bahía puedo llevar comida.','I have to warn the families. I can gather amber in the hills or carry food across the bay.']
-  ][cut];
-  const offset=Math.round((1-Math.min(1,t/30))*2700);
+  const timing=s.coastCut??{cut:Math.min(3,Math.floor(s.time/7.5)),local:s.time%7.5,total:30};
+  const t=s.reduced?0:s.time,cut=timing.cut,local=s.reduced?0:timing.local;
+  const heads=[['DICIEMBRE DE 1492','DECEMBER 1492'],['LA NAVIDAD','LA NAVIDAD'],['1493 · LA ISABELA','1493 · LA ISABELA'],['FICCIÓN · YAÍ','FICTION · YAÍ']];
+  const said=byId.get(coastCards[cut]);
+  const card=[...heads[cut],said.es,said.en];
+  const offset=Math.round((1-Math.min(1,t/timing.total))*2700);
   eraBackground(c,6,offset,t,s.g.area.cols*32);
   if(cut===1){
-    const x=110+Math.floor((t%7.5)*42);
-    drawArt(c,'canoe',x,259+2*Math.sin(t*4),21);
-    drawArt(c,'paddler',x-12,246,49);
-    stamp(c,2,x+30,248,38);
-    fx(c,9,loop(t),x-59,255,34);
+    const x=110+Math.floor(local*42);
+    // She kneels inside the hull: drawn first, so the gunwale hides her legs.
+    const bobY=Math.round(2*Math.sin(t*4));
+    drawArt(c,'paddler',x-12,259+bobY,49);
+    stamp(c,2,x+30,255+bobY,34);
+    drawArt(c,'canoe',x,266+bobY,21);
   }else if(cut===3){
     drawLand(c,s.g.area,0,t);
     eraNeighbor(c,6,176,320,-1,t);
@@ -376,7 +506,8 @@ function archive(s){
   text('<',76,81,13,gold);text('>',564,81,13,gold);
   if(s.voicePage){
     drawTranscript(helpers(s),s);
-    text(i===0?pick('ABAJO  PÁGINA   ·   C  VER LA APERTURA','DOWN  PAGE   ·   C  WATCH THE OPENING'):pick('ABAJO  PÁGINA   ·   ARRIBA  VOLVER','DOWN  PAGE   ·   UP  BACK'),320,309,8,gold);
+    const reading=s.reading?pick('E DETENER','E STOP'):pick('E ESCUCHAR','E LISTEN');
+    text(pick('ABAJO PÁGINA','DOWN PAGE')+'   ·   '+reading+(i===0?pick('   ·   C APERTURA','   ·   C OPENING'):''),320,309,8,gold);
   }else{
     const companion=i===0||i>=6;
     const tabs=companion?[pick('Pieza','Item'),pick('Secreto','Secret'),pick('Contexto','Context')]:[pick('Pieza','Item'),pick('Contexto','Context')];
@@ -428,7 +559,7 @@ function archive(s){
       else text(pick('Capítulo ','Chapter ')+num(chapter(i)),320,242,9,sea);
     }
     if(entry&&!s.compare){
-      const canSpeak=s.museum&&s.sfxLevel;
+      const canSpeak=s.museum&&s.voiceLevel;
       text('X  '+pick('FUENTE','SOURCE'),canSpeak?225:320,286,9,gold);
       if(canSpeak)text(speakingPiece()===item.id?pick('E  DETENER','E  STOP'):pick('E  ESCUCHAR','E  LISTEN'),422,286,9,gold);
     }
@@ -438,36 +569,169 @@ function archive(s){
   }
   text(pick('< ANTERIOR     VOLVER     SIGUIENTE >','< PREVIOUS      BACK         NEXT >'),320,340,10,gold);
 }
-function actor(g,x,t,reduced,passenger=0) {
-  const p=g.p,feet=Math.round(p.y+40)-(p.boat?4:0);
-  const frame=pose(g),face=g.cast?.face??p.face;
-  const color=colors[g.cast?.id??g.gear.weapon];
-  const swim=p.swim&&g.zone<=6;
-  if(p.onGround)rect(x-12,feet-2,24,3,'#03142b71');
-  if(g.power)aura(c,x,feet+(swim?9:0),g.power,t,color,reduced);
-  if(p.dash&&!reduced){
-    for(let j=1;j<=2;j++)fx(c,11,loop(t+j*.2,25),x-p.face*j*20,feet-17,50,p.face);
+// Holding the sprint in place: energy tongues rise behind the body, motes
+// are pulled in from all sides and a ring tightens at the heels, all faster
+// as the charge builds, in warm light that turns gold at full charge.
+function chargeUp(p,x,feet,t,reduced){
+  const level=p.sprint,full=level===1,tint=full?gold:'#ffe2a6',mid=feet-20;
+  // Reduced motion keeps the same pieces, frozen in place.
+  if(reduced)t=0;
+  c.save();c.globalAlpha=1;
+  const halo=c.createRadialGradient(x,mid,2,x,mid,34);
+  halo.addColorStop(0,full?'#ffcf59a8':'#ffe2a670');halo.addColorStop(1,'#ffe2a600');
+  c.fillStyle=halo;c.fillRect(x-34,mid-34,68,58);
+  for(let k=0;k<7;k++){
+    const flick=.55+.45*Math.sin(t*(14+k*3)+k*1.7);
+    const h=Math.round((10+22*Math.max(.25,level))*flick),bx=x-15+k*5;
+    // Each tongue narrows and fades toward a bright tip, like a flame.
+    for(let y=0;y<h;y+=2){
+      const u=y/h,w=u<.45?3:u<.8?2:1;
+      c.globalAlpha=(.25+.6*level)*(1-u*.7);
+      rect(bx+(3-w)/2,feet-y-2,w,2,u>.75?cream:tint);
+    }
   }
-  if(p.dash&&!reduced){
-    for(let j=1;j<4;j++){c.globalAlpha=.33/j;eraActor(c,g.zone,x-j*p.face*13,feet,p.face,'dash',t);}
+  const speed=1.4+level*2;
+  for(let i=0;i<10+Math.floor(level*8);i++){
+    const u=(t*speed+i*.173)%1,a=i*2.39+Math.floor(t*speed+i*.173)*1.1;
+    const r=(1-u)*(34+10*level)+8,dx=Math.cos(a)*r,dy=Math.sin(a)*r*.75;
+    const col=i%4===0?cream:tint;
+    c.globalAlpha=Math.min(1,u*3);
+    rect(x+dx-1,mid+dy-1,3,3,col);
+    c.globalAlpha=Math.min(1,u*3)*.5;
+    rect(x+dx*1.2,mid+dy*1.2,2,2,col);
   }
-  c.globalAlpha=p.inv>0&&p.inv<.98&&Math.floor(t*12)%2?.55:1;
-  if(swim){
-    // Use the outstretched swimming stroke for the release.
-    drawArt(c,'swim',x,feet,48,face,g.cast?0:t);
-  }else if(frame>=0){
-    const recoil=g.cast&&!reduced?Math.round(3*g.cast.power*Math.sin(Math.PI*g.cast.age/g.cast.duration)):0;
-    echoActor(c,g.zone,x-recoil*face,feet,face,frame);
-  }else{
-    const key=p.dash?'dash':p.boat?'idle':p.wall?'climb':!p.onGround?p.vy>25?'fall':'jump':Math.abs(p.vx)>20?'run':'idle';
-    eraActor(c,g.zone,x,feet,p.wall||p.face,key,t);
+  for(let k=0;k<2;k++){
+    const u=(t*(1.5+level*1.5)+k*.5)%1,w=Math.round(30*(1-u)+8),h=Math.max(2,Math.round(w/4));
+    c.globalAlpha=.4+.6*u;
+    for(let j=0;j<24;j++){
+      if(j%4===3)continue;
+      const a=j/24*Math.PI*2;
+      rect(x+Math.cos(a)*w-1,feet-1+Math.sin(a)*h,3,2,tint);
+    }
+  }
+  if(full)for(let j=0;j<6;j++){
+    const u=(t*3+j*.23)%1,side=j%2?1:-1;
+    c.globalAlpha=1-u;
+    rect(x+side*(18+(j%3)*3),feet-6-u*44,2,5+(j%3)*2,j%3?gold:cream);
+  }
+  c.restore();
+}
+// Sprint afterimages: the runner's own recent frames (g.afterimages, one
+// per tick), redrawn in their own colours and fading behind.
+function afterimages(g,x){
+  const p=g.p;
+  for(let k=2;k>=0;k--){
+    const s=g.afterimages?.[3+k*4];
+    if(!s)continue;
+    c.globalAlpha=s.level*[.55,.34,.18][k];
+    eraActor(c,g.zone,Math.round(x+s.wx-(p.x+9)),s.feet,s.face,s.key,s.phase);
   }
   c.globalAlpha=1;
-  const boatX=x+passenger/2;
-  if(p.boat)drawArt(c,'canoe',boatX,feet+11+2*Math.sin(t*5),passenger?20:17,p.face,t);
+}
+// Wind lines that rush past the body from the front at full speed.
+function windLines(p,x,feet,t){
+  c.save();c.translate(x,feet);c.scale(p.face,1);
+  for(let i=0;i<5;i++){
+    const u=(t*3.6+i*.29)%1,len=12+(i*7)%14;
+    c.globalAlpha=Math.sin(Math.PI*u)*.75*p.wake;
+    rect(34-u*96,-9-(i*11)%38,len,1,cream);
+  }
+  c.restore();
+}
+// A canoe sits in the water in two layers: the far rim and the hollow
+// interior go behind whoever rides it, the near side goes in front, so the
+// rider stands inside the hull with the legs hidden below the gunwale.
+const HULL=20,RIDDEN=HULL,KEEL=7,WET=4,SEAT=3,GUNWALE=.51;
+function canoeLayer(x,bottom,face,t,height,part,cut=bottom){
+  // part: 'all' draws the whole hull, 'back' the same (the interior), and
+  // 'front' only the near side, from the gunwale down. cut clips the keel.
+  const top=part==='front'?Math.round(bottom-height*GUNWALE):bottom-height-2;
+  c.save();
+  c.beginPath();c.rect(Math.round(x-height*4),top,Math.round(height*8),Math.max(0,cut-top));c.clip();
+  drawArt(c,'canoe',x,bottom,height,face,t);
+  c.restore();
+}
+function hull(x,water,face,t,height=HULL,part='all'){
+  canoeLayer(x,water+KEEL,face,t,height,part,water+WET);
+}
+const bob=(t,reduced)=>reduced?0:Math.round(2*Math.sin(t*5));
+function actor(g,x,t,reduced,passenger=0,rider=null) {
+  const p=g.p,water=Math.round(p.y+40),ground=water+(p.boat?SEAT+bob(t,reduced):0);
+  const boatX=x+passenger/2,boatH=RIDDEN,swell=water+bob(t,reduced);
+  if(p.boat){
+    hull(boatX,swell,p.face,t,boatH,'back');
+    rider?.(ground);
+    // Paddling: Yaí kneels in the hull and strokes with a nahe, unless she
+    // is mid-attack, when the standing pose below takes over.
+    if(!g.swing&&!g.cast){
+      const hip=Math.round(swell+KEEL-boatH*GUNWALE)-1,moving=Math.abs(p.vx)>20;
+      const stroke=moving&&!reduced?Math.floor(t*7):1;
+      c.globalAlpha=p.inv>0&&p.inv<.98&&Math.floor(t*12)%2?.55:1;
+      remera(c,x,hip,p.face,stroke,'body');
+      hull(boatX,swell,p.face,t,boatH,'front');
+      // The blade dips under the surface.
+      c.save();c.beginPath();c.rect(x-80,hip-60,160,swell+WET-hip+60);c.clip();
+      remera(c,x,hip,p.face,stroke,'arms');
+      c.restore();
+      c.globalAlpha=1;
+      if(!reduced&&moving)fx(c,9,loop(t,16),boatX-(passenger?72:60)*p.face,water-6,31);
+      return;
+    }
+  }
+  const running=p.onGround&&Math.abs(p.vx)>20&&!p.duckTime&&!p.hurt;
+  const lift=running&&!reduced?Math.round((1+p.sprint*2)*Math.sin(Math.PI*(p.runStep%32)/32)):0;
+  const feet=ground-lift;
+  // A held sprint loads a low sprinter's stance; full charge shivers.
+  const ready=p.charging;
+  const duck=ready?(p.sprint===1?3:2):duckFrame(p,reduced);
+  if(ready&&p.sprint===1&&!reduced)x+=Math.floor(t*30)%2;
+  const frame=pose(g),act=g.cast||g.swing,face=act?.face??p.face;
+  const color=colors[g.cast?.id??g.gear.weapon];
+  const swim=p.swim&&g.zone<=6;
+  if(p.onGround)rect(x-12+lift,ground-2,24-lift*2,3,'#03142b71');
+  if(g.power)aura(c,x,feet+(swim?9:Math.round(drop[duck]/2)),g.power,t,color,reduced);
+  if(ready)chargeUp(p,x,feet,t,reduced);
+  const motion=p.dash?'dash':p.boat?'idle':p.wall?'climb':!p.onGround?p.vy>25?'fall':'jump':Math.abs(p.vx)>20?'run':'idle';
+  const phase=motion==='run'?p.runStep/(16*12):t;
+  if(!reduced&&!swim&&!p.boat&&p.wake)afterimages(g,x);
+  // The push-off leaves one more silhouette of the runner, never a coloured trail.
+  if(!reduced&&p.dash){
+    c.globalAlpha=.26;
+    eraActor(c,g.zone,x-p.face*19,feet,p.face,'dash',t);
+  }
+  c.globalAlpha=p.inv>0&&p.inv<.98&&Math.floor(t*12)%2?.55:1;
+  const bodyFace=p.wall||face;
+  stowed(c,g,x,feet,frame>=0?face:bodyFace,false);
+  // Armour is painted onto the body in its own layer, then composited.
+  const armoured=!swim&&armorOf(g.gear,g.zone)>=0;
+  const k=armoured?armourLayer():c,bx=armoured?64+x-Math.round(x):x,bf=armoured?80+feet-Math.round(feet):feet;
+  const motionPose=g.cast?null:weaponPose(g.zone,g.swing,frame,duck,reduced);
+  const recoil=g.cast&&!reduced?Math.round(3*g.cast.power*Math.sin(Math.PI*g.cast.age/g.cast.duration)):0;
+  if(swim){
+    // Use the outstretched swimming stroke for the release.
+    drawArt(k,'swim',bx,bf,48,face,g.cast?0:t);
+  }else if(motionPose){
+    fanActor(k,g.zone,bx,bf,face,frame,duck,motionPose);
+  }else if(duck){
+    crouchActor(k,g.zone,bx,bf,face,duck,!!act&&act.age<act.duration*.78);
+  }else if(frame>=0){
+    echoActor(k,g.zone,bx-recoil*face,bf,face,frame,act?.aim);
+  }else{
+    // The atlas runs at 12 frames/sec, one frame per 16 pixels of travel.
+    eraActor(k,g.zone,bx,bf,bodyFace,motion,phase);
+  }
+  if(armoured)dress(c,g,x,feet,duck||frame>=0?face:bodyFace);
+  stowed(c,g,x,feet,frame>=0?face:bodyFace,true);
+  if(g.swing){
+    const hand=swim?[face*18,-12]:motionPose?motionPose.hand:duck?[face*15,-23+drop[duck]]:handAt(g.zone,frame,face,g.swing.aim)??[face*16,-25];
+    wielded(c,g,x-recoil*face,feet,hand,reduced,motionPose);
+  }
+  c.globalAlpha=1;
+  if(!reduced&&p.wake>.6&&!p.dash&&!swim&&!p.boat)windLines(p,x,feet,t);
+  if(p.boat)hull(boatX,swell,p.face,t,boatH,'front');
   if(!reduced&&swim)fx(c,13,loop(t,9),x-18*p.face,feet-13,30);
-  if(!reduced&&p.boat&&Math.abs(p.vx)>20)fx(c,9,loop(t,16),boatX-(passenger?51:35)*p.face,feet-8,31);
-  if(frame>=0)palms(c,x,feet,g,frame,color,reduced);
+  if(!reduced&&p.boat&&Math.abs(p.vx)>20)fx(c,9,loop(t,16),boatX-(passenger?72:60)*p.face,water-6,31);
+  if(frame>=0)palms(c,x,feet+drop[duck],g,duck?(g.cast?5:2):frame,color,reduced);
   if(g.echo&&!reduced){
     c.strokeStyle=sea;c.lineWidth=2;c.beginPath();c.arc(x,feet-20,28+(1-g.echo)*119,0,7);c.stroke();
   }
@@ -547,6 +811,12 @@ function scene(s) {
         if(q.fled)break;
         eraNeighbor(c,z,x,y,p.x<q.x?-1:1,anim);
         if(!q.met)fx(c,14,2,x,y-60+b,52);
+        else if(s.voice.active?.line.on==='HISTORICAL_CHARACTER_MET'&&s.voice.active.zone===z){
+          for(let i=0;i<3;i++){
+            const height=s.reduced?4:3+Math.round(2*Math.sin(s.voice.active.elapsed*13+i*2));
+            rect(x-5+4*i,y-60-height,2,height,sea);
+          }
+        }
         break;
       case 'checkpoint':
         stamp(c,(g.checkpoint?32:16)+loop(anim,7,4),x+19,y);
@@ -564,20 +834,29 @@ function scene(s) {
         }break;
       case 'danger':
         if(q.dead){
-          if(!s.reduced&&q.defeatedAt!==undefined&&t-q.defeatedAt<.32)
-            fx(c,10,Math.floor((t-q.defeatedAt)*25),x+q.offset,y-18,56);
+          const u=q.defeatedAt===undefined?1:t-q.defeatedAt;
+          // Classic action defeat: knocked back, tipping over, blinking out.
+          if(z>=6&&u<.6&&!s.reduced){
+            const away=q.x+q.offset>p.x+9?1:-1,fx0=x+q.offset;
+            c.save();c.globalAlpha=Math.floor(u*20)%2?.35:.9;
+            c.translate(fx0+away*70*u,y-50*u+260*u*u);c.rotate(away*Math.min(1.4,u*4));
+            encounterArt(c,{...q,offset:0,stun:0,falling:true,toss:null,orb:null,bracing:false,aiming:false},z,0,0,0,cam);
+            c.restore();
+          }
+          if(!s.reduced&&q.defeatedAt!==undefined&&u<.32)
+            fx(c,10,Math.floor(u*25),x+q.offset,targetY(q),56);
           break;
         }
         if(z>=6){
-          const watching=g.link?.kind==='letter'&&lookout(c,g,q,x,y);
+          const watching=g.link?.kind==='letter'&&lookout(c,g,q,x,y,anim);
           encounterArt(c,q,z,x,y,anim,cam,watching);
-          if(q.bracing||q.aiming)pointer(x+q.offset,y-(q.aiming?106:56),red);
+          if(q.bracing||q.aiming)pointer(x+q.offset,y-(q.aiming&&!q.attack?106:q.attack?66:56),red);
           if(!s.reduced&&t-q.impact<.23)fx(c,10,Math.floor((t-q.impact)*32),x+q.offset,y-23,q.heavy?68:38);
           break;
         }
         if(q.aquatic){
           const face=Math.cos(t*2+q.x)>0?1:-1;
-          drawArt(c,'coralFish',x+q.offset,y+29+b,20,face,t);
+          drawArt(c,'coralFish',x+q.offset,targetY(q)+10+b,20,face,t);
           pointer(x+q.offset,y-9,red);
         } else {
           drawArt(c,'bird',x+q.offset,y-3,24,Math.cos(t*2+q.x)>0?1:-1,t);
@@ -647,7 +926,12 @@ function scene(s) {
         if(z===1)stamp(c,0,x,h+13,40);
         if(z===2)drawArt(c,'fish',x,y-5+b,18,-1,t);
         if(z===3)drawArt(c,'stone',x,y,29,1,t);
-        if(z===4)drawArt(c,'canoe',x,y,12,1,t);
+        if(z===4){
+          // The crossing marks are higüero net floats on the surface, never
+          // another boardable hull.
+          const sea=surface(g.area,q.x);
+          higuero(c,x,Number.isFinite(sea)?sea+1:h+12,40,anim+q.x/97);
+        }
         if(z===5)drawArt(c,'paddler',x,y,40,-1,t);
         pointer(x,y-(z===5||z>=6?57:45)+b,gold);
         if(q.charge>0&&q.duration)focusLight(c,x,h,q.charge/q.duration,t,colors[g.gear.weapon],s.reduced);
@@ -658,25 +942,28 @@ function scene(s) {
   const end=g.area.cols*32-cam;
   const guarding=g.guardian&&g.guardian.state!=='free';
   if(!g.boss&&!guarding&&!target && (z!==6||g.seals===3&&!weighing) && (z!==5||g.round===4) && (z!==29||g.council?.finished))stamp(c,14,end-47+4*Math.sin(anim*5),230,60);
-  if(g.wave&&!g.wave.saved) {
+  // During a retry, show the same landing zone before the next crest arrives.
+  if(g.wave||g.boss?.state==='miss'){
+    const beacon=rescueX(g)-cam,r=rescueRadius(g);
+    c.save();c.globalAlpha=.18;
+    rect(beacon-r,172,r*2,116,sea);c.restore();
+    for(const side of [-1,1]){
+      const edge=beacon+side*r;
+      fx(c,7,loop(anim,10),edge,236,28);
+      rect(edge-1,180,2,108,sea);
+    }
+    pointer(beacon,163,sea);
+  }
+  if(g.wave){
     const x=g.wave.x-cam;
     const waveFrame=[0,1,2,3,2,1][loop(anim,8,6)];
     stamp(c,20+waveFrame,x-g.wave.dir*25,290,136,g.wave.dir,108);
     if(!s.reduced)fx(c,9,loop(t,13),x,239,52);
-    const beacon=g.wave.safeX-cam,r=g.wave.radius;
-    c.save();c.globalAlpha=.18;
-    rect(beacon-r,179,r*2,101,sea);c.restore();
-    for(const side of [-1,1]){
-      const edge=beacon+side*r;
-      fx(c,7,loop(anim,10),edge,236,28);
-      rect(edge-2,212,4,49,sea);
-    }
-    pointer(beacon,174,sea);
+    drawArt(c,'turtle',x,242,23,g.wave.dir,t);
     if(inReach(g)){
-      disk(x,201,13,gold);
-      text(touch?'B':'X',x,195,12);
+      disk(x,202,12,navy);
+      text(touch?'B':'X',x,196,12,gold);
     }
-    drawArt(c,'turtle',x,244,19,g.wave.dir,t);
   }
   const council=g.council;
   if(council&&!council.finished){
@@ -705,29 +992,51 @@ function scene(s) {
       c.restore();
     }
   }
-  for(const a of g.shots)drawEcho(c,a,a.x-cam,colors[a.id],s.reduced,anim);
-  let passenger=0;
+  for(const e of g.echoEnds||[])echoEnd(c,e,cam,colors[e.id],s.reduced,anim);
+  for(const a of g.shots){
+    if(a.arm==null)drawEcho(c,a,a.x-cam,colors[a.id],s.reduced,anim);
+    else missile(c,a,a.x-cam,anim,s.reduced);
+  }
+  effects(c,g,cam,s.reduced);
+  let passenger=0,rider=null;
   if(g.link?.kind==='escort'){
-    const friend=g.trail?.[0];
+    const friend=g.trail?.[0]&&{...g.trail[0],still:!g.trail.moving};
     if(friend && Math.abs(friend.x-p.x-9)>14){
       const water=z===6?surface(g.area,friend.x):Infinity;
       if(friend.y>=water-5){
         const x=friend.x-cam,y=water-5+2*Math.sin(anim*5);
-        companion(c,z,x,y,friend,anim);
-        if(p.boat&&Math.abs(friend.x-p.x-9)<78)passenger=friend.x-p.x-9;
-        else drawArt(c,'canoe',x,y+10,14,friend.face,anim);
+        if(p.boat&&Math.abs(friend.x-p.x-9)<78){
+          // Shares Yaí's canoe: drawn between its interior and near side.
+          passenger=friend.x-p.x-9;
+          rider=feet=>companion(c,z,x,feet,friend,anim);
+        }else{
+          canoeLayer(x,y+11,friend.face,anim,18,'back');
+          companion(c,z,x,y+7,friend,anim);
+          canoeLayer(x,y+11,friend.face,anim,18,'front');
+        }
       }else companion(c,z,friend.x-cam,friend.y,friend,anim);
     }
   }
   const px=Math.round(p.x+9-cam),py=Math.round(p.y+40);
-  const duck=g.link?.tucked||g.hidden;
-  c.save();
-  if(duck){c.translate(0,py);c.scale(1,.69);c.translate(0,-py);}
-  actor(g,px,t,s.reduced,passenger);
-  c.restore();
-  if(!handoff(c,g,px,py,cam,s.reduced)&&g.link?.kind==='letter')carried(c,g,px,py,anim);
+  for(const boat of g.boats){
+    if(boat===g.canoe&&p.boat)continue;
+    const x=Math.round(boat.x-cam);
+    if(x<-60||x>700)continue;
+    hull(x,boat.y+bob(anim,s.reduced),boat.face,anim);
+    if(boat===g.canoe&&canBoard(g))pointer(x,boat.y-34,sea);
+  }
+  actor(g,px,t,s.reduced,passenger,rider);
+  guardForeground(c,g.guardian,cam,s.reduced);
+  // The courier keeps the letter hidden on her: only the exchange is drawn.
+  handoff(c,g,px,py,cam,s.reduced);
   if(!s.reduced)for(const d of g.particles){
-    if(d.row!==undefined)fx(c,d.row,Math.min(7,Math.floor((.38-d.t)*21)),d.x-cam,d.y);
+    if(d.dust){
+      const k=d.t/d.life,r=Math.ceil(3*k);
+      c.globalAlpha=k;
+      rect(d.x-cam-r,d.y-r,2*r,r+1,d.lit?'#e8b46a':'#c98b57');
+      rect(d.x-cam-r+1,d.y-r-1,r,1,d.lit?cream:'#ffdc97');
+      c.globalAlpha=1;
+    }else if(d.row!==undefined)fx(c,d.row,Math.min(7,Math.floor((.38-d.t)*21)),d.x-cam,d.y);
     else if(d.glint)fx(c,7,loop(t,18),d.x-cam,d.y,19);
     else rect(d.x-cam,d.y,2,2,d.color);
   }
@@ -744,17 +1053,43 @@ function scene(s) {
   }
   if(g.flash&&!s.reduced)rect(0,0,640,384,'#ff502928');
   if(g.respawn>0)rect(0,0,640,384,'#06142bac');
+  if(s.reel)return;
   hudBar(Math.max(0,Math.min(1,p.x/(g.area.cols*32-18))));
   const hero=eraCast[z].toUpperCase();
   text(hero,12,7,Math.min(9,Math.floor(68/hero.length)),gold,'left');
   const hp=maxHP(g),gap=Math.min(12,62/Math.max(1,hp-1));
-  for(let j=0;j<hp;j++)fx(c,14,j<g.health?0:1,16+j*gap,26);
+  for(let j=0;j<hp;j++){
+    const x=Math.round(16+j*gap),remaining=g.health-j;
+    fx(c,14,remaining>=1?0:1,x,26);
+    if(remaining===.5){
+      // Fill only the left half of the empty heart, retaining its outline.
+      c.save();c.beginPath();c.rect(x-20,6,20,40);c.clip();
+      fx(c,14,0,x,26);
+      c.restore();
+    }
+  }
   const weapon=g.gear.weapon,arm=catalog[weapon][lang];
   rect(88,8,22,22,'#0b2a3a');rect(89,9,20,20,navy);
   c.strokeStyle=colors[weapon]+'99';c.lineWidth=1;c.strokeRect(88.5,8.5,21,21);
   eraIcon(c,weapon,99,19,16);
   text(arm,116,9,Math.min(8,Math.floor(68/arm.length)),colors[weapon],'left');
   text('Lv'+g.gear.rank[weapon]+(g.gear.food?' +'+g.gear.food:''),116,23,7,cream,'left');
+  // The era weapon on V, under the hearts, with one pip per hit the armour
+  // can still absorb.
+  if(!g.boss){
+    const held=weaponOf(g.gear,z),worn=armorOf(g.gear,z),ready=!g.armCool;
+    rect(8,43,128,26,'#030c19c4');rect(8,68,128,1,'#2a4b5e');
+    rect(11,45,22,22,'#0b2a3a');rect(12,46,20,20,'#28465a');
+    c.strokeStyle=ready?'#ffb34799':'#6b5a4a99';c.lineWidth=1;c.strokeRect(11.5,45.5,21,21);
+    weaponIcon(c,held,22,56,19);
+    if(!ready){c.globalAlpha=.55;rect(12,46,20,Math.round(20*Math.min(1,g.armCool/kinds[held].cool)),navy);c.globalAlpha=1;}
+    const label='V '+arms[held][lang];
+    text(label,39,47,Math.min(8,Math.floor(96/label.length)),'#ffb347','left');
+    if(worn>=0){
+      armorIcon(c,worn,44,61,10);
+      for(let j=0;j<armors[worn][4];j++)rect(53+j*8,58,6,6,j<(g.armor|0)?'#dfe4ea':'#2a3a4a');
+    }
+  }
   const name=(z<6?num(z+1):g.area.record.date)+'  '+g.area.name[lang];
   if(g.guardian&&g.guardian.state!=='free'){
     const title=guardianName(z,lang);
@@ -762,7 +1097,8 @@ function scene(s) {
     for(let i=0;i<3;i++)bead(c,311+i*20,28,'#3fcfc0',i<g.wards);
   }else if(g.boss){
     text(pick('RAYA DEL TEMPORAL','STORM RAY'),331,6,11,gold);
-    for(let i=0;i<4;i++)bead(c,301+i*20,28,'#3fcfc0',i<g.round);
+    drawArt(c,'turtle',278,34,13);
+    text(pick('Rescates ','Rescues ')+g.round+'/4',344,23,8,sea);
   }else{
     text(name,331,7,Math.min(10,Math.floor(272/name.length)));
     const job=weighing?pick('Rompe los sellos','Break the seals'):z<6?mission[lang]:target?goalInfo(g,target,lang):council&&!council.finished?pick('Asamblea','Assembly'):pick('A la derecha','To the right');
@@ -772,22 +1108,15 @@ function scene(s) {
   }
   keycap(530,8,'E',pick('FORJA','FORGE'));
   keycap(530,22,'I',pick('MUSEO','MUSEUM'));
-  if(g.link&&g.link.kind!=='letter'){
-    rect(12,96,157,29,veil);
-    text(challenge(g,lang),90,105,8,g.link.clean?sea:red);
-
-  }
+  if(g.link)bonusPlate(g,lang,s.reduced?0:t);
   if(s.visit){
     rect(12,166,97,22,veil);
     text(pick('VISITA','REVISIT'),60,173,8,sea);
   }
-  if(z>=26&&!s.reel){
-    rect(12,128,115,27,veil);text(pick('ATENCIÓN ','FOCUS ')+Math.floor(g.focus),69,133,8);
-    rect(19,145,g.focus,5,g.focus<35?red:sea);
-  }
+  if(z>=26&&!s.reel)focusPlate(g.focus,lang,s.reduced?0:t);
   if(g.drop?.time>0){
-    rect(12,46,117,29,veil);gem(25,58,g.drop.material,2);
-    text('+'+g.drop.count+' '+material(g.drop.material),81,56,8,jewel[g.drop.material]);
+    rect(12,74,117,29,veil);gem(25,86,g.drop.material,2);
+    text('+'+g.drop.count+' '+material(g.drop.material),81,84,8,jewel[g.drop.material]);
   }
   const guide=target?target.x:g.area.cols*32-15;
   if(!g.boss&&!weighing&&!(g.guardian&&g.guardian.state!=='free')&&(!g.council||g.council.finished)&&(guide<cam+26 || guide>cam+614)) {
@@ -817,21 +1146,23 @@ function scene(s) {
     const danger=b.state==='warn'||b.state==='attack';
     text(guardianHint(g,lang).replace(/\bX\b/,touch?'B':'X'),320,hintY+16,10,b.state==='open'?sea:danger?'#ff8a7a':cream);
   }else if(g.boss){
-    const hintY=touch?42:331;
-    panel(78,hintY,484,42);
-    text(cue(g,lang,touch),320,hintY+16,10,g.boss.state==='open'||g.wave?sea:cream);
+    const hintY=touch?42:344;
+    panel(78,hintY,484,34);
+    text(cue(g,lang,touch),320,hintY+12,10,g.boss.state==='open'||g.wave?sea:cream);
     if(g.boss.state==='open')text('C',g.boss.canoe-cam,172,12,sea);
   } else if(g.threats.some(q=>q.elite&&!q.dead&&q.pulse<.65&&Math.abs(p.x-q.x)<267)){
     panel(149,46,360,34);text(pick('C contra el orbe para devolverlo','Dash into the orb to return it'),329,59,9,sea);
   } else if(g.notice>0&&s.mode!=='transition') {
     const size=s.large?11:9,lines=Math.ceil(s.message.length*size/420);
     panel(135,45,449,14+lines*(size+8));wrap(s.message,360,56,428,size);
-  } else if(!courier(z)&&(g.banner>0 || (target && Math.abs(target.x-p.x)<85) || p.x<380)) {
+  } else if(!courier(z)&&(canBoard(g)||g.banner>0 || (target && Math.abs(target.x-p.x)<85) || p.x<380)) {
     let tip=z<6?mission[lang+2]:target?hint(g,target,lang):pick('Sigue a la derecha','Go right');
-    if(z===6&&p.boat)tip=pick('Z salta · C impulso · abajo bucea','Z jump · C dash · down to dive');
+    if(p.boat)tip=pick('Z salta · C impulso · abajo desembarca','Z jump · C dash · down to disembark');
+    else if(canBoard(g))tip=pick('X sube a la canoa','X board the canoe');
+    else if(g.canoe&&p.swim)tip=pick('Arriba nada · Z salta · V golpea','Up swim · Z jump · V strike');
     if(z===29&&target)tip=network[g.goals.indexOf(target)][lang]+' · '+tip;
     if(!z&&p.x>=260)tip=pick('Mantén X · fibra / arriba + X · reserva','Hold X · fiber / up + X · food');
-    if(!z&&p.x<260)tip=pick('Flechas · Z salta · C impulso · X interactúa','Move · Z jump · C dash · X interact');
+    if(!z&&p.x<260)tip=pick('Z salta · Mantén C para cargar la carrera · X acción','Z jump · Hold C to charge a sprint · X action');
     if(touch)tip=tip.replace(/\bX\b/g,'B').replace(/\bZ\b/g,'A');
     if(s.large){
       const lines=Math.ceil(tip.length*11/416);

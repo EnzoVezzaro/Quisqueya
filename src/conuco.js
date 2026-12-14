@@ -6,7 +6,10 @@ import {assignCast,patrol} from './pasos.js';
 import {chooseRoute,landing,tributeStep} from './costa.js';
 import {stormStep,refuge} from './temporal.js';
 import {finds} from './legado.js';
-import {pack,earn,maxHP,echoes} from './forja.js';
+import {pack,earn,maxHP,echoes,targetY} from './forja.js';
+import {strike,absorb} from './armas.js';
+import {enemyAttack,flyBolt,snatch} from './ataques.js';
+import {armorPoints} from './equipo.js';
 import {interact,activeGoal,assembly,beginLink,linkTick} from './siglos.js';
 import {setWorld} from './world.js';
 import {guardianStep,guarded,arenaStart} from './guardian.js';
@@ -29,6 +32,27 @@ export const voices=[
  ['¡El río está creciendo! Avisa a las familias de las lomas antes de volver a la playa.', 'The river is rising! Warn the families on the hills before you return to the beach.']
 ];
 export const saveKey='quisqueya.origen.v1';
+// Each stretch of water has its own boat. A checkpoint never strands the player.
+function moorings(area){
+  const boats=[];
+  let previous=Infinity;
+  for(let x=16;x<area.cols*32;x+=32){
+    const y=surface(area,x);
+    // Moor a hull's half-length out from the bank, so it floats clear of land.
+    if(Number.isFinite(y)&&y!==previous){
+      const out=surface(area,x+56)===y?x+56:x;
+      boats.push({x:out,y,home:out,face:1});
+    }
+    previous=y;
+  }
+  return boats;
+}
+function closestBoat(boats,x){
+  return boats.reduce((best,b)=>!best||Math.abs(b.x-x)<Math.abs(best.x-x)?b:best,null);
+}
+export function canBoard({p,canoe}){
+  return !!canoe&&!p.riding&&!p.hurt&&Math.abs(p.x+9-canoe.x)<76&&Math.abs(p.y+40-canoe.y)<46;
+}
 export function readSave(storage) {
   try {
     const s=JSON.parse(storage.getItem(saveKey));
@@ -49,17 +73,18 @@ export function create(area,zone=0,data={}) {
   goals.forEach((q,i)=>q.bit=1<<i);
   points.filter(q=>q.type==='fruit').forEach((q,i)=>q.bit=1<<i);
   const gear=pack(data.gear,zone);
+  const boats=zone===4||zone===6?moorings(area):[];
   const threats=points.filter(q=>q.type==='danger');
   if(zone>=6)assignCast(threats,zone);
   threats.forEach((q,i)=>{
-    q.aquatic=surface(area,q.x)===q.y;
+    q.aquatic=zone<6&&surface(area,q.x)===q.y;
     q.bit=1<<i;q.dead=!!(data.cleared&q.bit);q.offset=0;q.stun=0;
-    q.hp=zone<6?1:Math.floor(zone/6)+(q.elite?4:1);
+    q.hp=zone<6?1:Math.floor(zone/6)+(q.elite?4:1);q.maxHp=q.hp;
   });
-  return {wards:data.wards||0,guardian:null,stop:0,quake:0,route:data.route||null,seals:data.seals||0,scales:null,link:data.link?{...data.link}:null,gear,threats,shots:[],power:0,cast:null,cleared:data.cleared||0,crops:data.crops||0,
+  return {armor:armorPoints(gear,zone),armCool:0,swing:null,blasts:[],wards:data.wards||0,guardian:null,stop:0,quake:0,route:data.route||null,seals:data.seals||0,scales:null,link:data.link?{...data.link}:null,gear,threats,shots:[],power:0,cast:null,cleared:data.cleared||0,crops:data.crops||0,
     focus:data.focus??100,buzz:data.buzz||0,area,zone,start,p:traveller(start),points,goals,clock:0,health:maxHP({gear}),gallery:data.gallery||0,archive:data.archive||0,
     bits:data.goals||0,fruit:data.fruit||0,picked:data.picked||0,checkpoint:!!data.checkpoint,
-    arrival:!!data.arrival,action:0,notice:0,banner:2.1,flash:0,respawn:0,wave:null,storm:0,round:arena?data.round||0:0,boss:null,particles:[]};
+    arrival:!!data.arrival,action:0,notice:0,banner:2.1,flash:0,respawn:0,wave:null,storm:0,round:arena?data.round||0:0,boss:null,particles:[],boats,canoe:closestBoat(boats,start.x+9)};
 }
 // A thrower winds up for .7 s with the bundle overhead, then lobs it in a
 // one-second arc to where the player stood. A marker shows the landing spot,
@@ -103,6 +128,15 @@ export function scatter(g,x,y,color,n=12) {
     g.particles.push({x,y,glint:i%4===0,vx:Math.cos(a)*r,vy:Math.sin(a)*r-60,color,t:.38});
   }
 }
+// Recent poses while sprinting, newest first, for the afterimage trail.
+function trail(g,p){
+  const list=g.afterimages||(g.afterimages=[]);
+  if(p.wake>.3&&!p.dash&&!p.hurt){
+    const key=p.wall?'climb':!p.onGround?p.vy>25?'fall':'jump':Math.abs(p.vx)>20?'run':'idle';
+    list.unshift({wx:p.x+9,feet:Math.round(p.y+40),face:p.face,key,phase:key==='run'?p.runStep/(16*12):g.clock,level:p.wake});
+    if(list.length>13)list.length=13;
+  }else list.pop();
+}
 export function update(g,dt,k,e,emit) {
   const p=g.p,z=g.zone;
   g.quake=Math.max(0,(g.quake||0)-dt);
@@ -112,14 +146,26 @@ export function update(g,dt,k,e,emit) {
   g.clock+=dt;
   g.particles=g.particles.filter(d=>{d.x+=dt*d.vx;d.y+=dt*d.vy;d.vy+=300*dt;return (d.t-=dt)>0;});
   if(g.respawn>0) {
-    g.respawn-=dt;
+    g.respawn=Math.max(0,g.respawn-dt);
     if(g.respawn<=0) {
-      g.p=traveller(g.start);g.safe=null;if(g.blaze)g.blaze.embers=[];g.trail=[];g.council=null;g.power=0;g.cast=null;g.shots=[];g.health=maxHP(g);g.wave=null;g.boss=null;g.storm=0;g.scales=null;g.guardian=null;
+      g.echoEnds=[];
+      g.p=traveller(g.start);g.safe=null;if(g.blaze)g.blaze.embers=[];g.trail=[];g.council=null;g.power=0;g.cast=null;g.swing=null;g.blasts=[];g.shots=[];g.afterimages=[];g.health=maxHP(g);g.armor=armorPoints(g.gear,g.zone);g.wave=null;g.boss=null;g.storm=0;g.scales=null;g.guardian=null;
+      for(const boat of g.boats){boat.x=boat.home;boat.face=1;}
+      g.canoe=closestBoat(g.boats,g.start.x+9);
     }
     return;
   }
   function sound(event) {
-    if(event==='land'||(event==='dash'&&p.onGround))
+    if(event==='footfall'||event==='sprint'||event==='launch'){
+      const count=event==='launch'?10:event==='sprint'?7:p.sprint?3:2;
+      for(let i=0;i<count;i++){
+        const life=.16+.04*(i%3);
+        g.particles.push({x:p.x+9-p.face*(7+i*2),y:p.y+38,t:life,life,
+          vx:-p.face*(15+i*12),vy:-12-(i*13)%32,dust:true,lit:p.sprint>.5&&i%2});
+      }
+      if(event==='footfall')return;
+    }
+    if(event==='land'||event==='launch'||(event==='dash'&&p.onGround))
       g.particles.push({x:p.x+9,y:p.y+23,row:8,t:.38,vx:0,vy:-50});
     if(event==='second'){
       scatter(g,p.x+9,p.y+24,'#66ffdf');
@@ -128,10 +174,33 @@ export function update(g,dt,k,e,emit) {
         g.lift=1;
       }
     }
+    if(event==='doubleJump'){
+      scatter(g,p.x+9,p.y+34,'#8ff0ff',8);
+      emit('jump');
+      return;
+    }
     emit(event);
   }
   const wet=p.swim||p.boat;
-  travel(p,dt,k,e,g.area,z,sound,g.gear.current);
+  const boarding=e.has('throw')&&!k.has('down')&&canBoard(g);
+  if(boarding){
+    p.riding=true;
+    p.x=g.canoe.x-9;p.y=g.canoe.y-40;
+    p.vx=p.vy=p.buffer=0;
+    p.boardPress=true;
+  }
+  if(!k.has('throw')&&!boarding)p.boardPress=false;
+  travel(p,dt,k,e,g.area,z,sound,g.gear.current,g.gear.charm===9);
+  if(g.boats.length){
+    const cx=p.x+9;
+    if(p.boat&&surface(g.area,cx)===g.canoe.y){
+      g.canoe.x=cx;g.canoe.face=p.face;
+    }else{
+      p.riding=p.boat=false;
+      g.canoe=closestBoat(g.boats,cx);
+    }
+  }
+  trail(g,p);
   if(z===6)chooseRoute(g,emit);
   if(g.lift){
     g.lift=Math.max(0,g.lift-dt);
@@ -143,15 +212,18 @@ export function update(g,dt,k,e,emit) {
   if(!!wet!==!!(p.swim||p.boat))
     g.particles.push({x:p.x+9,y:p.y+27,row:9,t:.38,vx:0,vy:-55});
   const x=p.x+9, feet=p.y+40, max=g.area.cols*32;
-  if(k.has('throw')||e.has('throw'))g.action=.19;
-  echoes(g,dt,k.has('throw')||e.has('throw'),emit);
+  const casting=!p.boardPress&&(k.has('throw')||e.has('throw'));
+  if(casting)g.action=.19;
+  echoes(g,dt,casting,emit,k);
+  strike(g,dt,k,e,emit);
   if(z>=26 && Math.abs(p.vx)<16 && !k.has('throw'))g.focus=Math.min(100,g.focus+dt*17);
   linkTick(g,k,dt);
   function harm(from) {
     if(p.inv || p.dash || g.respawn>0) return;
     p.inv=[2.65,1.75,1.42][g.difficulty??1];p.hurt=.19;p.vx=x<from?-185:185;p.vy=-254;
     if(g.link?.kind==='escort')g.link.clean=false;
-    if(g.gear.food>0){g.gear.food--;emit('eat');}else g.health--;
+    if(absorb(g,emit)){/* The armour took it. */}
+    else if(g.gear.food>0){g.gear.food--;emit('eat');}else g.health=Math.max(0,g.health-1);
     g.flash=.17;sound('hit');
     scatter(g,x,feet-20,'#ff7954');
   }
@@ -165,17 +237,19 @@ export function update(g,dt,k,e,emit) {
     if(q.type==='danger') {
       if(q.dead||z===5&&(g.storm||g.round))continue;
       if(z>=6 && !q.elite && p.dash && Math.abs(x-q.x-q.offset)<25 && dy<32 && finds(g)>=8) {
-        q.dead=true;q.toss=null;q.defeatedAt=g.clock;g.cleared|=q.bit;earn(g,1);scatter(g,x,feet-20,'#9cfff9');emit('loot');continue;
+        q.dead=true;q.toss=null;q.attack=null;q.bolt=null;q.defeatedAt=g.clock;g.cleared|=q.bit;earn(g,1);if(q.loot){earn(g,2,q.loot+1);q.loot=0;emit('recover');}scatter(g,x,feet-20,'#9cfff9');emit('loot');continue;
       }
       q.stun=Math.max(0,q.stun-dt);
-      if(q.stun>0){if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
+      if(z>=6)flyBolt(g,q,dt,x,p,harm);
+      // A hit during the wind-up breaks the attack.
+      if(q.stun>0){q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
       if(z<6)q.offset=24*Math.sin(g.clock*2+q.x);
-      else patrol(q,g.clock,z,x);
+      else if(!enemyAttack(g,q,dt,x,feet,emit,harm))patrol(q,g.clock,z,x,dt,g);
       if(z>=6 && q.elite && dx<280){
         const interval=[3.4,2.8,2.1][g.difficulty??1];
         q.pulse=(q.pulse??1.22)-dt;
         if(q.pulse<.6&&q.pulse+dt>=.6)emit('warning');
-        if(q.pulse<=0){q.pulse=interval;q.orb={x:q.x+q.offset,y:q.y-17,dir:x<q.x?-1:1};}
+        if(q.pulse<=0){q.fired=true;q.pulse=interval;q.orb={x:q.x+q.offset,y:q.y-17,dir:x<q.x?-1:1};}
         if(q.orb){
           q.orb.x+=dt*205*q.orb.dir;
           const distance=Math.hypot(x-q.orb.x,feet-19-q.orb.y);
@@ -188,7 +262,12 @@ export function update(g,dt,k,e,emit) {
         }
       }
       if(z>=6&&q.pattern===3)lob(g,q,dt,x,feet,dx,emit,harm);
-      if(Math.abs(x-q.x-q.offset)<17 && Math.abs(feet-q.y)<21 && !p.swim) harm(q.x+q.offset);
+      const gap=Math.abs(x-q.x-q.offset);
+      // The horizontal swimming pose is centered 12 px above the feet.
+      const contact=q.aquatic
+        ? p.swim && gap<26 && Math.abs(feet-12-targetY(q))<18
+        : !p.swim && gap<17 && dy<21;
+      if(contact&&!snatch(g,q,emit))harm(q.x+q.offset);
       continue;
     }
     if(q.type==='goal') {
@@ -223,7 +302,7 @@ export function update(g,dt,k,e,emit) {
       continue;
     }
     if(q.type==='checkpoint' && !g.checkpoint && x>=q.x) {
-      g.checkpoint=true;g.start={x:q.x-9,y:q.y-40};g.health=maxHP(g);
+      g.checkpoint=true;g.start={x:q.x-9,y:q.y-40};g.health=maxHP(g);g.armor=armorPoints(g.gear,g.zone);
       scatter(g,q.x,q.y-30,'#8cffe7');emit('checkpoint');
     }
     const pull=q.type==='fruit'&&finds(g)>=3?88:29;
@@ -265,12 +344,12 @@ export function update(g,dt,k,e,emit) {
     const crowded=g.threats?.some(q=>!q.dead&&q.floor&&Math.abs(q.x+(q.offset||0)-x)<96);
     if(row[c-1]==='#'&&row[c]==='#'&&row[c+1]==='#'&&!crowded)g.safe={x:p.x,y:p.y};
   }
-  // A pit costs a heart and returns the player to the edge, not the start.
-  if(p.y>386&&g.area.pits&&g.safe&&g.health>0){
-    const lost=(g.difficulty??1)>0;
-    if(lost){if(g.gear.food>0){g.gear.food--;emit('eat');}else g.health--;}
+  // Each fall costs half a heart, even during hit protection or with food.
+  if(p.y>386&&g.area.pits&&g.health>0){
+    g.health-=.5;
     if(g.link?.kind==='escort')g.link.clean=false;
-    Object.assign(p,{x:g.safe.x,y:g.safe.y,vx:0,vy:0,dash:0,inv:1.5,hurt:0});
+    const edge=g.safe??g.start;
+    g.afterimages=[];Object.assign(p,{x:edge.x,y:edge.y,vx:0,vy:0,dash:0,runHold:0,sprint:0,wake:0,prime:false,charging:false,inv:1.5,hurt:0});
     g.trail=[];g.flash=.17;
     emit('pit');
     if(g.health>0)return;

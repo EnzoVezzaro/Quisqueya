@@ -62,7 +62,16 @@ export function* historicalKeys(zone,g,explore=false) {
       const dir=Math.abs(distance)<8?null:distance<0?'left':'right';
       const s=dir==='left'?-1:1;
       if(dir&&g.p.onGround&&feet()>=319&&!solid(Math.floor((x()+s*26)/32))){yield* hop(s);continue;}
-      yield lampKeys(dir,s)??keys(dir);
+      // Duck under a shot coming in at chest height; strike a role that
+      // starts winding up close ahead, which breaks its attack.
+      const shot=g.threats.find(q=>q.bolt&&Math.abs(q.bolt.x-x())<130&&(x()-q.bolt.x)*q.bolt.vx>0);
+      if(shot&&g.p.onGround){yield keys('down');continue;}
+      const held=lampKeys(dir,s)??keys(dir);
+      if(g.threats.some(q=>!q.dead&&q.attack?.phase==='wind'&&Math.abs(q.x+q.offset-x())<150&&Math.abs(q.floor-feet())<30))held.add('strike');
+      // Tap and release an echo when a guard starts closing in ahead.
+      if(!g.power&&g.threats.some(q=>!q.dead&&q.alert>0&&
+          (q.x+q.offset-x())*g.p.face>0&&Math.abs(q.y-feet())<25))held.add('throw');
+      yield held;
     }
   }
   function* jumpTo(target,dash=false) {
@@ -137,7 +146,7 @@ export function* historicalKeys(zone,g,explore=false) {
   }
 }
 
-// Reads the same tells a player sees: lanes, approaching shapes and the beam.
+// Reads the same tells a player sees: lanes, approaching shapes and the hat.
 // Only buttons come out; the game resolves every hit and movement.
 function guardKeys(b){
   const g=guardGame;
@@ -159,9 +168,11 @@ function guardKeys(b){
     for(let x=end-590;x<=end-180;x+=6)if(!unsafe(x)&&(best===null||Math.abs(x-px)<Math.abs(best-px)))best=x;
     if(best!==null)target=best;
   }
-  const beam=b.hazards.find(h=>h.kind==='beam');
-  const ducking=beam&&onGround&&Math.abs(beam.x-px)<130;
-  if(ducking){k.add('down');return k;}
+  const hat=b.hazards.find(h=>h.kind==='hat'&&!h.deflected);
+  if(hat&&onGround&&Math.abs(hat.x-px)<105){
+    k.add(hat.answer==='jump'?'jump':'down');
+    return k;
+  }
   const wantLedge=Math.abs(target-ledge)<40&&!unsafe(ledge);
   if(wantLedge&&!onLedge){
     // Climb: approach from the left of the ledge, then jump onto it.

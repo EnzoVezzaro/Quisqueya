@@ -1,5 +1,15 @@
+import {canBoard} from '../src/conuco.js';
 // Normal movement and shot inputs. No teleports, edits to saves or damage overrides.
+// Adds X whenever the canoe is within reach, so both routes replay as a player
+// would: board the canoe before rowing.
 export function* coastalKeys(g,route='boat'){
+  for(const held of coastalBody(g,route)){
+    const keys=new Set(held);
+    if(canBoard(g)&&g.canoe.x>=g.p.x+9&&!keys.has('down')&&!keys.has('jump')&&g.p.vy>=0)keys.add('throw');
+    yield keys;
+  }
+}
+function* coastalBody(g,route='boat'){
   const p=g.p,keys=(...args)=>new Set(args.filter(Boolean));
   const x=()=>p.x+9,feet=()=>p.y+40;
   function* to(col,row) {
@@ -10,7 +20,7 @@ export function* coastalKeys(g,route='boat'){
       if(!dir&&p.onGround&&feet()<row*32){
         yield keys('jump','down');yield keys();continue;
       }
-      const jump=feet()>row*32+2&&(p.onGround||p.boat||p.wall)||p.vy<0;
+      const jump=feet()>row*32+2&&(p.onGround||p.boat||p.swim||p.wall)||p.vy<0;
       yield keys(dir,jump&&'jump',jump&&p.wall&&'up');
     }
     yield keys();
@@ -26,9 +36,12 @@ export function* coastalKeys(g,route='boat'){
     yield* task(0);
     yield* task(1);
     if(!(g.bits&4)){yield* to(45,8);yield* task(2);}
-    if(route==='ridge'){
-      yield* to(67,8);yield* to(69,8);yield* to(72,6);yield* to(76,6);yield* to(79,4);
-    }else yield* to(80,10);
+    // The crossing is behind the saved checkpoint.
+    if(!g.checkpoint||!g.route){
+      if(route==='ridge'){
+        yield* to(67,8);yield* to(69,8);yield* to(72,6);yield* to(76,6);yield* to(79,4);
+      }else yield* to(80,10);
+    }
     yield* task(3);
   }
   if(!g.scales&&g.bits!==63){

@@ -38,6 +38,7 @@
     "on": {
       "enum": [
         "OPENING",
+        "CHAPTER_INTRO",
         "CHAPTER_STARTED",
         "ACT_STARTED",
         "LOCATION_DISCOVERED",
@@ -101,6 +102,10 @@
       "source": "cinematica.js · opening",
       "when": "Partida nueva, antes del primer control"
     },
+    "CHAPTER_INTRO": {
+      "source": "antes.js · coastVoice, tarjetas de 1492",
+      "when": "Cinemática de entrada al capítulo II, una línea por tarjeta"
+    },
     "CHAPTER_STARTED": {
       "source": "antes.js · tarjeta de capítulo → juego",
       "when": "Tras la tarjeta de capítulo de II–XXV"
@@ -159,7 +164,7 @@
   "rules": [
     "One line at a time; 1.2 s between lines; chatter below priority 70 waits 8 s after the previous line.",
     "Lines below 80 do not start while airborne; during combat only lines ≥ 90 start; during a boss only boss lines.",
-    "A line that is speaking pauses during combat (unless boss or ≥ 90) and resumes after 0.7 s of calm.",
+    "Combat delays new optional lines. Active narration and discovery audio continue playing.",
     "Optional and location lines expire after 16 s or when the player leaves the place; story lines wait.",
     "A line at least 20 above the current one interrupts it at the end of a subtitle.",
     "Heard lines are stored in localStorage quisqueya.voces.v1 and never repeat, except when replaying chapters from the timeline or holding the action key on a neighbor.",

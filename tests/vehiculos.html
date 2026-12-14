@@ -1,0 +1,30 @@
+<!doctype html><html lang="es"><base href="../"><meta charset="utf-8">
+<title>Quisqueya · Vehículos</title>
+<style>body{margin:0;background:#16213a}canvas{width:min(100%,960px);image-rendering:pixelated}</style>
+<canvas width="640" height="384"></canvas>
+<script type="module">
+import {loadStamps,motorcycle} from '../src/estampas.js'
+import {loadEraArt,eraBackground} from '../src/eraArt.js'
+import {campaign} from '../src/siglos.js'
+import {chapters} from '../src/libro.js'
+import {create} from '../src/conuco.js'
+import {patrol} from '../src/pasos.js'
+import {encounterArt} from '../src/estampas.js'
+const g=create(campaign(chapters)[21],27),bike=g.threats.find(q=>q.role==='moto')
+const c=document.querySelector('canvas').getContext('2d')
+await Promise.all([loadStamps(),loadEraArt()])
+let time=0,last=0
+function draw(ms){
+  const dt=Math.min(.05,(ms-last)/1000)
+  last=ms;time+=dt
+  eraBackground(c,23,0,time,4000)
+  c.fillStyle='#2b2437';c.fillRect(0,317,640,67)
+  c.fillStyle='#ffd992';c.fillRect(0,336,640,2)
+  patrol(bike,time,27,0,dt,g)
+  encounterArt(c,bike,27,155,320,time,bike.x-155)
+  const x=680-(time*380)%720
+  motorcycle(c,x,380,-1,-x,true)
+  requestAnimationFrame(draw)
+}
+requestAnimationFrame(draw)
+</script></html>

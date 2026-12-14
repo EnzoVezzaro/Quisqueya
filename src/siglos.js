@@ -202,9 +202,15 @@ export function beginLink(g){
 export function linkTick(g,k,dt){
   const a=g.link;
   if(a?.kind==='escort'){
-    // Followers use the actual path, including jumps and ledge drops.
+    // Followers use the actual path, including jumps and ledge drops. A
+    // crumb is laid every few pixels of travel, not every frame, so when
+    // the player stops the follower stays about 40 px behind, in view.
     const trail=g.trail??=[];
-    trail.push({x:g.p.x+9,y:g.p.y+40,face:g.p.face,jump:!g.p.onGround,water:g.p.boat||g.p.swim});
+    const here={x:g.p.x+9,y:g.p.y+40,face:g.p.face,jump:!g.p.onGround,water:g.p.boat||g.p.swim};
+    const last=trail[trail.length-1];
+    trail.moving=!last||Math.abs(here.x-last.x)+Math.abs(here.y-last.y)>=3||here.water!==last.water;
+    if(trail.moving)trail.push(here);
+    else last.face=here.face;
     if(trail.length>14)trail.shift();
   }
   if(a?.kind==='letter')return letterStep(g,k,dt);
@@ -221,5 +227,7 @@ export function challenge(g,lang){
   if(a.kind==='relay')return ['Relevo  ','Relay  '][lang]+a.seconds.toFixed(1)+'s';
   if(a.kind==='escort')return ['Guía sin daño','Escort unharmed'][lang];
   if(a.kind==='verify')return ['Evita lo viral','Ignore viral posts'][lang];
-  return '';
+  if(a.tucked||g.p.dash)return ['Agachada · no te ven','Crouched · unseen'][lang];
+  if(a.watched)return ['¡Te ven! Agáchate','Seen! Crouch'][lang];
+  return ['Carta oculta · agáchate si te ven','Letter hidden · crouch if seen'][lang];
 }

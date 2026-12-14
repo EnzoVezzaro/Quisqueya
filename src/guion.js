@@ -62,13 +62,13 @@ memoria('apertura.canoas',P.cinematic,open,
   'In canoes carved from a single trunk they crossed to the neighboring islands, carrying people, goods and news.',
   {zone:0,src:'Rouse · The Tainos (1992)'});
 memoria('apertura.nombres',P.cinematic,open,
-  'Antes de que los europeos la llamaran La Española, antes de que una frontera separara Haití y la República Dominicana, esta isla ya tenía habitantes, culturas e historia. Las primeras crónicas conservaron nombres indígenas como Ayití, Bohío y Quisqueya.',
-  'Before Europeans called it La Española, before a border divided Haiti and the Dominican Republic, this island already had its people, cultures and history. The earliest chronicles preserved Indigenous names such as Ayití, Bohío and Quisqueya.',
-  {review:'cotejado',zone:0,src:'Pedro Mártir · Décadas III, VII  /  Colón · primer viaje'});
+  '¿Cómo llamaban a la isla quienes vivían aquí? En las crónicas europeas quedaron varios nombres. Ayití, Bohío y Quisqueya.',
+  'What did the people who lived here call their island? European chroniclers wrote down several names. Ayití, Bohío and Quisqueya.',
+  {review:'pendiente',zone:0,src:'Pedro Mártir · Décadas III, VII  /  Colón · primer viaje'});
 memoria('apertura.dudas',P.cinematic,open,
-  'Ayití, tierra montañosa, es el nombre mejor documentado. Bohío también quería decir casa. Quisqueya solo aparece en Pedro Mártir: «madre de todas las tierras» es una interpretación tradicional.',
-  'Ayití, mountainous land, is the best documented name. Bohío also meant house. Quisqueya appears only in Peter Martyr: “mother of all lands” is a traditional reading.',
-  {review:'cotejado',zone:0,kind:'lectura',src:'Pedro Mártir · Décadas III, VII  /  Balcácer, Diario Libre (2012)'});
+  'Los cronistas no siempre estuvieron de acuerdo. A Quisqueya se le ha dado el sentido de «madre de todas las tierras». Su significado original sigue en discusión.',
+  'The chroniclers disagreed. Some have interpreted Quisqueya as “mother of all lands.” What the name originally meant is still open to debate.',
+  {review:'pendiente',zone:0,kind:'lectura',src:'Pedro Mártir · Décadas III, VII  /  Balcácer, Diario Libre (2012)'});
 memoria('apertura.yai',P.cinematic,open,
   'Esta es Yaí. Vive en un yucayeque junto al río. Anoche el río creció y se llevó parte de la cosecha.',
   'This is Yaí. She lives in a village by the river. Last night the river rose and took part of the harvest.',
@@ -129,8 +129,8 @@ rest(2,'La palabra canoa llegó al español desde estas islas, igual que hamaca,
   {src:'Tejera · Palabras indígenas (1935)'});
 
 here('c01.cueva',3,[4,30],P.environment,
-  'En las cuevas de la isla todavía se ven pinturas y grabados en la roca. No sabemos con certeza qué decían; sí sabemos que alguien quiso dejar una marca.',
-  'The island’s caves still hold paintings and carvings on the rock. We do not know for sure what they said; we know someone wanted to leave a mark.',
+  'En las cuevas de la isla todavía se ven pinturas y grabados en la roca. Nadie sabe con certeza qué decían. Alguien quiso dejarlas ahí.',
+  'The island’s caves still hold paintings and carvings on the rock. No one knows for sure what they said. Someone wanted them there.',
   {kind:'lectura',src:'Florida Museum · Caribbean Archaeology'});
 found(3,'Las piedras de tres puntas se asocian con los cemíes, presencias sagradas. Muchos las relacionan con la fertilidad de la tierra; su uso exacto sigue en discusión.',
   'Three-pointed stones are linked to cemís, sacred presences. Many relate them to the fertility of the land; their exact use is still debated.',
@@ -165,7 +165,7 @@ here('c01.huracan',5,[6,30],P.environment,
 found(5,'Una guaíza es una pequeña cara tallada en concha o piedra. Se suele interpretar como el rostro de una persona viva, y se ofrecía como regalo en alianzas.',
   'A guaíza is a small face carved in shell or stone. It is usually read as the face of a living person, and was offered as a gift to seal alliances.',
   {kind:'lectura',src:'The Met · 317825'});
-rest(5,'Al otro lado del mar, nadie en la isla lo sabía todavía, alguien preparaba barcos.',
+rest(5,'Al otro lado del mar, mientras nadie en la isla lo sabía todavía, alguien preparaba barcos.',
   'Across the sea, though no one on the island knew it yet, someone was fitting out ships.',
   {kind:'lectura'});
 memoria('c01.tormenta',P.story,'BOSS_ENCOUNTER_STARTED',
@@ -173,8 +173,8 @@ memoria('c01.tormenta',P.story,'BOSS_ENCOUNTER_STARTED',
   'What follows is fiction: a way to tell how a village protected itself together.',
   {zone:5,kind:'ficcion',boss:true});
 memoria('c01.calma',P.discovery,'BOSS_DEFEATED',
-  'Pasó el temporal. En la memoria de la isla, sobrevivir a un huracán nunca fue cosa de una sola persona.',
-  'The storm passed. In the island’s memory, surviving a hurricane was never one person’s work.',
+  'Pasó el temporal. Ninguna familia lo habría aguantado sola.',
+  'The storm passed. No family could have weathered it alone.',
   {zone:5,kind:'lectura'});
 
 // Neighbors speak to Yaí at the start of each area of chapter I.
@@ -184,27 +184,27 @@ voices.forEach(([es,en],z)=>line('c01.vecina.'+z,'vecina',P.character,'HISTORICA
 line('c01.cierre.velas','Yaí',P.cinematic,'CHAPTER_COMPLETED',
   'El mar amaneció en calma. Entonces vimos las velas.','The sea was still at dawn. Then we saw the sails.',{zone:5});
 memoria('c01.cierre.memoria',P.cinematic,'CHAPTER_COMPLETED',
-  'El mundo que acabamos de conocer estaba a punto de transformarse. Sus habitantes enfrentarían cambios cuyas consecuencias todavía forman parte de nuestra historia.',
-  'The world we have just met was about to be transformed. Its people would face changes whose consequences are still part of our history.',
-  {zone:5,kind:'lectura'});
+  'En pocos años llegarían el tributo obligatorio, la encomienda y las epidemias. La isla que Yaí conocía no volvería a ser la misma.',
+  'Within a few years came compulsory tribute, the encomienda and epidemics. The island Yaí knew would never be the same.',
+  {zone:5,kind:'lectura',src:'Cassá · pp. 21–25'});
 line('c01.cierre.vasija','Yaí',P.cinematic,'CHAPTER_COMPLETED',
   'A mi hija le dejo esta vasija. Cuando le pregunten quién vivía aquí, que cuente lo que hicimos juntas.',
   'I leave this vessel to my daughter. When they ask who lived here, let her tell them what we did together.',{zone:5});
 
 // ---------------------------------------------------------------- Acts
 const actLine=(z,es,en,extra)=>memoria('acto.'+actOf(z).n,P.story,'ACT_STARTED',es,en,{zone:z,kind:'lectura',...extra});
-actLine(6,'Lo que llegó por el mar cambiaría la isla para siempre: su gente, sus lenguas, su tierra y su nombre.',
-  'What came by sea would change the island forever: its people, its languages, its land and its name.');
-actLine(10,'Lo que siguió fue una isla compartida a la fuerza: dos colonias, dos lenguas y una frontera que nadie había trazado todavía.',
-  'What followed was an island shared by force: two colonies, two languages and a border no one had drawn yet.');
+actLine(6,'Los barcos trajeron el tributo, la encomienda y las enfermedades. También trajeron africanos esclavizados y una sociedad colonial que duraría siglos.',
+  'The ships brought tribute, the encomienda and disease. They also brought enslaved Africans, and a colonial society that would last for centuries.');
+actLine(10,'Lo que siguió fue una isla compartida a la fuerza: dos colonias, dos lenguas y una frontera que se movió más de una vez.',
+  'What followed was an island shared by force: two colonies, two languages and a border that moved more than once.');
 actLine(16,'Después de siglos de gobiernos ajenos, una generación decidió fundar un Estado propio. Fundarlo fue más fácil que sostenerlo.',
   'After centuries of rule from elsewhere, one generation set out to found a state of its own. Founding it was easier than keeping it.');
 actLine(18,'La República sobrevivió. Ahora la pregunta era otra: quién la gobernaría, y para quién.',
   'The Republic survived. Now the question changed: who would govern it, and for whom.');
-actLine(25,'Tras décadas de miedo, las urnas volvieron a decidir. La democracia, sin embargo, había que defenderla todos los días.',
-  'After decades of fear, the ballot box decided again. Democracy, however, had to be defended every day.');
-actLine(29,'Pan y circo. Una pantalla encendida, un barrio distraído y una obra que nunca termina. Esta parte es sátira; las preguntas, no.',
-  'Bread and circuses. A screen switched on, a distracted neighborhood and a building that is never finished. This part is satire; the questions are not.');
+actLine(25,'Tras décadas de miedo, las urnas volvieron a decidir. El poder, sin embargo, siguió teniendo dueños fuera de la papeleta.',
+  'After decades of fear, the ballot box decided again. Power, however, still had owners beyond the ballot.');
+actLine(29,'Pan y circo. Una pantalla encendida, un barrio distraído y una obra que nunca termina. Lo que sigue es sátira.',
+  'Bread and circuses. A screen switched on, a distracted neighborhood and a building that is never finished. What follows is satire.');
 
 // ---------------------------------------------------------------- Chapters II–XXV
 // [hallazgo, descanso, cierre], one zone each. Cierre states a consequence
@@ -218,18 +218,18 @@ const chapters={
       'Tribute continued. Some communities sought refuge in the mountains. Others stopped planting.','Cassá · pp. 23–25']],
   7:[['Las sierras del Bahoruco eran escarpadas y pocos conocían sus pasos. Ese conocimiento del terreno fue una de las armas de la resistencia.',
       'The Bahoruco ranges were steep and few knew their passes. That knowledge of the land was one of the resistance’s weapons.','Cassá · pp. 46–50'],
-     ['La encomienda repartía a las personas indígenas entre colonos que debían instruirlas y, a cambio, exigían su trabajo. En la práctica, fue trabajo forzado.',
-      'The encomienda assigned Indigenous people to colonists who were meant to instruct them and demanded their labor in return. In practice, it was forced labor.','Cassá · pp. 46–50'],
-     ['Cuando llegó la paz del Bahoruco, la población taína se había reducido drásticamente. Los colonos ya buscaban mano de obra en África.',
-      'By the time peace came to Bahoruco, the Taíno population had fallen drastically. Colonists were already looking to Africa for labor.','Cassá · Historia de la RD']],
+     ['La encomienda repartía a las personas indígenas entre colonos que debían instruirlas y, a cambio, exigían su trabajo. En la práctica, fue trabajo forzado. Enriquillo, cacique del Bahoruco, dirigió la resistencia que llevó a la paz de 1533.',
+      'The encomienda assigned Indigenous people to colonists who were meant to instruct them and demanded their labor in return. In practice, it was forced labor. Enriquillo, cacique of Bahoruco, led the resistance that brought peace in 1533.','Cassá · pp. 46–50'],
+     ['En 1503, los españoles ejecutaron a Anacaona, cacica de Jaragua. Cuando llegó la paz del Bahoruco, la población taína se había reducido drásticamente y los colonos ya buscaban mano de obra en África.',
+      'In 1503, the Spanish executed Anacaona, cacica of Jaragua. By the time peace came to Bahoruco, the Taíno population had fallen drastically and colonists were already looking to Africa for labor.','Cassá · Historia de la RD']],
   8:[['Las personas traídas a la fuerza desde África llegaron sin pertenencias. Lo que conservaron, nombres, lenguas, oraciones y cantos, lo llevaban en la memoria.',
       'The people brought by force from Africa arrived with nothing. What they kept, names, languages, prayers and songs, they carried in memory.','Cassá · pp. 52–60'],
-     ['Los ingenios de esta isla estuvieron entre los primeros de América. Su azúcar viajaba a Europa; el trabajo lo hacían personas esclavizadas.',
-      'This island’s sugar mills were among the first in the Americas. Their sugar went to Europe; enslaved people did the work.','Cassá · pp. 52–60'],
+     ['Los ingenios de esta isla estuvieron entre los primeros de América. Su azúcar viajaba a Europa; el trabajo lo hacían personas esclavizadas. En el siglo XVI, Sebastián Lemba, esclavizado y fugado, dirigió una rebelión de cimarrones.',
+      'This island’s sugar mills were among the first in the Americas. Their sugar went to Europe; enslaved people did the work. In the 16th century, Sebastián Lemba, enslaved and escaped, led a maroon rebellion.','Cassá · pp. 52–60'],
      ['Con el tiempo, el azúcar de la isla perdió mercado y muchos ingenios cerraron. La colonia se empobreció y el comercio ilegal se volvió necesario.',
       'In time, the island’s sugar lost its market and many mills closed. The colony grew poorer and smuggling became a necessity.','Cassá · Historia de la RD']],
-  9:[['Una llave sin casa no abre nada. Aun así, quien la guarda recuerda de dónde lo sacaron.',
-      'A key without a house opens nothing. Still, whoever keeps it remembers where they were taken from.',null,'lectura'],
+  9:[['Una llave sin casa no abre nada. Aun así, quien la guarda recuerda de dónde la sacaron.',
+      'A key without a house opens nothing. Still, whoever keeps it remembers where it came from.',null,'lectura'],
      ['Los barcos de España llegaban pocas veces, y el norte comerciaba con holandeses, ingleses y franceses. La Corona respondió despoblándolo.',
       'Spanish ships came rarely, so the north traded with the Dutch, English and French. The Crown’s answer was to empty it.','Cassá · pp. 68–69'],
      ['El norte y el oeste quedaron casi despoblados. En esas tierras vacías empezaron a instalarse cazadores y colonos franceses.',
@@ -244,16 +244,16 @@ const chapters={
       'In the east, wealth was counted in cattle. The ranches sold meat and hides to the French colony, which lived off its plantations.','Cassá · Historia de la RD'],
      ['Saint-Domingue se convirtió en una de las colonias más ricas del mundo. Esa riqueza descansaba sobre cientos de miles de personas esclavizadas.',
       'Saint-Domingue became one of the richest colonies in the world. That wealth rested on hundreds of thousands of enslaved people.','Dubois · Avengers of the New World'],
-     ['Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguía siendo tierra de hatos y pocos habitantes. Esa diferencia marcaría lo que vino después.',
-      'While the west piled up plantations and enslaved people, the east remained a land of ranches and few inhabitants. That difference would shape what came next.','Cassá · Historia de la RD']],
+     ['Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguía siendo tierra de hatos y pocos habitantes. Esa diferencia pesaría en las guerras que vinieron.',
+      'While the west piled up plantations and enslaved people, the east remained a land of ranches and few inhabitants. That difference would weigh on the wars that followed.','Cassá · Historia de la RD']],
   12:[['Un decreto podía decir libertad y no cumplirse. En 1793, empujados por la insurrección, los comisionados franceses abolieron la esclavitud en Saint-Domingue.',
       'A decree could say freedom and not be honored. In 1793, pushed by the uprising, the French commissioners abolished slavery in Saint-Domingue.','Dubois · Avengers of the New World'],
      ['La revolución empezó en el norte de Saint-Domingue, entre personas esclavizadas que se organizaron. Terminó con el primer Estado independiente de América Latina.',
       'The revolution began in northern Saint-Domingue among enslaved people who organized themselves. It ended with the first independent state in Latin America.','Dubois · Avengers of the New World'],
      ['En 1795, por el tratado de Basilea, España cedió a Francia la parte oriental de la isla.',
       'In 1795, under the Treaty of Basel, Spain ceded the eastern part of the island to France.','Moya Pons · Manual de historia dominicana']],
-  13:[['En 1801, Toussaint Louverture unificó la isla y declaró abolida la esclavitud en el este, por poco tiempo.',
-      'In 1801, Toussaint Louverture unified the island and declared slavery abolished in the east, though not for long.','Moya Pons · Manual de historia dominicana'],
+  13:[['En 1801, Toussaint Louverture, líder de la revolución en Saint-Domingue, unificó la isla y declaró abolida la esclavitud en el este, por poco tiempo.',
+      'In 1801, Toussaint Louverture, leader of the revolution in Saint-Domingue, unified the island and declared slavery abolished in the east, though not for long.','Moya Pons · Manual de historia dominicana'],
      ['A los años que siguieron a 1809 se les llamó la España Boba: la metrópoli apenas enviaba recursos y la colonia quedó empobrecida.',
       'The years after 1809 were called la España Boba, “foolish Spain”: the mother country sent almost nothing and the colony grew poor.','Cassá · Historia de la RD'],
      ['Cansados de la pobreza y del abandono, los criollos de Santo Domingo empezaron a hablar de independencia.',
@@ -268,20 +268,20 @@ const chapters={
       'Many stories from this time survived told from grandmothers to grandchildren, because most enslaved people had been denied writing.',null,'lectura'],
      ['Bajo un solo gobierno, la isla vivió veintidós años de cambios: abolición, reparto de tierras y nuevos impuestos. En el este creció el deseo de un Estado propio.',
       'Under a single government, the island lived through twenty-two years of change: abolition, land distribution and new taxes. In the east, the wish for a state of its own grew.','Cassá · Historia de la RD'],
-     ['En 1843, una revuelta derrocó a Boyer en Haití. En el este, los trinitarios vieron su oportunidad.',
-      'In 1843, a revolt overthrew Boyer in Haiti. In the east, the Trinitarios saw their chance.','Cassá · Historia de la RD']],
-  16:[['La Trinitaria, fundada en 1838 por Juan Pablo Duarte y otros jóvenes, se organizó en secreto.',
-      'La Trinitaria, founded in 1838 by Juan Pablo Duarte and other young people, organized in secret.','Cassá · Historia de la RD'],
-     ['La República nació en guerra. Durante años, los gobiernos de Santana y de Báez se alternaron mientras el país defendía su frontera.',
-      'The Republic was born at war. For years, the governments of Santana and Báez took turns while the country defended its border.','Moya Pons · Manual de historia dominicana'],
+     ['En 1843, una revuelta derrocó a Boyer en Haití. En el este, los trinitarios, el grupo independentista, vieron su oportunidad.',
+      'In 1843, a revolt overthrew Boyer in Haiti. In the east, the Trinitarios, the independence group, saw their chance.','Cassá · Historia de la RD']],
+  16:[['La Trinitaria, fundada en 1838 por Juan Pablo Duarte y otros jóvenes, se organizó en secreto. Duarte, un joven de Santo Domingo, quería un país independiente.',
+      'La Trinitaria, founded in 1838 by Juan Pablo Duarte and other young people, organized in secret. Duarte, a young man from Santo Domingo, wanted an independent country.','Cassá · Historia de la RD'],
+     ['La República nació en guerra. Durante años, los gobiernos de Pedro Santana y Buenaventura Báez, dos caudillos rivales, se alternaron mientras el país defendía su frontera.',
+      'The Republic was born at war. For years, the governments of Pedro Santana and Buenaventura Báez, two rival strongmen, took turns while the country defended its border.','Moya Pons · Manual de historia dominicana'],
      ['Entre guerras y deudas, algunos dirigentes buscaron la protección de una potencia extranjera. En 1861, Santana la encontró en España.',
       'Amid wars and debts, some leaders sought the protection of a foreign power. In 1861, Santana found it in Spain.','Moya Pons · Manual de historia dominicana']],
   17:[['En 1861, Pedro Santana anexó el país a España. La guerra que deshizo la anexión empezó en agosto de 1863, en Capotillo.',
       'In 1861, Pedro Santana annexed the country to Spain. The war that undid the annexation began in August 1863, at Capotillo.','Moya Pons · Manual de historia dominicana'],
      ['La Restauración se peleó en guerrillas desde los campos del Cibao. Fue una guerra de gente común que conocía su tierra.',
       'The Restoration was fought as a guerrilla war from the fields of the Cibao. It was a war of ordinary people who knew their land.','Moya Pons · Manual de historia dominicana'],
-     ['La Restauración devolvió la soberanía, pero dejó un país arruinado y dividido entre caudillos.',
-      'The Restoration brought back sovereignty, but left a ruined country divided among strongmen.','Cassá · Historia de la RD']],
+     ['La Restauración devolvió la soberanía, pero dejó un país arruinado y dividido entre caudillos. Gregorio Luperón, joven general restaurador, sería presidente años después.',
+      'The Restoration brought back sovereignty, but left a ruined country divided among strongmen. Gregorio Luperón, a young Restoration general, would become president years later.','Cassá · Historia de la RD']],
   18:[['La aduana era la principal fuente de dinero del Estado. Por eso, quien la controlaba controlaba el país.',
       'Customs was the state’s main source of money. So whoever controlled it controlled the country.','Metz · Country Studies','lectura'],
      ['Tras la Restauración vinieron décadas de caudillos. Ulises Heureaux gobernó con mano dura y dejó una deuda externa enorme.',
@@ -294,8 +294,8 @@ const chapters={
       'In the east, armed groups of peasants resisted the marines. The occupation authorities called them gavilleros.','Metz · Country Studies'],
      ['La ocupación terminó en 1924 con un gobierno electo. Pero las armas quedaron en manos de la Guardia que los marines habían creado.',
       'The occupation ended in 1924 with an elected government. But the weapons stayed with the Guard the marines had created.','Metz · Country Studies']],
-  20:[['Horacio Vásquez gobernó desde 1924. Cuando prolongó su mandato, abrió una crisis que Trujillo, jefe del Ejército, aprovechó.',
-      'Horacio Vásquez governed from 1924. When he extended his term, he opened a crisis that Trujillo, head of the army, exploited.','Metz · Country Studies'],
+  20:[['Horacio Vásquez gobernó desde 1924. Cuando prolongó su mandato, abrió una crisis que Rafael Leonidas Trujillo, jefe del Ejército, aprovechó.',
+      'Horacio Vásquez governed from 1924. When he extended his term, he opened a crisis that Rafael Leonidas Trujillo, head of the army, exploited.','Metz · Country Studies'],
      ['En 1930, Trujillo llegó a la presidencia en unas elecciones marcadas por la intimidación.',
       'In 1930, Trujillo reached the presidency in an election marked by intimidation.','Metz · Country Studies'],
      ['Durante treinta y un años, Trujillo gobernó directamente o por medio de presidentes escogidos por él.',
@@ -304,12 +304,12 @@ const chapters={
       'The regime had ears everywhere. Informers were called calieses.','Metz · Country Studies'],
      ['En octubre de 1937, el régimen ordenó matar a miles de personas haitianas y dominicanas de origen haitiano en la frontera. Esa herida también es memoria de esta isla.',
       'In October 1937, the regime ordered the killing of thousands of Haitians and Dominicans of Haitian descent along the border. That wound is also this island’s memory.','Metz · Country Studies'],
-     ['En noviembre de 1960, el régimen asesinó a las hermanas Mirabal. Seis meses después, Trujillo murió en una emboscada.',
-      'In November 1960, the regime murdered the Mirabal sisters. Six months later, Trujillo died in an ambush.','Metz · Country Studies']],
+     ['En noviembre de 1960, el régimen asesinó a las hermanas Mirabal, opositoras a la dictadura. Seis meses después, Trujillo murió en una emboscada.',
+      'In November 1960, the regime murdered the Mirabal sisters, opponents of the dictatorship. Six months later, Trujillo died in an ambush.','Metz · Country Studies']],
   22:[['Tras la muerte de Trujillo volvieron los exiliados y surgieron partidos y periódicos. Por primera vez en treinta años, se podía imprimir una opinión.',
       'After Trujillo’s death, exiles returned and parties and newspapers appeared. For the first time in thirty years, an opinion could be printed.','Metz · Country Studies','lectura'],
-     ['La Constitución de 1963 amplió derechos. Siete meses después de asumir, Bosch fue derrocado por un golpe militar.',
-      'The 1963 Constitution expanded rights. Seven months after taking office, Bosch was overthrown in a military coup.','Metz · Country Studies'],
+     ['Juan Bosch, primer presidente electo tras la dictadura, impulsó la Constitución de 1963. Siete meses después de asumir, un golpe militar lo derrocó.',
+      'Juan Bosch, the first elected president after the dictatorship, promoted the 1963 Constitution. Seven months into his term, a military coup overthrew him.','Metz · Country Studies'],
      ['Tras el golpe, un triunvirato gobernó el país. Muchos esperaban la vuelta de la Constitución.',
       'After the coup, a triumvirate ruled the country. Many waited for the Constitution to return.','Metz · Country Studies']],
   23:[['En abril de 1965, la radio fue un campo de batalla: los constitucionalistas pedían por las ondas el regreso de la Constitución de 1963.',
@@ -348,8 +348,8 @@ const chapters={
       'In February 2025, Secretary of State Marco Rubio visited Santo Domingo. He praised the country as second in the hemisphere for extraditions and signed for a US border agent to work alongside the police.','Departamento de Estado, 6/2/2025'],
      ['El Gobierno presentó el acuerdo de 2025 como técnico, limitado y temporal. La Cancillería declaró confidenciales los documentos de esa negociación.',
       'The government presented the 2025 agreement as technical, limited and temporary. The Foreign Ministry declared the negotiation documents confidential.','AP, 26/11/2025  /  Info TDN, 13/5/2026']],
-  29:[['Este hospital no existe; la escena es sátira. Pero la pregunta es real: ¿qué pasa con una promesa cuando se apagan las cámaras?',
-      'This hospital does not exist; the scene is satire. But the question is real: what happens to a promise when the cameras go off?',null,'ficcion'],
+  29:[['Este hospital no existe, la escena es sátira. Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?',
+      'This hospital does not exist, the scene is satire. One question remains: what happens to a promise when the cameras go off?',null,'ficcion'],
      ['Pan y circo: los romanos ya conocían la fórmula. Una pantalla encendida no siempre deja ver lo que pasa afuera.',
       'Bread and circuses: the Romans already knew the formula. A screen that is switched on does not always let you see what happens outside.','Juvenal · Sátira X','lectura'],
      null]
@@ -393,36 +393,54 @@ memoria('c02.sellos',P.discovery,'BOSS_DEFEATED',
 // Closing guardians are symbolic roles. The narrator says so the first time
 // each role appears, and reflects once per role after its first defeat.
 const roles={
-  tribute:['Este cobrador es una figura simbólica. El tributo que representa, en cambio, fue real.','This collector is a symbolic figure. The tribute he stands for was real.'],
-  overseer:['El mayoral es una figura simbólica. Resume a quienes hacían cumplir, a la fuerza, el trabajo ajeno.','The overseer is a symbolic figure. He stands for those who enforced other people’s labor by force.'],
-  customs:['El inspector es inventado. Las aduanas, los permisos y los sellos que cambiaban con cada gobierno no lo fueron.','The inspector is invented. The customs houses, permits and stamps that changed with every government were not.'],
+  tribute:['A este cobrador lo inventó el juego. El tributo que cobra está en las crónicas.','The game invented this collector. The tribute he takes is in the chronicles.'],
+  overseer:['Este mayoral es inventado. En los ingenios hubo muchos como él, encargados de imponer el trabajo por la fuerza.','This overseer is invented. The mills had many like him, hired to impose the work by force.'],
+  customs:['El inspector es inventado. Los permisos y sellos que cambiaban con cada gobierno existieron.','The inspector is invented. The permits and stamps that changed with every government existed.'],
   rider:['Este jefe es ficción. Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.','This boss is fiction. The montoneras, armed bands serving a strongman, marked decades of the country’s life.'],
-  patrol:['La patrulla es simbólica. La vigilancia y los toques de queda de esta época fueron reales.','The patrol is symbolic. The surveillance and curfews of this period were real.'],
+  patrol:['Esta patrulla es inventada. La vigilancia y los toques de queda de esta época están documentados.','This patrol is invented. The surveillance and curfews of this period are documented.'],
   agent:['Este jefe de calieses es inventado. Las redes de informantes del régimen existieron y destruyeron muchas vidas.','This chief informer is invented. The regime’s informer networks existed and destroyed many lives.'],
   broker:['El operador es ficción. El intercambio de votos por favores tiene nombre: clientelismo.','The fixer is fiction. Trading votes for favors has a name: patronage.'],
-  streamer:['El influencer es sátira. La atención convertida en negocio, no.','The influencer is satire. Attention turned into a business is not.']
+  streamer:['El influencer es sátira. El negocio de vender atención existe.','The influencer is satire. The business of selling attention exists.']
 };
 const firstOf={};
 for(let z=7;z<=28;z++)firstOf[leadRole(z)]??=z;
 for(const [role,[es,en]] of Object.entries(roles))
   memoria('guardian.'+role,P.story,'BOSS_ENCOUNTER_STARTED',es,en,{role,zone:firstOf[role],kind:'lectura',boss:true});
 const after={
-  tribute:['Vencer a un cobrador no deshacía el sistema. Lo que lo desgastó fue la gente que se refugió en el monte y resistió.','Beating one collector did not undo the system. What wore it down were the people who took refuge in the hills and resisted.'],
-  overseer:['Ganarle a un mayoral no cerraba el ingenio. Lo que cambió la colonia fue gente que huyó, resistió y recordó.','Beating one overseer did not close the mill. What changed the colony were people who fled, resisted and remembered.'],
-  customs:['Un sello más o menos no movía la frontera. Pero cada cruce recordaba que había gente viviendo a ambos lados.','One stamp more or less did not move the border. But every crossing was a reminder that people lived on both sides.'],
-  rider:['Los caudillos pasaban; los pueblos quedaban. Cada pleito armado dejaba campos sin sembrar.','Strongmen came and went; the towns remained. Every armed feud left fields unplanted.'],
+  tribute:['Caía un cobrador y llegaba otro. El sistema se fue desgastando con las familias que se refugiaron en el monte y resistieron.','One collector fell and another came. The system wore down as families took refuge in the hills and resisted.'],
+  overseer:['Con otro mayoral, el ingenio siguió moliendo. A la colonia la fueron cambiando quienes huían al monte y resistían.','With another overseer, the mill kept grinding. The colony was changed, little by little, by those who fled to the hills and resisted.'],
+  customs:['La frontera seguía en su sitio, con gente viviendo a ambos lados.','The border stayed where it was, with people living on both sides.'],
+  rider:['Cada pleito entre caudillos dejaba campos sin sembrar, y a los pueblos les tocaba volver a empezar.','Every feud between strongmen left fields unplanted, and the towns had to start over.'],
   patrol:['Ninguna patrulla podía vigilar todos los caminos. Las cartas siguieron llegando.','No patrol could watch every road. The letters kept arriving.'],
-  agent:['El miedo funciona mientras cada persona se cree sola. Las redes de confianza lo debilitan.','Fear works while each person believes they are alone. Networks of trust weaken it.'],
-  broker:['Una promesa repetida no es una obra terminada. Contar, comparar y preguntar también es resistir.','A promise repeated is not a finished building. Counting, comparing and asking are also resistance.'],
-  streamer:['Apagar una pantalla no resuelve nada por sí solo. Pero devuelve un minuto para pensar.','Switching off a screen solves nothing on its own. But it gives back a minute to think.']
+  agent:['Los calieses contaban con que cada persona se sintiera sola. Una red de vecinos de confianza les cerraba el paso.','The informers counted on each person feeling alone. A network of trusted neighbors shut them out.'],
+  broker:['Repetir una promesa no termina una obra. Alguien tiene que contar, comparar y preguntar.','Repeating a promise does not finish a building. Someone has to count, compare and ask.'],
+  streamer:['Apagar la pantalla no levanta el hospital. Da un minuto para pensar en él.','Switching off the screen does not build the hospital. It gives you a minute to think about it.']
 };
 for(const [role,[es,en]] of Object.entries(after))
   memoria('guardian.despues.'+role,P.discovery,'BOSS_DEFEATED',es,en,{role,zone:firstOf[role],kind:'lectura'});
 
+// ---------------------------------------------------------------- Chapter II
+// The four cards that open 1492. paisaje.js draws them; antes.js plays one
+// clip per card.
+const coastSrc='Cassá · pp. 21–25  /  Florida Museum';
+memoria('c02.costa.0',P.cinematic,'CHAPTER_INTRO',
+  'En diciembre de 1492, la expedición de Colón llegó a una isla habitada por comunidades indígenas.',
+  'In December 1492, Columbus’s expedition reached an island inhabited by Indigenous communities.',{zone:6,src:coastSrc});
+memoria('c02.costa.1',P.cinematic,'CHAPTER_INTRO',
+  'Tras el naufragio de la Santa María, vecinos taínos ayudaron a rescatar la carga. Los españoles establecieron La Navidad.',
+  'After the Santa María ran aground, Taíno neighbors helped salvage its cargo. The Spanish established La Navidad.',{zone:6,src:coastSrc});
+memoria('c02.costa.2',P.cinematic,'CHAPTER_INTRO',
+  'En el segundo viaje llegaron colonos, artesanos y religiosos. Más al este, en la costa norte, se fundó La Isabela.',
+  'The second voyage brought settlers, artisans and clergy. Farther east on the north coast, La Isabela was founded.',{zone:6,src:coastSrc});
+line('c02.costa.3','Yaí',P.cinematic,'CHAPTER_INTRO',
+  'Tengo que avisar a las familias. Por las lomas puedo recoger ámbar. Por la bahía puedo llevar comida.',
+  'I have to warn the families. I can gather amber in the hills or carry food across the bay.',{zone:6});
+export const coastCards=['c02.costa.0','c02.costa.1','c02.costa.2','c02.costa.3'];
+
 // ---------------------------------------------------------------- Ending
 memoria('final.preguntas',P.cinematic,'CAMPAIGN_COMPLETED',
-  'Quinientos años después, las preguntas cambian de forma, pero siguen esperando a alguien que las haga.',
-  'Five hundred years later, the questions change shape, but they are still waiting for someone to ask them.',{zone:29,kind:'lectura'});
+  'En 2026, el hospital de Mar sigue en planos. En el barrio todavía hay quien pregunta por él.',
+  'In 2026, Mar’s hospital is still on paper. In the neighborhood, people still ask about it.',{zone:29,kind:'lectura'});
 memoria('final.memoria',P.cinematic,'CAMPAIGN_COMPLETED','Esta tierra tiene memoria.','This land remembers.',{zone:29,kind:'lectura'});
 
 export const script=lines;

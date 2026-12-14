@@ -9,7 +9,7 @@ import {companion,encounterArt} from '../src/estampas.js';
 
 const stages=campaign(chapters);
 
-test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el papel vuelan',()=>{
+test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el ratero saltan',()=>{
   const roles=new Set();
   for(const [i,area] of stages.entries()){
     const z=i+6,g=create(area,z);
@@ -22,7 +22,7 @@ test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el papel vu
       if(q.elite)assert.ok(rows[q.role]<8);
       for(let tick=0;tick<400;tick++){
         patrol(q,tick/60,z,g.p.x);
-        if(['paper','parrot'].includes(q.role))continue;
+        if(['paper','parrot','ratero'].includes(q.role))continue;
         assert.equal(q.y,q.floor);
         const col=Math.floor((q.x+q.offset)/32);
         assert.equal(area.tiles[q.y/32][col],'#',area.name[0]);
@@ -36,13 +36,14 @@ test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el papel vu
     assert.ok(birds.every(q=>q.pit&&q.pattern===2&&area.tiles[10][Math.floor(q.x/32)]!=='#'),'los pájaros extra vuelan sobre un hueco');
     assert.deepEqual(copy.threats.map(q=>q.dead),[true,false,true,false,true,false,...birds.map(()=>false)]);
   }
-  assert.deepEqual(roles,new Set(Object.keys(rows)));
+  // The paper row is only the guardian's thrown letters now; the thief replaces it on patrol.
+  assert.deepEqual(roles,new Set(Object.keys(rows).filter(r=>r!=='paper')));
 });
 
 test('Cuatro poses por papel con el mismo anclaje de pies que el personaje jugable',()=>{
   const png=readFileSync(new URL('../public/assets/pasos.png',import.meta.url));
   const frames=new Set();
-  const ctx={save(){},restore(){},translate(){},scale(){},fillRect(){},
+  const ctx={save(){},restore(){},translate(){},scale(){},fillRect(){},rotate(){},beginPath(){},arc(){},stroke(){},moveTo(){},lineTo(){},quadraticCurveTo(){},ellipse(){},
     drawImage(img,x,y,w,h,dx,dy){
       if(w!==64)return;
       assert.ok(x>=0&&y>=0&&x+w<=png.readUInt32BE(16)&&y+h<=png.readUInt32BE(20));
@@ -51,10 +52,12 @@ test('Cuatro poses por papel con el mismo anclaje de pies que el personaje jugab
     }
   };
   for(const role of Object.keys(rows))for(let i=0;i<4;i++){
-    const q={role,pattern:['parrot','paper'].includes(role)?2:0,offset:0,stride:11*i,facing:1};
+    const q={role,pattern:['parrot','paper','ratero'].includes(role)?2:0,offset:0,stride:11*i,facing:1};
+    // The thief's pose follows the height of his jump: take-off, tuck, top, landing.
+    if(role==='ratero')Object.assign(q,{floor:320,y:320-[2,20,60,5][i],lastHeight:[-1,2,20,60][i]});
     encounterArt(ctx,q,6,100,320,1+i/8,0);
   }
-  assert.equal(frames.size,48);
+  assert.equal(frames.size,52);
 });
 
 test('La familia sigue la ruta a pie, en el aire y en canoa',()=>{
