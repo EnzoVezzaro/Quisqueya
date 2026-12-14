@@ -1,0 +1,7 @@
+{
+  "name": "quisqueya",
+  "productName": "Quisqueya",
+  "version": "0.5.0-alpha.1",
+  "main": "main.cjs",
+  "private": true
+}

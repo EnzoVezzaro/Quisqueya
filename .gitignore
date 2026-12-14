@@ -53,3 +53,5 @@ __pycache__/
 /public/assets/rivales.png
 /public/assets/robots.png
 /public/assets/title.jpg
+
+!/desktop/
