@@ -1,0 +1,926 @@
+{
+  "languages": [
+    "es",
+    "en"
+  ],
+  "scope": "Q records check the new narrator outcome only. Printed page numbers are given before PDF offsets. A and M index legacy archive paragraphs and have not been audited sentence by sentence. See HISTORICAL_REVIEW.md for chapter II. Opening, bridge, scene, dialogue and gameplay are fictional.",
+  "sources": {
+    "CA": {
+      "author": "Roberto Cassá",
+      "title": "Historia de la República Dominicana. Desde los aborígenes hasta la guerra de abril",
+      "year": 2009,
+      "edition": "1.ª edición, versión popular coordinada por Augusto Sención Villalona",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf"
+    },
+    "H": {
+      "author": "Helen Chapin Metz (ed.)",
+      "title": "Dominican Republic and Haiti. Country Studies",
+      "year": 2001,
+      "edition": "3rd edition, Library of Congress",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf"
+    },
+    "U": {
+      "author": "Francisco Galrão Carneiro & Sophie Sirtaine (eds.)",
+      "title": "When Growth Is Not Enough. Explaining the Rigidity of Poverty in the Dominican Republic",
+      "year": 2017,
+      "edition": "World Bank",
+      "url": "https://documents1.worldbank.org/curated/en/174321495704386326/pdf/115257-PUB-PUBLIC-PUBDATE-5-23-17-When-Growth-Is-Not-Enough.pdf"
+    },
+    "JL": {
+      "author": "Román Andrés Jáquez Liranzo",
+      "title": "Desinformación y democracia. Retos para los organismos electorales, cap. 6",
+      "year": 2024,
+      "edition": "Tribunal Supremo de Elecciones de Costa Rica",
+      "url": "https://democraciadigital.pe/sites/default/files/libro-desinformacion-y-democracia.pdf"
+    },
+    "V": {
+      "author": "Transparency International",
+      "title": "Dominican Republic: Citizens march to end impunity",
+      "year": 2017,
+      "edition": "21 February",
+      "url": "https://www.transparency.org/en/news/dominican-republic-citizens-march-to-end-impunity"
+    },
+    "FS": {
+      "author": "Florida Museum of Natural History, Historical Archaeology",
+      "title": "En Bas Saline",
+      "year": null,
+      "edition": null,
+      "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/"
+    },
+    "D24": {
+      "author": "United States and Dominican Republic",
+      "title": "Convention signed at Santo Domingo, June 12, 1924",
+      "year": null,
+      "edition": "FRUS 1924, vol. I, doc. 593",
+      "url": "https://history.state.gov/historicaldocuments/frus1924v01/d593"
+    },
+    "D65": {
+      "author": "US Department of State, Office of the Historian",
+      "title": "Editorial Note",
+      "year": null,
+      "edition": "FRUS 1964–1968, vol. XXXII, doc. 150",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v32/d150"
+    },
+    "CL196": {
+      "author": "Virginia Flores Sasso y Esteban Prieto Vicioso",
+      "title": "La política borbónica de repoblación en el Caribe y la refundación de Montecristi en la isla de Santo Domingo",
+      "year": 2018,
+      "edition": "Clío, año 87, n.º 196, pp. 55–76, Academia Dominicana de la Historia",
+      "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/CLIO-2018-196-055-076.pdf"
+    },
+    "CL191": {
+      "author": "Genaro Rodríguez Morel",
+      "title": "Las Devastaciones de Osorio y el surgimiento del criollo en Santo Domingo",
+      "year": 2016,
+      "edition": "Clío, n.º 191, pp. 279–330, Academia Dominicana de la Historia",
+      "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/CLIO-2016-191-279-330.pdf"
+    },
+    "SG": {
+      "author": "Ernesto Sagás",
+      "title": "Las elecciones de 1994 y 1996 en la República Dominicana: coyuntura política y crisis en ocaso de los caudillos",
+      "year": 2001,
+      "edition": "Revista Mexicana de Sociología (Redalyc)",
+      "url": "https://www.redalyc.org/pdf/128/12801103.pdf"
+    },
+    "DL05": {
+      "author": "Diario Libre",
+      "title": "Poder Ejecutivo acoge la extradición de Quirino",
+      "year": 2005,
+      "edition": "18 de febrero",
+      "url": "https://www.diariolibre.com/actualidad/poder-ejecutivo-acoge-la-extradicin-de-quirino-BPDL58210"
+    },
+    "DOJ16": {
+      "author": "US Department of Justice",
+      "title": "Plea agreement, United States v. Odebrecht S.A., Statement of Facts",
+      "year": 2016,
+      "edition": "EDNY Cr. No. 16-643, 21 December",
+      "url": "https://www.justice.gov/d9/press-releases/attachments/2016/12/21/odebrecht_plea_agreement.pdf"
+    },
+    "DL24": {
+      "author": "Diario Libre",
+      "title": "Miguel Gutiérrez, el primer diputado condenado por narco",
+      "year": 2024,
+      "edition": "8 de abril",
+      "url": "https://www.diariolibre.com/usa/actualidad/2024/04/08/miguel-gutierrez-el-primer-diputado-condenado-por-narco/2666375"
+    }
+  },
+  "claims": [
+    {
+      "id": "Q01",
+      "date": "<1492",
+      "field": "stories[0].outcome",
+      "text": [
+        "Antes de 1492, las comunidades taínas cultivaban yuca y hacían casabe.",
+        "Before 1492, Taíno communities grew cassava and baked it into flatbread."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "14, 16",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=14"
+        }
+      ],
+      "limits": "No atribuir una identidad única a todos los pueblos de la isla."
+    },
+    {
+      "id": "Q02",
+      "date": "1492–1502",
+      "field": "stories[1].outcome",
+      "text": [
+        "Tras el naufragio de la Santa María en 1492, los españoles levantaron el fuerte de La Navidad.",
+        "After the Santa María ran aground in 1492, the Spanish built the fort of La Navidad."
+      ],
+      "status": "cross_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "21",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=21"
+        },
+        {
+          "source": "FS",
+          "locator": "Columbus and La Navidad",
+          "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/"
+        }
+      ],
+      "limits": "FS identifica la nave. La localización precisa del fuerte sigue en estudio."
+    },
+    {
+      "id": "Q03",
+      "date": "1502–1533",
+      "field": "stories[2].outcome",
+      "text": [
+        "En 1533, tras años de resistencia en el Bahoruco, Enriquillo pactó la paz con la Corona.",
+        "In 1533, after years of resistance in Bahoruco, Enriquillo made peace with the Crown."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "46, 50",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=46"
+        }
+      ],
+      "limits": "El acuerdo de Enriquillo no describe la experiencia de todos los pueblos."
+    },
+    {
+      "id": "Q04",
+      "date": "1533–1605",
+      "field": "stories[3].outcome",
+      "text": [
+        "Personas africanas esclavizadas escaparon y fundaron comunidades libres llamadas palenques.",
+        "Enslaved Africans escaped and founded free communities known as palenques."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "52, 60",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=52"
+        }
+      ],
+      "limits": "No fechar aquí la rebelión de 1521. Contrastar Cassá con CUNY DSI (K en HISTORICAL_SOURCES.md)."
+    },
+    {
+      "id": "Q05",
+      "date": "1605–1606",
+      "field": "stories[4].outcome",
+      "text": [
+        "En 1605 y 1606 Osorio despobló el norte y quemaron sus bohíos. Así surgieron Monte Plata y Bayaguana.",
+        "In 1605–1606 Osorio emptied the north and its homes were burned. Monte Plata and Bayaguana arose."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "68",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=68"
+        },
+        {
+          "source": "CL196",
+          "locator": "56",
+          "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/CLIO-2018-196-055-076.pdf"
+        },
+        {
+          "source": "CL191",
+          "locator": "despoblación de la Banda del Norte; fundación de Bayaguana y Monteplata",
+          "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/CLIO-2016-191-279-330.pdf"
+        }
+      ],
+      "limits": "Quemar bohíos, hatos e iglesias lo afirma CL196 a partir de Moya Pons. El fuego que avanza detrás del jugador, los vecinos y sus diálogos son ficción jugable."
+    },
+    {
+      "id": "Q06",
+      "date": "1606–1697",
+      "field": "stories[5].outcome",
+      "text": [
+        "En 1697, España reconoció la presencia francesa en el oeste de la isla.",
+        "In 1697, Spain recognized the French presence in the west of the island."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "84",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=84"
+        }
+      ],
+      "limits": "Reconocimiento de presencia, sin equipararlo a la demarcación definitiva."
+    },
+    {
+      "id": "Q07",
+      "date": "1697–1791",
+      "field": "stories[6].outcome",
+      "text": [
+        "Las dos colonias comerciaban con ganado. En ambas existía la esclavitud.",
+        "The two colonies traded cattle. Both practiced slavery."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "85, 92",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=85"
+        }
+      ],
+      "limits": "Los sistemas de trabajo y la escala de la esclavitud diferían."
+    },
+    {
+      "id": "Q08",
+      "date": "1791–1804",
+      "field": "stories[7].outcome",
+      "text": [
+        "La insurrección de 1791 abrió la revolución que culminó con la independencia de Haití en 1804.",
+        "The 1791 uprising began the revolution that led to Haitian independence in 1804."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "H",
+          "locator": "268, 272",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=300"
+        }
+      ],
+      "limits": "Incorporar una lectura haitiana de la revolución. La síntesis de la Library of Congress verifica la cronología."
+    },
+    {
+      "id": "Q09",
+      "date": "1804–1821",
+      "field": "stories[8].outcome",
+      "text": [
+        "En 1809, la parte oriental de la isla volvió al dominio español.",
+        "In 1809, the eastern part of the island returned to Spanish rule."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "103–104",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=103"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q10",
+      "date": "1821–1822",
+      "field": "stories[9].outcome",
+      "text": [
+        "El Estado Independiente de Haití Español, proclamado en 1821, mantuvo la esclavitud.",
+        "The Independent State of Spanish Haiti, proclaimed in 1821, kept slavery in place."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "108–109",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=108"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q11",
+      "date": "1822–1844",
+      "field": "stories[10].outcome",
+      "text": [
+        "En 1822, bajo el gobierno haitiano de Jean-Pierre Boyer, se abolió la esclavitud en el este.",
+        "In 1822, the Haitian government of Jean-Pierre Boyer abolished slavery in the east."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "112",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=112"
+        }
+      ],
+      "limits": "La abolición y otros efectos de la unificación requieren análisis por separado."
+    },
+    {
+      "id": "Q12",
+      "date": "1844–1861",
+      "field": "stories[11].outcome",
+      "text": [
+        "El 27 de febrero de 1844 se proclamó la independencia dominicana en Santo Domingo.",
+        "Dominican independence was proclaimed in Santo Domingo on February 27, 1844."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "123–124",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=123"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q13",
+      "date": "1861–1865",
+      "field": "stories[12].outcome",
+      "text": [
+        "En 1865 terminó la anexión a España y se restauró la República Dominicana.",
+        "In 1865, annexation to Spain ended and the Dominican Republic was restored."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "147, 157",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=147"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q14",
+      "date": "1865–1916",
+      "field": "stories[13].outcome",
+      "text": [
+        "La convención de 1907 formalizó el control estadounidense de las aduanas dominicanas.",
+        "The 1907 convention formalized US control over Dominican customs."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "190",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=190"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q15",
+      "date": "1916–1924",
+      "field": "stories[14].outcome",
+      "text": [
+        "La ocupación militar estadounidense de la República Dominicana duró de 1916 a 1924.",
+        "The US military occupation of the Dominican Republic lasted from 1916 to 1924."
+      ],
+      "status": "cross_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "196, 205",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=196"
+        },
+        {
+          "source": "D24",
+          "locator": "doc. 593, texto de la convención",
+          "url": "https://history.state.gov/historicaldocuments/frus1924v01/d593"
+        }
+      ],
+      "limits": "El convenio documenta condiciones de la retirada. Cassá fecha la salida."
+    },
+    {
+      "id": "Q16",
+      "date": "1924–1930",
+      "field": "stories[15].outcome",
+      "text": [
+        "En 1930, Rafael Trujillo llegó al poder y comenzó una dictadura.",
+        "In 1930, Rafael Trujillo came to power and a dictatorship began."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "210–211",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=210"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q17",
+      "date": "1930–1961",
+      "field": "stories[16].outcome",
+      "text": [
+        "Tras décadas de represión, Trujillo fue asesinado el 30 de mayo de 1961.",
+        "After decades of repression, Trujillo was assassinated on May 30, 1961."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "211, 226",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=211"
+        }
+      ],
+      "limits": "La muerte del dictador no desmanteló el régimen de inmediato."
+    },
+    {
+      "id": "Q18",
+      "date": "1961–1963",
+      "field": "stories[17].outcome",
+      "text": [
+        "Juan Bosch ganó las elecciones de 1962 y asumió la presidencia en febrero de 1963.",
+        "Juan Bosch won the 1962 election and took office in February 1963."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "232",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=232"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q19",
+      "date": "1963–1965",
+      "field": "stories[18].outcome",
+      "text": [
+        "Tras el golpe de 1963, en abril de 1965 estalló la guerra civil e intervino Estados Unidos.",
+        "After the 1963 coup, civil war broke out in April 1965 and the United States intervened."
+      ],
+      "status": "cross_checked",
+      "evidence": [
+        {
+          "source": "CA",
+          "locator": "233–235",
+          "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=233"
+        },
+        {
+          "source": "D65",
+          "locator": "doc. 150, párr. 2",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v32/d150"
+        }
+      ],
+      "limits": "Coinciden en la intervención. Las interpretaciones de legitimidad y motivación difieren."
+    },
+    {
+      "id": "Q20",
+      "date": "1966–1978",
+      "field": "stories[19].outcome",
+      "text": [
+        "Durante los doce años de Balaguer, el crecimiento económico coexistió con la represión política.",
+        "During Balaguer’s twelve years in power, economic growth coexisted with political repression."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "H",
+          "locator": "46–47",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=78"
+        }
+      ],
+      "limits": null
+    },
+    {
+      "id": "Q21",
+      "date": "1978–1996",
+      "field": "stories[20].outcome",
+      "text": [
+        "Tras la crisis de 1994 y la presión de Washington, un pacto adelantó las presidenciales a 1996.",
+        "After the 1994 crisis and pressure from Washington, a pact moved the next election up to 1996."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "SG",
+          "locator": "sección sobre la crisis haitiana y el embargo",
+          "url": "https://www.redalyc.org/pdf/128/12801103.pdf"
+        },
+        {
+          "source": "H",
+          "locator": "51",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=83"
+        }
+      ],
+      "limits": "Sagás documenta la presión de Washington (visas, ayuda y cuota azucarera condicionadas al embargo contra Haití). No atribuir un ganador hipotético en 1994."
+    },
+    {
+      "id": "Q22",
+      "date": "1996–2010",
+      "field": "stories[21].outcome",
+      "text": [
+        "En 2005 se extraditó a EE. UU. a Quirino Paulino, excapitán del Ejército, por 1.387 kilos de cocaína.",
+        "In 2005, former army captain Quirino Paulino was extradited to the US over 1,387 kilos of cocaine."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DL05",
+          "locator": "decreto 103-05, párrs. 1–2",
+          "url": "https://www.diariolibre.com/actualidad/poder-ejecutivo-acoge-la-extradicin-de-quirino-BPDL58210"
+        }
+      ],
+      "limits": "El decreto acoge la extradición por 1.387 kilos. Las donaciones a partidos vienen de prensa y de declaraciones del propio Paulino: no tratarlas como prueba judicial contra terceros."
+    },
+    {
+      "id": "Q23",
+      "date": "2010–2020",
+      "field": "stories[22].outcome",
+      "text": [
+        "En 2016, un acuerdo judicial en EE. UU. reveló 92 millones de dólares en sobornos de Odebrecht aquí.",
+        "In 2016, a US plea agreement revealed 92 million dollars in Odebrecht bribes in the country."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DOJ16",
+          "locator": "Statement of Facts, párrs. 53–54",
+          "url": "https://www.justice.gov/d9/press-releases/attachments/2016/12/21/odebrecht_plea_agreement.pdf"
+        }
+      ],
+      "limits": "El acuerdo cifra los pagos a funcionarios e intermediarios sin nombrarlos. Evitar atribuciones de culpabilidad individual."
+    },
+    {
+      "id": "Q24",
+      "date": "2020–2025",
+      "field": "stories[23].outcome",
+      "text": [
+        "En 2024, un tribunal de Florida condenó al exdiputado Miguel Gutiérrez a 16 años por narcotráfico.",
+        "In 2024, a Florida court gave former deputy Miguel Gutiérrez 16 years for drug trafficking."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DL24",
+          "locator": "párrs. 1–4",
+          "url": "https://www.diariolibre.com/usa/actualidad/2024/04/08/miguel-gutierrez-el-primer-diputado-condenado-por-narco/2666375"
+        }
+      ],
+      "limits": "Condena del 3 de abril de 2024 tras declararse culpable en diciembre de 2023."
+    },
+    {
+      "id": "Q25",
+      "date": "2026",
+      "field": "stories[24].outcome",
+      "text": [
+        "Sátira de 2026. El barrio publicó las cuentas del hospital ficticio. El edificio sigue en planos.",
+        "2026 satire. The neighborhood published the fictional hospital accounts. The building is still on paper."
+      ],
+      "status": "satire",
+      "evidence": [],
+      "limits": "El hospital, las cuentas y El Sistema son ficticios. JL solo contextualiza 2024."
+    }
+  ],
+  "archive": [
+    {
+      "id": "A01",
+      "date": "<1492",
+      "source": "R. Cassá · Historia de la RD, pp. 14–18",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=14",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En las aldeas taínas, las familias compartían las labores del conuco y el reparto de alimentos. De la yuca amarga hacían casabe. En la isla también vivían otros pueblos.",
+        "In Taíno villages, families shared farming work and distributed food. They made casabe bread from bitter cassava. Other peoples also lived on the island."
+      ]
+    },
+    {
+      "id": "A02",
+      "date": "1492–1502",
+      "source": "R. Cassá · Historia de la RD, pp. 21–25",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=21",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En diciembre de 1492 llegó la expedición de Colón. En su segundo viaje vinieron colonos, artesanos y sacerdotes. Los españoles exigieron tributo a los pueblos indígenas.",
+        "Columbus’s expedition arrived in December 1492. His second voyage brought settlers, artisans and priests. The Spanish demanded tribute from Indigenous communities."
+      ]
+    },
+    {
+      "id": "A03",
+      "date": "1502–1533",
+      "source": "R. Cassá · Historia de la RD, pp. 46–50",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=46",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "La encomienda impuso trabajo forzado. En el Bahoruco, el cacique Enriquillo y su gente resistieron durante años. En 1533 negociaron la paz con representantes de la Corona.",
+        "The encomienda system imposed forced labor. In the Bahoruco mountains, the cacique Enriquillo and his people resisted for years. In 1533 they negotiated peace with the Crown."
+      ]
+    },
+    {
+      "id": "A04",
+      "date": "1533–1605",
+      "source": "R. Cassá · Historia de la RD, pp. 52–60",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=52",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Los ingenios dependían del trabajo de africanos esclavizados. Algunos escaparon y fundaron comunidades en los montes. A esos refugios se les llamó palenques.",
+        "Sugar mills relied on the labor of enslaved Africans. Some escaped and built communities in the hills. These settlements were known as palenques."
+      ]
+    },
+    {
+      "id": "A05",
+      "date": "1605–1606",
+      "source": "R. Cassá · Historia de la RD, pp. 68–69",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=68",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Para frenar el contrabando, Osorio obligó a poblaciones del norte y del oeste a mudarse. Los nombres de Monte Plata y Bayaguana conservan los de los pueblos que dejaron atrás.",
+        "To curb smuggling, Osorio forced communities in the north and west to relocate. The names Monte Plata and Bayaguana preserve those of the towns people left behind."
+      ]
+    },
+    {
+      "id": "A06",
+      "date": "1606–1697",
+      "source": "R. Cassá · Historia de la RD, pp. 78–84",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=78",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Desde la isla de la Tortuga, los asentamientos franceses se extendieron hacia el oeste de La Española. En 1697, al pactar la paz, España aceptó la presencia francesa allí.",
+        "French settlement spread from Tortuga Island to western Hispaniola. In 1697, as part of a peace settlement, Spain accepted the French presence there."
+      ]
+    },
+    {
+      "id": "A07",
+      "date": "1697–1791",
+      "source": "R. Cassá · Historia de la RD, pp. 84–93",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=84",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Los hatos del este abastecían a la colonia francesa de Saint-Domingue, donde se cultivaban caña y café en grandes plantaciones. Había esclavitud en ambas colonias.",
+        "Eastern ranches supplied the French colony of Saint-Domingue, where large plantations grew cane and coffee. Slavery existed in both colonies."
+      ]
+    },
+    {
+      "id": "A08",
+      "date": "1791–1804",
+      "source": "H. Metz · Country Studies, pp. 268–272",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=300",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En 1791, personas esclavizadas se alzaron en Saint-Domingue. Tras años de lucha por la libertad y contra el dominio francés, en 1804 se proclamó la independencia de Haití.",
+        "In 1791, enslaved people rose up in Saint-Domingue. After years of struggle for freedom and against French rule, Haiti declared independence in 1804."
+      ]
+    },
+    {
+      "id": "A09",
+      "date": "1804–1821",
+      "source": "R. Cassá · Historia de la RD, pp. 101–104",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=101",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Haití ya era independiente. Al este, en cambio, seguían gobernando los franceses. Tras la rendición de sus tropas en 1809, Santo Domingo volvió al dominio español.",
+        "Haiti was independent, but France still governed the east. When French troops surrendered in 1809, Santo Domingo returned to Spanish rule."
+      ]
+    },
+    {
+      "id": "A10",
+      "date": "1821–1822",
+      "source": "R. Cassá · Historia de la RD, pp. 108–109",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=108",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En diciembre de 1821, Núñez de Cáceres proclamó el Estado Independiente de Haití Español. El nuevo gobierno mantuvo la esclavitud, una decisión cuestionada incluso en Santiago.",
+        "In December 1821, Núñez de Cáceres declared the Independent State of Spanish Haiti. The new government kept slavery in place, a decision challenged in Santiago."
+      ]
+    },
+    {
+      "id": "A11",
+      "date": "1822–1844",
+      "source": "R. Cassá · Historia de la RD, pp. 112–119",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=112",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Bajo el gobierno haitiano de Boyer se abolió la esclavitud en el este en 1822. En 1838, Duarte fundó La Trinitaria, una sociedad secreta que buscaba la independencia.",
+        "Under the Haitian government of Boyer, slavery was abolished in the east in 1822. In 1838 Duarte founded La Trinitaria, a secret society seeking independence."
+      ]
+    },
+    {
+      "id": "A12",
+      "date": "1844–1861",
+      "source": "R. Cassá · Historia de la RD, pp. 123–124",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=123",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Antes del 27 de febrero de 1844, circularon copias de un manifiesto independentista. Tras proclamarse la separación de Haití, la nueva República Dominicana afrontó guerras y pugnas internas.",
+        "Copies of an independence manifesto circulated before February 27, 1844. After declaring separation from Haiti, the new Dominican Republic faced wars and internal struggles."
+      ]
+    },
+    {
+      "id": "A13",
+      "date": "1861–1865",
+      "source": "R. Cassá · Historia de la RD, pp. 147–158",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=147",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Santana anexó el país a España en 1861. Los restauradores establecieron un gobierno en Santiago y extendieron la lucha desde el Cibao. La República recuperó su soberanía en 1865.",
+        "Santana annexed the country to Spain in 1861. Restoration fighters set up a government in Santiago and spread the struggle beyond the Cibao. The Republic regained sovereignty in 1865."
+      ]
+    },
+    {
+      "id": "A14",
+      "date": "1865–1916",
+      "source": "R. Cassá · Historia de la RD, pp. 188–193",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=188",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Las luchas entre caudillos y la deuda externa limitaron el margen del gobierno. En 1907 un convenio formalizó el control estadounidense de la recaudación aduanera.",
+        "Rival political leaders and foreign debt constrained the government. A 1907 convention formalized US control of customs revenue collection."
+      ]
+    },
+    {
+      "id": "A15",
+      "date": "1916–1924",
+      "source": "R. Cassá · Historia de la RD, pp. 195–205",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=195",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Estados Unidos ocupó el país en 1916. En el Este, campesinos y trabajadores rurales resistieron mientras se expandían los cañaverales. La ocupación terminó en 1924.",
+        "The United States occupied the country in 1916. In the east, farmers and rural workers resisted as sugarcane fields expanded. The occupation ended in 1924."
+      ]
+    },
+    {
+      "id": "A16",
+      "date": "1924–1930",
+      "source": "R. Cassá · Historia de la RD, pp. 210–211",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=210",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Horacio Vásquez prolongó su mandato. En medio de la crisis de 1930, Rafael Trujillo aprovechó su posición al frente del ejército para acceder a la presidencia.",
+        "Horacio Vásquez extended his term. Amid the crisis of 1930, Rafael Trujillo used his position as head of the army to gain the presidency."
+      ]
+    },
+    {
+      "id": "A17",
+      "date": "1930–1961",
+      "source": "R. Cassá · Historia de la RD, pp. 211–226",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=211",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Trujillo ordenó la matanza de haitianos de 1937. Su dictadura persiguió a la oposición. En 1960 el régimen asesinó a las hermanas Patria, Minerva y María Teresa Mirabal.",
+        "Trujillo ordered the 1937 massacre of Haitians. His dictatorship persecuted dissidents. In 1960 the regime murdered the sisters Patria, Minerva and María Teresa Mirabal."
+      ]
+    },
+    {
+      "id": "A18",
+      "date": "1961–1963",
+      "source": "R. Cassá · Historia de la RD, pp. 228–232",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=228",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Tras la muerte de Trujillo en 1961, jóvenes y trabajadores exigieron cambios. Juan Bosch ganó las elecciones de diciembre de 1962 y asumió la presidencia en febrero de 1963.",
+        "After Trujillo’s death in 1961, young people and workers demanded change. Juan Bosch won the December 1962 election and took office in February 1963."
+      ]
+    },
+    {
+      "id": "A19",
+      "date": "1963–1965",
+      "source": "R. Cassá · Historia de la RD, pp. 233–235",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=233",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Un golpe depuso a Bosch en septiembre de 1963. El levantamiento constitucionalista de abril de 1965 buscó su regreso. En plena guerra civil, Estados Unidos intervino militarmente.",
+        "A coup ousted Bosch in September 1963. The April 1965 constitutionalist uprising sought his return. The United States intervened militarily during the civil war."
+      ]
+    },
+    {
+      "id": "A20",
+      "date": "1966–1978",
+      "source": "H. Metz · Country Studies, p. 46",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=78",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Durante los doce años de Joaquín Balaguer crecieron la economía y la inversión en obras públicas. La represión afectó a sindicatos y opositores. Hubo presiones sobre candidatos.",
+        "During Joaquín Balaguer’s twelve years, the economy grew and public investment rose. Repression affected unions and political opponents. Candidates faced pressure."
+      ]
+    },
+    {
+      "id": "A21",
+      "date": "1978–1996",
+      "source": "H. Metz · Country Studies, pp. 47–51",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf#page=79",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Antonio Guzmán ganó en 1978. En 1994, denuncias de fraude electoral desataron una crisis. Las negociaciones acortaron el mandato presidencial y llevaron a nuevas elecciones en 1996.",
+        "Antonio Guzmán won in 1978. In 1994, electoral fraud allegations sparked a crisis. Negotiations shortened the presidential term and led to new elections in 1996."
+      ]
+    },
+    {
+      "id": "A22",
+      "date": "1996–2010",
+      "source": "Carneiro y Sirtaine · When Growth Is Not Enough",
+      "url": "https://documents1.worldbank.org/curated/en/174321495704386326/pdf/115257-PUB-PUBLIC-PUBDATE-5-23-17-When-Growth-Is-Not-Enough.pdf#page=22",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "La economía creció, pero sus beneficios no se repartieron por igual. Durante la crisis bancaria de 2003 y 2004, muchas familias dominicanas cayeron en la pobreza.",
+        "The economy grew, but its benefits were unevenly shared. During the banking crisis of 2003 and 2004, many Dominican families fell into poverty."
+      ]
+    },
+    {
+      "id": "A23",
+      "date": "2010–2020",
+      "source": "R. Pérez Peña · Primer libro sobre Marcha Verde",
+      "url": "https://books.google.com/books/about/Primer_libro_sobre_Marcha_Verde.html?id=qVTrzQEACAAJ",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En enero de 2017, miles de personas salieron a la calle tras las revelaciones de sobornos de Odebrecht. El movimiento Marcha Verde exigió el fin de la impunidad.",
+        "In January 2017, thousands took to the streets after revelations of bribes by Odebrecht. The Marcha Verde movement demanded an end to impunity."
+      ]
+    },
+    {
+      "id": "A24",
+      "date": "2020–2025",
+      "source": "Jáquez · Desinformación y democracia, p. 188",
+      "url": "https://democraciadigital.pe/sites/default/files/libro-desinformacion-y-democracia.pdf#page=189",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En las elecciones de 2024 circularon rumores sobre cambios de recintos y resultados anticipados. La autoridad electoral documentó cómo se mezclaban noticias falsas y datos fuera de contexto.",
+        "During the 2024 elections, rumors circulated about polling places moving and results being released early. The electoral authority documented false claims and facts taken out of context."
+      ]
+    },
+    {
+      "id": "A25",
+      "date": "2026",
+      "source": "Jáquez · Desinformación y democracia, p. 188",
+      "url": "https://democraciadigital.pe/sites/default/files/libro-desinformacion-y-democracia.pdf#page=189",
+      "status": "satire_with_2024_context",
+      "text": [
+        "Sátira. El Sistema es una invención del juego inspirada en la desinformación de 2024. ¿Quién gana cuando las pantallas acaparan la atención del barrio?",
+        "Satire. El Sistema is fictional. False reports from 2024 inspired this question. Who benefits when screens monopolize the neighborhood’s attention?"
+      ]
+    },
+    {
+      "id": "M01",
+      "date": "<1492",
+      "source": "Cassá · Historia de la RD, pp. 14–16 · UNESCO",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=14",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En el conuco se cultivaban yuca, batata y auyama. Las familias compartían las tareas y repartían los alimentos. El casabe de yuca sigue en la mesa tanto en Haití como en República Dominicana.",
+        "Families grew cassava, sweet potatoes and squash in their conucos. They shared tasks and distributed food. People in Haiti and the Dominican Republic still eat casabe bread."
+      ]
+    },
+    {
+      "id": "M02",
+      "date": "<1492",
+      "source": "Doyle · Arte del mar, p. 35",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Arte_del_mar_Art_of_the_Early_Caribbean.pdf#page=37",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "¿Qué reunía a la gente en la plaza? Entre las ceremonias públicas de las Antillas había un juego de pelota de goma. Los cronistas españoles lo describieron desde su propia perspectiva.",
+        "What brought people to the plaza? Public ceremonies in the Antilles included a game played with a rubber ball. Spanish chroniclers described it from their own perspective."
+      ]
+    },
+    {
+      "id": "M03",
+      "date": "<1492",
+      "source": "Doyle · Arte del mar, p. 20",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Arte_del_mar_Art_of_the_Early_Caribbean.pdf#page=22",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En el Caribe se tallaban canoas capaces de cruzar el mar. Se han encontrado remos y fragmentos de embarcaciones. ¿Qué llevarías contigo para visitar otra isla?",
+        "Caribbean woodworkers carved canoes capable of crossing the sea. Archaeologists have found paddles and fragments of boats. What would you take to visit another island?"
+      ]
+    },
+    {
+      "id": "M04",
+      "date": "<1492",
+      "source": "Doyle · Arte del mar, pp. 25–26",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Arte_del_mar_Art_of_the_Early_Caribbean.pdf#page=27",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Para muchas familias taínas, los cemíes vinculaban a los vivos con sus ancestros. Parte de lo que sabemos llegó en traducciones de lo que escribió un fraile, Ramón Pané.",
+        "For many Taíno families, zemís connected the living with their ancestors. Part of what we know comes from translations of the writings of a friar, Ramón Pané."
+      ]
+    },
+    {
+      "id": "M05",
+      "date": "<1492",
+      "source": "The Met · 316831 · Doyle, Arte del mar",
+      "url": "https://www.metmuseum.org/art/collection/search/316831",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "Un cuenco taíno de los siglos XIII a XV procede del territorio dominicano actual. En la alfarería de la época se modelaban ojos, bocas y manos. ¿Qué detalles dejarías tú en el barro?",
+        "A Taíno bowl from the 13th to 15th centuries comes from what is now the Dominican Republic. Potters modeled eyes, mouths and hands. What details would you leave in clay?"
+      ]
+    },
+    {
+      "id": "M06",
+      "date": "1492",
+      "source": "Cassá · Historia de la RD, p. 21 · LOC",
+      "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf#page=21",
+      "status": "prior_reference_requires_sentence_review",
+      "text": [
+        "En diciembre de 1492 llegó la expedición de Colón. Un grabado publicado por De Bry imagina el encuentro un siglo después. ¿Qué contarían las familias que miraban desde la costa?",
+        "Columbus’s expedition arrived in December 1492. An engraving published by De Bry imagines the encounter a century later. What might the families watching from shore have told us?"
+      ]
+    }
+  ]
+}

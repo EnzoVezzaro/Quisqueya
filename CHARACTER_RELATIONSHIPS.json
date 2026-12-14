@@ -1,0 +1,833 @@
+{
+ "version": 1,
+ "notes": {
+  "es": "Solo relaciones documentadas en una fuente de HISTORICAL_CHARACTERS.json. No se infieren amistades, romances ni conversaciones.",
+  "en": "Only relationships documented in a source listed in HISTORICAL_CHARACTERS.json. No friendships, romances or conversations are inferred."
+ },
+ "relationships": [
+  {
+   "from": "anacaona",
+   "to": "caonabo",
+   "kind": "familia",
+   "label": {
+    "es": "esposa de",
+    "en": "wife of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 35
+   }
+  },
+  {
+   "from": "anacaona",
+   "to": "bohechio",
+   "kind": "familia",
+   "label": {
+    "es": "hermana de",
+    "en": "sister of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 35
+   }
+  },
+  {
+   "from": "diego-colon",
+   "to": "cristobal-colon",
+   "kind": "familia",
+   "label": {
+    "es": "hijo de",
+    "en": "son of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 37
+   }
+  },
+  {
+   "from": "diego-colon",
+   "to": "maria-de-toledo",
+   "kind": "familia",
+   "label": {
+    "es": "esposo de",
+    "en": "husband of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 37
+   }
+  },
+  {
+   "from": "enriquillo",
+   "to": "mencia",
+   "kind": "familia",
+   "label": {
+    "es": "esposo de",
+    "en": "husband of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 46
+   }
+  },
+  {
+   "from": "alonso-de-ojeda",
+   "to": "caonabo",
+   "kind": "conflicto",
+   "label": {
+    "es": "capturó a",
+    "en": "captured"
+   },
+   "source": {
+    "key": "CA",
+    "page": 24
+   }
+  },
+  {
+   "from": "francisco-de-bobadilla",
+   "to": "cristobal-colon",
+   "kind": "sucesion",
+   "label": {
+    "es": "sustituyó como gobernador a",
+    "en": "replaced as governor"
+   },
+   "source": {
+    "key": "CA",
+    "page": 30
+   }
+  },
+  {
+   "from": "nicolas-de-ovando",
+   "to": "anacaona",
+   "kind": "conflicto",
+   "label": {
+    "es": "apresó y ejecutó a",
+    "en": "captured and executed"
+   },
+   "source": {
+    "key": "CA",
+    "page": 35
+   }
+  },
+  {
+   "from": "nicolas-de-ovando",
+   "to": "cotubanama",
+   "kind": "conflicto",
+   "label": {
+    "es": "hizo la guerra a",
+    "en": "waged war on"
+   },
+   "source": {
+    "key": "CA",
+    "page": 34
+   }
+  },
+  {
+   "from": "anton-de-montesinos",
+   "to": "diego-colon",
+   "kind": "conflicto",
+   "label": {
+    "es": "denunció ante él la encomienda",
+    "en": "denounced the encomienda before"
+   },
+   "source": {
+    "key": "CA",
+    "page": 40
+   }
+  },
+  {
+   "from": "andres-valenzuela",
+   "to": "enriquillo",
+   "kind": "conflicto",
+   "label": {
+    "es": "encomendero abusivo de",
+    "en": "abusive encomendero of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 46
+   }
+  },
+  {
+   "from": "diego-velazquez",
+   "to": "enriquillo",
+   "kind": "antecedente",
+   "label": {
+    "es": "mató a los padres de",
+    "en": "killed the parents of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 46
+   }
+  },
+  {
+   "from": "tamayo",
+   "to": "enriquillo",
+   "kind": "alianza",
+   "label": {
+    "es": "alzado junto a (con otra meta)",
+    "en": "rebel alongside (with another goal)"
+   },
+   "source": {
+    "key": "CA",
+    "page": 48
+   }
+  },
+  {
+   "from": "francisco-de-barrionuevo",
+   "to": "enriquillo",
+   "kind": "negociacion",
+   "label": {
+    "es": "negoció la paz con",
+    "en": "negotiated peace with"
+   },
+   "source": {
+    "key": "CA",
+    "page": 49
+   }
+  },
+  {
+   "from": "leclerc",
+   "to": "toussaint-louverture",
+   "kind": "conflicto",
+   "label": {
+    "es": "derrocó a",
+    "en": "overthrew"
+   },
+   "source": {
+    "key": "CA",
+    "page": 101
+   }
+  },
+  {
+   "from": "juan-sanchez-ramirez",
+   "to": "ferrand",
+   "kind": "conflicto",
+   "label": {
+    "es": "derrotó a",
+    "en": "defeated"
+   },
+   "source": {
+    "key": "CA",
+    "page": 103
+   }
+  },
+  {
+   "from": "ciriaco-ramirez",
+   "to": "juan-sanchez-ramirez",
+   "kind": "alianza",
+   "label": {
+    "es": "combatió junto a",
+    "en": "fought alongside"
+   },
+   "source": {
+    "key": "CA",
+    "page": 103
+   }
+  },
+  {
+   "from": "charles-riviere-herard",
+   "to": "jean-pierre-boyer",
+   "kind": "conflicto",
+   "label": {
+    "es": "derrocó a",
+    "en": "overthrew"
+   },
+   "source": {
+    "key": "H",
+    "page": 276
+   }
+  },
+  {
+   "from": "juan-pablo-duarte",
+   "to": "ramon-mella",
+   "kind": "alianza",
+   "label": {
+    "es": "envió en misión a",
+    "en": "sent on a mission"
+   },
+   "source": {
+    "key": "CA",
+    "page": 120
+   }
+  },
+  {
+   "from": "juan-pablo-duarte",
+   "to": "juan-isidro-perez",
+   "kind": "alianza",
+   "label": {
+    "es": "salió al exilio con",
+    "en": "went into exile with"
+   },
+   "source": {
+    "key": "CA",
+    "page": 121
+   }
+  },
+  {
+   "from": "juan-pablo-duarte",
+   "to": "pedro-alejandro-pina",
+   "kind": "alianza",
+   "label": {
+    "es": "salió al exilio con",
+    "en": "went into exile with"
+   },
+   "source": {
+    "key": "CA",
+    "page": 121
+   }
+  },
+  {
+   "from": "ramon-mella",
+   "to": "tomas-bobadilla",
+   "kind": "alianza",
+   "label": {
+    "es": "estableció relaciones con",
+    "en": "built ties with"
+   },
+   "source": {
+    "key": "CA",
+    "page": 122
+   }
+  },
+  {
+   "from": "francisco-del-rosario-sanchez",
+   "to": "tomas-bobadilla",
+   "kind": "negociacion",
+   "label": {
+    "es": "negoció el manifiesto con",
+    "en": "negotiated the manifesto with"
+   },
+   "source": {
+    "key": "CA",
+    "page": 123
+   }
+  },
+  {
+   "from": "pedro-santana",
+   "to": "juan-pablo-duarte",
+   "kind": "conflicto",
+   "label": {
+    "es": "encarceló a los trinitarios y apartó a",
+    "en": "jailed the Trinitarios and sidelined"
+   },
+   "source": {
+    "key": "CA",
+    "page": 141
+   }
+  },
+  {
+   "from": "pedro-santana",
+   "to": "francisco-del-rosario-sanchez",
+   "kind": "conflicto",
+   "label": {
+    "es": "emboscó y ejecutó a",
+    "en": "ambushed and executed"
+   },
+   "source": {
+    "key": "H",
+    "page": 27
+   }
+  },
+  {
+   "from": "pedro-santana",
+   "to": "buenaventura-baez",
+   "kind": "conflicto",
+   "label": {
+    "es": "rival de",
+    "en": "rival of"
+   },
+   "source": {
+    "key": "H",
+    "page": 25
+   }
+  },
+  {
+   "from": "maria-trinidad-sanchez",
+   "to": "francisco-del-rosario-sanchez",
+   "kind": "familia",
+   "label": {
+    "es": "tía de",
+    "en": "aunt of"
+   },
+   "source": {
+    "key": "AC-MTS"
+   }
+  },
+  {
+   "from": "rosa-duarte",
+   "to": "juan-pablo-duarte",
+   "kind": "familia",
+   "label": {
+    "es": "hermana de",
+    "en": "sister of"
+   },
+   "source": {
+    "key": "IDG-RD"
+   }
+  },
+  {
+   "from": "gaspar-polanco",
+   "to": "jose-antonio-salcedo",
+   "kind": "conflicto",
+   "label": {
+    "es": "derrocó a",
+    "en": "overthrew"
+   },
+   "source": {
+    "key": "CA",
+    "page": 157
+   }
+  },
+  {
+   "from": "buenaventura-baez",
+   "to": "jose-antonio-salcedo",
+   "kind": "influencia",
+   "label": {
+    "es": "influía en",
+    "en": "influenced"
+   },
+   "source": {
+    "key": "CA",
+    "page": 157
+   }
+  },
+  {
+   "from": "jose-maria-cabral",
+   "to": "buenaventura-baez",
+   "kind": "conflicto",
+   "label": {
+    "es": "antiguo partidario y luego rival de",
+    "en": "former follower, later rival of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 162
+   }
+  },
+  {
+   "from": "ramon-caceres",
+   "to": "ulises-heureaux",
+   "kind": "conflicto",
+   "label": {
+    "es": "mató a",
+    "en": "killed"
+   },
+   "source": {
+    "key": "CA",
+    "page": 186
+   }
+  },
+  {
+   "from": "horacio-vasquez",
+   "to": "ramon-caceres",
+   "kind": "familia",
+   "label": {
+    "es": "primo de",
+    "en": "cousin of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 186
+   }
+  },
+  {
+   "from": "juan-isidro-jimenes",
+   "to": "ulises-heureaux",
+   "kind": "conflicto",
+   "label": {
+    "es": "organizó una expedición contra",
+    "en": "led an expedition against"
+   },
+   "source": {
+    "key": "CA",
+    "page": 186
+   }
+  },
+  {
+   "from": "desiderio-arias",
+   "to": "juan-isidro-jimenes",
+   "kind": "conflicto",
+   "label": {
+    "es": "se enfrentó a",
+    "en": "confronted"
+   },
+   "source": {
+    "key": "CA",
+    "page": 194
+   }
+  },
+  {
+   "from": "salome-urena",
+   "to": "francisco-henriquez-y-carvajal",
+   "kind": "familia",
+   "label": {
+    "es": "esposa de",
+    "en": "wife of"
+   },
+   "source": {
+    "key": "PUCMM-SU"
+   }
+  },
+  {
+   "from": "pedro-henriquez-urena",
+   "to": "salome-urena",
+   "kind": "familia",
+   "label": {
+    "es": "hijo de",
+    "en": "son of"
+   },
+   "source": {
+    "key": "DCD-PHU"
+   }
+  },
+  {
+   "from": "pedro-henriquez-urena",
+   "to": "francisco-henriquez-y-carvajal",
+   "kind": "familia",
+   "label": {
+    "es": "hijo de",
+    "en": "son of"
+   },
+   "source": {
+    "key": "DCD-PHU"
+   }
+  },
+  {
+   "from": "camila-henriquez-urena",
+   "to": "salome-urena",
+   "kind": "familia",
+   "label": {
+    "es": "hija de",
+    "en": "daughter of"
+   },
+   "source": {
+    "key": "DCD-CHU"
+   }
+  },
+  {
+   "from": "camila-henriquez-urena",
+   "to": "francisco-henriquez-y-carvajal",
+   "kind": "familia",
+   "label": {
+    "es": "hija de",
+    "en": "daughter of"
+   },
+   "source": {
+    "key": "DCD-CHU"
+   }
+  },
+  {
+   "from": "pedro-henriquez-urena",
+   "to": "camila-henriquez-urena",
+   "kind": "familia",
+   "label": {
+    "es": "hermano de",
+    "en": "brother of"
+   },
+   "source": {
+    "key": "DCD-CHU"
+   }
+  },
+  {
+   "from": "eugenio-maria-de-hostos",
+   "to": "gregorio-luperon",
+   "kind": "alianza",
+   "label": {
+    "es": "recibió apoyo de",
+    "en": "was supported by"
+   },
+   "source": {
+    "key": "ECOS-SU"
+   }
+  },
+  {
+   "from": "eugenio-maria-de-hostos",
+   "to": "salome-urena",
+   "kind": "alianza",
+   "label": {
+    "es": "colaboró con",
+    "en": "worked with"
+   },
+   "source": {
+    "key": "ECOS-SU"
+   }
+  },
+  {
+   "from": "ercilia-pepin",
+   "to": "juan-pablo-duarte",
+   "kind": "influencia",
+   "label": {
+    "es": "dio una conferencia sobre",
+    "en": "lectured on"
+   },
+   "source": {
+    "key": "AGN-EP"
+   }
+  },
+  {
+   "from": "ercilia-pepin",
+   "to": "eugenio-maria-de-hostos",
+   "kind": "influencia",
+   "label": {
+    "es": "aplicó el método de",
+    "en": "applied the method of"
+   },
+   "source": {
+    "key": "DCD-EP"
+   }
+  },
+  {
+   "from": "pedro-henriquez-urena",
+   "to": "rafael-trujillo",
+   "kind": "conflicto",
+   "label": {
+    "es": "renunció en 1933 ante el control de",
+    "en": "resigned in 1933 under the control of"
+   },
+   "source": {
+    "key": "DCD-PHU"
+   }
+  },
+  {
+   "from": "evangelina-rodriguez",
+   "to": "rafael-trujillo",
+   "kind": "conflicto",
+   "label": {
+    "es": "se opuso al régimen de",
+    "en": "opposed the regime of"
+   },
+   "source": {
+    "key": "DCD-ER"
+   }
+  },
+  {
+   "from": "ramfis-trujillo",
+   "to": "rafael-trujillo",
+   "kind": "familia",
+   "label": {
+    "es": "hijo de",
+    "en": "son of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 228
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "patria-mirabal",
+   "kind": "conflicto",
+   "label": {
+    "es": "su régimen asesinó a",
+    "en": "his regime murdered"
+   },
+   "source": {
+    "key": "CA",
+    "page": 226
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "minerva-mirabal",
+   "kind": "conflicto",
+   "label": {
+    "es": "su régimen asesinó a",
+    "en": "his regime murdered"
+   },
+   "source": {
+    "key": "CA",
+    "page": 226
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "maria-teresa-mirabal",
+   "kind": "conflicto",
+   "label": {
+    "es": "su régimen asesinó a",
+    "en": "his regime murdered"
+   },
+   "source": {
+    "key": "CA",
+    "page": 226
+   }
+  },
+  {
+   "from": "patria-mirabal",
+   "to": "minerva-mirabal",
+   "kind": "familia",
+   "label": {
+    "es": "hermana de",
+    "en": "sister of"
+   },
+   "source": {
+    "key": "UN-MIR"
+   }
+  },
+  {
+   "from": "minerva-mirabal",
+   "to": "maria-teresa-mirabal",
+   "kind": "familia",
+   "label": {
+    "es": "hermana de",
+    "en": "sister of"
+   },
+   "source": {
+    "key": "UN-MIR"
+   }
+  },
+  {
+   "from": "patria-mirabal",
+   "to": "maria-teresa-mirabal",
+   "kind": "familia",
+   "label": {
+    "es": "hermana de",
+    "en": "sister of"
+   },
+   "source": {
+    "key": "UN-MIR"
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "manolo-tavarez",
+   "kind": "conflicto",
+   "label": {
+    "es": "su régimen encarceló a",
+    "en": "his regime jailed"
+   },
+   "source": {
+    "key": "CA",
+    "page": 226
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "huelguistas-azucar",
+   "kind": "conflicto",
+   "label": {
+    "es": "su régimen asesinó a dirigentes de",
+    "en": "his regime murdered leaders of"
+   },
+   "source": {
+    "key": "CA",
+    "page": 219
+   }
+  },
+  {
+   "from": "rafael-trujillo",
+   "to": "joaquin-balaguer",
+   "kind": "alianza",
+   "label": {
+    "es": "tuvo como presidente a",
+    "en": "had as president"
+   },
+   "source": {
+    "key": "CA",
+    "page": 228
+   }
+  },
+  {
+   "from": "jose-rafael-molina-urena",
+   "to": "francisco-caamano",
+   "kind": "sucesion",
+   "label": {
+    "es": "precedió al frente del gobierno constitucionalista a",
+    "en": "preceded as head of the constitutionalist government"
+   },
+   "source": {
+    "key": "CA",
+    "page": 235
+   }
+  },
+  {
+   "from": "antonio-imbert-barrera",
+   "to": "francisco-caamano",
+   "kind": "conflicto",
+   "label": {
+    "es": "encabezó el gobierno rival de",
+    "en": "headed the rival government to"
+   },
+   "source": {
+    "key": "CA",
+    "page": 235
+   }
+  },
+  {
+   "from": "salvador-jorge-blanco",
+   "to": "jose-francisco-pena-gomez",
+   "kind": "alianza",
+   "label": {
+    "es": "misma facción del PRD que",
+    "en": "same PRD faction as"
+   },
+   "source": {
+    "key": "H",
+    "page": 49
+   }
+  },
+  {
+   "from": "jacobo-majluta",
+   "to": "salvador-jorge-blanco",
+   "kind": "conflicto",
+   "label": {
+    "es": "facción rival de",
+    "en": "rival faction to"
+   },
+   "source": {
+    "key": "H",
+    "page": 49
+   }
+  },
+  {
+   "from": "joaquin-balaguer",
+   "to": "leonel-fernandez",
+   "kind": "alianza",
+   "label": {
+    "es": "apoyó en la segunda vuelta de 1996 a",
+    "en": "backed in the 1996 runoff"
+   },
+   "source": {
+    "key": "H",
+    "page": 51
+   }
+  },
+  {
+   "from": "joaquin-balaguer",
+   "to": "jose-francisco-pena-gomez",
+   "kind": "conflicto",
+   "label": {
+    "es": "hizo campaña con temas raciales contra",
+    "en": "campaigned on racial themes against"
+   },
+   "source": {
+    "key": "H",
+    "page": 51
+   }
+  },
+  {
+   "from": "hipolito-mejia",
+   "to": "danilo-medina",
+   "kind": "conflicto",
+   "label": {
+    "es": "rival electoral en 2000 de",
+    "en": "2000 electoral rival of"
+   },
+   "source": {
+    "key": "H",
+    "page": 168
+   }
+  }
+ ],
+ "kinds": {
+  "familia": "parentesco documentado",
+  "alianza": "colaboración documentada",
+  "conflicto": "enfrentamiento documentado",
+  "negociacion": "negociación documentada",
+  "sucesion": "sucesión en un cargo",
+  "influencia": "influencia intelectual documentada",
+  "antecedente": "hecho previo que marcó la vida de la otra persona"
+ }
+}

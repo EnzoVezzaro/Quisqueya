@@ -1,0 +1,5487 @@
+{
+ "version": 1,
+ "updated": "2026-12-13",
+ "notes": {
+  "es": "Base canónica de personas y colectivos históricos de QUISQUEYA. Solo hechos con fuente; los campos sin dato son null. Ninguna cita textual se atribuye a personas reales (quotes vacío). Las personas protagonistas y los jefes del juego son ficción y no figuran aquí.",
+  "en": "Canonical database of historical people and groups in QUISQUEYA. Sourced facts only; unknown fields are null. No verbatim quotation is attributed to real people (quotes is empty). The game’s protagonists and bosses are fiction and are not listed here."
+ },
+ "sources": {
+  "CA": {
+   "kind": "libro",
+   "title": "Roberto Cassá · Historia de la República Dominicana. Desde los aborígenes hasta la guerra de abril (2009)",
+   "url": "https://juanbosch.org/wp-content/uploads/2024/03/Historia-Rep.-Dom.pdf",
+   "pdfOffset": 0,
+   "note": "Página impresa = página del PDF.",
+   "short": "Cassá 2009"
+  },
+  "H": {
+   "kind": "libro",
+   "title": "Helen Chapin Metz (ed.) · Dominican Republic and Haiti. Country Studies, Library of Congress (2001)",
+   "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/do/dominicanrepubli00metz/dominicanrepubli00metz.pdf",
+   "pdfOffset": 32,
+   "note": "Página impresa = página del PDF − 32. Obra de dominio público (gobierno de EE. UU.).",
+   "short": "Metz 2001"
+  },
+  "PP": {
+   "kind": "libro",
+   "title": "Raúl Pérez Peña · Primer libro sobre Marcha Verde. Testimonio inconcluso, mancha morada (2018)",
+   "url": "https://books.google.com/books/about/Primer_libro_sobre_Marcha_Verde.html?id=qVTrzQEACAAJ",
+   "note": "Ficha bibliográfica; ya citada en el capítulo XXIII.",
+   "short": "Pérez Peña 2018"
+  },
+  "JQ": {
+   "kind": "libro",
+   "title": "Román Andrés Jáquez Liranzo · Desinformación y democracia. Retos para los organismos electorales (2024)",
+   "url": "https://democraciadigital.pe/sites/default/files/libro-desinformacion-y-democracia.pdf#page=189",
+   "note": "Ya citado en el capítulo XXIV, p. 188.",
+   "short": "Jáquez 2024"
+  },
+  "ID-MTS": {
+   "kind": "institucional",
+   "title": "Instituto Duartiano · “Instituto Duartiano honra a María Trinidad Sánchez en 227 aniversario de su natalicio” (2021)",
+   "url": "https://institutoduartiano.gob.do/instituto-duartiano-honra-a-maria-trinidad-sanchez-en-227-aniversario-de-su-natalicio/",
+   "accessed": "2026-12-13",
+   "short": "Instituto Duartiano"
+  },
+  "AC-MTS": {
+   "kind": "prensa",
+   "title": "Juan Ventura · “María Trinidad Sánchez: no fue fusilada el 27 de febrero de 1845, sino el 28 de febrero”, Acento (2021). Cita a Vetilio Alfau Durán y Familias dominicanas (Academia Dominicana de la Historia, 1980)",
+   "url": "https://acento.com.do/opinion/maria-trinidad-sanchez-no-fue-fusilada-el-27-de-febrero-de-1845-sino-el-28-de-febrero-8917014.html",
+   "accessed": "2026-12-13",
+   "short": "Acento · J. Ventura"
+  },
+  "PUCMM-SU": {
+   "kind": "académica",
+   "title": "Sistema de Bibliotecas PUCMM · Salomé Ureña, biografía",
+   "url": "https://opac.pucmm.edu.do/virtuales/salome/biografia.htm",
+   "accessed": "2026-12-13",
+   "short": "PUCMM"
+  },
+  "ECOS-SU": {
+   "kind": "académica",
+   "title": "María Virtudes Núñez Fidalgo · “Imágenes del paisaje humano de Salomé Ureña”, Ecos (Instituto de Historia, UASD) 14 (2017)",
+   "url": "https://revistas.uasd.edu.do/index.php/ecos/article/download/156/90/96",
+   "accessed": "2026-12-13",
+   "short": "Ecos UASD 2017"
+  },
+  "DCD-ER": {
+   "kind": "referencia",
+   "title": "Diccionario Cultural Dominicano (Funglode, 2017) · Rodríguez, Evangelina",
+   "url": "https://diccionario.funglode.org/rodriguez-evangelina/",
+   "accessed": "2026-12-13",
+   "short": "Dicc. Cultural Dominicano"
+  },
+  "DCD-EP": {
+   "kind": "referencia",
+   "title": "Diccionario Cultural Dominicano (Funglode, 2017) · Pepín, Ercilia",
+   "url": "https://diccionario.funglode.org/3919-2/",
+   "accessed": "2026-12-13",
+   "short": "Dicc. Cultural Dominicano"
+  },
+  "AGN-EP": {
+   "kind": "institucional",
+   "title": "Alejandro Paulino Ramos · Vida y obra de Ercilia Pepín, Archivo General de la Nación (2007)",
+   "url": "https://agn.gob.do/wp-content/uploads/2025/07/vol-3-coleccion-juvenil-_vida_y_obra_de_ercilia_pepin_-_alejandro_paulino_ramos.pdf",
+   "accessed": "2026-12-13",
+   "short": "AGN 2007"
+  },
+  "DCD-PHU": {
+   "kind": "referencia",
+   "title": "Diccionario Cultural Dominicano (Funglode, 2017) · Henríquez Ureña, Pedro",
+   "url": "https://diccionario.funglode.org/henriquez-urena-pedro/",
+   "accessed": "2026-12-13",
+   "short": "Dicc. Cultural Dominicano"
+  },
+  "DCD-CHU": {
+   "kind": "referencia",
+   "title": "Diccionario Cultural Dominicano (Funglode, 2017) · Henríquez Ureña, Camila",
+   "url": "https://diccionario.funglode.org/henriquez-urena-camila/",
+   "accessed": "2026-12-13",
+   "short": "Dicc. Cultural Dominicano"
+  },
+  "CEPAE-MT": {
+   "kind": "organización",
+   "title": "CEPAE · “01 de noviembre, Mamá Tingó” (2025)",
+   "url": "https://cepae.org.do/01-de-noviembre-mama-tingo/",
+   "accessed": "2026-12-13",
+   "short": "CEPAE"
+  },
+  "PRO-MT": {
+   "kind": "prensa",
+   "title": "Francisco Javier Mena · “El día que mataron a Mamá Tingó”, Proceso (2024)",
+   "url": "https://proceso.com.do/2024/10/31/el-dia-en-que-mataron-a-mama-tingo/",
+   "accessed": "2026-12-13",
+   "short": "Proceso 2024"
+  },
+  "IDG-RD": {
+   "kind": "institucional",
+   "title": "Instituto Dominicano de Genealogía · “Rosa Duarte: su familia en sus Apuntes” (2008)",
+   "url": "https://idg.org.do/capsulas/febrero2008/febrero200816.htm",
+   "accessed": "2026-12-13",
+   "short": "Inst. Dom. de Genealogía"
+  },
+  "ADH-RD": {
+   "kind": "académica",
+   "title": "E. Rodríguez Demorizi, C. Larrazábal Blanco y V. Alfau Durán (eds.) · Apuntes de Rosa Duarte. Archivo y versos de Juan Pablo Duarte, 2.ª ed. (1994), catálogo de la Academia Dominicana de la Historia",
+   "url": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/libros/RodriguezDemoriziE_Apuntes_Rosa_Duarte_1994.pdf",
+   "accessed": "2026-12-13",
+   "short": "Academia Dom. de la Historia"
+  },
+  "UN-MIR": {
+   "kind": "institucional",
+   "title": "Naciones Unidas, WomenWatch · International Day for the Elimination of Violence against Women (historia del día y de las hermanas Mirabal)",
+   "url": "https://www.un.org/womenwatch/daw/news/vawd.html",
+   "accessed": "2026-12-13",
+   "short": "ONU WomenWatch"
+  }
+ },
+ "characters": [
+  {
+   "id": "familias-yucayeque",
+   "name": "Familias del yucayeque",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1450,
+    1492
+   ],
+   "activeApprox": true,
+   "region": "isla",
+   "place": {
+    "es": "Toda la isla",
+    "en": "Across the island"
+   },
+   "role": {
+    "es": "Comunidades taínas",
+    "en": "Taíno communities"
+   },
+   "summary": {
+    "es": "Vivían de la yuca amarga, con la que hacían casabe. Yaí, la protagonista, es ficticia: representa a estas familias, no a una persona documentada.",
+    "en": "They lived on bitter cassava, which they made into casabe bread. Yaí, the protagonist, is fictional: she stands for these families, not a documented person."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El rango 1450–1492 marca el periodo del capítulo, no fechas de personas.",
+    "en": "The 1450–1492 range marks the chapter period, not individual dates."
+   },
+   "chapters": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 14,
+     "anchor": "casabe",
+     "supports": "Alimentación y casabe"
+    }
+   ]
+  },
+  {
+   "id": "guacanagari",
+   "name": "Guacanagarí",
+   "altNames": [
+    "Guacanagarix"
+   ],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1492
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Marién, noroeste",
+    "en": "Marién, northwest"
+   },
+   "role": {
+    "es": "Cacique de Marién",
+    "en": "Cacique of Marién"
+   },
+   "summary": {
+    "es": "Dirigía el cacicazgo de Marién. Colón dejó 39 hombres bajo su alianza y levantó el Fuerte de la Navidad con la madera de un barco.",
+    "en": "He led the Marién chiefdom. Columbus left 39 men under his alliance and built Fort Navidad from a ship’s timber."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 17,
+     "anchor": "Guacanagarí",
+     "supports": "Cacicazgo de Marién"
+    },
+    {
+     "key": "CA",
+     "page": 21,
+     "anchor": "Navidad",
+     "supports": "Fuerte de la Navidad"
+    }
+   ]
+  },
+  {
+   "id": "caonabo",
+   "name": "Caonabo",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1502
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Maguana, centro-sur",
+    "en": "Maguana, south-central"
+   },
+   "role": {
+    "es": "Cacique de Maguana",
+    "en": "Cacique of Maguana"
+   },
+   "summary": {
+    "es": "Dirigía Maguana y atacó el fuerte de Santo Tomás. Alonso de Ojeda lo capturó con el engaño de un intercambio de objetos de cobre.",
+    "en": "He led Maguana and attacked Fort Santo Tomás. Alonso de Ojeda captured him through a trick involving copper goods."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 17,
+     "anchor": "Caonabo",
+     "supports": "Cacicazgo de Maguana"
+    },
+    {
+     "key": "CA",
+     "page": 24,
+     "anchor": "Ojeda",
+     "supports": "Ataque y captura"
+    }
+   ]
+  },
+  {
+   "id": "guarionex",
+   "name": "Guarionex",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1502
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Maguá, Cibao oriental",
+    "en": "Maguá, eastern Cibao"
+   },
+   "role": {
+    "es": "Cacique de Maguá",
+    "en": "Cacique of Maguá"
+   },
+   "summary": {
+    "es": "Dirigía Maguá, el segundo cacicazgo en importancia. Tras la captura de Caonabo, los caciques lo pusieron al frente de la resistencia.",
+    "en": "He led Maguá, the second most important chiefdom. After Caonabo’s capture, the caciques made him leader of the resistance."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 17,
+     "anchor": "Guarionex",
+     "supports": "Cacicazgo de Maguá"
+    },
+    {
+     "key": "CA",
+     "page": 24,
+     "anchor": "Guarionex",
+     "supports": "Al frente de la resistencia"
+    }
+   ]
+  },
+  {
+   "id": "bohechio",
+   "name": "Bohechío",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1502
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Xaragua, suroeste",
+    "en": "Xaragua, southwest"
+   },
+   "role": {
+    "es": "Cacique de Xaragua",
+    "en": "Cacique of Xaragua"
+   },
+   "summary": {
+    "es": "Dirigía Xaragua, el cacicazgo más grande, con unos 80 caciques. Era hermano de Anacaona.",
+    "en": "He led Xaragua, the largest chiefdom, with about 80 caciques. He was Anacaona’s brother."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 17,
+     "anchor": "Bohech",
+     "supports": "Cacicazgo de Xaragua"
+    },
+    {
+     "key": "CA",
+     "page": 35,
+     "anchor": "Bohec",
+     "supports": "Hermano de Anacaona"
+    }
+   ]
+  },
+  {
+   "id": "cristobal-colon",
+   "name": "Cristóbal Colón",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1500
+   ],
+   "activeApprox": true,
+   "region": "isla",
+   "place": {
+    "es": "Llega por el norte; gobierna la isla",
+    "en": "Arrives in the north; governs the island"
+   },
+   "role": {
+    "es": "Almirante y gobernador",
+    "en": "Admiral and governor"
+   },
+   "summary": {
+    "es": "Dejó la guarnición de la Navidad en 1492. Ante la resistencia taína desató una fuerte campaña militar. Francisco de Bobadilla lo sustituyó como gobernador.",
+    "en": "He left the Navidad garrison in 1492. Facing Taíno resistance, he launched a harsh military campaign. Francisco de Bobadilla replaced him as governor."
+   },
+   "controversy": {
+    "es": "Su llegada se celebró durante siglos como “descubrimiento”; para los taínos significó conquista, tributo y represión.",
+    "en": "His arrival was celebrated for centuries as a “discovery”; for the Taíno it meant conquest, tribute and repression."
+   },
+   "uncertainty": {
+    "es": "Fechas de vida fuera del alcance de las páginas citadas.",
+    "en": "Life dates are outside the cited pages."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 21,
+     "anchor": "Navidad",
+     "supports": "Guarnición de 1492"
+    },
+    {
+     "key": "CA",
+     "page": 24,
+     "anchor": "Colón desató",
+     "supports": "Campaña militar"
+    },
+    {
+     "key": "CA",
+     "page": 30,
+     "anchor": "Colón fue sustituido",
+     "supports": "Sustitución por Bobadilla"
+    }
+   ]
+  },
+  {
+   "id": "alonso-de-ojeda",
+   "name": "Alonso de Ojeda",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1502
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Maguana",
+    "en": "Maguana"
+   },
+   "role": {
+    "es": "Capitán español",
+    "en": "Spanish captain"
+   },
+   "summary": {
+    "es": "Llegó con Colón. Capturó a Caonabo ofreciéndole un intercambio de objetos de cobre.",
+    "en": "He came with Columbus. He captured Caonabo by offering to trade copper goods."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 24,
+     "anchor": "Ojeda",
+     "supports": "Captura de Caonabo"
+    }
+   ]
+  },
+  {
+   "id": "francisco-de-bobadilla",
+   "name": "Francisco de Bobadilla",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1502
+   ],
+   "activeApprox": true,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Gobernador",
+    "en": "Governor"
+   },
+   "summary": {
+    "es": "Sustituyó a Colón como gobernador y permitió que los españoles residentes obtuvieran una parte del oro.",
+    "en": "He replaced Columbus as governor and let resident Spaniards keep a share of the gold."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    6
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 30,
+     "anchor": "Bobadilla",
+     "supports": "Gobierno de Bobadilla"
+    }
+   ]
+  },
+  {
+   "id": "anacaona",
+   "name": "Anacaona",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1492,
+    1509
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Xaragua, suroeste",
+    "en": "Xaragua, southwest"
+   },
+   "role": {
+    "es": "Cacica de Xaragua",
+    "en": "Cacica of Xaragua"
+   },
+   "summary": {
+    "es": "Esposa de Caonabo y hermana de Bohechío. Ovando atacó Xaragua, la apresó y la ejecutó; allí murieron también unos 80 caciques.",
+    "en": "Wife of Caonabo and sister of Bohechío. Ovando attacked Xaragua, captured her and had her executed; about 80 caciques also died there."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "La página citada no da el año de su muerte; el rango va del contacto a la salida de Ovando (1509).",
+    "en": "The cited page gives no year of death; the range runs from contact to Ovando’s removal (1509)."
+   },
+   "chapters": [
+    6,
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 35,
+     "anchor": "Anacaona",
+     "supports": "Captura y ejecución en Xaragua"
+    }
+   ]
+  },
+  {
+   "id": "cotubanama",
+   "name": "Cotubanamá",
+   "altNames": [
+    "Cotubanama"
+   ],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1503,
+    1509
+   ],
+   "activeApprox": true,
+   "region": "este",
+   "place": {
+    "es": "Higüey, este",
+    "en": "Higüey, east"
+   },
+   "role": {
+    "es": "Cacique de Higüey",
+    "en": "Cacique of Higüey"
+   },
+   "summary": {
+    "es": "Cacique de Higüey durante las guerras de Ovando en el este. Lo quemaron vivo.",
+    "en": "Cacique of Higüey during Ovando’s wars in the east. He was burned alive."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 34,
+     "anchor": "Cotubanam",
+     "supports": "Guerras de Higüey"
+    }
+   ]
+  },
+  {
+   "id": "nicolas-de-ovando",
+   "name": "Nicolás de Ovando",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1503,
+    1509
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Santo Domingo, Higüey y Xaragua",
+    "en": "Santo Domingo, Higüey and Xaragua"
+   },
+   "role": {
+    "es": "Gobernador",
+    "en": "Governor"
+   },
+   "summary": {
+    "es": "Dirigió las guerras de Higüey y la matanza de Xaragua, y fundó villas entre 1503 y 1506. Fue destituido en 1509.",
+    "en": "He led the Higüey wars and the Xaragua massacre, and founded towns between 1503 and 1506. He was removed in 1509."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Fechas de vida fuera de las páginas citadas.",
+    "en": "Life dates are outside the cited pages."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 34,
+     "anchor": "Cotubanam",
+     "supports": "Guerras de Higüey"
+    },
+    {
+     "key": "CA",
+     "page": 35,
+     "anchor": "1503",
+     "supports": "Villas y Xaragua"
+    },
+    {
+     "key": "CA",
+     "page": 37,
+     "anchor": "1509",
+     "supports": "Destitución"
+    }
+   ]
+  },
+  {
+   "id": "rodrigo-mejia-de-trillo",
+   "name": "Rodrigo Mejía de Trillo",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1503,
+    1509
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Xaragua",
+    "en": "Xaragua"
+   },
+   "role": {
+    "es": "Capitán español",
+    "en": "Spanish captain"
+   },
+   "summary": {
+    "es": "Cassá lo nombra, junto a Diego Velázquez, como jefe de las matanzas de Xaragua.",
+    "en": "Cassá names him, with Diego Velázquez, as a leader of the Xaragua massacres."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 35,
+     "anchor": "Mejía de Trillo",
+     "supports": "Matanzas de Xaragua"
+    }
+   ]
+  },
+  {
+   "id": "diego-velazquez",
+   "name": "Diego Velázquez",
+   "altNames": [
+    "Diego Velásquez"
+   ],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1503,
+    1511
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Xaragua y Maguana",
+    "en": "Xaragua and Maguana"
+   },
+   "role": {
+    "es": "Capitán español",
+    "en": "Spanish captain"
+   },
+   "summary": {
+    "es": "Dirigió matanzas en Xaragua. Según Cassá, mató a los padres de Enriquillo.",
+    "en": "He led massacres in Xaragua. According to Cassá, he killed Enriquillo’s parents."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 35,
+     "anchor": "Diego Velázquez",
+     "supports": "Matanzas de Xaragua"
+    },
+    {
+     "key": "CA",
+     "page": 46,
+     "anchor": "asesinato de sus padres",
+     "supports": "Padres de Enriquillo"
+    }
+   ]
+  },
+  {
+   "id": "diego-colon",
+   "name": "Diego Colón",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1509,
+    1522
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Gobernador, hijo de Cristóbal Colón",
+    "en": "Governor, son of Christopher Columbus"
+   },
+   "summary": {
+    "es": "Reclamó la herencia de su padre y llegó como gobernador en 1509. Escuchó el sermón de Montesinos de 1511. En su ingenio estalló en 1522 la primera insurrección de esclavizados.",
+    "en": "He claimed his father’s inheritance and arrived as governor in 1509. He heard Montesinos’s 1511 sermon. The first uprising of enslaved people broke out at his sugar mill in 1522."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 37,
+     "anchor": "María de Toledo",
+     "supports": "Herencia y matrimonio"
+    },
+    {
+     "key": "CA",
+     "page": 40,
+     "anchor": "Diego Colón",
+     "supports": "Sermón de 1511"
+    },
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "1522",
+     "supports": "Insurrección en su ingenio"
+    }
+   ]
+  },
+  {
+   "id": "maria-de-toledo",
+   "name": "María de Toledo",
+   "altNames": [],
+   "gender": "f",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1509,
+    1509
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Virreina consorte",
+    "en": "Vicereine consort"
+   },
+   "summary": {
+    "es": "Esposa de Diego Colón, hija de un primo del rey. Ese parentesco dio al nuevo gobernador mucho poder en la corte.",
+    "en": "Wife of Diego Colón and daughter of a cousin of the king. That kinship gave the new governor great influence at court."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Solo se citan su matrimonio y su linaje; su papel en la colonia queda por documentar.",
+    "en": "Only her marriage and lineage are cited; her role in the colony is still to be documented."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 37,
+     "anchor": "María de Toledo",
+     "supports": "Matrimonio y parentesco"
+    }
+   ]
+  },
+  {
+   "id": "anton-de-montesinos",
+   "name": "Fray Antón de Montesinos",
+   "altNames": [],
+   "gender": "m",
+   "category": "aliado",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1511,
+    1511
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Fraile dominico",
+    "en": "Dominican friar"
+   },
+   "summary": {
+    "es": "En diciembre de 1511, ante Diego Colón y las autoridades, denunció en un sermón la explotación de los indígenas y la llamó pecado mortal.",
+    "en": "In December 1511, before Diego Colón and the authorities, he preached against the exploitation of Indigenous people and called it a mortal sin."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 40,
+     "anchor": "Montesinos",
+     "supports": "Sermón de 1511"
+    }
+   ],
+   "gameplay": {
+    "es": "El sermón existe, pero el juego no cita sus palabras: solo resume lo que documenta Cassá.",
+    "en": "The sermon exists, but the game does not quote it: it only summarizes what Cassá documents."
+   }
+  },
+  {
+   "id": "enriquillo",
+   "name": "Enriquillo",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1519,
+    1533
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "San Juan de la Maguana y Bahoruco",
+    "en": "San Juan de la Maguana and Bahoruco"
+   },
+   "role": {
+    "es": "Cacique rebelde",
+    "en": "Rebel cacique"
+   },
+   "summary": {
+    "es": "Cacique de una encomienda, educado por franciscanos. Se alzó en el Bahoruco por los abusos de su encomendero y en 1533, tras 14 años, pactó la paz.",
+    "en": "A cacique held in an encomienda and educated by Franciscans. He rose up in the Bahoruco over his encomendero’s abuses and in 1533, after 14 years, made peace."
+   },
+   "controversy": {
+    "es": "La paz le dio libertad a su grupo, pero aceptó el régimen de encomienda y no negoció la libertad general de los indígenas.",
+    "en": "The peace freed his group, but he accepted the encomienda system and did not negotiate general freedom for Indigenous people."
+   },
+   "uncertainty": {
+    "es": "El inicio en 1519 se deduce de los 14 años que menciona Cassá.",
+    "en": "The 1519 start is inferred from the 14 years Cassá mentions."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 46,
+     "anchor": "Valenzuela",
+     "supports": "Origen del alzamiento"
+    },
+    {
+     "key": "CA",
+     "page": 48,
+     "anchor": "Tamayo",
+     "supports": "Tamayo, líder más radical"
+    },
+    {
+     "key": "CA",
+     "page": 50,
+     "anchor": "1533",
+     "supports": "Paz de 1533"
+    }
+   ]
+  },
+  {
+   "id": "mencia",
+   "name": "Mencía",
+   "altNames": [],
+   "gender": "f",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1519,
+    1533
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "San Juan de la Maguana",
+    "en": "San Juan de la Maguana"
+   },
+   "role": {
+    "es": "Esposa de Enriquillo",
+    "en": "Enriquillo’s wife"
+   },
+   "summary": {
+    "es": "Mestiza, hija de una cacica y un español. Cassá cuenta el acoso de Valenzuela contra ella entre los abusos que llevaron a Enriquillo a rebelarse.",
+    "en": "A mestiza, daughter of a cacica and a Spaniard. Cassá counts Valenzuela’s harassment of her among the abuses that drove Enriquillo to rebel."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Casi nada de su vida está documentado en las fuentes consultadas; el juego no inventa más.",
+    "en": "Almost nothing about her life is documented in the sources consulted; the game invents nothing more."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 46,
+     "anchor": "Menc",
+     "supports": "Esposa de Enriquillo"
+    }
+   ]
+  },
+  {
+   "id": "tamayo",
+   "name": "Tamayo",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1519,
+    1533
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco",
+    "en": "Bahoruco"
+   },
+   "role": {
+    "es": "Líder rebelde",
+    "en": "Rebel leader"
+   },
+   "summary": {
+    "es": "Uno de los jefes alzados. Buscaba una rebelión general que acabara con el dominio español, mientras Enriquillo buscaba la libertad de su grupo.",
+    "en": "One of the rebel leaders. He sought a general uprising to end Spanish rule, while Enriquillo sought freedom for his own group."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 48,
+     "anchor": "Tamayo",
+     "supports": "Rebelión generalizada"
+    }
+   ]
+  },
+  {
+   "id": "andres-valenzuela",
+   "name": "Andrés Valenzuela",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1519,
+    1519
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "San Juan de la Maguana",
+    "en": "San Juan de la Maguana"
+   },
+   "role": {
+    "es": "Encomendero",
+    "en": "Encomendero"
+   },
+   "summary": {
+    "es": "Tenía a su cargo la encomienda de Enriquillo. Sus abusos provocaron el alzamiento.",
+    "en": "He held Enriquillo’s encomienda. His abuses sparked the uprising."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte. El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The sources consulted give no birth or death years. The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 46,
+     "anchor": "Valenzuela",
+     "supports": "Encomienda y abusos"
+    }
+   ]
+  },
+  {
+   "id": "francisco-de-barrionuevo",
+   "name": "Francisco de Barrionuevo",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1533,
+    1533
+   ],
+   "activeApprox": false,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco",
+    "en": "Bahoruco"
+   },
+   "role": {
+    "es": "Enviado del rey",
+    "en": "Royal envoy"
+   },
+   "summary": {
+    "es": "Carlos I lo envió a negociar con los alzados. Les ofreció la condición de vasallos libres.",
+    "en": "Charles I sent him to negotiate with the rebels. He offered them the status of free vassals."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    7
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 49,
+     "anchor": "Barrionuevo",
+     "supports": "Negociación"
+    },
+    {
+     "key": "CA",
+     "page": 50,
+     "anchor": "1533",
+     "supports": "Año de la paz"
+    }
+   ]
+  },
+  {
+   "id": "diego-guzman",
+   "name": "Diego Guzmán",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1522,
+    1605
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco, Cordillera Central y El Maniel",
+    "en": "Bahoruco, Central Range and El Maniel"
+   },
+   "role": {
+    "es": "Jefe cimarrón",
+    "en": "Maroon leader"
+   },
+   "summary": {
+    "es": "Jefe de esclavizados alzados que reunió a cientos de personas en palenques del Bahoruco, la Cordillera Central y El Maniel (hoy San José de Ocoa).",
+    "en": "A leader of escaped enslaved people who gathered hundreds in maroon camps in the Bahoruco, the Central Range and El Maniel (today San José de Ocoa)."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá no da años individuales; el rango cubre el periodo que describe, desde la insurrección de 1522.",
+    "en": "Cassá gives no individual years; the range covers the period he describes, from the 1522 uprising."
+   },
+   "chapters": [
+    8
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "Guzmán",
+     "supports": "Jefes cimarrones"
+    }
+   ]
+  },
+  {
+   "id": "diego-de-ocampo",
+   "name": "Diego de Ocampo",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1522,
+    1605
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco, Cordillera Central y El Maniel",
+    "en": "Bahoruco, Central Range and El Maniel"
+   },
+   "role": {
+    "es": "Jefe cimarrón",
+    "en": "Maroon leader"
+   },
+   "summary": {
+    "es": "Jefe de esclavizados alzados que reunió a cientos de personas en palenques del Bahoruco, la Cordillera Central y El Maniel (hoy San José de Ocoa).",
+    "en": "A leader of escaped enslaved people who gathered hundreds in maroon camps in the Bahoruco, the Central Range and El Maniel (today San José de Ocoa)."
+   },
+   "controversy": {
+    "es": "Más tarde pactó con los esclavistas.",
+    "en": "He later made a pact with the slaveholders."
+   },
+   "uncertainty": {
+    "es": "Cassá no da años individuales; el rango cubre el periodo que describe, desde la insurrección de 1522.",
+    "en": "Cassá gives no individual years; the range covers the period he describes, from the 1522 uprising."
+   },
+   "chapters": [
+    8
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "Ocampo",
+     "supports": "Jefes cimarrones"
+    }
+   ]
+  },
+  {
+   "id": "sebastian-lemba",
+   "name": "Sebastián Lemba",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1522,
+    1605
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco, Cordillera Central y El Maniel",
+    "en": "Bahoruco, Central Range and El Maniel"
+   },
+   "role": {
+    "es": "Jefe cimarrón",
+    "en": "Maroon leader"
+   },
+   "summary": {
+    "es": "Jefe de esclavizados alzados que reunió a cientos de personas en palenques del Bahoruco, la Cordillera Central y El Maniel (hoy San José de Ocoa).",
+    "en": "A leader of escaped enslaved people who gathered hundreds in maroon camps in the Bahoruco, the Central Range and El Maniel (today San José de Ocoa)."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá no da años individuales; el rango cubre el periodo que describe, desde la insurrección de 1522.",
+    "en": "Cassá gives no individual years; the range covers the period he describes, from the 1522 uprising."
+   },
+   "chapters": [
+    8
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "Lemba",
+     "supports": "Jefes cimarrones"
+    }
+   ]
+  },
+  {
+   "id": "juan-vaquero",
+   "name": "Juan Vaquero",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1522,
+    1605
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco, Cordillera Central y El Maniel",
+    "en": "Bahoruco, Central Range and El Maniel"
+   },
+   "role": {
+    "es": "Jefe cimarrón",
+    "en": "Maroon leader"
+   },
+   "summary": {
+    "es": "Jefe de esclavizados alzados que reunió a cientos de personas en palenques del Bahoruco, la Cordillera Central y El Maniel (hoy San José de Ocoa).",
+    "en": "A leader of escaped enslaved people who gathered hundreds in maroon camps in the Bahoruco, the Central Range and El Maniel (today San José de Ocoa)."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá no da años individuales; el rango cubre el periodo que describe, desde la insurrección de 1522.",
+    "en": "Cassá gives no individual years; the range covers the period he describes, from the 1522 uprising."
+   },
+   "chapters": [
+    8
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "Vaquero",
+     "supports": "Jefes cimarrones"
+    }
+   ]
+  },
+  {
+   "id": "esclavizados-ingenios",
+   "name": "Personas esclavizadas en los ingenios",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1520,
+    1605
+   ],
+   "activeApprox": true,
+   "region": "isla",
+   "place": {
+    "es": "Ingenios del sur y del este",
+    "en": "Sugar mills in the south and east"
+   },
+   "role": {
+    "es": "Trabajo forzado del azúcar",
+    "en": "Forced sugar labor"
+   },
+   "summary": {
+    "es": "Desde hacia 1520 los ingenios de azúcar se multiplicaron con trabajo esclavizado. Muchas personas huyeron y lucharon por su libertad.",
+    "en": "From around 1520 sugar mills multiplied using enslaved labor. Many people escaped and fought for their freedom."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    8
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 52,
+     "anchor": "1520",
+     "supports": "Auge de los ingenios"
+    },
+    {
+     "key": "CA",
+     "page": 60,
+     "anchor": "1522",
+     "supports": "Primera insurrección"
+    }
+   ]
+  },
+  {
+   "id": "felipe-iii",
+   "name": "Felipe III",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1603,
+    1606
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "España",
+    "en": "Spain"
+   },
+   "role": {
+    "es": "Rey de España",
+    "en": "King of Spain"
+   },
+   "summary": {
+    "es": "Rey desde 1603. Para frenar el contrabando ordenó trasladar a la población del oeste y el norte de la isla.",
+    "en": "King from 1603. To stop smuggling, he ordered the population of the island’s west and north moved away."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Fechas de vida fuera de las páginas citadas.",
+    "en": "Life dates are outside the cited pages."
+   },
+   "chapters": [
+    9
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 68,
+     "anchor": "Felipe III",
+     "supports": "Orden de las devastaciones"
+    }
+   ]
+  },
+  {
+   "id": "antonio-de-osorio",
+   "name": "Antonio de Osorio",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1605,
+    1606
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Norte y oeste de la isla",
+    "en": "North and west of the island"
+   },
+   "role": {
+    "es": "Gobernador",
+    "en": "Governor"
+   },
+   "summary": {
+    "es": "Ejecutó las devastaciones de 1605 y 1606 aunque casi toda la población se oponía. Ordenó el censo de 1606.",
+    "en": "He carried out the 1605–1606 forced removals although almost everyone opposed them. He ordered the 1606 census."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    9
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 68,
+     "anchor": "Osorio",
+     "supports": "Ejecución de la orden"
+    },
+    {
+     "key": "CA",
+     "page": 69,
+     "anchor": "Osorio",
+     "supports": "Censo de 1606"
+    }
+   ]
+  },
+  {
+   "id": "vecinos-desplazados",
+   "name": "Vecinos desplazados de 1605–1606",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1605,
+    1606
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Norte y oeste",
+    "en": "North and west"
+   },
+   "role": {
+    "es": "Familias obligadas a mudarse",
+    "en": "Families forced to move"
+   },
+   "summary": {
+    "es": "Casi toda la población estaba en contra de la medida. El protagonista ficticio del capítulo comparte su situación.",
+    "en": "Almost the whole population opposed the measure. The chapter’s fictional protagonist shares their situation."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    9
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 68,
+     "anchor": "en contra de la medida",
+     "supports": "Oposición a las devastaciones"
+    }
+   ]
+  },
+  {
+   "id": "milicias-cincuentenas",
+   "name": "Milicias de las cincuentenas",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1655,
+    1655
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Defensores de la ciudad",
+    "en": "City defenders"
+   },
+   "summary": {
+    "es": "Compañías locales de 50 personas, curtidas frente a los bucaneros. Unos 2000 defensores resistieron en 1655 la expedición enviada por Cromwell.",
+    "en": "Local companies of 50, hardened by fighting buccaneers. About 2,000 defenders held off the 1655 expedition sent by Cromwell."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    10
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 72,
+     "anchor": "cincuentenas",
+     "supports": "Defensa de 1655"
+    }
+   ]
+  },
+  {
+   "id": "palenques-maniel",
+   "name": "Palenques del Maniel",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1606,
+    1697
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Bahoruco y Maniel (San José de Ocoa)",
+    "en": "Bahoruco and Maniel (San José de Ocoa)"
+   },
+   "role": {
+    "es": "Comunidades cimarronas",
+    "en": "Maroon communities"
+   },
+   "summary": {
+    "es": "Comunidades de cimarrones con un jefe militar y reglas estrictas. Se mantuvieron al margen de españoles, bucaneros e ingleses.",
+    "en": "Maroon communities with a military chief and strict rules. They kept apart from Spaniards, buccaneers and the English."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    10
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 77,
+     "anchor": "Maniel",
+     "supports": "Palenques"
+    }
+   ]
+  },
+  {
+   "id": "colonos-canarios",
+   "name": "Familias canarias",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1697,
+    1791
+   ],
+   "activeApprox": true,
+   "region": "isla",
+   "place": {
+    "es": "Zonas despobladas",
+    "en": "Depopulated areas"
+   },
+   "role": {
+    "es": "Inmigrantes",
+    "en": "Immigrants"
+   },
+   "summary": {
+    "es": "España envió familias de las Islas Canarias a repoblar las zonas vaciadas por las devastaciones; muchas se hicieron pequeños terratenientes.",
+    "en": "Spain sent families from the Canary Islands to resettle the areas emptied by the removals; many became small landowners."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    11
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 80,
+     "anchor": "Canarias",
+     "supports": "Envío de familias"
+    },
+    {
+     "key": "CA",
+     "page": 87,
+     "anchor": "canarios",
+     "supports": "Pequeños terratenientes"
+    }
+   ]
+  },
+  {
+   "id": "libertos-tabaco",
+   "name": "Libertos tabacaleros",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1697,
+    1791
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Santiago",
+    "en": "Santiago"
+   },
+   "role": {
+    "es": "Campesinado libre",
+    "en": "Free peasants"
+   },
+   "summary": {
+    "es": "Sin recursos para hacerse hateros, muchas personas libertas trabajaban por temporadas en los hatos y cosechaban tabaco, sobre todo en Santiago.",
+    "en": "Without the means to own ranches, many freed people worked seasonally on ranches and grew tobacco, especially in Santiago."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    11
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 94,
+     "anchor": "libertos",
+     "supports": "Libertos y tabaco"
+    }
+   ]
+  },
+  {
+   "id": "boukman",
+   "name": "Boukman",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1791,
+    1791
+   ],
+   "activeApprox": false,
+   "region": "oeste",
+   "place": {
+    "es": "Saint-Domingue, norte",
+    "en": "Northern Saint-Domingue"
+   },
+   "role": {
+    "es": "Sacerdote vudú cimarrón",
+    "en": "Maroon Vodou priest"
+   },
+   "summary": {
+    "es": "Organizó la ceremonia del 14 de agosto de 1791 con la que empezó la revolución contra la esclavitud en la colonia francesa.",
+    "en": "He organized the August 14, 1791 ceremony that began the revolution against slavery in the French colony."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    12
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 268,
+     "anchor": "Boukman",
+     "supports": "Ceremonia de 1791"
+    }
+   ]
+  },
+  {
+   "id": "sonthonax",
+   "name": "Léger-Félicité Sonthonax",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1793,
+    1793
+   ],
+   "activeApprox": false,
+   "region": "oeste",
+   "place": {
+    "es": "Saint-Domingue",
+    "en": "Saint-Domingue"
+   },
+   "role": {
+    "es": "Comisionado francés",
+    "en": "French commissioner"
+   },
+   "summary": {
+    "es": "Abolió la esclavitud en la colonia francesa y obtuvo un gran respaldo de la población negra.",
+    "en": "He abolished slavery in the French colony and won broad support from the Black population."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá lo nombra solo por el apellido; el nombre completo viene de la tradición historiográfica.",
+    "en": "Cassá names him by surname only; the full name comes from the wider historiography."
+   },
+   "chapters": [
+    12
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 97,
+     "anchor": "Sonthonax",
+     "supports": "Abolición"
+    }
+   ]
+  },
+  {
+   "id": "toussaint-louverture",
+   "name": "Toussaint Louverture",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1793,
+    1802
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Saint-Domingue y Santo Domingo",
+    "en": "Saint-Domingue and Santo Domingo"
+   },
+   "role": {
+    "es": "Líder de la revolución",
+    "en": "Revolutionary leader"
+   },
+   "summary": {
+    "es": "Antiguo asistente de un líder esclavo, se convirtió en la figura principal de Saint-Domingue. En enero de 1801 entró en Santo Domingo y abolió allí la esclavitud.",
+    "en": "A former aide to an enslaved leader, he became the main figure of Saint-Domingue. In January 1801 he entered Santo Domingo and abolished slavery there."
+   },
+   "controversy": {
+    "es": "Liberó a las personas esclavizadas, pero la tierra siguió en manos de antiguos dueños y chocó con los hateros del este.",
+    "en": "He freed enslaved people, but the land stayed with former owners and he clashed with the eastern ranchers."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    12
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 97,
+     "anchor": "Toussaint",
+     "supports": "Ascenso"
+    },
+    {
+     "key": "CA",
+     "page": 100,
+     "anchor": "1801",
+     "supports": "Entrada en Santo Domingo"
+    },
+    {
+     "key": "CA",
+     "page": 101,
+     "anchor": "Leclerc",
+     "supports": "Derrocado por Leclerc"
+    }
+   ]
+  },
+  {
+   "id": "leclerc",
+   "name": "Charles Leclerc",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1802,
+    1802
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "General francés",
+    "en": "French general"
+   },
+   "summary": {
+    "es": "Derrocó a Louverture, quiso poner toda la isla bajo Francia y restableció la esclavitud en la parte española.",
+    "en": "He overthrew Louverture, sought French rule over the whole island and restored slavery in the Spanish part."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá lo nombra solo por el apellido.",
+    "en": "Cassá names him by surname only."
+   },
+   "chapters": [
+    12
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 101,
+     "anchor": "Leclerc",
+     "supports": "Restablecimiento de la esclavitud"
+    }
+   ]
+  },
+  {
+   "id": "dessalines",
+   "name": "Jean-Jacques Dessalines",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1802,
+    1804
+   ],
+   "activeApprox": false,
+   "region": "oeste",
+   "place": {
+    "es": "Saint-Domingue / Haití",
+    "en": "Saint-Domingue / Haiti"
+   },
+   "role": {
+    "es": "Líder de la independencia haitiana",
+    "en": "Leader of Haitian independence"
+   },
+   "summary": {
+    "es": "Dirigió la guerra de liberación contra los franceses en el oeste. Nombró a José Campos Tavares gobernador del Cibao.",
+    "en": "He led the liberation war against the French in the west. He appointed José Campos Tavares governor of the Cibao."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    12,
+    13
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 101,
+     "anchor": "Dessalines",
+     "supports": "Guerra de liberación"
+    },
+    {
+     "key": "CA",
+     "page": 102,
+     "anchor": "Dessalines",
+     "supports": "Gobernador del Cibao"
+    }
+   ]
+  },
+  {
+   "id": "ferrand",
+   "name": "Louis Ferrand",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": 1808,
+   "lifeNote": null,
+   "active": [
+    1804,
+    1808
+   ],
+   "activeApprox": false,
+   "region": "este",
+   "place": {
+    "es": "Santo Domingo y El Seibo",
+    "en": "Santo Domingo and El Seibo"
+   },
+   "role": {
+    "es": "Gobernador francés",
+    "en": "French governor"
+   },
+   "summary": {
+    "es": "Gobernó la parte española bajo Francia. Fue derrotado por Juan Sánchez Ramírez cerca de El Seibo y se suicidó para no caer prisionero.",
+    "en": "He governed the Spanish part under France. Juan Sánchez Ramírez defeated him near El Seibo and he killed himself rather than be captured."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá da solo el apellido y sitúa la guerra en 1808; el nombre de pila viene de la historiografía general.",
+    "en": "Cassá gives only the surname and places the war in 1808; the first name comes from the wider historiography."
+   },
+   "chapters": [
+    13
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 102,
+     "anchor": "Ferrand",
+     "supports": "Gobierno francés"
+    },
+    {
+     "key": "CA",
+     "page": 103,
+     "anchor": "Hinado",
+     "supports": "Derrota (OCR: «Palo Hinado»)"
+    },
+    {
+     "key": "CA",
+     "page": 103,
+     "anchor": "1808",
+     "supports": "Año de la guerra"
+    }
+   ]
+  },
+  {
+   "id": "juan-sanchez-ramirez",
+   "name": "Juan Sánchez Ramírez",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1808,
+    1809
+   ],
+   "activeApprox": false,
+   "region": "este",
+   "place": {
+    "es": "El Seibo y el este",
+    "en": "El Seibo and the east"
+   },
+   "role": {
+    "es": "Caudillo de la Reconquista",
+    "en": "Leader of the Reconquest"
+   },
+   "summary": {
+    "es": "Cortador de madera que reunió más de mil hombres y derrotó a Ferrand en Palo Hincado. Luego encabezó un gobierno que favoreció a los hateros.",
+    "en": "A woodcutter who raised more than a thousand men and defeated Ferrand at Palo Hincado. He then led a government that favored the ranchers."
+   },
+   "controversy": {
+    "es": "Devolvió la colonia a España y pagó a Inglaterra su apoyo con armas y campanas de los templos.",
+    "en": "He returned the colony to Spain and paid England for its support with weapons and church bells."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    13
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 103,
+     "anchor": "Juan Sánchez Ramírez",
+     "supports": "Palo Hincado"
+    },
+    {
+     "key": "CA",
+     "page": 104,
+     "anchor": "Inglaterra",
+     "supports": "Gobierno y pago a Inglaterra"
+    }
+   ]
+  },
+  {
+   "id": "ciriaco-ramirez",
+   "name": "Ciriaco Ramírez",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1808,
+    1808
+   ],
+   "activeApprox": false,
+   "region": "sur",
+   "place": {
+    "es": "Azua y Baní",
+    "en": "Azua and Baní"
+   },
+   "role": {
+    "es": "Hacendado de Azua",
+    "en": "Azua landowner"
+   },
+   "summary": {
+    "es": "Hacendado español de Azua. Los agentes españoles le dieron el mando en el sur durante la guerra contra los franceses.",
+    "en": "A Spanish landowner from Azua. Spanish agents gave him command in the south during the war against the French."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    13
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 103,
+     "anchor": "Ciriaco",
+     "supports": "Mando en el sur"
+    }
+   ]
+  },
+  {
+   "id": "jose-nunez-de-caceres",
+   "name": "José Núñez de Cáceres",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1821,
+    1822
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Intelectual y político",
+    "en": "Intellectual and politician"
+   },
+   "summary": {
+    "es": "El intelectual más influyente de su época. El 1 de diciembre de 1821 proclamó el Estado Independiente de Haití Español y buscó en vano el apoyo de Bolívar.",
+    "en": "The most influential intellectual of his time. On December 1, 1821 he proclaimed the Independent State of Spanish Haiti and sought Bolívar’s support in vain."
+   },
+   "controversy": {
+    "es": "Encabezó la independencia y a la vez era esclavista y alto funcionario colonial.",
+    "en": "He led the independence movement while being a slaveholder and senior colonial official."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    13,
+    14
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 106,
+     "anchor": "Núñez de Cáceres",
+     "supports": "Intelectual y esclavista"
+    },
+    {
+     "key": "CA",
+     "page": 108,
+     "anchor": "1821",
+     "supports": "Proclamación"
+    },
+    {
+     "key": "CA",
+     "page": 110,
+     "anchor": "Bolívar",
+     "supports": "Apoyo de Bolívar"
+    }
+   ]
+  },
+  {
+   "id": "jean-pierre-boyer",
+   "name": "Jean-Pierre Boyer",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1822,
+    1843
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Toda la isla",
+    "en": "Across the island"
+   },
+   "role": {
+    "es": "Presidente de Haití",
+    "en": "President of Haiti"
+   },
+   "summary": {
+    "es": "Entró en Santo Domingo en febrero de 1822. Abolió la esclavitud de unas 8000 personas y repartió pequeñas parcelas a personas liberadas. Fue derrocado en 1843.",
+    "en": "He entered Santo Domingo in February 1822. He abolished the slavery of about 8,000 people and gave small plots to freed people. He was overthrown in 1843."
+   },
+   "controversy": {
+    "es": "Liberó a personas esclavizadas, pero para pagar la indemnización exigida por Francia en 1825 cargó impuestos sobre Santo Domingo e impuso el Código Rural.",
+    "en": "He freed enslaved people, but to pay the indemnity France demanded in 1825 he taxed Santo Domingo and imposed the Rural Code."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    14,
+    15
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 110,
+     "anchor": "Boyer",
+     "supports": "Entrada en 1822"
+    },
+    {
+     "key": "CA",
+     "page": 112,
+     "anchor": "Boyer",
+     "supports": "Abolición y tierras"
+    },
+    {
+     "key": "CA",
+     "page": 113,
+     "anchor": "1825",
+     "supports": "Indemnización a Francia"
+    },
+    {
+     "key": "H",
+     "page": 276,
+     "anchor": "Boyer",
+     "supports": "Derrocamiento"
+    }
+   ]
+  },
+  {
+   "id": "charles-riviere-herard",
+   "name": "Charles Rivière-Hérard",
+   "altNames": [
+    "Hérard"
+   ],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Haití y Santo Domingo",
+    "en": "Haiti and Santo Domingo"
+   },
+   "role": {
+    "es": "Presidente de Haití",
+    "en": "President of Haiti"
+   },
+   "summary": {
+    "es": "Derrocó a Boyer el 27 de enero de 1843. Su gobierno persiguió a los trinitarios, que fueron apresados o salieron al exilio.",
+    "en": "He overthrew Boyer on January 27, 1843. His government pursued the Trinitarios, who were jailed or exiled."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 276,
+     "anchor": "Rivi",
+     "supports": "Derrocamiento de Boyer"
+    },
+    {
+     "key": "CA",
+     "page": 121,
+     "anchor": "trinitarios",
+     "supports": "Persecución"
+    }
+   ]
+  },
+  {
+   "id": "juan-pablo-duarte",
+   "name": "Juan Pablo Duarte",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": 1813,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1838,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo y exilio",
+    "en": "Santo Domingo and exile"
+   },
+   "role": {
+    "es": "Fundador de La Trinitaria",
+    "en": "Founder of La Trinitaria"
+   },
+   "summary": {
+    "es": "Nacido en 1813. En 1838 fundó La Trinitaria, una sociedad secreta organizada en células de tres. Desde el exilio impulsó la independencia de 1844.",
+    "en": "Born in 1813. In 1838 he founded La Trinitaria, a secret society organized in cells of three. From exile he drove the 1844 independence."
+   },
+   "controversy": {
+    "es": "Santana disolvió la Junta y encarceló a los trinitarios: Duarte quedó apartado del poder.",
+    "en": "Santana dissolved the Junta and jailed the Trinitarios: Duarte was pushed out of power."
+   },
+   "uncertainty": {
+    "es": "Su muerte no figura en las páginas citadas.",
+    "en": "His death is not in the cited pages."
+   },
+   "chapters": [
+    15,
+    16
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 119,
+     "anchor": "1838",
+     "supports": "La Trinitaria"
+    },
+    {
+     "key": "CA",
+     "page": 120,
+     "anchor": "Duarte envió",
+     "supports": "Envío de Mella"
+    },
+    {
+     "key": "H",
+     "page": 23,
+     "anchor": "Duarte returned",
+     "supports": "Regreso en marzo de 1844"
+    },
+    {
+     "key": "CA",
+     "page": 140,
+     "anchor": "Levasseur",
+     "supports": "Oposición al plan Levasseur"
+    }
+   ]
+  },
+  {
+   "id": "ramon-mella",
+   "name": "Ramón Mella",
+   "altNames": [
+    "Matías Ramón Mella"
+   ],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Trinitario",
+    "en": "Trinitario"
+   },
+   "summary": {
+    "es": "Duarte lo envió a contactar a los liberales haitianos tras la caída de Boyer. Estableció relaciones con Tomás Bobadilla y presidió la primera junta provisional.",
+    "en": "Duarte sent him to contact Haitian liberals after Boyer’s fall. He built ties with Tomás Bobadilla and headed the first provisional junta."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15,
+    16
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 120,
+     "anchor": "Mella",
+     "supports": "Misión de 1843"
+    },
+    {
+     "key": "CA",
+     "page": 122,
+     "anchor": "Bobadilla",
+     "supports": "Relación con Bobadilla"
+    },
+    {
+     "key": "H",
+     "page": 23,
+     "anchor": "Mella headed",
+     "supports": "Junta provisional"
+    }
+   ]
+  },
+  {
+   "id": "francisco-del-rosario-sanchez",
+   "name": "Francisco del Rosario Sánchez",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": 1817,
+   "died": 1861,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1861
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo y San Juan",
+    "en": "Santo Domingo and San Juan"
+   },
+   "role": {
+    "es": "Trinitario",
+    "en": "Trinitario"
+   },
+   "summary": {
+    "es": "Permaneció oculto durante la represión de 1843 y negoció el manifiesto de independencia. Fue fusilado en 1861 tras caer en una emboscada de Santana.",
+    "en": "He stayed in hiding during the 1843 crackdown and negotiated the independence manifesto. He was executed in 1861 after Santana lured him into an ambush."
+   },
+   "controversy": {
+    "es": "Cassá lo sitúa al frente del grupo conciliador de los trinitarios, el que hacía concesiones.",
+    "en": "Cassá places him at the head of the Trinitarios’ conciliatory wing, the one that made concessions."
+   },
+   "uncertainty": null,
+   "chapters": [
+    15,
+    16,
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 121,
+     "anchor": "Sánchez",
+     "supports": "Ocultamiento en 1843"
+    },
+    {
+     "key": "CA",
+     "page": 123,
+     "anchor": "Sánchez y Bobadilla",
+     "supports": "Manifiesto"
+    },
+    {
+     "key": "CA",
+     "page": 140,
+     "anchor": "Sánchez",
+     "supports": "Junta de junio de 1844"
+    },
+    {
+     "key": "H",
+     "page": 27,
+     "anchor": "Sanchez into an ambush",
+     "supports": "Emboscada y ejecución"
+    },
+    {
+     "key": "AC-MTS",
+     "supports": "Años de nacimiento y muerte (genealogía citada)"
+    }
+   ]
+  },
+  {
+   "id": "juan-isidro-perez",
+   "name": "Juan Isidro Pérez",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "Exilio",
+    "en": "Exile"
+   },
+   "role": {
+    "es": "Trinitario",
+    "en": "Trinitario"
+   },
+   "summary": {
+    "es": "Salió al exilio con Duarte cuando casi todos los trinitarios fueron apresados en 1843.",
+    "en": "He went into exile with Duarte when almost all the Trinitarios were jailed in 1843."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 121,
+     "anchor": "Juan Isidro P",
+     "supports": "Exilio con Duarte"
+    }
+   ]
+  },
+  {
+   "id": "pedro-alejandro-pina",
+   "name": "Pedro Alejandro Pina",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "Exilio",
+    "en": "Exile"
+   },
+   "role": {
+    "es": "Trinitario",
+    "en": "Trinitario"
+   },
+   "summary": {
+    "es": "Salió al exilio con Duarte y Juan Isidro Pérez durante la persecución de 1843.",
+    "en": "He went into exile with Duarte and Juan Isidro Pérez during the 1843 persecution."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 121,
+     "anchor": "Pina",
+     "supports": "Exilio con Duarte"
+    }
+   ]
+  },
+  {
+   "id": "tomas-bobadilla",
+   "name": "Tomás Bobadilla",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1843,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Político conservador",
+    "en": "Conservative politician"
+   },
+   "summary": {
+    "es": "Figura conservadora vinculada a los hermanos Santana. Negoció con Sánchez el manifiesto de independencia.",
+    "en": "A conservative figure linked to the Santana brothers. He negotiated the independence manifesto with Sánchez."
+   },
+   "controversy": {
+    "es": "Apoyó el plan Levasseur para poner el país bajo protección francesa.",
+    "en": "He backed the Levasseur plan to place the country under French protection."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15,
+    16
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 122,
+     "anchor": "Bobadilla",
+     "supports": "Vínculos conservadores"
+    },
+    {
+     "key": "CA",
+     "page": 123,
+     "anchor": "Bobadilla",
+     "supports": "Manifiesto"
+    },
+    {
+     "key": "CA",
+     "page": 140,
+     "anchor": "Levasseur",
+     "supports": "Plan Levasseur"
+    }
+   ]
+  },
+  {
+   "id": "maria-trinidad-sanchez",
+   "name": "María Trinidad Sánchez",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1794,
+   "died": 1845,
+   "lifeNote": {
+    "es": "Fusilada el 27 o el 28 de febrero de 1845: el Instituto Duartiano da el 27; Vetilio Alfau Durán, citando un acta de defunción, da el 28.",
+    "en": "Executed on February 27 or 28, 1845: the Instituto Duartiano gives the 27th; Vetilio Alfau Durán, citing a death record, gives the 28th."
+   },
+   "active": [
+    1838,
+    1845
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Trinitaria",
+    "en": "Trinitaria"
+   },
+   "summary": {
+    "es": "Colaboró con La Trinitaria, llevó cartuchos y pólvora y ayudó a confeccionar las primeras banderas. Se negó a delatar a sus compañeros y fue fusilada en 1845.",
+    "en": "She worked with La Trinitaria, carried cartridges and gunpowder and helped sew the first flags. She refused to betray her comrades and was executed in 1845."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Una frase final se le atribuye por tradición; el juego no la cita porque no se ha verificado en documento primario.",
+    "en": "A last sentence is attributed to her by tradition; the game does not quote it because it has not been verified in a primary document."
+   },
+   "chapters": [
+    15,
+    16
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "ID-MTS",
+     "supports": "Nacimiento, banderas y fusilamiento"
+    },
+    {
+     "key": "AC-MTS",
+     "supports": "Fecha disputada; parentesco con F. del R. Sánchez"
+    }
+   ]
+  },
+  {
+   "id": "concepcion-bona",
+   "name": "Concepción Bona",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1844,
+    1844
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Confeccionó la bandera",
+    "en": "Flag maker"
+   },
+   "summary": {
+    "es": "El Instituto Duartiano la nombra entre las mujeres que confeccionaron los primeros ejemplares de la bandera izada el 27 de febrero de 1844.",
+    "en": "The Instituto Duartiano names her among the women who sewed the first flags raised on February 27, 1844."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    15
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "ID-MTS",
+     "supports": "Confección de las primeras banderas"
+    }
+   ]
+  },
+  {
+   "id": "rosa-duarte",
+   "name": "Rosa Duarte",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1820,
+   "died": 1888,
+   "lifeNote": null,
+   "active": [
+    1838,
+    1888
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "Santo Domingo y Caracas",
+    "en": "Santo Domingo and Caracas"
+   },
+   "role": {
+    "es": "Trinitaria y cronista",
+    "en": "Trinitaria and chronicler"
+   },
+   "summary": {
+    "es": "Hermana de Juan Pablo Duarte. Desde el exilio en Caracas escribió, hacia 1876, sus Apuntes, la fuente primaria más usada sobre la vida de su hermano.",
+    "en": "Sister of Juan Pablo Duarte. In exile in Caracas she wrote her Apuntes around 1876, the most used primary source on her brother’s life."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Su papel dentro de La Trinitaria se conoce sobre todo por testimonios posteriores.",
+    "en": "Her role within La Trinitaria is known mainly from later accounts."
+   },
+   "chapters": [
+    15,
+    16,
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "IDG-RD",
+     "supports": "Fechas de vida, familia y Apuntes"
+    },
+    {
+     "key": "ADH-RD",
+     "supports": "Edición y fecha de redacción de los Apuntes"
+    }
+   ]
+  },
+  {
+   "id": "pedro-santana",
+   "name": "Pedro Santana",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": 1864,
+   "lifeNote": null,
+   "active": [
+    1844,
+    1864
+   ],
+   "activeApprox": false,
+   "region": "este",
+   "place": {
+    "es": "Baní, el este y Santo Domingo",
+    "en": "Baní, the east and Santo Domingo"
+   },
+   "role": {
+    "es": "Caudillo y presidente",
+    "en": "Strongman and president"
+   },
+   "summary": {
+    "es": "Jefe militar de la tropa de 1844. Disolvió la Junta, encarceló a los trinitarios y fue presidente. En 1861 decidió la anexión a España.",
+    "en": "Military chief of the 1844 army. He dissolved the Junta, jailed the Trinitarios and became president. In 1861 he decided on annexation to Spain."
+   },
+   "controversy": {
+    "es": "Defendió militarmente la independencia y después entregó la soberanía a España; mandó fusilar a opositores.",
+    "en": "He defended independence militarily and later handed sovereignty to Spain; he had opponents executed."
+   },
+   "uncertainty": null,
+   "chapters": [
+    16,
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 141,
+     "anchor": "Santana",
+     "supports": "Disolución de la Junta"
+    },
+    {
+     "key": "CA",
+     "page": 148,
+     "anchor": "Santana decide anexar",
+     "supports": "Anexión"
+    },
+    {
+     "key": "H",
+     "page": 25,
+     "anchor": "1864",
+     "supports": "Muerte en 1864"
+    },
+    {
+     "key": "H",
+     "page": 27,
+     "anchor": "Santana lured",
+     "supports": "Emboscada a Sánchez"
+    }
+   ]
+  },
+  {
+   "id": "buenaventura-baez",
+   "name": "Buenaventura Báez",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": 1882,
+   "lifeNote": null,
+   "active": [
+    1849,
+    1878
+   ],
+   "activeApprox": true,
+   "region": "exterior",
+   "place": {
+    "es": "Santo Domingo y exilio",
+    "en": "Santo Domingo and exile"
+   },
+   "role": {
+    "es": "Caudillo y presidente",
+    "en": "Strongman and president"
+   },
+   "summary": {
+    "es": "Rival de Santana durante décadas. Con él volvieron las tendencias anexionistas y el caudillismo represivo. Murió en el exilio en 1882.",
+    "en": "Santana’s rival for decades. Under him, annexationism and repressive strongman rule returned. He died in exile in 1882."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio de su actividad (1849) es orientativo; la página citada habla de su primer mandato sin dar el año.",
+    "en": "The start of his activity (1849) is approximate; the cited page mentions his first term without the year."
+   },
+   "chapters": [
+    16,
+    17,
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 25,
+     "anchor": "Baez",
+     "supports": "Rivalidad con Santana"
+    },
+    {
+     "key": "CA",
+     "page": 162,
+     "anchor": "anexionis",
+     "supports": "Anexionismo y caudillismo"
+    },
+    {
+     "key": "H",
+     "page": 30,
+     "anchor": "1882",
+     "supports": "Muerte en el exilio"
+    }
+   ]
+  },
+  {
+   "id": "santiago-rodriguez",
+   "name": "Santiago Rodríguez",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1863,
+    1865
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Frontera noroeste",
+    "en": "Northwest border"
+   },
+   "role": {
+    "es": "Jefe restaurador",
+    "en": "Restoration leader"
+   },
+   "summary": {
+    "es": "Dirigió el destacamento que cruzó desde Haití en agosto de 1863 y dio inicio a la guerra de la Restauración.",
+    "en": "He led the band that crossed from Haiti in August 1863 and began the War of Restoration."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 156,
+     "anchor": "Santiago Rodr",
+     "supports": "Inicio de la guerra"
+    }
+   ]
+  },
+  {
+   "id": "gaspar-polanco",
+   "name": "Gaspar Polanco",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1863,
+    1865
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Santiago",
+    "en": "Santiago"
+   },
+   "role": {
+    "es": "Jefe militar restaurador",
+    "en": "Restoration military chief"
+   },
+   "summary": {
+    "es": "En febrero de 1863 apoyaba a las tropas españolas; luego se pasó al bando nacional y fue su principal jefe militar. Derrocó a Salcedo y fue depuesto en enero de 1865.",
+    "en": "In February 1863 he supported the Spanish troops; then he joined the national side and became its main military chief. He overthrew Salcedo and was deposed in January 1865."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 156,
+     "anchor": "Polanco",
+     "supports": "Cambio de bando"
+    },
+    {
+     "key": "CA",
+     "page": 157,
+     "anchor": "enero",
+     "supports": "Derrocamiento"
+    }
+   ]
+  },
+  {
+   "id": "jose-antonio-salcedo",
+   "name": "José Antonio Salcedo",
+   "altNames": [
+    "Pepillo Salcedo"
+   ],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1863,
+    1864
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Santiago",
+    "en": "Santiago"
+   },
+   "role": {
+    "es": "Presidente del gobierno restaurador",
+    "en": "President of the Restoration government"
+   },
+   "summary": {
+    "es": "General del ala conservadora y moderada, presidió el gobierno restaurador bajo la influencia de Báez hasta que fue derrocado.",
+    "en": "A general from the moderate, conservative wing, he led the Restoration government under Báez’s influence until he was overthrown."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 156,
+     "anchor": "Salcedo",
+     "supports": "Presidente"
+    },
+    {
+     "key": "CA",
+     "page": 157,
+     "anchor": "Salcedo",
+     "supports": "Ala moderada"
+    }
+   ]
+  },
+  {
+   "id": "pedro-antonio-pimentel",
+   "name": "Pedro Antonio Pimentel",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1865,
+    1865
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Santiago",
+    "en": "Santiago"
+   },
+   "role": {
+    "es": "Presidente restaurador",
+    "en": "Restoration president"
+   },
+   "summary": {
+    "es": "Fue nombrado al frente del gobierno en 1865, tras la caída de Polanco. La guerra terminó en julio de ese año.",
+    "en": "He was put at the head of the government in 1865, after Polanco’s fall. The war ended in July that year."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    17
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 157,
+     "anchor": "Pimentel",
+     "supports": "Nombramiento"
+    }
+   ]
+  },
+  {
+   "id": "gregorio-luperon",
+   "name": "Gregorio Luperón",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1863,
+    1880
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Puerto Plata",
+    "en": "Puerto Plata"
+   },
+   "role": {
+    "es": "Jefe restaurador y presidente",
+    "en": "Restoration leader and president"
+   },
+   "summary": {
+    "es": "Militar de la Restauración, luego poderoso comerciante en Puerto Plata. Encabezó un triunvirato provisional y gobernó de octubre de 1879 a septiembre de 1880.",
+    "en": "A Restoration commander, later a powerful merchant in Puerto Plata. He led a provisional triumvirate and governed from October 1879 to September 1880."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    17,
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 158,
+     "anchor": "Luper",
+     "supports": "Comerciante en Puerto Plata"
+    },
+    {
+     "key": "H",
+     "page": 29,
+     "anchor": "Luperon",
+     "supports": "Triunvirato provisional"
+    },
+    {
+     "key": "CA",
+     "page": 165,
+     "anchor": "Luper",
+     "supports": "Gobierno 1879–1880"
+    }
+   ]
+  },
+  {
+   "id": "jose-maria-cabral",
+   "name": "José María Cabral",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1865,
+    1868
+   ],
+   "activeApprox": true,
+   "region": "sur",
+   "place": {
+    "es": "Sur",
+    "en": "South"
+   },
+   "role": {
+    "es": "General y presidente",
+    "en": "General and president"
+   },
+   "summary": {
+    "es": "Antes de 1861 fue jefe del movimiento de Báez; después se le enfrentó y asumió el poder.",
+    "en": "Before 1861 he was a leader of Báez’s movement; later he opposed him and took power."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Años de actividad orientativos.",
+    "en": "Activity years are approximate."
+   },
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 162,
+     "anchor": "Cabral",
+     "supports": "Relación con Báez"
+    },
+    {
+     "key": "H",
+     "page": 29,
+     "anchor": "Cabral",
+     "supports": "General"
+    }
+   ]
+  },
+  {
+   "id": "ulises-heureaux",
+   "name": "Ulises Heureaux",
+   "altNames": [
+    "Lilís"
+   ],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": 1899,
+   "lifeNote": null,
+   "active": [
+    1882,
+    1899
+   ],
+   "activeApprox": true,
+   "region": "isla",
+   "place": {
+    "es": "Toda la república",
+    "en": "Nationwide"
+   },
+   "role": {
+    "es": "Dictador",
+    "en": "Dictator"
+   },
+   "summary": {
+    "es": "Su dictadura empezó en 1887 y gobernó con reelecciones de fachada. Fue asesinado el 26 de julio de 1899.",
+    "en": "His dictatorship began in 1887 and he ruled through sham reelections. He was assassinated on July 26, 1899."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio de 1882 corresponde a su primer gobierno de dos años según Metz.",
+    "en": "The 1882 start reflects his first two-year term according to Metz."
+   },
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 180,
+     "anchor": "Heureaux",
+     "supports": "Inicio de la dictadura"
+    },
+    {
+     "key": "H",
+     "page": 32,
+     "anchor": "1899",
+     "supports": "Gobierno y asesinato"
+    },
+    {
+     "key": "CA",
+     "page": 186,
+     "anchor": "1899",
+     "supports": "Fecha del asesinato"
+    }
+   ]
+  },
+  {
+   "id": "ramon-caceres",
+   "name": "Ramón Cáceres",
+   "altNames": [
+    "Mon Cáceres"
+   ],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1899,
+    1911
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao y Santo Domingo",
+    "en": "Cibao and Santo Domingo"
+   },
+   "role": {
+    "es": "Conspirador y presidente",
+    "en": "Conspirator and president"
+   },
+   "summary": {
+    "es": "Mató al dictador Heureaux en 1899. Como presidente, desde 1906, firmó la Convención de 1907, que dio a Estados Unidos el control de las aduanas.",
+    "en": "He killed the dictator Heureaux in 1899. As president from 1906, he signed the 1907 Convention that gave the United States control of customs."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El fin del rango (1911) es orientativo; no figura en las páginas citadas.",
+    "en": "The end of the range (1911) is approximate; it is not in the cited pages."
+   },
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 186,
+     "anchor": "1899",
+     "supports": "Asesinato de Heureaux"
+    },
+    {
+     "key": "CA",
+     "page": 190,
+     "anchor": "1907",
+     "supports": "Convención de 1907"
+    }
+   ]
+  },
+  {
+   "id": "horacio-vasquez",
+   "name": "Horacio Vásquez",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1899,
+    1930
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Caudillo y presidente",
+    "en": "Strongman and president"
+   },
+   "summary": {
+    "es": "Primo de Mon Cáceres, participó en la conjura contra Heureaux. Gobernó hasta 1930, cuando Trujillo tomó el poder.",
+    "en": "A cousin of Mon Cáceres, he took part in the plot against Heureaux. He governed until 1930, when Trujillo took power."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    18,
+    20
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 186,
+     "anchor": "Horacio V",
+     "supports": "Conjura de 1899"
+    },
+    {
+     "key": "CA",
+     "page": 208,
+     "anchor": "1930",
+     "supports": "Fin de su gobierno"
+    }
+   ]
+  },
+  {
+   "id": "juan-isidro-jimenes",
+   "name": "Juan Isidro Jimenes",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1898,
+    1916
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao y Santo Domingo",
+    "en": "Cibao and Santo Domingo"
+   },
+   "role": {
+    "es": "Comerciante y presidente",
+    "en": "Merchant and president"
+   },
+   "summary": {
+    "es": "Comerciante que encabezó una expedición fallida contra Heureaux. Ya presidente, renunció en 1916 en plena crisis con Estados Unidos.",
+    "en": "A merchant who led a failed expedition against Heureaux. Later president, he resigned in 1916 amid the crisis with the United States."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Cassá escribe Jiménez y Jiménes.",
+    "en": "Cassá spells it both Jiménez and Jiménes."
+   },
+   "chapters": [
+    18,
+    19
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 186,
+     "anchor": "Juan Isidro Jim",
+     "supports": "Expedición contra Lilís"
+    },
+    {
+     "key": "CA",
+     "page": 196,
+     "anchor": "Jiménes renunció",
+     "supports": "Renuncia"
+    }
+   ]
+  },
+  {
+   "id": "desiderio-arias",
+   "name": "Desiderio Arias",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1912,
+    1916
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Caudillo jimenista",
+    "en": "Jimenista strongman"
+   },
+   "summary": {
+    "es": "Dirigió a los jimenistas que derribaron el gobierno de Nouel. Como ministro de Guerra se enfrentó al presidente Jimenes.",
+    "en": "He led the Jimenistas who brought down the Nouel government. As War Minister he confronted President Jimenes."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Años orientativos.",
+    "en": "Approximate years."
+   },
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 194,
+     "anchor": "Desiderio Arias",
+     "supports": "Jimenistas"
+    }
+   ]
+  },
+  {
+   "id": "francisco-henriquez-y-carvajal",
+   "name": "Francisco Henríquez y Carvajal",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1880,
+    1924
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "Santo Domingo y Cuba",
+    "en": "Santo Domingo and Cuba"
+   },
+   "role": {
+    "es": "Presidente provisional y nacionalista",
+    "en": "Provisional president and nationalist"
+   },
+   "summary": {
+    "es": "Casado con Salomé Ureña desde 1880. En 1916 el Congreso lo nombró presidente provisional; rechazó las exigencias de Estados Unidos.",
+    "en": "Married to Salomé Ureña from 1880. In 1916 Congress named him provisional president; he rejected the United States’ demands."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    18,
+    19
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 196,
+     "anchor": "Henr",
+     "supports": "Presidencia provisional"
+    },
+    {
+     "key": "CA",
+     "page": 204,
+     "anchor": "Henríquez y Carvajal",
+     "supports": "Unión Nacional Dominicana"
+    },
+    {
+     "key": "PUCMM-SU",
+     "supports": "Matrimonio con Salomé Ureña"
+    }
+   ]
+  },
+  {
+   "id": "salome-urena",
+   "name": "Salomé Ureña",
+   "altNames": [],
+   "gender": "f",
+   "category": "cultural",
+   "born": 1850,
+   "died": 1897,
+   "lifeNote": null,
+   "active": [
+    1867,
+    1897
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Poeta y educadora",
+    "en": "Poet and educator"
+   },
+   "summary": {
+    "es": "Publicó versos desde los 17 años. El 3 de noviembre de 1881 fundó el Instituto de Señoritas, primer centro de enseñanza superior para mujeres; en 1887 graduó a las primeras seis maestras normales.",
+    "en": "She published poems from age 17. On November 3, 1881 she founded the Instituto de Señoritas, the first higher-education school for women; in 1887 she graduated the first six teachers."
+   },
+   "controversy": {
+    "es": "Durante años se la presentó como discípula de Hostos; estudios recientes subrayan que su formación y su proyecto fueron propios.",
+    "en": "For years she was presented as Hostos’s pupil; recent research stresses that her training and her project were her own."
+   },
+   "uncertainty": null,
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "PUCMM-SU",
+     "supports": "Fechas, matrimonio, Instituto de Señoritas"
+    },
+    {
+     "key": "ECOS-SU",
+     "supports": "Trayectoria propia, independiente de Hostos"
+    }
+   ]
+  },
+  {
+   "id": "eugenio-maria-de-hostos",
+   "name": "Eugenio María de Hostos",
+   "altNames": [],
+   "gender": "m",
+   "category": "aliado",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1875,
+    1900
+   ],
+   "activeApprox": true,
+   "region": "capital",
+   "place": {
+    "es": "Puerto Plata y Santo Domingo",
+    "en": "Puerto Plata and Santo Domingo"
+   },
+   "role": {
+    "es": "Educador puertorriqueño",
+    "en": "Puerto Rican educator"
+   },
+   "summary": {
+    "es": "Llegó a Puerto Plata en 1875. En 1880 fundó y dirigió la Escuela Normal de Santo Domingo, con apoyo de Luperón y de la familia Henríquez.",
+    "en": "He reached Puerto Plata in 1875. In 1880 he founded and led the Normal School in Santo Domingo, with support from Luperón and the Henríquez family."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Fechas de vida no consultadas; el fin del rango es orientativo.",
+    "en": "Life dates not consulted; the end of the range is approximate."
+   },
+   "chapters": [
+    18
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "ECOS-SU",
+     "supports": "Llegada en 1875 y Escuela Normal (citando a J. Ventura Almonte)"
+    }
+   ]
+  },
+  {
+   "id": "evangelina-rodriguez",
+   "name": "Evangelina Rodríguez",
+   "altNames": [],
+   "gender": "f",
+   "category": "cultural",
+   "born": 1879,
+   "died": 1947,
+   "lifeNote": null,
+   "active": [
+    1902,
+    1947
+   ],
+   "activeApprox": false,
+   "region": "este",
+   "place": {
+    "es": "San Pedro de Macorís",
+    "en": "San Pedro de Macorís"
+   },
+   "role": {
+    "es": "Primera médica dominicana",
+    "en": "First Dominican woman physician"
+   },
+   "summary": {
+    "es": "Primera mujer con título de medicina en el país (1911). Tras especializarse en París creó la Gota de Leche, cursos para comadronas y servicios prenatales. Se opuso a Trujillo.",
+    "en": "The first woman to earn a medical degree in the country (1911). After training in Paris she founded the Gota de Leche milk program, midwife courses and prenatal services. She opposed Trujillo."
+   },
+   "controversy": {
+    "es": "El régimen la marginó de la vida profesional; murió en el olvido.",
+    "en": "The regime pushed her out of professional life; she died forgotten."
+   },
+   "uncertainty": {
+    "es": "Otras biografías dan 1919 como año de expedición del título y difieren en detalles de sus últimos años.",
+    "en": "Other biographies give 1919 as the year her diploma was issued and differ on details of her last years."
+   },
+   "chapters": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "DCD-ER",
+     "supports": "Vida, estudios y obra"
+    }
+   ]
+  },
+  {
+   "id": "ercilia-pepin",
+   "name": "Ercilia Pepín",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1886,
+   "died": 1939,
+   "lifeNote": null,
+   "active": [
+    1901,
+    1939
+   ],
+   "activeApprox": false,
+   "region": "cibao",
+   "place": {
+    "es": "Santiago",
+    "en": "Santiago"
+   },
+   "role": {
+    "es": "Educadora y patriota",
+    "en": "Educator and patriot"
+   },
+   "summary": {
+    "es": "Maestra desde los 15 años. Fue la primera mujer en oponerse públicamente a la ocupación estadounidense: el 12 de enero de 1917 dio en Santiago una conferencia sobre Duarte y Hostos.",
+    "en": "A teacher from age 15. She was the first woman to publicly oppose the U.S. occupation: on January 12, 1917 she gave a lecture in Santiago on Duarte and Hostos."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes difieren sobre el año de su título de maestra normal (1903, 1912 o 1913).",
+    "en": "Sources differ on the year of her teaching degree (1903, 1912 or 1913)."
+   },
+   "chapters": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "DCD-EP",
+     "supports": "Vida y oposición a la ocupación"
+    },
+    {
+     "key": "AGN-EP",
+     "supports": "Nacimiento, conferencia de 1917 y rechazo de 1922"
+    }
+   ]
+  },
+  {
+   "id": "pedro-henriquez-urena",
+   "name": "Pedro Henríquez Ureña",
+   "altNames": [],
+   "gender": "m",
+   "category": "cultural",
+   "born": 1884,
+   "died": 1946,
+   "lifeNote": null,
+   "active": [
+    1906,
+    1946
+   ],
+   "activeApprox": true,
+   "region": "exterior",
+   "place": {
+    "es": "Santo Domingo, México, Argentina",
+    "en": "Santo Domingo, Mexico, Argentina"
+   },
+   "role": {
+    "es": "Humanista y filólogo",
+    "en": "Humanist and philologist"
+   },
+   "summary": {
+    "es": "Hijo de Salomé Ureña y Francisco Henríquez y Carvajal. Enseñó en México, Estados Unidos y Argentina. Volvió a dirigir la enseñanza pública en 1931 y renunció en 1933 ante el control de Trujillo.",
+    "en": "Son of Salomé Ureña and Francisco Henríquez y Carvajal. He taught in Mexico, the United States and Argentina. He returned to lead public education in 1931 and resigned in 1933 under Trujillo’s control."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio del rango es orientativo.",
+    "en": "The start of the range is approximate."
+   },
+   "chapters": [
+    18,
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "DCD-PHU",
+     "supports": "Vida y obra"
+    }
+   ]
+  },
+  {
+   "id": "camila-henriquez-urena",
+   "name": "Camila Henríquez Ureña",
+   "altNames": [],
+   "gender": "f",
+   "category": "cultural",
+   "born": 1894,
+   "died": 1973,
+   "lifeNote": null,
+   "active": [
+    1917,
+    1973
+   ],
+   "activeApprox": false,
+   "region": "exterior",
+   "place": {
+    "es": "Santo Domingo y Cuba",
+    "en": "Santo Domingo and Cuba"
+   },
+   "role": {
+    "es": "Ensayista y educadora",
+    "en": "Essayist and educator"
+   },
+   "summary": {
+    "es": "Hija de Salomé Ureña. Se doctoró en La Habana en 1917, enseñó en Cuba y Estados Unidos y defendió la participación de las mujeres en la vida intelectual.",
+    "en": "Daughter of Salomé Ureña. She earned her doctorate in Havana in 1917, taught in Cuba and the United States and championed women’s place in intellectual life."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    19,
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "DCD-CHU",
+     "supports": "Vida y obra"
+    }
+   ]
+  },
+  {
+   "id": "gavilleros",
+   "name": "Gavilleros del este",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1917,
+    1922
+   ],
+   "activeApprox": true,
+   "region": "este",
+   "place": {
+    "es": "El Seibo y San Pedro de Macorís",
+    "en": "El Seibo and San Pedro de Macorís"
+   },
+   "role": {
+    "es": "Resistencia armada campesina",
+    "en": "Armed peasant resistance"
+   },
+   "summary": {
+    "es": "Lucharon contra la ocupación estadounidense en el este hasta principios de 1922 y sostuvieron más de 300 combates. Murieron miles de personas.",
+    "en": "They fought the U.S. occupation in the east until early 1922, in more than 300 clashes. Thousands of people died."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El rango de actividad es orientativo: la página citada no da el año exacto.",
+    "en": "The activity range is approximate: the cited page gives no exact year."
+   },
+   "chapters": [
+    19
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 203,
+     "anchor": "300 combates",
+     "supports": "Combates y víctimas"
+    }
+   ]
+  },
+  {
+   "id": "gregorio-urbano-gilbert",
+   "name": "Gregorio Urbano Gilbert",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1916,
+    1927
+   ],
+   "activeApprox": true,
+   "region": "este",
+   "place": {
+    "es": "San Pedro de Macorís y Nicaragua",
+    "en": "San Pedro de Macorís and Nicaragua"
+   },
+   "role": {
+    "es": "Combatiente",
+    "en": "Fighter"
+   },
+   "summary": {
+    "es": "Participó en la resistencia a la ocupación. Años después combatió junto a Augusto C. Sandino en Nicaragua.",
+    "en": "He took part in the resistance to the occupation. Years later he fought alongside Augusto C. Sandino in Nicaragua."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    19
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 203,
+     "anchor": "Gilbert",
+     "supports": "Resistencia y Sandino"
+    }
+   ]
+  },
+  {
+   "id": "americo-lugo",
+   "name": "Américo Lugo",
+   "altNames": [],
+   "gender": "m",
+   "category": "cultural",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1920,
+    1924
+   ],
+   "activeApprox": true,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Intelectual nacionalista",
+    "en": "Nationalist intellectual"
+   },
+   "summary": {
+    "es": "Integró la Unión Nacional Dominicana, el grupo de intelectuales que reclamó el fin de la ocupación.",
+    "en": "He belonged to the Unión Nacional Dominicana, the intellectuals who demanded an end to the occupation."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    19
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 204,
+     "anchor": "Américo Lugo",
+     "supports": "Unión Nacional Dominicana"
+    }
+   ]
+  },
+  {
+   "id": "emiliano-tejera",
+   "name": "Emiliano Tejera",
+   "altNames": [],
+   "gender": "m",
+   "category": "cultural",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1920,
+    1924
+   ],
+   "activeApprox": true,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Intelectual nacionalista",
+    "en": "Nationalist intellectual"
+   },
+   "summary": {
+    "es": "Miembro de la Unión Nacional Dominicana contra la ocupación.",
+    "en": "A member of the Unión Nacional Dominicana against the occupation."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    19
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 204,
+     "anchor": "Emiliano Tejera",
+     "supports": "Unión Nacional Dominicana"
+    }
+   ]
+  },
+  {
+   "id": "rafael-trujillo",
+   "name": "Rafael Leónidas Trujillo",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": 1891,
+   "died": 1961,
+   "lifeNote": null,
+   "active": [
+    1930,
+    1961
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Toda la república",
+    "en": "Nationwide"
+   },
+   "role": {
+    "es": "Dictador",
+    "en": "Dictator"
+   },
+   "summary": {
+    "es": "Tomó el poder en 1930 e implantó una dictadura hasta 1961. Su régimen persiguió, torturó y asesinó a opositores. Fue muerto el 30 de mayo de 1961 por una conspiración salida del propio régimen.",
+    "en": "He seized power in 1930 and ruled as dictator until 1961. His regime persecuted, tortured and murdered opponents. He was killed on May 30, 1961 by a conspiracy from within the regime."
+   },
+   "controversy": {
+    "es": "En 1937 el ejército masacró a miles de haitianos en la frontera. Metz da dos cifras distintas: 15 000–20 000 (p. 9) y 5000–12 000 (p. 40).",
+    "en": "In 1937 the army massacred thousands of Haitians along the border. Metz gives two different figures: 15,000–20,000 (p. 9) and 5,000–12,000 (p. 40)."
+   },
+   "uncertainty": null,
+   "chapters": [
+    20,
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 39,
+     "anchor": "1891",
+     "supports": "Nacimiento"
+    },
+    {
+     "key": "CA",
+     "page": 208,
+     "anchor": "1930",
+     "supports": "Toma del poder"
+    },
+    {
+     "key": "CA",
+     "page": 226,
+     "anchor": "30 de mayo",
+     "supports": "Muerte"
+    },
+    {
+     "key": "H",
+     "page": 9,
+     "anchor": "15,000",
+     "supports": "Masacre de 1937"
+    },
+    {
+     "key": "H",
+     "page": 40,
+     "anchor": "5,000",
+     "supports": "Masacre de 1937"
+    }
+   ],
+   "gameplay": {
+    "es": "Inspira, sin nombrarlo, el ambiente de vigilancia del capítulo XVII. Ningún jefe del juego lo representa.",
+    "en": "Without naming him, he inspires the surveillance setting of chapter XVII. No boss in the game represents him."
+   }
+  },
+  {
+   "id": "huelguistas-azucar",
+   "name": "Obreros del azúcar en huelga",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1942,
+    1946
+   ],
+   "activeApprox": true,
+   "region": "este",
+   "place": {
+    "es": "Ingenios del este",
+    "en": "Eastern sugar mills"
+   },
+   "role": {
+    "es": "Movimiento obrero",
+    "en": "Labor movement"
+   },
+   "summary": {
+    "es": "En 1942 estalló la primera gran huelga azucarera. La dictadura asesinó a dos de sus dirigentes, Julio Aníbal García Dickson y Héctor Quezada.",
+    "en": "The first major sugar strike broke out in 1942. The dictatorship murdered two of its leaders, Julio Aníbal García Dickson and Héctor Quezada."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El fin del rango es orientativo.",
+    "en": "The end of the range is approximate."
+   },
+   "chapters": [
+    21
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 218,
+     "anchor": "1942",
+     "supports": "Huelga"
+    },
+    {
+     "key": "CA",
+     "page": 219,
+     "anchor": "Dickson",
+     "supports": "Asesinato de dirigentes"
+    }
+   ]
+  },
+  {
+   "id": "mauricio-baez",
+   "name": "Mauricio Báez",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1942,
+    1946
+   ],
+   "activeApprox": true,
+   "region": "este",
+   "place": {
+    "es": "San Pedro de Macorís y exilio",
+    "en": "San Pedro de Macorís and exile"
+   },
+   "role": {
+    "es": "Dirigente obrero",
+    "en": "Labor leader"
+   },
+   "summary": {
+    "es": "Dirigente de las luchas azucareras; ante la represión tuvo que exiliarse.",
+    "en": "A leader of the sugar strikes; facing repression, he went into exile."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 219,
+     "anchor": "Mauricio B",
+     "supports": "Exilio"
+    }
+   ]
+  },
+  {
+   "id": "patria-mirabal",
+   "name": "Patria Mirabal",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1924,
+   "died": 1960,
+   "lifeNote": null,
+   "active": [
+    1959,
+    1960
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Militante del 14 de Junio",
+    "en": "Member of the 14th of June movement"
+   },
+   "summary": {
+    "es": "Una de las tres hermanas Mirabal del movimiento 14 de Junio. El régimen las asesinó el 25 de noviembre de 1960; la ONU recuerda esa fecha como Día Internacional de la Eliminación de la Violencia contra la Mujer.",
+    "en": "One of the three Mirabal sisters in the 14th of June movement. The regime murdered them on November 25, 1960; the UN marks that date as the International Day for the Elimination of Violence against Women."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio del rango (1959) es orientativo; su oposición empezó antes.",
+    "en": "The 1959 start is approximate; their opposition began earlier."
+   },
+   "chapters": [
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 226,
+     "anchor": "Mirabal",
+     "supports": "Asesinato por el régimen"
+    },
+    {
+     "key": "UN-MIR",
+     "supports": "Fechas de nacimiento y muerte"
+    }
+   ]
+  },
+  {
+   "id": "minerva-mirabal",
+   "name": "Minerva Mirabal",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1927,
+   "died": 1960,
+   "lifeNote": null,
+   "active": [
+    1959,
+    1960
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Militante del 14 de Junio",
+    "en": "Member of the 14th of June movement"
+   },
+   "summary": {
+    "es": "Una de las tres hermanas Mirabal del movimiento 14 de Junio. El régimen las asesinó el 25 de noviembre de 1960; la ONU recuerda esa fecha como Día Internacional de la Eliminación de la Violencia contra la Mujer.",
+    "en": "One of the three Mirabal sisters in the 14th of June movement. The regime murdered them on November 25, 1960; the UN marks that date as the International Day for the Elimination of Violence against Women."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio del rango (1959) es orientativo; su oposición empezó antes.",
+    "en": "The 1959 start is approximate; their opposition began earlier."
+   },
+   "chapters": [
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 226,
+     "anchor": "Mirabal",
+     "supports": "Asesinato por el régimen"
+    },
+    {
+     "key": "UN-MIR",
+     "supports": "Fechas de nacimiento y muerte"
+    }
+   ]
+  },
+  {
+   "id": "maria-teresa-mirabal",
+   "name": "María Teresa Mirabal",
+   "altNames": [],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1935,
+   "died": 1960,
+   "lifeNote": null,
+   "active": [
+    1959,
+    1960
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Militante del 14 de Junio",
+    "en": "Member of the 14th of June movement"
+   },
+   "summary": {
+    "es": "Una de las tres hermanas Mirabal del movimiento 14 de Junio. El régimen las asesinó el 25 de noviembre de 1960; la ONU recuerda esa fecha como Día Internacional de la Eliminación de la Violencia contra la Mujer.",
+    "en": "One of the three Mirabal sisters in the 14th of June movement. The regime murdered them on November 25, 1960; the UN marks that date as the International Day for the Elimination of Violence against Women."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "El inicio del rango (1959) es orientativo; su oposición empezó antes.",
+    "en": "The 1959 start is approximate; their opposition began earlier."
+   },
+   "chapters": [
+    21
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 226,
+     "anchor": "Mirabal",
+     "supports": "Asesinato por el régimen"
+    },
+    {
+     "key": "UN-MIR",
+     "supports": "Fechas de nacimiento y muerte"
+    }
+   ]
+  },
+  {
+   "id": "manolo-tavarez",
+   "name": "Manuel Aurelio Tavárez Justo",
+   "altNames": [
+    "Manolo Tavárez"
+   ],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1959,
+    1963
+   ],
+   "activeApprox": true,
+   "region": "cibao",
+   "place": {
+    "es": "Cibao",
+    "en": "Cibao"
+   },
+   "role": {
+    "es": "Líder del 14 de Junio",
+    "en": "Leader of the 14th of June"
+   },
+   "summary": {
+    "es": "Principal dirigente del 14 de Junio; fue encarcelado y torturado por el régimen. Tras su liberación dirigió el movimiento ya convertido en partido.",
+    "en": "The main leader of the 14th of June; the regime jailed and tortured him. After his release he led the movement as a party."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    21,
+    22
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 226,
+     "anchor": "Tavárez",
+     "supports": "Encarcelamiento"
+    },
+    {
+     "key": "CA",
+     "page": 229,
+     "anchor": "Manolo Tav",
+     "supports": "Dirección del 14 de Junio"
+    }
+   ]
+  },
+  {
+   "id": "ramfis-trujillo",
+   "name": "Ramfis Trujillo",
+   "altNames": [],
+   "gender": "m",
+   "category": "antagonista",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1961,
+    1961
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Jefe de las Fuerzas Armadas",
+    "en": "Head of the armed forces"
+   },
+   "summary": {
+    "es": "Hijo del dictador. Tras su muerte concentró el poder militar hasta que la familia Trujillo huyó del país en 1961.",
+    "en": "The dictator’s son. After his father’s death he held military power until the Trujillo family fled the country in 1961."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    22
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 228,
+     "anchor": "Ramfis",
+     "supports": "Poder tras el asesinato"
+    },
+    {
+     "key": "CA",
+     "page": 230,
+     "anchor": "Trujillo",
+     "supports": "Huida de la familia"
+    }
+   ]
+  },
+  {
+   "id": "joaquin-balaguer",
+   "name": "Joaquín Balaguer",
+   "altNames": [],
+   "gender": "m",
+   "category": "compleja",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1960,
+    1996
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Toda la república",
+    "en": "Nationwide"
+   },
+   "role": {
+    "es": "Presidente",
+    "en": "President"
+   },
+   "summary": {
+    "es": "Presidente bajo Trujillo desde 1960 y luego del Consejo de Estado. Volvió del exilio en 1965, ganó en 1966 y gobernó doce años con alto crecimiento; regresó al poder en 1986.",
+    "en": "President under Trujillo from 1960, then head of the Council of State. He returned from exile in 1965, won in 1966 and governed twelve years of high growth; he returned to power in 1986."
+   },
+   "controversy": {
+    "es": "En 1996 su campaña usó temas raciales y antihaitianos contra Peña Gómez. Ante denuncias sobre niños haitianos en los cañaverales, expulsó a miles de personas pobres de piel oscura, incluidos dominicanos.",
+    "en": "In 1996 his campaign used racial and anti-Haitian themes against Peña Gómez. After reports on Haitian children in the canefields, he expelled thousands of poor dark-skinned people, Dominicans among them."
+   },
+   "uncertainty": {
+    "es": "Las páginas citadas no dan sus años de nacimiento y muerte.",
+    "en": "The cited pages do not give his birth and death years."
+   },
+   "chapters": [
+    21,
+    22,
+    24,
+    25
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 228,
+     "anchor": "Balaguer",
+     "supports": "Presidente desde 1960"
+    },
+    {
+     "key": "H",
+     "page": 45,
+     "anchor": "Balaguer",
+     "supports": "Regreso y elecciones de 1966"
+    },
+    {
+     "key": "H",
+     "page": 46,
+     "anchor": "7.6",
+     "supports": "Crecimiento 1966–1978"
+    },
+    {
+     "key": "H",
+     "page": 49,
+     "anchor": "Balaguer",
+     "supports": "Victoria en 1986"
+    },
+    {
+     "key": "H",
+     "page": 51,
+     "anchor": "Balaguer",
+     "supports": "Campaña de 1996"
+    },
+    {
+     "key": "H",
+     "page": 452,
+     "anchor": "Balaguer",
+     "supports": "Expulsiones"
+    }
+   ]
+  },
+  {
+   "id": "juan-bosch",
+   "name": "Juan Bosch",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1943,
+    1965
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo y exilio",
+    "en": "Santo Domingo and exile"
+   },
+   "role": {
+    "es": "Presidente y escritor",
+    "en": "President and writer"
+   },
+   "summary": {
+    "es": "Uno de los fundadores del PRD. Ganó las elecciones de diciembre de 1962, gobernó con una Constitución reformista desde febrero de 1963 y fue derrocado el 25 de septiembre de ese año.",
+    "en": "A founder of the PRD. He won the December 1962 elections, governed under a reformist Constitution from February 1963 and was overthrown on September 25 that year."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    22,
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 44,
+     "anchor": "Bosch",
+     "supports": "Fundador del PRD y elecciones"
+    },
+    {
+     "key": "CA",
+     "page": 232,
+     "anchor": "1962",
+     "supports": "Victoria y gobierno"
+    },
+    {
+     "key": "CA",
+     "page": 233,
+     "anchor": "25 de septiembre",
+     "supports": "Derrocamiento"
+    }
+   ]
+  },
+  {
+   "id": "francisco-caamano",
+   "name": "Francisco Alberto Caamaño Deñó",
+   "altNames": [],
+   "gender": "m",
+   "category": "heroe",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1965,
+    1965
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Coronel constitucionalista",
+    "en": "Constitutionalist colonel"
+   },
+   "summary": {
+    "es": "Encabezó las fuerzas que pedían el regreso de Bosch y dirigió el gobierno constitucionalista durante los cuatro meses de guerra.",
+    "en": "He led the forces demanding Bosch’s return and headed the constitutionalist government during the four months of war."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 234,
+     "anchor": "Caama",
+     "supports": "Líder del movimiento"
+    },
+    {
+     "key": "CA",
+     "page": 235,
+     "anchor": "Caamaño",
+     "supports": "Gobierno constitucionalista"
+    }
+   ]
+  },
+  {
+   "id": "jose-rafael-molina-urena",
+   "name": "José Rafael Molina Ureña",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1965,
+    1965
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Presidente provisional",
+    "en": "Provisional president"
+   },
+   "summary": {
+    "es": "Dirigió primero el gobierno constitucionalista de 1965, antes que Caamaño.",
+    "en": "He first led the 1965 constitutionalist government, before Caamaño."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 235,
+     "anchor": "Molina Ure",
+     "supports": "Gobierno constitucionalista"
+    }
+   ]
+  },
+  {
+   "id": "antonio-imbert-barrera",
+   "name": "Antonio Imbert Barrera",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1965,
+    1965
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "General",
+    "en": "General"
+   },
+   "summary": {
+    "es": "Dirigió el Gobierno de Reconstrucción Nacional, creado bajo las tropas de ocupación, frente al gobierno constitucionalista.",
+    "en": "He led the Government of National Reconstruction, created under the occupying troops, against the constitutionalist government."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CA",
+     "page": 235,
+     "anchor": "Inbert",
+     "supports": "Gobierno de Reconstrucción (OCR: «Inbert»)"
+    }
+   ]
+  },
+  {
+   "id": "elias-wessin-y-wessin",
+   "name": "Elías Wessin y Wessin",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1965,
+    1965
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "General leal",
+    "en": "Loyalist general"
+   },
+   "summary": {
+    "es": "Dirigía las tropas leales que no pudieron contener la rebelión de 1965, lo que precedió a la intervención estadounidense del 28 de abril.",
+    "en": "He led the loyalist troops who could not contain the 1965 uprising, which preceded the U.S. intervention of April 28."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 45,
+     "anchor": "Wessin",
+     "supports": "Tropas leales"
+    }
+   ]
+  },
+  {
+   "id": "hector-garcia-godoy",
+   "name": "Héctor García-Godoy",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1965,
+    1966
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Presidente provisional",
+    "en": "Provisional president"
+   },
+   "summary": {
+    "es": "Encabezó el gobierno provisional que organizó las elecciones de 1966.",
+    "en": "He headed the provisional government that organized the 1966 elections."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    23
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 45,
+     "anchor": "Garcia Godoy",
+     "supports": "Gobierno provisional"
+    }
+   ]
+  },
+  {
+   "id": "antonio-guzman",
+   "name": "Antonio Guzmán",
+   "altNames": [
+    "Silvestre Antonio Guzmán Fernández"
+   ],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": 1982,
+   "lifeNote": null,
+   "active": [
+    1978,
+    1982
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Presidente",
+    "en": "President"
+   },
+   "summary": {
+    "es": "Candidato del PRD en 1978. Su gobierno destituyó a generales represivos. Se suicidó en julio de 1982.",
+    "en": "The PRD candidate in 1978. His government removed repressive generals. He took his own life in July 1982."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Año de nacimiento no consultado.",
+    "en": "Birth year not consulted."
+   },
+   "chapters": [
+    25
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 47,
+     "anchor": "Guzman",
+     "supports": "Candidatura"
+    },
+    {
+     "key": "H",
+     "page": 48,
+     "anchor": "suicide",
+     "supports": "Gobierno y muerte"
+    }
+   ]
+  },
+  {
+   "id": "salvador-jorge-blanco",
+   "name": "Salvador Jorge Blanco",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1982,
+    1986
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Presidente",
+    "en": "President"
+   },
+   "summary": {
+    "es": "Ganó las elecciones de mayo de 1982 por el PRD y lideró una de sus facciones.",
+    "en": "He won the May 1982 elections for the PRD and led one of its factions."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    25
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 48,
+     "anchor": "Jorge Blanco",
+     "supports": "Elecciones de 1982"
+    },
+    {
+     "key": "H",
+     "page": 49,
+     "anchor": "Jorge Blanco",
+     "supports": "Facciones"
+    }
+   ]
+  },
+  {
+   "id": "jacobo-majluta",
+   "name": "Jacobo Majluta",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1982,
+    1986
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Dirigente del PRD",
+    "en": "PRD leader"
+   },
+   "summary": {
+    "es": "Encabezó la facción del PRD enfrentada a Jorge Blanco y Peña Gómez.",
+    "en": "He led the PRD faction opposed to Jorge Blanco and Peña Gómez."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    25
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 49,
+     "anchor": "Majluta",
+     "supports": "Facciones"
+    }
+   ]
+  },
+  {
+   "id": "jose-francisco-pena-gomez",
+   "name": "José Francisco Peña Gómez",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": 1998,
+   "lifeNote": null,
+   "active": [
+    1982,
+    1998
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Dirigente del PRD",
+    "en": "PRD leader"
+   },
+   "summary": {
+    "es": "Dirigente del PRD. En 1996 ganó la primera vuelta con 45,9 % y perdió la segunda frente a una alianza. Murió una semana antes de las elecciones de 1998.",
+    "en": "PRD leader. In 1996 he won the first round with 45.9% and lost the runoff to an alliance. He died a week before the 1998 elections."
+   },
+   "controversy": {
+    "es": "Fue blanco de una campaña con temas raciales y antihaitianos por su ascendencia haitiana.",
+    "en": "He was targeted by a campaign using racial and anti-Haitian themes because of his Haitian ancestry."
+   },
+   "uncertainty": {
+    "es": "Las fuentes consultadas no dan sus años de nacimiento ni de muerte.",
+    "en": "The sources consulted give no birth or death years."
+   },
+   "chapters": [
+    25,
+    26
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 49,
+     "anchor": "Gomez",
+     "supports": "Facciones"
+    },
+    {
+     "key": "H",
+     "page": 51,
+     "anchor": "45.9",
+     "supports": "Elecciones de 1996"
+    },
+    {
+     "key": "H",
+     "page": 192,
+     "anchor": "1998",
+     "supports": "Muerte"
+    }
+   ]
+  },
+  {
+   "id": "mama-tingo",
+   "name": "Mamá Tingó",
+   "altNames": [
+    "Florinda Soriano Muñoz"
+   ],
+   "gender": "f",
+   "category": "heroe",
+   "born": 1921,
+   "died": 1974,
+   "lifeNote": null,
+   "active": [
+    1974,
+    1974
+   ],
+   "activeApprox": false,
+   "region": "este",
+   "place": {
+    "es": "Hato Viejo, Yamasá",
+    "en": "Hato Viejo, Yamasá"
+   },
+   "role": {
+    "es": "Líder campesina",
+    "en": "Peasant leader"
+   },
+   "summary": {
+    "es": "Florinda Soriano Muñoz, de la Federación de Ligas Agrarias Cristianas, encabezó la defensa de las tierras de Hato Viejo. Fue asesinada el 1 de noviembre de 1974.",
+    "en": "Florinda Soriano Muñoz, of the Federation of Christian Agrarian Leagues, led the defense of the Hato Viejo farmland. She was murdered on November 1, 1974."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Las fuentes difieren en detalles familiares. El juego no nombra a las personas señaladas por su muerte.",
+    "en": "Sources differ on family details. The game does not name the people implicated in her death."
+   },
+   "chapters": [
+    24
+   ],
+   "depiction": "documental",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "CEPAE-MT",
+     "supports": "Fechas, FEDELAC y legado"
+    },
+    {
+     "key": "PRO-MT",
+     "supports": "Contexto del conflicto y títulos de 2017"
+    }
+   ]
+  },
+  {
+   "id": "leonel-fernandez",
+   "name": "Leonel Fernández",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    1996,
+    1996
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Candidato del PLD",
+    "en": "PLD candidate"
+   },
+   "summary": {
+    "es": "Candidato del PLD en 1996: obtuvo 38,9 % en la primera vuelta y ganó la segunda con el apoyo de Balaguer.",
+    "en": "PLD candidate in 1996: he won 38.9% in the first round and took the runoff with Balaguer’s support."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Persona contemporánea: el juego solo registra hechos electorales documentados.",
+    "en": "A contemporary person: the game records only documented electoral facts."
+   },
+   "chapters": [
+    26
+   ],
+   "depiction": "documental",
+   "contemporary": true,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 51,
+     "anchor": "Leonel",
+     "supports": "Elecciones de 1996"
+    }
+   ]
+  },
+  {
+   "id": "hipolito-mejia",
+   "name": "Hipólito Mejía",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    2000,
+    2000
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Candidato del PRD",
+    "en": "PRD candidate"
+   },
+   "summary": {
+    "es": "Candidato del PRD en las elecciones presidenciales de mayo de 2000.",
+    "en": "PRD candidate in the May 2000 presidential election."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Persona contemporánea: el juego solo registra hechos electorales documentados.",
+    "en": "A contemporary person: the game records only documented electoral facts."
+   },
+   "chapters": [
+    26
+   ],
+   "depiction": "documental",
+   "contemporary": true,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 168,
+     "anchor": "Mej",
+     "supports": "Elecciones de 2000"
+    }
+   ]
+  },
+  {
+   "id": "danilo-medina",
+   "name": "Danilo Medina",
+   "altNames": [],
+   "gender": "m",
+   "category": "lider",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    2000,
+    2017
+   ],
+   "activeApprox": false,
+   "region": "capital",
+   "place": {
+    "es": "Santo Domingo",
+    "en": "Santo Domingo"
+   },
+   "role": {
+    "es": "Candidato del PLD",
+    "en": "PLD candidate"
+   },
+   "summary": {
+    "es": "Candidato del PLD en mayo de 2000. Como presidente, en 2017 entregó títulos definitivos a los parceleros de Hato Viejo.",
+    "en": "PLD candidate in May 2000. As president, in 2017 he handed final land titles to the Hato Viejo farmers."
+   },
+   "controversy": null,
+   "uncertainty": {
+    "es": "Persona contemporánea: el juego solo registra hechos documentados.",
+    "en": "A contemporary person: the game records only documented facts."
+   },
+   "chapters": [
+    26,
+    27
+   ],
+   "depiction": "documental",
+   "contemporary": true,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "H",
+     "page": 168,
+     "anchor": "Danilo Medina",
+     "supports": "Elecciones de 2000"
+    },
+    {
+     "key": "PRO-MT",
+     "supports": "Títulos de 2017"
+    }
+   ]
+  },
+  {
+   "id": "marcha-verde",
+   "name": "Ciudadanía de la Marcha Verde",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    2017,
+    2017
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Todo el país",
+    "en": "Nationwide"
+   },
+   "role": {
+    "es": "Movimiento cívico",
+    "en": "Civic movement"
+   },
+   "summary": {
+    "es": "En enero de 2017 miles de personas marcharon tras las revelaciones de sobornos de Odebrecht para exigir el fin de la impunidad. Los personajes del capítulo son ficticios.",
+    "en": "In January 2017 thousands marched after the Odebrecht bribery revelations to demand an end to impunity. The chapter’s characters are fictional."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    27
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "PP",
+     "supports": "Movimiento Marcha Verde"
+    }
+   ]
+  },
+  {
+   "id": "verificadores-2024",
+   "name": "Personal electoral y verificadores",
+   "altNames": [],
+   "gender": "colectivo",
+   "category": "pueblo",
+   "born": null,
+   "died": null,
+   "lifeNote": null,
+   "active": [
+    2024,
+    2024
+   ],
+   "activeApprox": false,
+   "region": "isla",
+   "place": {
+    "es": "Todo el país",
+    "en": "Nationwide"
+   },
+   "role": {
+    "es": "Defensa de la información",
+    "en": "Defending information"
+   },
+   "summary": {
+    "es": "En las elecciones de 2024 la autoridad electoral documentó rumores sobre cambios de recintos y resultados anticipados. El juego representa este trabajo con personajes ficticios.",
+    "en": "In the 2024 elections the electoral authority documented rumors about polling places moving and early results. The game shows this work through fictional characters."
+   },
+   "controversy": null,
+   "uncertainty": null,
+   "chapters": [
+    28
+   ],
+   "depiction": "colectivo",
+   "contemporary": false,
+   "quotes": [],
+   "sources": [
+    {
+     "key": "JQ",
+     "page": 188,
+     "supports": "Desinformación electoral de 2024"
+    }
+   ]
+  }
+ ]
+}

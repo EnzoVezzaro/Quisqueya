@@ -1,0 +1,1443 @@
+{
+ "version": 1,
+ "generatedFrom": "HISTORICAL_CHARACTERS.json",
+ "chapters": [
+  {
+   "chapter": 1,
+   "zones": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "people": [
+    {
+     "id": "familias-yucayeque",
+     "name": "Familias del yucayeque",
+     "category": "pueblo",
+     "active": [
+      1450,
+      1492
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "zones": [
+    6
+   ],
+   "people": [
+    {
+     "id": "alonso-de-ojeda",
+     "name": "Alonso de Ojeda",
+     "category": "antagonista",
+     "active": [
+      1492,
+      1502
+     ]
+    },
+    {
+     "id": "anacaona",
+     "name": "Anacaona",
+     "category": "heroe",
+     "active": [
+      1492,
+      1509
+     ]
+    },
+    {
+     "id": "bohechio",
+     "name": "Bohechío",
+     "category": "lider",
+     "active": [
+      1492,
+      1502
+     ]
+    },
+    {
+     "id": "caonabo",
+     "name": "Caonabo",
+     "category": "heroe",
+     "active": [
+      1492,
+      1502
+     ]
+    },
+    {
+     "id": "cristobal-colon",
+     "name": "Cristóbal Colón",
+     "category": "antagonista",
+     "active": [
+      1492,
+      1500
+     ]
+    },
+    {
+     "id": "francisco-de-bobadilla",
+     "name": "Francisco de Bobadilla",
+     "category": "lider",
+     "active": [
+      1492,
+      1502
+     ]
+    },
+    {
+     "id": "guacanagari",
+     "name": "Guacanagarí",
+     "category": "lider",
+     "active": [
+      1492,
+      1492
+     ]
+    },
+    {
+     "id": "guarionex",
+     "name": "Guarionex",
+     "category": "heroe",
+     "active": [
+      1492,
+      1502
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "zones": [
+    7
+   ],
+   "people": [
+    {
+     "id": "anacaona",
+     "name": "Anacaona",
+     "category": "heroe",
+     "active": [
+      1492,
+      1509
+     ]
+    },
+    {
+     "id": "cotubanama",
+     "name": "Cotubanamá",
+     "category": "heroe",
+     "active": [
+      1503,
+      1509
+     ]
+    },
+    {
+     "id": "diego-velazquez",
+     "name": "Diego Velázquez",
+     "category": "antagonista",
+     "active": [
+      1503,
+      1511
+     ]
+    },
+    {
+     "id": "nicolas-de-ovando",
+     "name": "Nicolás de Ovando",
+     "category": "antagonista",
+     "active": [
+      1503,
+      1509
+     ]
+    },
+    {
+     "id": "rodrigo-mejia-de-trillo",
+     "name": "Rodrigo Mejía de Trillo",
+     "category": "antagonista",
+     "active": [
+      1503,
+      1509
+     ]
+    },
+    {
+     "id": "diego-colon",
+     "name": "Diego Colón",
+     "category": "lider",
+     "active": [
+      1509,
+      1522
+     ]
+    },
+    {
+     "id": "maria-de-toledo",
+     "name": "María de Toledo",
+     "category": "lider",
+     "active": [
+      1509,
+      1509
+     ]
+    },
+    {
+     "id": "anton-de-montesinos",
+     "name": "Fray Antón de Montesinos",
+     "category": "aliado",
+     "active": [
+      1511,
+      1511
+     ]
+    },
+    {
+     "id": "andres-valenzuela",
+     "name": "Andrés Valenzuela",
+     "category": "antagonista",
+     "active": [
+      1519,
+      1519
+     ]
+    },
+    {
+     "id": "enriquillo",
+     "name": "Enriquillo",
+     "category": "compleja",
+     "active": [
+      1519,
+      1533
+     ]
+    },
+    {
+     "id": "mencia",
+     "name": "Mencía",
+     "category": "pueblo",
+     "active": [
+      1519,
+      1533
+     ]
+    },
+    {
+     "id": "tamayo",
+     "name": "Tamayo",
+     "category": "heroe",
+     "active": [
+      1519,
+      1533
+     ]
+    },
+    {
+     "id": "francisco-de-barrionuevo",
+     "name": "Francisco de Barrionuevo",
+     "category": "lider",
+     "active": [
+      1533,
+      1533
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "zones": [
+    8
+   ],
+   "people": [
+    {
+     "id": "esclavizados-ingenios",
+     "name": "Personas esclavizadas en los ingenios",
+     "category": "pueblo",
+     "active": [
+      1520,
+      1605
+     ]
+    },
+    {
+     "id": "diego-de-ocampo",
+     "name": "Diego de Ocampo",
+     "category": "compleja",
+     "active": [
+      1522,
+      1605
+     ]
+    },
+    {
+     "id": "diego-guzman",
+     "name": "Diego Guzmán",
+     "category": "heroe",
+     "active": [
+      1522,
+      1605
+     ]
+    },
+    {
+     "id": "juan-vaquero",
+     "name": "Juan Vaquero",
+     "category": "heroe",
+     "active": [
+      1522,
+      1605
+     ]
+    },
+    {
+     "id": "sebastian-lemba",
+     "name": "Sebastián Lemba",
+     "category": "heroe",
+     "active": [
+      1522,
+      1605
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "zones": [
+    9
+   ],
+   "people": [
+    {
+     "id": "felipe-iii",
+     "name": "Felipe III",
+     "category": "lider",
+     "active": [
+      1603,
+      1606
+     ]
+    },
+    {
+     "id": "antonio-de-osorio",
+     "name": "Antonio de Osorio",
+     "category": "antagonista",
+     "active": [
+      1605,
+      1606
+     ]
+    },
+    {
+     "id": "vecinos-desplazados",
+     "name": "Vecinos desplazados de 1605–1606",
+     "category": "pueblo",
+     "active": [
+      1605,
+      1606
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "zones": [
+    10
+   ],
+   "people": [
+    {
+     "id": "palenques-maniel",
+     "name": "Palenques del Maniel",
+     "category": "pueblo",
+     "active": [
+      1606,
+      1697
+     ]
+    },
+    {
+     "id": "milicias-cincuentenas",
+     "name": "Milicias de las cincuentenas",
+     "category": "pueblo",
+     "active": [
+      1655,
+      1655
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "zones": [
+    11
+   ],
+   "people": [
+    {
+     "id": "colonos-canarios",
+     "name": "Familias canarias",
+     "category": "pueblo",
+     "active": [
+      1697,
+      1791
+     ]
+    },
+    {
+     "id": "libertos-tabaco",
+     "name": "Libertos tabacaleros",
+     "category": "pueblo",
+     "active": [
+      1697,
+      1791
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "zones": [
+    12
+   ],
+   "people": [
+    {
+     "id": "boukman",
+     "name": "Boukman",
+     "category": "heroe",
+     "active": [
+      1791,
+      1791
+     ]
+    },
+    {
+     "id": "sonthonax",
+     "name": "Léger-Félicité Sonthonax",
+     "category": "lider",
+     "active": [
+      1793,
+      1793
+     ]
+    },
+    {
+     "id": "toussaint-louverture",
+     "name": "Toussaint Louverture",
+     "category": "compleja",
+     "active": [
+      1793,
+      1802
+     ]
+    },
+    {
+     "id": "leclerc",
+     "name": "Charles Leclerc",
+     "category": "antagonista",
+     "active": [
+      1802,
+      1802
+     ]
+    },
+    {
+     "id": "dessalines",
+     "name": "Jean-Jacques Dessalines",
+     "category": "lider",
+     "active": [
+      1802,
+      1804
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "zones": [
+    13
+   ],
+   "people": [
+    {
+     "id": "dessalines",
+     "name": "Jean-Jacques Dessalines",
+     "category": "lider",
+     "active": [
+      1802,
+      1804
+     ]
+    },
+    {
+     "id": "ferrand",
+     "name": "Louis Ferrand",
+     "category": "lider",
+     "active": [
+      1804,
+      1808
+     ]
+    },
+    {
+     "id": "ciriaco-ramirez",
+     "name": "Ciriaco Ramírez",
+     "category": "lider",
+     "active": [
+      1808,
+      1808
+     ]
+    },
+    {
+     "id": "juan-sanchez-ramirez",
+     "name": "Juan Sánchez Ramírez",
+     "category": "compleja",
+     "active": [
+      1808,
+      1809
+     ]
+    },
+    {
+     "id": "jose-nunez-de-caceres",
+     "name": "José Núñez de Cáceres",
+     "category": "compleja",
+     "active": [
+      1821,
+      1822
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "zones": [
+    14
+   ],
+   "people": [
+    {
+     "id": "jose-nunez-de-caceres",
+     "name": "José Núñez de Cáceres",
+     "category": "compleja",
+     "active": [
+      1821,
+      1822
+     ]
+    },
+    {
+     "id": "jean-pierre-boyer",
+     "name": "Jean-Pierre Boyer",
+     "category": "compleja",
+     "active": [
+      1822,
+      1843
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "zones": [
+    15
+   ],
+   "people": [
+    {
+     "id": "jean-pierre-boyer",
+     "name": "Jean-Pierre Boyer",
+     "category": "compleja",
+     "active": [
+      1822,
+      1843
+     ]
+    },
+    {
+     "id": "juan-pablo-duarte",
+     "name": "Juan Pablo Duarte",
+     "category": "heroe",
+     "active": [
+      1838,
+      1844
+     ]
+    },
+    {
+     "id": "maria-trinidad-sanchez",
+     "name": "María Trinidad Sánchez",
+     "category": "heroe",
+     "active": [
+      1838,
+      1845
+     ]
+    },
+    {
+     "id": "rosa-duarte",
+     "name": "Rosa Duarte",
+     "category": "heroe",
+     "active": [
+      1838,
+      1888
+     ]
+    },
+    {
+     "id": "charles-riviere-herard",
+     "name": "Charles Rivière-Hérard",
+     "category": "lider",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "francisco-del-rosario-sanchez",
+     "name": "Francisco del Rosario Sánchez",
+     "category": "heroe",
+     "active": [
+      1843,
+      1861
+     ]
+    },
+    {
+     "id": "juan-isidro-perez",
+     "name": "Juan Isidro Pérez",
+     "category": "heroe",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "pedro-alejandro-pina",
+     "name": "Pedro Alejandro Pina",
+     "category": "heroe",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "ramon-mella",
+     "name": "Ramón Mella",
+     "category": "heroe",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "tomas-bobadilla",
+     "name": "Tomás Bobadilla",
+     "category": "compleja",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "concepcion-bona",
+     "name": "Concepción Bona",
+     "category": "heroe",
+     "active": [
+      1844,
+      1844
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "zones": [
+    16
+   ],
+   "people": [
+    {
+     "id": "juan-pablo-duarte",
+     "name": "Juan Pablo Duarte",
+     "category": "heroe",
+     "active": [
+      1838,
+      1844
+     ]
+    },
+    {
+     "id": "maria-trinidad-sanchez",
+     "name": "María Trinidad Sánchez",
+     "category": "heroe",
+     "active": [
+      1838,
+      1845
+     ]
+    },
+    {
+     "id": "rosa-duarte",
+     "name": "Rosa Duarte",
+     "category": "heroe",
+     "active": [
+      1838,
+      1888
+     ]
+    },
+    {
+     "id": "francisco-del-rosario-sanchez",
+     "name": "Francisco del Rosario Sánchez",
+     "category": "heroe",
+     "active": [
+      1843,
+      1861
+     ]
+    },
+    {
+     "id": "ramon-mella",
+     "name": "Ramón Mella",
+     "category": "heroe",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "tomas-bobadilla",
+     "name": "Tomás Bobadilla",
+     "category": "compleja",
+     "active": [
+      1843,
+      1844
+     ]
+    },
+    {
+     "id": "pedro-santana",
+     "name": "Pedro Santana",
+     "category": "compleja",
+     "active": [
+      1844,
+      1864
+     ]
+    },
+    {
+     "id": "buenaventura-baez",
+     "name": "Buenaventura Báez",
+     "category": "antagonista",
+     "active": [
+      1849,
+      1878
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "zones": [
+    17
+   ],
+   "people": [
+    {
+     "id": "francisco-del-rosario-sanchez",
+     "name": "Francisco del Rosario Sánchez",
+     "category": "heroe",
+     "active": [
+      1843,
+      1861
+     ]
+    },
+    {
+     "id": "pedro-santana",
+     "name": "Pedro Santana",
+     "category": "compleja",
+     "active": [
+      1844,
+      1864
+     ]
+    },
+    {
+     "id": "buenaventura-baez",
+     "name": "Buenaventura Báez",
+     "category": "antagonista",
+     "active": [
+      1849,
+      1878
+     ]
+    },
+    {
+     "id": "gaspar-polanco",
+     "name": "Gaspar Polanco",
+     "category": "compleja",
+     "active": [
+      1863,
+      1865
+     ]
+    },
+    {
+     "id": "gregorio-luperon",
+     "name": "Gregorio Luperón",
+     "category": "heroe",
+     "active": [
+      1863,
+      1880
+     ]
+    },
+    {
+     "id": "jose-antonio-salcedo",
+     "name": "José Antonio Salcedo",
+     "category": "lider",
+     "active": [
+      1863,
+      1864
+     ]
+    },
+    {
+     "id": "santiago-rodriguez",
+     "name": "Santiago Rodríguez",
+     "category": "heroe",
+     "active": [
+      1863,
+      1865
+     ]
+    },
+    {
+     "id": "pedro-antonio-pimentel",
+     "name": "Pedro Antonio Pimentel",
+     "category": "lider",
+     "active": [
+      1865,
+      1865
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "zones": [
+    18
+   ],
+   "people": [
+    {
+     "id": "rosa-duarte",
+     "name": "Rosa Duarte",
+     "category": "heroe",
+     "active": [
+      1838,
+      1888
+     ]
+    },
+    {
+     "id": "buenaventura-baez",
+     "name": "Buenaventura Báez",
+     "category": "antagonista",
+     "active": [
+      1849,
+      1878
+     ]
+    },
+    {
+     "id": "gregorio-luperon",
+     "name": "Gregorio Luperón",
+     "category": "heroe",
+     "active": [
+      1863,
+      1880
+     ]
+    },
+    {
+     "id": "jose-maria-cabral",
+     "name": "José María Cabral",
+     "category": "lider",
+     "active": [
+      1865,
+      1868
+     ]
+    },
+    {
+     "id": "salome-urena",
+     "name": "Salomé Ureña",
+     "category": "cultural",
+     "active": [
+      1867,
+      1897
+     ]
+    },
+    {
+     "id": "eugenio-maria-de-hostos",
+     "name": "Eugenio María de Hostos",
+     "category": "aliado",
+     "active": [
+      1875,
+      1900
+     ]
+    },
+    {
+     "id": "francisco-henriquez-y-carvajal",
+     "name": "Francisco Henríquez y Carvajal",
+     "category": "heroe",
+     "active": [
+      1880,
+      1924
+     ]
+    },
+    {
+     "id": "ulises-heureaux",
+     "name": "Ulises Heureaux",
+     "category": "antagonista",
+     "active": [
+      1882,
+      1899
+     ]
+    },
+    {
+     "id": "juan-isidro-jimenes",
+     "name": "Juan Isidro Jimenes",
+     "category": "lider",
+     "active": [
+      1898,
+      1916
+     ]
+    },
+    {
+     "id": "horacio-vasquez",
+     "name": "Horacio Vásquez",
+     "category": "lider",
+     "active": [
+      1899,
+      1930
+     ]
+    },
+    {
+     "id": "ramon-caceres",
+     "name": "Ramón Cáceres",
+     "category": "compleja",
+     "active": [
+      1899,
+      1911
+     ]
+    },
+    {
+     "id": "ercilia-pepin",
+     "name": "Ercilia Pepín",
+     "category": "heroe",
+     "active": [
+      1901,
+      1939
+     ]
+    },
+    {
+     "id": "evangelina-rodriguez",
+     "name": "Evangelina Rodríguez",
+     "category": "cultural",
+     "active": [
+      1902,
+      1947
+     ]
+    },
+    {
+     "id": "pedro-henriquez-urena",
+     "name": "Pedro Henríquez Ureña",
+     "category": "cultural",
+     "active": [
+      1906,
+      1946
+     ]
+    },
+    {
+     "id": "desiderio-arias",
+     "name": "Desiderio Arias",
+     "category": "lider",
+     "active": [
+      1912,
+      1916
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "zones": [
+    19
+   ],
+   "people": [
+    {
+     "id": "francisco-henriquez-y-carvajal",
+     "name": "Francisco Henríquez y Carvajal",
+     "category": "heroe",
+     "active": [
+      1880,
+      1924
+     ]
+    },
+    {
+     "id": "juan-isidro-jimenes",
+     "name": "Juan Isidro Jimenes",
+     "category": "lider",
+     "active": [
+      1898,
+      1916
+     ]
+    },
+    {
+     "id": "ercilia-pepin",
+     "name": "Ercilia Pepín",
+     "category": "heroe",
+     "active": [
+      1901,
+      1939
+     ]
+    },
+    {
+     "id": "evangelina-rodriguez",
+     "name": "Evangelina Rodríguez",
+     "category": "cultural",
+     "active": [
+      1902,
+      1947
+     ]
+    },
+    {
+     "id": "gregorio-urbano-gilbert",
+     "name": "Gregorio Urbano Gilbert",
+     "category": "heroe",
+     "active": [
+      1916,
+      1927
+     ]
+    },
+    {
+     "id": "camila-henriquez-urena",
+     "name": "Camila Henríquez Ureña",
+     "category": "cultural",
+     "active": [
+      1917,
+      1973
+     ]
+    },
+    {
+     "id": "gavilleros",
+     "name": "Gavilleros del este",
+     "category": "pueblo",
+     "active": [
+      1917,
+      1922
+     ]
+    },
+    {
+     "id": "americo-lugo",
+     "name": "Américo Lugo",
+     "category": "cultural",
+     "active": [
+      1920,
+      1924
+     ]
+    },
+    {
+     "id": "emiliano-tejera",
+     "name": "Emiliano Tejera",
+     "category": "cultural",
+     "active": [
+      1920,
+      1924
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "zones": [
+    20
+   ],
+   "people": [
+    {
+     "id": "horacio-vasquez",
+     "name": "Horacio Vásquez",
+     "category": "lider",
+     "active": [
+      1899,
+      1930
+     ]
+    },
+    {
+     "id": "ercilia-pepin",
+     "name": "Ercilia Pepín",
+     "category": "heroe",
+     "active": [
+      1901,
+      1939
+     ]
+    },
+    {
+     "id": "evangelina-rodriguez",
+     "name": "Evangelina Rodríguez",
+     "category": "cultural",
+     "active": [
+      1902,
+      1947
+     ]
+    },
+    {
+     "id": "rafael-trujillo",
+     "name": "Rafael Leónidas Trujillo",
+     "category": "antagonista",
+     "active": [
+      1930,
+      1961
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "zones": [
+    21
+   ],
+   "people": [
+    {
+     "id": "ercilia-pepin",
+     "name": "Ercilia Pepín",
+     "category": "heroe",
+     "active": [
+      1901,
+      1939
+     ]
+    },
+    {
+     "id": "evangelina-rodriguez",
+     "name": "Evangelina Rodríguez",
+     "category": "cultural",
+     "active": [
+      1902,
+      1947
+     ]
+    },
+    {
+     "id": "pedro-henriquez-urena",
+     "name": "Pedro Henríquez Ureña",
+     "category": "cultural",
+     "active": [
+      1906,
+      1946
+     ]
+    },
+    {
+     "id": "camila-henriquez-urena",
+     "name": "Camila Henríquez Ureña",
+     "category": "cultural",
+     "active": [
+      1917,
+      1973
+     ]
+    },
+    {
+     "id": "rafael-trujillo",
+     "name": "Rafael Leónidas Trujillo",
+     "category": "antagonista",
+     "active": [
+      1930,
+      1961
+     ]
+    },
+    {
+     "id": "mauricio-baez",
+     "name": "Mauricio Báez",
+     "category": "heroe",
+     "active": [
+      1942,
+      1946
+     ]
+    },
+    {
+     "id": "huelguistas-azucar",
+     "name": "Obreros del azúcar en huelga",
+     "category": "pueblo",
+     "active": [
+      1942,
+      1946
+     ]
+    },
+    {
+     "id": "manolo-tavarez",
+     "name": "Manuel Aurelio Tavárez Justo",
+     "category": "heroe",
+     "active": [
+      1959,
+      1963
+     ]
+    },
+    {
+     "id": "maria-teresa-mirabal",
+     "name": "María Teresa Mirabal",
+     "category": "heroe",
+     "active": [
+      1959,
+      1960
+     ]
+    },
+    {
+     "id": "minerva-mirabal",
+     "name": "Minerva Mirabal",
+     "category": "heroe",
+     "active": [
+      1959,
+      1960
+     ]
+    },
+    {
+     "id": "patria-mirabal",
+     "name": "Patria Mirabal",
+     "category": "heroe",
+     "active": [
+      1959,
+      1960
+     ]
+    },
+    {
+     "id": "joaquin-balaguer",
+     "name": "Joaquín Balaguer",
+     "category": "compleja",
+     "active": [
+      1960,
+      1996
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "zones": [
+    22
+   ],
+   "people": [
+    {
+     "id": "juan-bosch",
+     "name": "Juan Bosch",
+     "category": "lider",
+     "active": [
+      1943,
+      1965
+     ]
+    },
+    {
+     "id": "manolo-tavarez",
+     "name": "Manuel Aurelio Tavárez Justo",
+     "category": "heroe",
+     "active": [
+      1959,
+      1963
+     ]
+    },
+    {
+     "id": "joaquin-balaguer",
+     "name": "Joaquín Balaguer",
+     "category": "compleja",
+     "active": [
+      1960,
+      1996
+     ]
+    },
+    {
+     "id": "ramfis-trujillo",
+     "name": "Ramfis Trujillo",
+     "category": "antagonista",
+     "active": [
+      1961,
+      1961
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "zones": [
+    23
+   ],
+   "people": [
+    {
+     "id": "juan-bosch",
+     "name": "Juan Bosch",
+     "category": "lider",
+     "active": [
+      1943,
+      1965
+     ]
+    },
+    {
+     "id": "antonio-imbert-barrera",
+     "name": "Antonio Imbert Barrera",
+     "category": "lider",
+     "active": [
+      1965,
+      1965
+     ]
+    },
+    {
+     "id": "elias-wessin-y-wessin",
+     "name": "Elías Wessin y Wessin",
+     "category": "lider",
+     "active": [
+      1965,
+      1965
+     ]
+    },
+    {
+     "id": "francisco-caamano",
+     "name": "Francisco Alberto Caamaño Deñó",
+     "category": "heroe",
+     "active": [
+      1965,
+      1965
+     ]
+    },
+    {
+     "id": "hector-garcia-godoy",
+     "name": "Héctor García-Godoy",
+     "category": "lider",
+     "active": [
+      1965,
+      1966
+     ]
+    },
+    {
+     "id": "jose-rafael-molina-urena",
+     "name": "José Rafael Molina Ureña",
+     "category": "lider",
+     "active": [
+      1965,
+      1965
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "zones": [
+    24
+   ],
+   "people": [
+    {
+     "id": "joaquin-balaguer",
+     "name": "Joaquín Balaguer",
+     "category": "compleja",
+     "active": [
+      1960,
+      1996
+     ]
+    },
+    {
+     "id": "mama-tingo",
+     "name": "Mamá Tingó",
+     "category": "heroe",
+     "active": [
+      1974,
+      1974
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "zones": [
+    25
+   ],
+   "people": [
+    {
+     "id": "joaquin-balaguer",
+     "name": "Joaquín Balaguer",
+     "category": "compleja",
+     "active": [
+      1960,
+      1996
+     ]
+    },
+    {
+     "id": "antonio-guzman",
+     "name": "Antonio Guzmán",
+     "category": "lider",
+     "active": [
+      1978,
+      1982
+     ]
+    },
+    {
+     "id": "jacobo-majluta",
+     "name": "Jacobo Majluta",
+     "category": "lider",
+     "active": [
+      1982,
+      1986
+     ]
+    },
+    {
+     "id": "jose-francisco-pena-gomez",
+     "name": "José Francisco Peña Gómez",
+     "category": "lider",
+     "active": [
+      1982,
+      1998
+     ]
+    },
+    {
+     "id": "salvador-jorge-blanco",
+     "name": "Salvador Jorge Blanco",
+     "category": "lider",
+     "active": [
+      1982,
+      1986
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "zones": [
+    26
+   ],
+   "people": [
+    {
+     "id": "jose-francisco-pena-gomez",
+     "name": "José Francisco Peña Gómez",
+     "category": "lider",
+     "active": [
+      1982,
+      1998
+     ]
+    },
+    {
+     "id": "leonel-fernandez",
+     "name": "Leonel Fernández",
+     "category": "lider",
+     "active": [
+      1996,
+      1996
+     ]
+    },
+    {
+     "id": "danilo-medina",
+     "name": "Danilo Medina",
+     "category": "lider",
+     "active": [
+      2000,
+      2017
+     ]
+    },
+    {
+     "id": "hipolito-mejia",
+     "name": "Hipólito Mejía",
+     "category": "lider",
+     "active": [
+      2000,
+      2000
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "zones": [
+    27
+   ],
+   "people": [
+    {
+     "id": "danilo-medina",
+     "name": "Danilo Medina",
+     "category": "lider",
+     "active": [
+      2000,
+      2017
+     ]
+    },
+    {
+     "id": "marcha-verde",
+     "name": "Ciudadanía de la Marcha Verde",
+     "category": "pueblo",
+     "active": [
+      2017,
+      2017
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "zones": [
+    28
+   ],
+   "people": [
+    {
+     "id": "verificadores-2024",
+     "name": "Personal electoral y verificadores",
+     "category": "pueblo",
+     "active": [
+      2024,
+      2024
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "zones": [
+    29
+   ],
+   "people": []
+  }
+ ]
+}

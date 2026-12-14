@@ -1,0 +1,2539 @@
+{
+  "generatedBy": "tools/narrativa.mjs",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "source": "es",
+  "subtitleRules": {
+    "maxRows": 3,
+    "maxCueCharacters": 84,
+    "rowCharacters": {
+      "normal": 46,
+      "large": 40
+    }
+  },
+  "lines": [
+    {
+      "id": "apertura.memoria",
+      "es": {
+        "chars": 26,
+        "cues": 1
+      },
+      "en": {
+        "chars": 20,
+        "cues": 1
+      },
+      "ratio": 0.77
+    },
+    {
+      "id": "apertura.antes",
+      "es": {
+        "chars": 165,
+        "cues": 3
+      },
+      "en": {
+        "chars": 154,
+        "cues": 3
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "apertura.canoas",
+      "es": {
+        "chars": 118,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "apertura.nombres",
+      "es": {
+        "chars": 253,
+        "cues": 4
+      },
+      "en": {
+        "chars": 242,
+        "cues": 4
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "apertura.dudas",
+      "es": {
+        "chars": 193,
+        "cues": 4
+      },
+      "en": {
+        "chars": 165,
+        "cues": 3
+      },
+      "ratio": 0.85
+    },
+    {
+      "id": "apertura.yai",
+      "es": {
+        "chars": 100,
+        "cues": 2
+      },
+      "en": {
+        "chars": 105,
+        "cues": 2
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "apertura.yai.voz",
+      "es": {
+        "chars": 55,
+        "cues": 1
+      },
+      "en": {
+        "chars": 67,
+        "cues": 1
+      },
+      "ratio": 1.22
+    },
+    {
+      "id": "apertura.relevo",
+      "es": {
+        "chars": 115,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c01.yuca",
+      "es": {
+        "chars": 152,
+        "cues": 3
+      },
+      "en": {
+        "chars": 134,
+        "cues": 3
+      },
+      "ratio": 0.88
+    },
+    {
+      "id": "c01.hallazgo.0",
+      "es": {
+        "chars": 115,
+        "cues": 2
+      },
+      "en": {
+        "chars": 111,
+        "cues": 2
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c01.montones",
+      "es": {
+        "chars": 110,
+        "cues": 2
+      },
+      "en": {
+        "chars": 99,
+        "cues": 2
+      },
+      "ratio": 0.9
+    },
+    {
+      "id": "c01.descanso.0",
+      "es": {
+        "chars": 130,
+        "cues": 2
+      },
+      "en": {
+        "chars": 124,
+        "cues": 2
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c01.batey",
+      "es": {
+        "chars": 119,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c01.hallazgo.1",
+      "es": {
+        "chars": 127,
+        "cues": 2
+      },
+      "en": {
+        "chars": 111,
+        "cues": 2
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "c01.areito",
+      "es": {
+        "chars": 138,
+        "cues": 2
+      },
+      "en": {
+        "chars": 136,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c01.descanso.1",
+      "es": {
+        "chars": 78,
+        "cues": 1
+      },
+      "en": {
+        "chars": 75,
+        "cues": 1
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c01.rio",
+      "es": {
+        "chars": 124,
+        "cues": 3
+      },
+      "en": {
+        "chars": 117,
+        "cues": 2
+      },
+      "ratio": 0.94
+    },
+    {
+      "id": "c01.hallazgo.2",
+      "es": {
+        "chars": 126,
+        "cues": 2
+      },
+      "en": {
+        "chars": 116,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c01.descanso.2",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 84,
+        "cues": 1
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c01.cueva",
+      "es": {
+        "chars": 152,
+        "cues": 2
+      },
+      "en": {
+        "chars": 145,
+        "cues": 2
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c01.hallazgo.3",
+      "es": {
+        "chars": 162,
+        "cues": 3
+      },
+      "en": {
+        "chars": 140,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c01.origen",
+      "es": {
+        "chars": 142,
+        "cues": 3
+      },
+      "en": {
+        "chars": 118,
+        "cues": 2
+      },
+      "ratio": 0.83
+    },
+    {
+      "id": "c01.descanso.3",
+      "es": {
+        "chars": 116,
+        "cues": 2
+      },
+      "en": {
+        "chars": 116,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c01.manglar",
+      "es": {
+        "chars": 122,
+        "cues": 2
+      },
+      "en": {
+        "chars": 106,
+        "cues": 2
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "c01.hallazgo.4",
+      "es": {
+        "chars": 120,
+        "cues": 2
+      },
+      "en": {
+        "chars": 123,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c01.antillas",
+      "es": {
+        "chars": 98,
+        "cues": 2
+      },
+      "en": {
+        "chars": 89,
+        "cues": 2
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c01.descanso.4",
+      "es": {
+        "chars": 126,
+        "cues": 2
+      },
+      "en": {
+        "chars": 137,
+        "cues": 2
+      },
+      "ratio": 1.09
+    },
+    {
+      "id": "c01.huracan",
+      "es": {
+        "chars": 119,
+        "cues": 2
+      },
+      "en": {
+        "chars": 96,
+        "cues": 2
+      },
+      "ratio": 0.81
+    },
+    {
+      "id": "c01.hallazgo.5",
+      "es": {
+        "chars": 153,
+        "cues": 3
+      },
+      "en": {
+        "chars": 146,
+        "cues": 3
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c01.descanso.5",
+      "es": {
+        "chars": 82,
+        "cues": 1
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "c01.tormenta",
+      "es": {
+        "chars": 79,
+        "cues": 1
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c01.calma",
+      "es": {
+        "chars": 103,
+        "cues": 3
+      },
+      "en": {
+        "chars": 92,
+        "cues": 2
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c01.vecina.0",
+      "es": {
+        "chars": 71,
+        "cues": 1
+      },
+      "en": {
+        "chars": 70,
+        "cues": 1
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c01.vecina.1",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 76,
+        "cues": 1
+      },
+      "ratio": 0.88
+    },
+    {
+      "id": "c01.vecina.2",
+      "es": {
+        "chars": 67,
+        "cues": 1
+      },
+      "en": {
+        "chars": 56,
+        "cues": 1
+      },
+      "ratio": 0.84
+    },
+    {
+      "id": "c01.vecina.3",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 71,
+        "cues": 1
+      },
+      "ratio": 0.85
+    },
+    {
+      "id": "c01.vecina.4",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 57,
+        "cues": 1
+      },
+      "ratio": 0.65
+    },
+    {
+      "id": "c01.vecina.5",
+      "es": {
+        "chars": 85,
+        "cues": 2
+      },
+      "en": {
+        "chars": 83,
+        "cues": 1
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c01.cierre.velas",
+      "es": {
+        "chars": 51,
+        "cues": 1
+      },
+      "en": {
+        "chars": 49,
+        "cues": 1
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c01.cierre.memoria",
+      "es": {
+        "chars": 163,
+        "cues": 3
+      },
+      "en": {
+        "chars": 135,
+        "cues": 2
+      },
+      "ratio": 0.83
+    },
+    {
+      "id": "c01.cierre.vasija",
+      "es": {
+        "chars": 102,
+        "cues": 2
+      },
+      "en": {
+        "chars": 105,
+        "cues": 2
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "acto.II",
+      "es": {
+        "chars": 101,
+        "cues": 2
+      },
+      "en": {
+        "chars": 99,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "acto.III",
+      "es": {
+        "chars": 124,
+        "cues": 2
+      },
+      "en": {
+        "chars": 107,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "acto.IV",
+      "es": {
+        "chars": 125,
+        "cues": 3
+      },
+      "en": {
+        "chars": 131,
+        "cues": 3
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "acto.V",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 83,
+        "cues": 1
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "acto.VI",
+      "es": {
+        "chars": 118,
+        "cues": 2
+      },
+      "en": {
+        "chars": 102,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "acto.VII",
+      "es": {
+        "chars": 127,
+        "cues": 3
+      },
+      "en": {
+        "chars": 150,
+        "cues": 3
+      },
+      "ratio": 1.18
+    },
+    {
+      "id": "c02.inicio",
+      "es": {
+        "chars": 75,
+        "cues": 1
+      },
+      "en": {
+        "chars": 81,
+        "cues": 1
+      },
+      "ratio": 1.08
+    },
+    {
+      "id": "c02.vecino",
+      "es": {
+        "chars": 65,
+        "cues": 1
+      },
+      "en": {
+        "chars": 56,
+        "cues": 1
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c02.hallazgo",
+      "es": {
+        "chars": 132,
+        "cues": 2
+      },
+      "en": {
+        "chars": 117,
+        "cues": 2
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c02.descanso",
+      "es": {
+        "chars": 139,
+        "cues": 3
+      },
+      "en": {
+        "chars": 131,
+        "cues": 3
+      },
+      "ratio": 0.94
+    },
+    {
+      "id": "c02.relevo",
+      "es": {
+        "chars": 71,
+        "cues": 1
+      },
+      "en": {
+        "chars": 76,
+        "cues": 1
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c02.cierre",
+      "es": {
+        "chars": 100,
+        "cues": 2
+      },
+      "en": {
+        "chars": 92,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c03.inicio",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 82,
+        "cues": 1
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c03.vecino",
+      "es": {
+        "chars": 64,
+        "cues": 1
+      },
+      "en": {
+        "chars": 48,
+        "cues": 1
+      },
+      "ratio": 0.75
+    },
+    {
+      "id": "c03.hallazgo",
+      "es": {
+        "chars": 137,
+        "cues": 2
+      },
+      "en": {
+        "chars": 121,
+        "cues": 2
+      },
+      "ratio": 0.88
+    },
+    {
+      "id": "c03.descanso",
+      "es": {
+        "chars": 154,
+        "cues": 3
+      },
+      "en": {
+        "chars": 156,
+        "cues": 3
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c03.relevo",
+      "es": {
+        "chars": 70,
+        "cues": 1
+      },
+      "en": {
+        "chars": 84,
+        "cues": 1
+      },
+      "ratio": 1.2
+    },
+    {
+      "id": "c03.cierre",
+      "es": {
+        "chars": 133,
+        "cues": 3
+      },
+      "en": {
+        "chars": 132,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c04.inicio",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c04.vecino",
+      "es": {
+        "chars": 69,
+        "cues": 1
+      },
+      "en": {
+        "chars": 71,
+        "cues": 1
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "c04.hallazgo",
+      "es": {
+        "chars": 157,
+        "cues": 2
+      },
+      "en": {
+        "chars": 138,
+        "cues": 2
+      },
+      "ratio": 0.88
+    },
+    {
+      "id": "c04.descanso",
+      "es": {
+        "chars": 139,
+        "cues": 2
+      },
+      "en": {
+        "chars": 121,
+        "cues": 2
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "c04.relevo",
+      "es": {
+        "chars": 72,
+        "cues": 1
+      },
+      "en": {
+        "chars": 77,
+        "cues": 1
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c04.cierre",
+      "es": {
+        "chars": 145,
+        "cues": 2
+      },
+      "en": {
+        "chars": 123,
+        "cues": 2
+      },
+      "ratio": 0.85
+    },
+    {
+      "id": "c05.inicio",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 90,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c05.vecino",
+      "es": {
+        "chars": 75,
+        "cues": 1
+      },
+      "en": {
+        "chars": 82,
+        "cues": 1
+      },
+      "ratio": 1.09
+    },
+    {
+      "id": "c05.hallazgo",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 98,
+        "cues": 2
+      },
+      "ratio": 1.13
+    },
+    {
+      "id": "c05.descanso",
+      "es": {
+        "chars": 137,
+        "cues": 3
+      },
+      "en": {
+        "chars": 118,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c05.relevo",
+      "es": {
+        "chars": 82,
+        "cues": 1
+      },
+      "en": {
+        "chars": 84,
+        "cues": 1
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c05.cierre",
+      "es": {
+        "chars": 123,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c06.inicio",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 70,
+        "cues": 1
+      },
+      "ratio": 0.81
+    },
+    {
+      "id": "c06.vecino",
+      "es": {
+        "chars": 76,
+        "cues": 1
+      },
+      "en": {
+        "chars": 71,
+        "cues": 1
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "c06.hallazgo",
+      "es": {
+        "chars": 135,
+        "cues": 2
+      },
+      "en": {
+        "chars": 123,
+        "cues": 2
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c06.descanso",
+      "es": {
+        "chars": 116,
+        "cues": 2
+      },
+      "en": {
+        "chars": 117,
+        "cues": 2
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c06.relevo",
+      "es": {
+        "chars": 71,
+        "cues": 1
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 1.2
+    },
+    {
+      "id": "c06.cierre",
+      "es": {
+        "chars": 120,
+        "cues": 2
+      },
+      "en": {
+        "chars": 122,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c07.inicio",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 93,
+        "cues": 2
+      },
+      "ratio": 1.04
+    },
+    {
+      "id": "c07.vecino",
+      "es": {
+        "chars": 64,
+        "cues": 1
+      },
+      "en": {
+        "chars": 63,
+        "cues": 1
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c07.hallazgo",
+      "es": {
+        "chars": 128,
+        "cues": 3
+      },
+      "en": {
+        "chars": 129,
+        "cues": 3
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c07.descanso",
+      "es": {
+        "chars": 143,
+        "cues": 2
+      },
+      "en": {
+        "chars": 127,
+        "cues": 2
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c07.relevo",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 76,
+        "cues": 1
+      },
+      "ratio": 0.9
+    },
+    {
+      "id": "c07.cierre",
+      "es": {
+        "chars": 168,
+        "cues": 3
+      },
+      "en": {
+        "chars": 157,
+        "cues": 3
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "c08.inicio",
+      "es": {
+        "chars": 91,
+        "cues": 2
+      },
+      "en": {
+        "chars": 91,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c08.vecino",
+      "es": {
+        "chars": 83,
+        "cues": 1
+      },
+      "en": {
+        "chars": 91,
+        "cues": 2
+      },
+      "ratio": 1.1
+    },
+    {
+      "id": "c08.hallazgo",
+      "es": {
+        "chars": 157,
+        "cues": 3
+      },
+      "en": {
+        "chars": 141,
+        "cues": 3
+      },
+      "ratio": 0.9
+    },
+    {
+      "id": "c08.descanso",
+      "es": {
+        "chars": 161,
+        "cues": 3
+      },
+      "en": {
+        "chars": 155,
+        "cues": 3
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c08.relevo",
+      "es": {
+        "chars": 70,
+        "cues": 1
+      },
+      "en": {
+        "chars": 76,
+        "cues": 1
+      },
+      "ratio": 1.09
+    },
+    {
+      "id": "c08.cierre",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 89,
+        "cues": 2
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c09.inicio",
+      "es": {
+        "chars": 80,
+        "cues": 1
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "c09.vecino",
+      "es": {
+        "chars": 73,
+        "cues": 1
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 1.19
+    },
+    {
+      "id": "c09.hallazgo",
+      "es": {
+        "chars": 106,
+        "cues": 2
+      },
+      "en": {
+        "chars": 113,
+        "cues": 2
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c09.descanso",
+      "es": {
+        "chars": 129,
+        "cues": 2
+      },
+      "en": {
+        "chars": 130,
+        "cues": 2
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c09.relevo",
+      "es": {
+        "chars": 74,
+        "cues": 1
+      },
+      "en": {
+        "chars": 78,
+        "cues": 1
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "c09.cierre",
+      "es": {
+        "chars": 105,
+        "cues": 2
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 0.81
+    },
+    {
+      "id": "c10.inicio",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 98,
+        "cues": 2
+      },
+      "ratio": 1.11
+    },
+    {
+      "id": "c10.vecino",
+      "es": {
+        "chars": 59,
+        "cues": 1
+      },
+      "en": {
+        "chars": 48,
+        "cues": 1
+      },
+      "ratio": 0.81
+    },
+    {
+      "id": "c10.hallazgo",
+      "es": {
+        "chars": 103,
+        "cues": 2
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 0.84
+    },
+    {
+      "id": "c10.descanso",
+      "es": {
+        "chars": 107,
+        "cues": 2
+      },
+      "en": {
+        "chars": 102,
+        "cues": 2
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c10.relevo",
+      "es": {
+        "chars": 80,
+        "cues": 1
+      },
+      "en": {
+        "chars": 83,
+        "cues": 1
+      },
+      "ratio": 1.04
+    },
+    {
+      "id": "c10.cierre",
+      "es": {
+        "chars": 131,
+        "cues": 2
+      },
+      "en": {
+        "chars": 121,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c11.inicio",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 102,
+        "cues": 2
+      },
+      "ratio": 1.15
+    },
+    {
+      "id": "c11.vecino",
+      "es": {
+        "chars": 77,
+        "cues": 1
+      },
+      "en": {
+        "chars": 70,
+        "cues": 1
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c11.hallazgo",
+      "es": {
+        "chars": 149,
+        "cues": 2
+      },
+      "en": {
+        "chars": 131,
+        "cues": 2
+      },
+      "ratio": 0.88
+    },
+    {
+      "id": "c11.descanso",
+      "es": {
+        "chars": 161,
+        "cues": 3
+      },
+      "en": {
+        "chars": 174,
+        "cues": 3
+      },
+      "ratio": 1.08
+    },
+    {
+      "id": "c11.relevo",
+      "es": {
+        "chars": 72,
+        "cues": 1
+      },
+      "en": {
+        "chars": 76,
+        "cues": 1
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "c11.cierre",
+      "es": {
+        "chars": 98,
+        "cues": 2
+      },
+      "en": {
+        "chars": 90,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c12.inicio",
+      "es": {
+        "chars": 81,
+        "cues": 1
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c12.vecino",
+      "es": {
+        "chars": 79,
+        "cues": 1
+      },
+      "en": {
+        "chars": 68,
+        "cues": 1
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c12.hallazgo",
+      "es": {
+        "chars": 93,
+        "cues": 2
+      },
+      "en": {
+        "chars": 96,
+        "cues": 2
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "c12.descanso",
+      "es": {
+        "chars": 131,
+        "cues": 3
+      },
+      "en": {
+        "chars": 126,
+        "cues": 3
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c12.relevo",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 91,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "c12.cierre",
+      "es": {
+        "chars": 133,
+        "cues": 3
+      },
+      "en": {
+        "chars": 111,
+        "cues": 2
+      },
+      "ratio": 0.83
+    },
+    {
+      "id": "c13.inicio",
+      "es": {
+        "chars": 78,
+        "cues": 1
+      },
+      "en": {
+        "chars": 86,
+        "cues": 2
+      },
+      "ratio": 1.1
+    },
+    {
+      "id": "c13.vecino",
+      "es": {
+        "chars": 52,
+        "cues": 1
+      },
+      "en": {
+        "chars": 51,
+        "cues": 1
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c13.hallazgo",
+      "es": {
+        "chars": 119,
+        "cues": 2
+      },
+      "en": {
+        "chars": 122,
+        "cues": 2
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "c13.descanso",
+      "es": {
+        "chars": 119,
+        "cues": 2
+      },
+      "en": {
+        "chars": 128,
+        "cues": 2
+      },
+      "ratio": 1.08
+    },
+    {
+      "id": "c13.relevo",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 0.94
+    },
+    {
+      "id": "c13.cierre",
+      "es": {
+        "chars": 94,
+        "cues": 2
+      },
+      "en": {
+        "chars": 92,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c14.inicio",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c14.vecino",
+      "es": {
+        "chars": 56,
+        "cues": 1
+      },
+      "en": {
+        "chars": 60,
+        "cues": 1
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c14.hallazgo",
+      "es": {
+        "chars": 104,
+        "cues": 2
+      },
+      "en": {
+        "chars": 94,
+        "cues": 2
+      },
+      "ratio": 0.9
+    },
+    {
+      "id": "c14.descanso",
+      "es": {
+        "chars": 122,
+        "cues": 2
+      },
+      "en": {
+        "chars": 121,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c14.relevo",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 86,
+        "cues": 2
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c14.cierre",
+      "es": {
+        "chars": 112,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c15.inicio",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 95,
+        "cues": 2
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "c15.vecino",
+      "es": {
+        "chars": 57,
+        "cues": 1
+      },
+      "en": {
+        "chars": 53,
+        "cues": 1
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "c15.hallazgo",
+      "es": {
+        "chars": 115,
+        "cues": 2
+      },
+      "en": {
+        "chars": 95,
+        "cues": 2
+      },
+      "ratio": 0.83
+    },
+    {
+      "id": "c15.descanso",
+      "es": {
+        "chars": 121,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c15.relevo",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 89,
+        "cues": 2
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c15.cierre",
+      "es": {
+        "chars": 130,
+        "cues": 2
+      },
+      "en": {
+        "chars": 119,
+        "cues": 2
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c16.inicio",
+      "es": {
+        "chars": 72,
+        "cues": 1
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 1.1
+    },
+    {
+      "id": "c16.vecino",
+      "es": {
+        "chars": 54,
+        "cues": 1
+      },
+      "en": {
+        "chars": 47,
+        "cues": 1
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "c16.hallazgo",
+      "es": {
+        "chars": 124,
+        "cues": 3
+      },
+      "en": {
+        "chars": 125,
+        "cues": 3
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c16.descanso",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c16.relevo",
+      "es": {
+        "chars": 70,
+        "cues": 1
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 1.13
+    },
+    {
+      "id": "c16.cierre",
+      "es": {
+        "chars": 101,
+        "cues": 2
+      },
+      "en": {
+        "chars": 77,
+        "cues": 1
+      },
+      "ratio": 0.76
+    },
+    {
+      "id": "c17.inicio",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 101,
+        "cues": 2
+      },
+      "ratio": 1.16
+    },
+    {
+      "id": "c17.vecino",
+      "es": {
+        "chars": 61,
+        "cues": 1
+      },
+      "en": {
+        "chars": 62,
+        "cues": 1
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c17.hallazgo",
+      "es": {
+        "chars": 82,
+        "cues": 1
+      },
+      "en": {
+        "chars": 63,
+        "cues": 1
+      },
+      "ratio": 0.77
+    },
+    {
+      "id": "c17.descanso",
+      "es": {
+        "chars": 166,
+        "cues": 3
+      },
+      "en": {
+        "chars": 165,
+        "cues": 3
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c17.relevo",
+      "es": {
+        "chars": 85,
+        "cues": 2
+      },
+      "en": {
+        "chars": 70,
+        "cues": 1
+      },
+      "ratio": 0.82
+    },
+    {
+      "id": "c17.cierre",
+      "es": {
+        "chars": 117,
+        "cues": 2
+      },
+      "en": {
+        "chars": 104,
+        "cues": 2
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c18.inicio",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 79,
+        "cues": 1
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c18.vecino",
+      "es": {
+        "chars": 73,
+        "cues": 1
+      },
+      "en": {
+        "chars": 68,
+        "cues": 1
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "c18.hallazgo",
+      "es": {
+        "chars": 149,
+        "cues": 3
+      },
+      "en": {
+        "chars": 141,
+        "cues": 2
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c18.descanso",
+      "es": {
+        "chars": 113,
+        "cues": 2
+      },
+      "en": {
+        "chars": 113,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c18.relevo",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 82,
+        "cues": 1
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c18.cierre",
+      "es": {
+        "chars": 93,
+        "cues": 2
+      },
+      "en": {
+        "chars": 92,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c19.inicio",
+      "es": {
+        "chars": 85,
+        "cues": 2
+      },
+      "en": {
+        "chars": 89,
+        "cues": 2
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "c19.vecino",
+      "es": {
+        "chars": 82,
+        "cues": 1
+      },
+      "en": {
+        "chars": 94,
+        "cues": 2
+      },
+      "ratio": 1.15
+    },
+    {
+      "id": "c19.hallazgo",
+      "es": {
+        "chars": 135,
+        "cues": 2
+      },
+      "en": {
+        "chars": 131,
+        "cues": 2
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c19.descanso",
+      "es": {
+        "chars": 127,
+        "cues": 2
+      },
+      "en": {
+        "chars": 119,
+        "cues": 2
+      },
+      "ratio": 0.94
+    },
+    {
+      "id": "c19.relevo",
+      "es": {
+        "chars": 78,
+        "cues": 1
+      },
+      "en": {
+        "chars": 82,
+        "cues": 1
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "c19.cierre",
+      "es": {
+        "chars": 124,
+        "cues": 2
+      },
+      "en": {
+        "chars": 122,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c20.inicio",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 74,
+        "cues": 1
+      },
+      "ratio": 0.85
+    },
+    {
+      "id": "c20.vecino",
+      "es": {
+        "chars": 57,
+        "cues": 1
+      },
+      "en": {
+        "chars": 54,
+        "cues": 1
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c20.hallazgo",
+      "es": {
+        "chars": 109,
+        "cues": 2
+      },
+      "en": {
+        "chars": 107,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c20.descanso",
+      "es": {
+        "chars": 130,
+        "cues": 2
+      },
+      "en": {
+        "chars": 108,
+        "cues": 2
+      },
+      "ratio": 0.83
+    },
+    {
+      "id": "c20.relevo",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c20.cierre",
+      "es": {
+        "chars": 120,
+        "cues": 2
+      },
+      "en": {
+        "chars": 116,
+        "cues": 2
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c21.inicio",
+      "es": {
+        "chars": 101,
+        "cues": 2
+      },
+      "en": {
+        "chars": 99,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c21.vecino",
+      "es": {
+        "chars": 77,
+        "cues": 1
+      },
+      "en": {
+        "chars": 77,
+        "cues": 1
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c21.hallazgo",
+      "es": {
+        "chars": 194,
+        "cues": 4
+      },
+      "en": {
+        "chars": 176,
+        "cues": 4
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c21.descanso",
+      "es": {
+        "chars": 169,
+        "cues": 3
+      },
+      "en": {
+        "chars": 169,
+        "cues": 3
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c21.relevo",
+      "es": {
+        "chars": 83,
+        "cues": 1
+      },
+      "en": {
+        "chars": 75,
+        "cues": 1
+      },
+      "ratio": 0.9
+    },
+    {
+      "id": "c21.cierre",
+      "es": {
+        "chars": 202,
+        "cues": 4
+      },
+      "en": {
+        "chars": 180,
+        "cues": 3
+      },
+      "ratio": 0.89
+    },
+    {
+      "id": "c22.inicio",
+      "es": {
+        "chars": 100,
+        "cues": 2
+      },
+      "en": {
+        "chars": 104,
+        "cues": 2
+      },
+      "ratio": 1.04
+    },
+    {
+      "id": "c22.vecino",
+      "es": {
+        "chars": 79,
+        "cues": 1
+      },
+      "en": {
+        "chars": 68,
+        "cues": 1
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c22.hallazgo",
+      "es": {
+        "chars": 145,
+        "cues": 3
+      },
+      "en": {
+        "chars": 150,
+        "cues": 3
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "c22.descanso",
+      "es": {
+        "chars": 173,
+        "cues": 3
+      },
+      "en": {
+        "chars": 171,
+        "cues": 3
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c22.relevo",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 85,
+        "cues": 2
+      },
+      "ratio": 1.01
+    },
+    {
+      "id": "c22.cierre",
+      "es": {
+        "chars": 199,
+        "cues": 3
+      },
+      "en": {
+        "chars": 190,
+        "cues": 3
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c23.inicio",
+      "es": {
+        "chars": 84,
+        "cues": 1
+      },
+      "en": {
+        "chars": 81,
+        "cues": 1
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c23.vecino",
+      "es": {
+        "chars": 67,
+        "cues": 1
+      },
+      "en": {
+        "chars": 64,
+        "cues": 1
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c23.hallazgo",
+      "es": {
+        "chars": 162,
+        "cues": 2
+      },
+      "en": {
+        "chars": 157,
+        "cues": 2
+      },
+      "ratio": 0.97
+    },
+    {
+      "id": "c23.descanso",
+      "es": {
+        "chars": 185,
+        "cues": 3
+      },
+      "en": {
+        "chars": 171,
+        "cues": 3
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "c23.relevo",
+      "es": {
+        "chars": 88,
+        "cues": 2
+      },
+      "en": {
+        "chars": 86,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c23.cierre",
+      "es": {
+        "chars": 170,
+        "cues": 3
+      },
+      "en": {
+        "chars": 177,
+        "cues": 3
+      },
+      "ratio": 1.04
+    },
+    {
+      "id": "c24.inicio",
+      "es": {
+        "chars": 98,
+        "cues": 2
+      },
+      "en": {
+        "chars": 96,
+        "cues": 2
+      },
+      "ratio": 0.98
+    },
+    {
+      "id": "c24.vecino",
+      "es": {
+        "chars": 67,
+        "cues": 1
+      },
+      "en": {
+        "chars": 67,
+        "cues": 1
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c24.hallazgo",
+      "es": {
+        "chars": 195,
+        "cues": 3
+      },
+      "en": {
+        "chars": 204,
+        "cues": 3
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "c24.descanso",
+      "es": {
+        "chars": 216,
+        "cues": 3
+      },
+      "en": {
+        "chars": 202,
+        "cues": 3
+      },
+      "ratio": 0.94
+    },
+    {
+      "id": "c24.relevo",
+      "es": {
+        "chars": 89,
+        "cues": 2
+      },
+      "en": {
+        "chars": 94,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "c24.cierre",
+      "es": {
+        "chars": 147,
+        "cues": 2
+      },
+      "en": {
+        "chars": 150,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c25.inicio",
+      "es": {
+        "chars": 95,
+        "cues": 2
+      },
+      "en": {
+        "chars": 90,
+        "cues": 2
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c25.vecino",
+      "es": {
+        "chars": 55,
+        "cues": 1
+      },
+      "en": {
+        "chars": 65,
+        "cues": 1
+      },
+      "ratio": 1.18
+    },
+    {
+      "id": "c25.hallazgo",
+      "es": {
+        "chars": 127,
+        "cues": 2
+      },
+      "en": {
+        "chars": 127,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "c25.descanso",
+      "es": {
+        "chars": 111,
+        "cues": 2
+      },
+      "en": {
+        "chars": 135,
+        "cues": 2
+      },
+      "ratio": 1.22
+    },
+    {
+      "id": "c25.relevo",
+      "es": {
+        "chars": 83,
+        "cues": 1
+      },
+      "en": {
+        "chars": 87,
+        "cues": 2
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "c02.balanza",
+      "es": {
+        "chars": 90,
+        "cues": 2
+      },
+      "en": {
+        "chars": 86,
+        "cues": 2
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c02.sellos",
+      "es": {
+        "chars": 98,
+        "cues": 2
+      },
+      "en": {
+        "chars": 100,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "guardian.tribute",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 72,
+        "cues": 1
+      },
+      "ratio": 0.84
+    },
+    {
+      "id": "guardian.overseer",
+      "es": {
+        "chars": 99,
+        "cues": 2
+      },
+      "en": {
+        "chars": 98,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "guardian.customs",
+      "es": {
+        "chars": 111,
+        "cues": 2
+      },
+      "en": {
+        "chars": 110,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "guardian.rider",
+      "es": {
+        "chars": 118,
+        "cues": 3
+      },
+      "en": {
+        "chars": 108,
+        "cues": 3
+      },
+      "ratio": 0.92
+    },
+    {
+      "id": "guardian.patrol",
+      "es": {
+        "chars": 90,
+        "cues": 2
+      },
+      "en": {
+        "chars": 78,
+        "cues": 1
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "guardian.agent",
+      "es": {
+        "chars": 111,
+        "cues": 2
+      },
+      "en": {
+        "chars": 97,
+        "cues": 2
+      },
+      "ratio": 0.87
+    },
+    {
+      "id": "guardian.broker",
+      "es": {
+        "chars": 87,
+        "cues": 2
+      },
+      "en": {
+        "chars": 69,
+        "cues": 1
+      },
+      "ratio": 0.79
+    },
+    {
+      "id": "guardian.streamer",
+      "es": {
+        "chars": 63,
+        "cues": 1
+      },
+      "en": {
+        "chars": 66,
+        "cues": 1
+      },
+      "ratio": 1.05
+    },
+    {
+      "id": "guardian.despues.tribute",
+      "es": {
+        "chars": 115,
+        "cues": 2
+      },
+      "en": {
+        "chars": 123,
+        "cues": 2
+      },
+      "ratio": 1.07
+    },
+    {
+      "id": "guardian.despues.overseer",
+      "es": {
+        "chars": 108,
+        "cues": 2
+      },
+      "en": {
+        "chars": 115,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "guardian.despues.customs",
+      "es": {
+        "chars": 108,
+        "cues": 2
+      },
+      "en": {
+        "chars": 114,
+        "cues": 2
+      },
+      "ratio": 1.06
+    },
+    {
+      "id": "guardian.despues.rider",
+      "es": {
+        "chars": 90,
+        "cues": 2
+      },
+      "en": {
+        "chars": 84,
+        "cues": 1
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "guardian.despues.patrol",
+      "es": {
+        "chars": 80,
+        "cues": 1
+      },
+      "en": {
+        "chars": 60,
+        "cues": 1
+      },
+      "ratio": 0.75
+    },
+    {
+      "id": "guardian.despues.agent",
+      "es": {
+        "chars": 90,
+        "cues": 2
+      },
+      "en": {
+        "chars": 82,
+        "cues": 1
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "guardian.despues.broker",
+      "es": {
+        "chars": 96,
+        "cues": 2
+      },
+      "en": {
+        "chars": 98,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "guardian.despues.streamer",
+      "es": {
+        "chars": 86,
+        "cues": 2
+      },
+      "en": {
+        "chars": 86,
+        "cues": 2
+      },
+      "ratio": 1
+    },
+    {
+      "id": "final.preguntas",
+      "es": {
+        "chars": 102,
+        "cues": 2
+      },
+      "en": {
+        "chars": 105,
+        "cues": 2
+      },
+      "ratio": 1.03
+    },
+    {
+      "id": "final.memoria",
+      "es": {
+        "chars": 26,
+        "cues": 1
+      },
+      "en": {
+        "chars": 20,
+        "cues": 1
+      },
+      "ratio": 0.77
+    }
+  ],
+  "missing": []
+}

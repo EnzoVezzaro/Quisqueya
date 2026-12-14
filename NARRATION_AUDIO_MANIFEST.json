@@ -1,0 +1,4213 @@
+{
+  "generatedBy": "tools/narrativa.mjs",
+  "status": "Sin grabar. No hay audio de voz en el juego: todo se muestra como subtítulo. No se usa voz sintética.",
+  "format": {
+    "container": "ogg",
+    "codec": "opus",
+    "sampleRate": 48000,
+    "loudness": "-16 LUFS integrated, -1 dBTP",
+    "path": "public/audio/voz/{lang}/{id}.ogg"
+  },
+  "lines": [
+    {
+      "id": "apertura.memoria",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.memoria.ogg",
+      "estimatedSeconds": 2.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.memoria",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.memoria.ogg",
+      "estimatedSeconds": 1.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.antes",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.antes.ogg",
+      "estimatedSeconds": 12.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.antes",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.antes.ogg",
+      "estimatedSeconds": 11.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.canoas",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.canoas.ogg",
+      "estimatedSeconds": 9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.canoas",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.canoas.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.nombres",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.nombres.ogg",
+      "estimatedSeconds": 19.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.nombres",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.nombres.ogg",
+      "estimatedSeconds": 18.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.dudas",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.dudas.ogg",
+      "estimatedSeconds": 15.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.dudas",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.dudas.ogg",
+      "estimatedSeconds": 12.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.yai",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.yai.ogg",
+      "estimatedSeconds": 7.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.yai",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.yai.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.yai.voz",
+      "lang": "es",
+      "voice": "Yaí",
+      "file": "public/audio/voz/es/apertura.yai.voz.ogg",
+      "estimatedSeconds": 4.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.yai.voz",
+      "lang": "en",
+      "voice": "Yaí",
+      "file": "public/audio/voz/en/apertura.yai.voz.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.relevo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/apertura.relevo.ogg",
+      "estimatedSeconds": 8.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "apertura.relevo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/apertura.relevo.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.yuca",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.yuca.ogg",
+      "estimatedSeconds": 11.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.yuca",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.yuca.ogg",
+      "estimatedSeconds": 10.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.0",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.0.ogg",
+      "estimatedSeconds": 8.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.0",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.0.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.montones",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.montones.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.montones",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.montones.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.0",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.0.ogg",
+      "estimatedSeconds": 9.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.0",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.0.ogg",
+      "estimatedSeconds": 9.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.batey",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.batey.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.batey",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.batey.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.1",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.1.ogg",
+      "estimatedSeconds": 9.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.1",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.1.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.areito",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.areito.ogg",
+      "estimatedSeconds": 10.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.areito",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.areito.ogg",
+      "estimatedSeconds": 10.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.1",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.1.ogg",
+      "estimatedSeconds": 5.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.1",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.1.ogg",
+      "estimatedSeconds": 5.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.rio",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.rio.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.rio",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.rio.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.2",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.2.ogg",
+      "estimatedSeconds": 9.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.2",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.2.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.2",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.2.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.2",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.2.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cueva",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.cueva.ogg",
+      "estimatedSeconds": 11.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cueva",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.cueva.ogg",
+      "estimatedSeconds": 10.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.3",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.3.ogg",
+      "estimatedSeconds": 12.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.3",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.3.ogg",
+      "estimatedSeconds": 10.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.origen",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.origen.ogg",
+      "estimatedSeconds": 11.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.origen",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.origen.ogg",
+      "estimatedSeconds": 9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.3",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.3.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.3",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.3.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.manglar",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.manglar.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.manglar",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.manglar.ogg",
+      "estimatedSeconds": 8.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.4",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.4.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.4",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.4.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.antillas",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.antillas.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.antillas",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.antillas.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.4",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.4.ogg",
+      "estimatedSeconds": 9.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.4",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.4.ogg",
+      "estimatedSeconds": 10.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.huracan",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.huracan.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.huracan",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.huracan.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.5",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.hallazgo.5.ogg",
+      "estimatedSeconds": 11.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.hallazgo.5",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.hallazgo.5.ogg",
+      "estimatedSeconds": 11.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.5",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.descanso.5.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.descanso.5",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.descanso.5.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.tormenta",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.tormenta.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.tormenta",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.tormenta.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.calma",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.calma.ogg",
+      "estimatedSeconds": 8.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.calma",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.calma.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.0",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.0.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.0",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.0.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.1",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.1.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.1",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.1.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.2",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.2.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.2",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.2.ogg",
+      "estimatedSeconds": 4.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.3",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.3.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.3",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.3.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.4",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.4.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.4",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.4.ogg",
+      "estimatedSeconds": 4.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.5",
+      "lang": "es",
+      "voice": "vecina",
+      "file": "public/audio/voz/es/c01.vecina.5.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.vecina.5",
+      "lang": "en",
+      "voice": "vecina",
+      "file": "public/audio/voz/en/c01.vecina.5.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.velas",
+      "lang": "es",
+      "voice": "Yaí",
+      "file": "public/audio/voz/es/c01.cierre.velas.ogg",
+      "estimatedSeconds": 4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.velas",
+      "lang": "en",
+      "voice": "Yaí",
+      "file": "public/audio/voz/en/c01.cierre.velas.ogg",
+      "estimatedSeconds": 3.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.memoria",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c01.cierre.memoria.ogg",
+      "estimatedSeconds": 12.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.memoria",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c01.cierre.memoria.ogg",
+      "estimatedSeconds": 10.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.vasija",
+      "lang": "es",
+      "voice": "Yaí",
+      "file": "public/audio/voz/es/c01.cierre.vasija.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c01.cierre.vasija",
+      "lang": "en",
+      "voice": "Yaí",
+      "file": "public/audio/voz/en/c01.cierre.vasija.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.II",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.II.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.II",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.II.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.III",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.III.ogg",
+      "estimatedSeconds": 9.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.III",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.III.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.IV",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.IV.ogg",
+      "estimatedSeconds": 10,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.IV",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.IV.ogg",
+      "estimatedSeconds": 10.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.V",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.V.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.V",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.V.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.VI",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.VI.ogg",
+      "estimatedSeconds": 9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.VI",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.VI.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.VII",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/acto.VII.ogg",
+      "estimatedSeconds": 10.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "acto.VII",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/acto.VII.ogg",
+      "estimatedSeconds": 11.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.inicio",
+      "lang": "es",
+      "voice": "Yaí",
+      "file": "public/audio/voz/es/c02.inicio.ogg",
+      "estimatedSeconds": 5.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.inicio",
+      "lang": "en",
+      "voice": "Yaí",
+      "file": "public/audio/voz/en/c02.inicio.ogg",
+      "estimatedSeconds": 6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c02.vecino.ogg",
+      "estimatedSeconds": 4.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c02.vecino.ogg",
+      "estimatedSeconds": 4.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c02.hallazgo.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c02.hallazgo.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c02.descanso.ogg",
+      "estimatedSeconds": 10.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c02.descanso.ogg",
+      "estimatedSeconds": 10.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.relevo",
+      "lang": "es",
+      "voice": "Yaí",
+      "file": "public/audio/voz/es/c02.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.relevo",
+      "lang": "en",
+      "voice": "Yaí",
+      "file": "public/audio/voz/en/c02.relevo.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c02.cierre.ogg",
+      "estimatedSeconds": 7.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c02.cierre.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.inicio",
+      "lang": "es",
+      "voice": "Aroa",
+      "file": "public/audio/voz/es/c03.inicio.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.inicio",
+      "lang": "en",
+      "voice": "Aroa",
+      "file": "public/audio/voz/en/c03.inicio.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c03.vecino.ogg",
+      "estimatedSeconds": 4.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c03.vecino.ogg",
+      "estimatedSeconds": 3.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c03.hallazgo.ogg",
+      "estimatedSeconds": 10.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c03.hallazgo.ogg",
+      "estimatedSeconds": 9.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c03.descanso.ogg",
+      "estimatedSeconds": 11.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c03.descanso.ogg",
+      "estimatedSeconds": 12.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.relevo",
+      "lang": "es",
+      "voice": "Aroa",
+      "file": "public/audio/voz/es/c03.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.relevo",
+      "lang": "en",
+      "voice": "Aroa",
+      "file": "public/audio/voz/en/c03.relevo.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c03.cierre.ogg",
+      "estimatedSeconds": 10.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c03.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c03.cierre.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.inicio",
+      "lang": "es",
+      "voice": "Inés",
+      "file": "public/audio/voz/es/c04.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.inicio",
+      "lang": "en",
+      "voice": "Inés",
+      "file": "public/audio/voz/en/c04.inicio.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c04.vecino.ogg",
+      "estimatedSeconds": 5.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c04.vecino.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c04.hallazgo.ogg",
+      "estimatedSeconds": 11.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c04.hallazgo.ogg",
+      "estimatedSeconds": 10.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c04.descanso.ogg",
+      "estimatedSeconds": 10.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c04.descanso.ogg",
+      "estimatedSeconds": 9.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.relevo",
+      "lang": "es",
+      "voice": "Inés",
+      "file": "public/audio/voz/es/c04.relevo.ogg",
+      "estimatedSeconds": 5.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.relevo",
+      "lang": "en",
+      "voice": "Inés",
+      "file": "public/audio/voz/en/c04.relevo.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c04.cierre.ogg",
+      "estimatedSeconds": 10.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c04.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c04.cierre.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.inicio",
+      "lang": "es",
+      "voice": "Tomás",
+      "file": "public/audio/voz/es/c05.inicio.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.inicio",
+      "lang": "en",
+      "voice": "Tomás",
+      "file": "public/audio/voz/en/c05.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c05.vecino.ogg",
+      "estimatedSeconds": 5.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c05.vecino.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c05.hallazgo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c05.hallazgo.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c05.descanso.ogg",
+      "estimatedSeconds": 10.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c05.descanso.ogg",
+      "estimatedSeconds": 9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.relevo",
+      "lang": "es",
+      "voice": "Tomás",
+      "file": "public/audio/voz/es/c05.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.relevo",
+      "lang": "en",
+      "voice": "Tomás",
+      "file": "public/audio/voz/en/c05.relevo.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c05.cierre.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c05.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c05.cierre.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.inicio",
+      "lang": "es",
+      "voice": "Catalina",
+      "file": "public/audio/voz/es/c06.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.inicio",
+      "lang": "en",
+      "voice": "Catalina",
+      "file": "public/audio/voz/en/c06.inicio.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c06.vecino.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c06.vecino.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c06.hallazgo.ogg",
+      "estimatedSeconds": 10.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c06.hallazgo.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c06.descanso.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c06.descanso.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.relevo",
+      "lang": "es",
+      "voice": "Catalina",
+      "file": "public/audio/voz/es/c06.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.relevo",
+      "lang": "en",
+      "voice": "Catalina",
+      "file": "public/audio/voz/en/c06.relevo.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c06.cierre.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c06.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c06.cierre.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.inicio",
+      "lang": "es",
+      "voice": "Simón",
+      "file": "public/audio/voz/es/c07.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.inicio",
+      "lang": "en",
+      "voice": "Simón",
+      "file": "public/audio/voz/en/c07.inicio.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c07.vecino.ogg",
+      "estimatedSeconds": 4.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c07.vecino.ogg",
+      "estimatedSeconds": 4.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c07.hallazgo.ogg",
+      "estimatedSeconds": 10.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c07.hallazgo.ogg",
+      "estimatedSeconds": 10.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c07.descanso.ogg",
+      "estimatedSeconds": 10.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c07.descanso.ogg",
+      "estimatedSeconds": 9.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.relevo",
+      "lang": "es",
+      "voice": "Simón",
+      "file": "public/audio/voz/es/c07.relevo.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.relevo",
+      "lang": "en",
+      "voice": "Simón",
+      "file": "public/audio/voz/en/c07.relevo.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c07.cierre.ogg",
+      "estimatedSeconds": 12.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c07.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c07.cierre.ogg",
+      "estimatedSeconds": 12.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.inicio",
+      "lang": "es",
+      "voice": "Solange",
+      "file": "public/audio/voz/es/c08.inicio.ogg",
+      "estimatedSeconds": 7.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.inicio",
+      "lang": "en",
+      "voice": "Solange",
+      "file": "public/audio/voz/en/c08.inicio.ogg",
+      "estimatedSeconds": 7.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c08.vecino.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c08.vecino.ogg",
+      "estimatedSeconds": 7.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c08.hallazgo.ogg",
+      "estimatedSeconds": 12.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c08.hallazgo.ogg",
+      "estimatedSeconds": 11.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c08.descanso.ogg",
+      "estimatedSeconds": 12.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c08.descanso.ogg",
+      "estimatedSeconds": 12,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.relevo",
+      "lang": "es",
+      "voice": "Solange",
+      "file": "public/audio/voz/es/c08.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.relevo",
+      "lang": "en",
+      "voice": "Solange",
+      "file": "public/audio/voz/en/c08.relevo.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c08.cierre.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c08.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c08.cierre.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.inicio",
+      "lang": "es",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/es/c09.inicio.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.inicio",
+      "lang": "en",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/en/c09.inicio.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c09.vecino.ogg",
+      "estimatedSeconds": 5.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c09.vecino.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c09.hallazgo.ogg",
+      "estimatedSeconds": 8.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c09.hallazgo.ogg",
+      "estimatedSeconds": 8.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c09.descanso.ogg",
+      "estimatedSeconds": 9.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c09.descanso.ogg",
+      "estimatedSeconds": 9.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.relevo",
+      "lang": "es",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/es/c09.relevo.ogg",
+      "estimatedSeconds": 5.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.relevo",
+      "lang": "en",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/en/c09.relevo.ogg",
+      "estimatedSeconds": 5.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c09.cierre.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c09.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c09.cierre.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.inicio",
+      "lang": "es",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/es/c10.inicio.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.inicio",
+      "lang": "en",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/en/c10.inicio.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c10.vecino.ogg",
+      "estimatedSeconds": 4.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c10.vecino.ogg",
+      "estimatedSeconds": 3.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c10.hallazgo.ogg",
+      "estimatedSeconds": 8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c10.hallazgo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c10.descanso.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c10.descanso.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.relevo",
+      "lang": "es",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/es/c10.relevo.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.relevo",
+      "lang": "en",
+      "voice": "Jacinto",
+      "file": "public/audio/voz/en/c10.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c10.cierre.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c10.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c10.cierre.ogg",
+      "estimatedSeconds": 9.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.inicio",
+      "lang": "es",
+      "voice": "Clara",
+      "file": "public/audio/voz/es/c11.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.inicio",
+      "lang": "en",
+      "voice": "Clara",
+      "file": "public/audio/voz/en/c11.inicio.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.vecino",
+      "lang": "es",
+      "voice": "abuela",
+      "file": "public/audio/voz/es/c11.vecino.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.vecino",
+      "lang": "en",
+      "voice": "abuela",
+      "file": "public/audio/voz/en/c11.vecino.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c11.hallazgo.ogg",
+      "estimatedSeconds": 11.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c11.hallazgo.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c11.descanso.ogg",
+      "estimatedSeconds": 12.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c11.descanso.ogg",
+      "estimatedSeconds": 13.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.relevo",
+      "lang": "es",
+      "voice": "Clara",
+      "file": "public/audio/voz/es/c11.relevo.ogg",
+      "estimatedSeconds": 5.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.relevo",
+      "lang": "en",
+      "voice": "Clara",
+      "file": "public/audio/voz/en/c11.relevo.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c11.cierre.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c11.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c11.cierre.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.inicio",
+      "lang": "es",
+      "voice": "Clara",
+      "file": "public/audio/voz/es/c12.inicio.ogg",
+      "estimatedSeconds": 6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.inicio",
+      "lang": "en",
+      "voice": "Clara",
+      "file": "public/audio/voz/en/c12.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c12.vecino.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c12.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c12.hallazgo.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c12.hallazgo.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c12.descanso.ogg",
+      "estimatedSeconds": 10.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c12.descanso.ogg",
+      "estimatedSeconds": 10.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.relevo",
+      "lang": "es",
+      "voice": "Clara",
+      "file": "public/audio/voz/es/c12.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.relevo",
+      "lang": "en",
+      "voice": "Clara",
+      "file": "public/audio/voz/en/c12.relevo.ogg",
+      "estimatedSeconds": 7.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c12.cierre.ogg",
+      "estimatedSeconds": 10.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c12.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c12.cierre.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.inicio",
+      "lang": "es",
+      "voice": "Julián",
+      "file": "public/audio/voz/es/c13.inicio.ogg",
+      "estimatedSeconds": 5.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.inicio",
+      "lang": "en",
+      "voice": "Julián",
+      "file": "public/audio/voz/en/c13.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c13.vecino.ogg",
+      "estimatedSeconds": 4.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c13.vecino.ogg",
+      "estimatedSeconds": 4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c13.hallazgo.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c13.hallazgo.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c13.descanso.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c13.descanso.ogg",
+      "estimatedSeconds": 9.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.relevo",
+      "lang": "es",
+      "voice": "Julián",
+      "file": "public/audio/voz/es/c13.relevo.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.relevo",
+      "lang": "en",
+      "voice": "Julián",
+      "file": "public/audio/voz/en/c13.relevo.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c13.cierre.ogg",
+      "estimatedSeconds": 7.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c13.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c13.cierre.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.inicio",
+      "lang": "es",
+      "voice": "Julián",
+      "file": "public/audio/voz/es/c14.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.inicio",
+      "lang": "en",
+      "voice": "Julián",
+      "file": "public/audio/voz/en/c14.inicio.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c14.vecino.ogg",
+      "estimatedSeconds": 4.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c14.vecino.ogg",
+      "estimatedSeconds": 4.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c14.hallazgo.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c14.hallazgo.ogg",
+      "estimatedSeconds": 7.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c14.descanso.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c14.descanso.ogg",
+      "estimatedSeconds": 9.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.relevo",
+      "lang": "es",
+      "voice": "Julián",
+      "file": "public/audio/voz/es/c14.relevo.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.relevo",
+      "lang": "en",
+      "voice": "Julián",
+      "file": "public/audio/voz/en/c14.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c14.cierre.ogg",
+      "estimatedSeconds": 8.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c14.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c14.cierre.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.inicio",
+      "lang": "es",
+      "voice": "Ana",
+      "file": "public/audio/voz/es/c15.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.inicio",
+      "lang": "en",
+      "voice": "Ana",
+      "file": "public/audio/voz/en/c15.inicio.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c15.vecino.ogg",
+      "estimatedSeconds": 4.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c15.vecino.ogg",
+      "estimatedSeconds": 4.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c15.hallazgo.ogg",
+      "estimatedSeconds": 8.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c15.hallazgo.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c15.descanso.ogg",
+      "estimatedSeconds": 9.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c15.descanso.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.relevo",
+      "lang": "es",
+      "voice": "Ana",
+      "file": "public/audio/voz/es/c15.relevo.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.relevo",
+      "lang": "en",
+      "voice": "Ana",
+      "file": "public/audio/voz/en/c15.relevo.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c15.cierre.ogg",
+      "estimatedSeconds": 9.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c15.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c15.cierre.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.inicio",
+      "lang": "es",
+      "voice": "Ana",
+      "file": "public/audio/voz/es/c16.inicio.ogg",
+      "estimatedSeconds": 5.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.inicio",
+      "lang": "en",
+      "voice": "Ana",
+      "file": "public/audio/voz/en/c16.inicio.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c16.vecino.ogg",
+      "estimatedSeconds": 4.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c16.vecino.ogg",
+      "estimatedSeconds": 3.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c16.hallazgo.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c16.hallazgo.ogg",
+      "estimatedSeconds": 10,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c16.descanso.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c16.descanso.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.relevo",
+      "lang": "es",
+      "voice": "Ana",
+      "file": "public/audio/voz/es/c16.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.relevo",
+      "lang": "en",
+      "voice": "Ana",
+      "file": "public/audio/voz/en/c16.relevo.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c16.cierre.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c16.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c16.cierre.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.inicio",
+      "lang": "es",
+      "voice": "Berto",
+      "file": "public/audio/voz/es/c17.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.inicio",
+      "lang": "en",
+      "voice": "Berto",
+      "file": "public/audio/voz/en/c17.inicio.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c17.vecino.ogg",
+      "estimatedSeconds": 4.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c17.vecino.ogg",
+      "estimatedSeconds": 4.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c17.hallazgo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c17.hallazgo.ogg",
+      "estimatedSeconds": 4.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c17.descanso.ogg",
+      "estimatedSeconds": 12.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c17.descanso.ogg",
+      "estimatedSeconds": 12.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.relevo",
+      "lang": "es",
+      "voice": "Berto",
+      "file": "public/audio/voz/es/c17.relevo.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.relevo",
+      "lang": "en",
+      "voice": "Berto",
+      "file": "public/audio/voz/en/c17.relevo.ogg",
+      "estimatedSeconds": 5.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c17.cierre.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c17.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c17.cierre.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.inicio",
+      "lang": "es",
+      "voice": "Berto",
+      "file": "public/audio/voz/es/c18.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.inicio",
+      "lang": "en",
+      "voice": "Berto",
+      "file": "public/audio/voz/en/c18.inicio.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c18.vecino.ogg",
+      "estimatedSeconds": 5.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c18.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c18.hallazgo.ogg",
+      "estimatedSeconds": 11.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c18.hallazgo.ogg",
+      "estimatedSeconds": 10.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c18.descanso.ogg",
+      "estimatedSeconds": 8.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c18.descanso.ogg",
+      "estimatedSeconds": 8.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.relevo",
+      "lang": "es",
+      "voice": "Berto",
+      "file": "public/audio/voz/es/c18.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.relevo",
+      "lang": "en",
+      "voice": "Berto",
+      "file": "public/audio/voz/en/c18.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c18.cierre.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c18.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c18.cierre.ogg",
+      "estimatedSeconds": 7.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.inicio",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c19.inicio.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.inicio",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c19.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c19.vecino.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c19.vecino.ogg",
+      "estimatedSeconds": 7.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c19.hallazgo.ogg",
+      "estimatedSeconds": 10.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c19.hallazgo.ogg",
+      "estimatedSeconds": 9.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c19.descanso.ogg",
+      "estimatedSeconds": 9.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c19.descanso.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.relevo",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c19.relevo.ogg",
+      "estimatedSeconds": 5.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.relevo",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c19.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c19.cierre.ogg",
+      "estimatedSeconds": 9.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c19.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c19.cierre.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.inicio",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c20.inicio.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.inicio",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c20.inicio.ogg",
+      "estimatedSeconds": 5.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c20.vecino.ogg",
+      "estimatedSeconds": 4.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c20.vecino.ogg",
+      "estimatedSeconds": 4.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c20.hallazgo.ogg",
+      "estimatedSeconds": 8.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c20.hallazgo.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c20.descanso.ogg",
+      "estimatedSeconds": 9.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c20.descanso.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.relevo",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c20.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.relevo",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c20.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c20.cierre.ogg",
+      "estimatedSeconds": 9.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c20.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c20.cierre.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.inicio",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c21.inicio.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.inicio",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c21.inicio.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c21.vecino.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c21.vecino.ogg",
+      "estimatedSeconds": 5.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c21.hallazgo.ogg",
+      "estimatedSeconds": 15.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c21.hallazgo.ogg",
+      "estimatedSeconds": 13.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c21.descanso.ogg",
+      "estimatedSeconds": 13.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c21.descanso.ogg",
+      "estimatedSeconds": 12.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.relevo",
+      "lang": "es",
+      "voice": "Elena",
+      "file": "public/audio/voz/es/c21.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.relevo",
+      "lang": "en",
+      "voice": "Elena",
+      "file": "public/audio/voz/en/c21.relevo.ogg",
+      "estimatedSeconds": 5.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c21.cierre.ogg",
+      "estimatedSeconds": 15.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c21.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c21.cierre.ogg",
+      "estimatedSeconds": 13.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.inicio",
+      "lang": "es",
+      "voice": "Luz",
+      "file": "public/audio/voz/es/c22.inicio.ogg",
+      "estimatedSeconds": 7.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.inicio",
+      "lang": "en",
+      "voice": "Luz",
+      "file": "public/audio/voz/en/c22.inicio.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c22.vecino.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c22.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c22.hallazgo.ogg",
+      "estimatedSeconds": 11.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c22.hallazgo.ogg",
+      "estimatedSeconds": 11.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c22.descanso.ogg",
+      "estimatedSeconds": 13.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c22.descanso.ogg",
+      "estimatedSeconds": 13.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.relevo",
+      "lang": "es",
+      "voice": "Luz",
+      "file": "public/audio/voz/es/c22.relevo.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.relevo",
+      "lang": "en",
+      "voice": "Luz",
+      "file": "public/audio/voz/en/c22.relevo.ogg",
+      "estimatedSeconds": 6.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c22.cierre.ogg",
+      "estimatedSeconds": 14.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c22.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c22.cierre.ogg",
+      "estimatedSeconds": 14.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.inicio",
+      "lang": "es",
+      "voice": "Luz",
+      "file": "public/audio/voz/es/c23.inicio.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.inicio",
+      "lang": "en",
+      "voice": "Luz",
+      "file": "public/audio/voz/en/c23.inicio.ogg",
+      "estimatedSeconds": 6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c23.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c23.vecino.ogg",
+      "estimatedSeconds": 4.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c23.hallazgo.ogg",
+      "estimatedSeconds": 11.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c23.hallazgo.ogg",
+      "estimatedSeconds": 11.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c23.descanso.ogg",
+      "estimatedSeconds": 14,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c23.descanso.ogg",
+      "estimatedSeconds": 13.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.relevo",
+      "lang": "es",
+      "voice": "Luz",
+      "file": "public/audio/voz/es/c23.relevo.ogg",
+      "estimatedSeconds": 7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.relevo",
+      "lang": "en",
+      "voice": "Luz",
+      "file": "public/audio/voz/en/c23.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c23.cierre.ogg",
+      "estimatedSeconds": 13,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c23.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c23.cierre.ogg",
+      "estimatedSeconds": 13.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.inicio",
+      "lang": "es",
+      "voice": "Mar",
+      "file": "public/audio/voz/es/c24.inicio.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.inicio",
+      "lang": "en",
+      "voice": "Mar",
+      "file": "public/audio/voz/en/c24.inicio.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c24.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c24.vecino.ogg",
+      "estimatedSeconds": 5.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c24.hallazgo.ogg",
+      "estimatedSeconds": 14.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c24.hallazgo.ogg",
+      "estimatedSeconds": 15.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c24.descanso.ogg",
+      "estimatedSeconds": 16.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c24.descanso.ogg",
+      "estimatedSeconds": 15.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.relevo",
+      "lang": "es",
+      "voice": "Mar",
+      "file": "public/audio/voz/es/c24.relevo.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.relevo",
+      "lang": "en",
+      "voice": "Mar",
+      "file": "public/audio/voz/en/c24.relevo.ogg",
+      "estimatedSeconds": 7.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.cierre",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c24.cierre.ogg",
+      "estimatedSeconds": 10.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c24.cierre",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c24.cierre.ogg",
+      "estimatedSeconds": 11.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.inicio",
+      "lang": "es",
+      "voice": "Mar",
+      "file": "public/audio/voz/es/c25.inicio.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.inicio",
+      "lang": "en",
+      "voice": "Mar",
+      "file": "public/audio/voz/en/c25.inicio.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.vecino",
+      "lang": "es",
+      "voice": "vecino",
+      "file": "public/audio/voz/es/c25.vecino.ogg",
+      "estimatedSeconds": 4.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.vecino",
+      "lang": "en",
+      "voice": "vecino",
+      "file": "public/audio/voz/en/c25.vecino.ogg",
+      "estimatedSeconds": 4.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.hallazgo",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c25.hallazgo.ogg",
+      "estimatedSeconds": 9.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.hallazgo",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c25.hallazgo.ogg",
+      "estimatedSeconds": 9.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.descanso",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c25.descanso.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.descanso",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c25.descanso.ogg",
+      "estimatedSeconds": 10.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.relevo",
+      "lang": "es",
+      "voice": "Mar",
+      "file": "public/audio/voz/es/c25.relevo.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c25.relevo",
+      "lang": "en",
+      "voice": "Mar",
+      "file": "public/audio/voz/en/c25.relevo.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.balanza",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c02.balanza.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.balanza",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c02.balanza.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.sellos",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/c02.sellos.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "c02.sellos",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/c02.sellos.ogg",
+      "estimatedSeconds": 7.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.tribute",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.tribute.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.tribute",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.tribute.ogg",
+      "estimatedSeconds": 5.4,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.overseer",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.overseer.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.overseer",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.overseer.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.customs",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.customs.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.customs",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.customs.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.rider",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.rider.ogg",
+      "estimatedSeconds": 9.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.rider",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.rider.ogg",
+      "estimatedSeconds": 8.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.patrol",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.patrol.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.patrol",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.patrol.ogg",
+      "estimatedSeconds": 5.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.agent",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.agent.ogg",
+      "estimatedSeconds": 8.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.agent",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.agent.ogg",
+      "estimatedSeconds": 7.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.broker",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.broker.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.broker",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.broker.ogg",
+      "estimatedSeconds": 5.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.streamer",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.streamer.ogg",
+      "estimatedSeconds": 4.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.streamer",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.streamer.ogg",
+      "estimatedSeconds": 5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.tribute",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.tribute.ogg",
+      "estimatedSeconds": 8.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.tribute",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.tribute.ogg",
+      "estimatedSeconds": 9.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.overseer",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.overseer.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.overseer",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.overseer.ogg",
+      "estimatedSeconds": 8.8,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.customs",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.customs.ogg",
+      "estimatedSeconds": 8.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.customs",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.customs.ogg",
+      "estimatedSeconds": 8.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.rider",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.rider.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.rider",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.rider.ogg",
+      "estimatedSeconds": 6.2,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.patrol",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.patrol.ogg",
+      "estimatedSeconds": 5.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.patrol",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.patrol.ogg",
+      "estimatedSeconds": 4.6,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.agent",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.agent.ogg",
+      "estimatedSeconds": 7.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.agent",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.agent.ogg",
+      "estimatedSeconds": 6.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.broker",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.broker.ogg",
+      "estimatedSeconds": 7.5,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.broker",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.broker.ogg",
+      "estimatedSeconds": 7.7,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.streamer",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/guardian.despues.streamer.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "guardian.despues.streamer",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/guardian.despues.streamer.ogg",
+      "estimatedSeconds": 6.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "final.preguntas",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/final.preguntas.ogg",
+      "estimatedSeconds": 7.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "final.preguntas",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/final.preguntas.ogg",
+      "estimatedSeconds": 8.1,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "final.memoria",
+      "lang": "es",
+      "voice": "memoria",
+      "file": "public/audio/voz/es/final.memoria.ogg",
+      "estimatedSeconds": 2.3,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    },
+    {
+      "id": "final.memoria",
+      "lang": "en",
+      "voice": "memoria",
+      "file": "public/audio/voz/en/final.memoria.ogg",
+      "estimatedSeconds": 1.9,
+      "status": "sin grabar",
+      "performer": null,
+      "synthetic": false
+    }
+  ]
+}

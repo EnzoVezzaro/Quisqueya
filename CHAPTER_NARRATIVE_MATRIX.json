@@ -1,0 +1,1130 @@
+{
+  "generatedBy": "tools/narrativa.mjs",
+  "acts": [
+    {
+      "n": "I",
+      "fromZone": 0,
+      "title": {
+        "es": "La isla ancestral",
+        "en": "The ancestral island"
+      },
+      "tone": "calidez, curiosidad, descubrimiento"
+    },
+    {
+      "n": "II",
+      "fromZone": 6,
+      "title": {
+        "es": "Conquista y transformación",
+        "en": "Conquest and transformation"
+      },
+      "tone": "incertidumbre; después, seriedad y contención"
+    },
+    {
+      "n": "III",
+      "fromZone": 10,
+      "title": {
+        "es": "Una isla dividida",
+        "en": "A divided island"
+      },
+      "tone": "reflexión, complejidad"
+    },
+    {
+      "n": "IV",
+      "fromZone": 16,
+      "title": {
+        "es": "El nacimiento de una república",
+        "en": "Birth of a republic"
+      },
+      "tone": "aspiración con incertidumbre; perseverancia"
+    },
+    {
+      "n": "V",
+      "fromZone": 18,
+      "title": {
+        "es": "Poder y resistencia",
+        "en": "Power and resistance"
+      },
+      "tone": "tensión, empatía, contención"
+    },
+    {
+      "n": "VI",
+      "fromZone": 25,
+      "title": {
+        "es": "Democracia vigilada",
+        "en": "Democracy under watch"
+      },
+      "tone": "tensión política, ironía contenida, sin consignas"
+    },
+    {
+      "n": "VII",
+      "fromZone": 29,
+      "title": {
+        "es": "Pan y circo",
+        "en": "Bread and circuses"
+      },
+      "tone": "observación crítica, humor cansado"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "roman": "I",
+      "zones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": "I",
+      "protagonist": "Yaí",
+      "opensAct": true,
+      "beats": {
+        "LOCATION_DISCOVERED": [
+          "c01.yuca",
+          "c01.montones",
+          "c01.batey",
+          "c01.areito",
+          "c01.rio",
+          "c01.cueva",
+          "c01.origen",
+          "c01.manglar",
+          "c01.antillas",
+          "c01.huracan"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c01.hallazgo.0",
+          "c01.hallazgo.1",
+          "c01.hallazgo.2",
+          "c01.hallazgo.3",
+          "c01.hallazgo.4",
+          "c01.hallazgo.5"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c01.descanso.0",
+          "c01.descanso.1",
+          "c01.descanso.2",
+          "c01.descanso.3",
+          "c01.descanso.4",
+          "c01.descanso.5"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "c01.tormenta"
+        ],
+        "BOSS_DEFEATED": [
+          "c01.calma"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c01.vecina.0",
+          "c01.vecina.1",
+          "c01.vecina.2",
+          "c01.vecina.3",
+          "c01.vecina.4",
+          "c01.vecina.5"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c01.cierre.velas",
+          "c01.cierre.memoria",
+          "c01.cierre.vasija"
+        ]
+      },
+      "lineCount": 33,
+      "kinds": {
+        "hecho": 16,
+        "lectura": 8,
+        "ficcion": 9
+      },
+      "passage": null
+    },
+    {
+      "chapter": 2,
+      "roman": "II",
+      "zones": [
+        6
+      ],
+      "act": "II",
+      "protagonist": "Yaí",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.II"
+        ],
+        "CHAPTER_STARTED": [
+          "c02.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c02.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c02.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c02.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c02.relevo",
+          "c02.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "c02.balanza"
+        ],
+        "BOSS_DEFEATED": [
+          "c02.sellos"
+        ]
+      },
+      "lineCount": 9,
+      "kinds": {
+        "hecho": 4,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c02.relevo",
+        "c02.cierre"
+      ]
+    },
+    {
+      "chapter": 3,
+      "roman": "III",
+      "zones": [
+        7
+      ],
+      "act": "II",
+      "protagonist": "Aroa",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c03.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c03.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c03.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c03.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c03.relevo",
+          "c03.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.tribute"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.tribute"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c03.relevo",
+        "c03.cierre"
+      ]
+    },
+    {
+      "chapter": 4,
+      "roman": "IV",
+      "zones": [
+        8
+      ],
+      "act": "II",
+      "protagonist": "Inés",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c04.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c04.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c04.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c04.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c04.relevo",
+          "c04.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.overseer"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.overseer"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c04.relevo",
+        "c04.cierre"
+      ]
+    },
+    {
+      "chapter": 5,
+      "roman": "V",
+      "zones": [
+        9
+      ],
+      "act": "II",
+      "protagonist": "Tomás",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c05.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c05.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c05.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c05.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c05.relevo",
+          "c05.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c05.relevo",
+        "c05.cierre",
+        "acto.III"
+      ]
+    },
+    {
+      "chapter": 6,
+      "roman": "VI",
+      "zones": [
+        10
+      ],
+      "act": "III",
+      "protagonist": "Catalina",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.III"
+        ],
+        "CHAPTER_STARTED": [
+          "c06.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c06.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c06.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c06.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c06.relevo",
+          "c06.cierre"
+        ]
+      },
+      "lineCount": 7,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c06.relevo",
+        "c06.cierre"
+      ]
+    },
+    {
+      "chapter": 7,
+      "roman": "VII",
+      "zones": [
+        11
+      ],
+      "act": "III",
+      "protagonist": "Simón",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c07.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c07.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c07.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c07.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c07.relevo",
+          "c07.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.customs"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.customs"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c07.relevo",
+        "c07.cierre"
+      ]
+    },
+    {
+      "chapter": 8,
+      "roman": "VIII",
+      "zones": [
+        12
+      ],
+      "act": "III",
+      "protagonist": "Solange",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c08.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c08.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c08.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c08.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c08.relevo",
+          "c08.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c08.relevo",
+        "c08.cierre"
+      ]
+    },
+    {
+      "chapter": 9,
+      "roman": "IX",
+      "zones": [
+        13
+      ],
+      "act": "III",
+      "protagonist": "Jacinto",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c09.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c09.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c09.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c09.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c09.relevo",
+          "c09.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c09.relevo",
+        "c09.cierre"
+      ]
+    },
+    {
+      "chapter": 10,
+      "roman": "X",
+      "zones": [
+        14
+      ],
+      "act": "III",
+      "protagonist": "Jacinto",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c10.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c10.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c10.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c10.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c10.relevo",
+          "c10.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.rider"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.rider"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c10.relevo",
+        "c10.cierre"
+      ]
+    },
+    {
+      "chapter": 11,
+      "roman": "XI",
+      "zones": [
+        15
+      ],
+      "act": "III",
+      "protagonist": "Clara",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c11.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c11.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c11.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c11.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c11.relevo",
+          "c11.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c11.relevo",
+        "c11.cierre",
+        "acto.IV"
+      ]
+    },
+    {
+      "chapter": 12,
+      "roman": "XII",
+      "zones": [
+        16
+      ],
+      "act": "IV",
+      "protagonist": "Clara",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.IV"
+        ],
+        "CHAPTER_STARTED": [
+          "c12.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c12.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c12.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c12.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c12.relevo",
+          "c12.cierre"
+        ]
+      },
+      "lineCount": 7,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c12.relevo",
+        "c12.cierre"
+      ]
+    },
+    {
+      "chapter": 13,
+      "roman": "XIII",
+      "zones": [
+        17
+      ],
+      "act": "IV",
+      "protagonist": "Julián",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c13.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c13.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c13.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c13.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c13.relevo",
+          "c13.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c13.relevo",
+        "c13.cierre",
+        "acto.V"
+      ]
+    },
+    {
+      "chapter": 14,
+      "roman": "XIV",
+      "zones": [
+        18
+      ],
+      "act": "V",
+      "protagonist": "Julián",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.V"
+        ],
+        "CHAPTER_STARTED": [
+          "c14.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c14.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c14.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c14.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c14.relevo",
+          "c14.cierre"
+        ]
+      },
+      "lineCount": 7,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c14.relevo",
+        "c14.cierre"
+      ]
+    },
+    {
+      "chapter": 15,
+      "roman": "XV",
+      "zones": [
+        19
+      ],
+      "act": "V",
+      "protagonist": "Ana",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c15.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c15.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c15.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c15.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c15.relevo",
+          "c15.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.patrol"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.patrol"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c15.relevo",
+        "c15.cierre"
+      ]
+    },
+    {
+      "chapter": 16,
+      "roman": "XVI",
+      "zones": [
+        20
+      ],
+      "act": "V",
+      "protagonist": "Ana",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c16.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c16.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c16.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c16.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c16.relevo",
+          "c16.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c16.relevo",
+        "c16.cierre"
+      ]
+    },
+    {
+      "chapter": 17,
+      "roman": "XVII",
+      "zones": [
+        21
+      ],
+      "act": "V",
+      "protagonist": "Berto",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c17.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c17.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c17.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c17.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c17.relevo",
+          "c17.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.agent"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.agent"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c17.relevo",
+        "c17.cierre"
+      ]
+    },
+    {
+      "chapter": 18,
+      "roman": "XVIII",
+      "zones": [
+        22
+      ],
+      "act": "V",
+      "protagonist": "Berto",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c18.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c18.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c18.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c18.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c18.relevo",
+          "c18.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c18.relevo",
+        "c18.cierre"
+      ]
+    },
+    {
+      "chapter": 19,
+      "roman": "XIX",
+      "zones": [
+        23
+      ],
+      "act": "V",
+      "protagonist": "Elena",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c19.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c19.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c19.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c19.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c19.relevo",
+          "c19.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c19.relevo",
+        "c19.cierre"
+      ]
+    },
+    {
+      "chapter": 20,
+      "roman": "XX",
+      "zones": [
+        24
+      ],
+      "act": "V",
+      "protagonist": "Elena",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c20.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c20.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c20.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c20.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c20.relevo",
+          "c20.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c20.relevo",
+        "c20.cierre",
+        "acto.VI"
+      ]
+    },
+    {
+      "chapter": 21,
+      "roman": "XXI",
+      "zones": [
+        25
+      ],
+      "act": "VI",
+      "protagonist": "Elena",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.VI"
+        ],
+        "CHAPTER_STARTED": [
+          "c21.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c21.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c21.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c21.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c21.relevo",
+          "c21.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.broker"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.broker"
+        ]
+      },
+      "lineCount": 9,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 3,
+        "ficcion": 3
+      },
+      "passage": [
+        "c21.relevo",
+        "c21.cierre"
+      ]
+    },
+    {
+      "chapter": 22,
+      "roman": "XXII",
+      "zones": [
+        26
+      ],
+      "act": "VI",
+      "protagonist": "Luz",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c22.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c22.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c22.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c22.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c22.relevo",
+          "c22.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 0,
+        "ficcion": 3
+      },
+      "passage": [
+        "c22.relevo",
+        "c22.cierre"
+      ]
+    },
+    {
+      "chapter": 23,
+      "roman": "XXIII",
+      "zones": [
+        27
+      ],
+      "act": "VI",
+      "protagonist": "Luz",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c23.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c23.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c23.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c23.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c23.relevo",
+          "c23.cierre"
+        ]
+      },
+      "lineCount": 6,
+      "kinds": {
+        "hecho": 2,
+        "lectura": 1,
+        "ficcion": 3
+      },
+      "passage": [
+        "c23.relevo",
+        "c23.cierre"
+      ]
+    },
+    {
+      "chapter": 24,
+      "roman": "XXIV",
+      "zones": [
+        28
+      ],
+      "act": "VI",
+      "protagonist": "Mar",
+      "opensAct": false,
+      "beats": {
+        "CHAPTER_STARTED": [
+          "c24.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c24.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c24.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c24.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c24.relevo",
+          "c24.cierre"
+        ],
+        "BOSS_ENCOUNTER_STARTED": [
+          "guardian.streamer"
+        ],
+        "BOSS_DEFEATED": [
+          "guardian.despues.streamer"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 3,
+        "lectura": 2,
+        "ficcion": 3
+      },
+      "passage": [
+        "c24.relevo",
+        "c24.cierre",
+        "acto.VII"
+      ]
+    },
+    {
+      "chapter": 25,
+      "roman": "XXV",
+      "zones": [
+        29
+      ],
+      "act": "VII",
+      "protagonist": "Mar",
+      "opensAct": true,
+      "beats": {
+        "ACT_STARTED": [
+          "acto.VII"
+        ],
+        "CHAPTER_STARTED": [
+          "c25.inicio"
+        ],
+        "HISTORICAL_CHARACTER_MET": [
+          "c25.vecino"
+        ],
+        "HISTORICAL_ARTIFACT_FOUND": [
+          "c25.hallazgo"
+        ],
+        "SAFE_ZONE_ENTERED": [
+          "c25.descanso"
+        ],
+        "CHAPTER_COMPLETED": [
+          "c25.relevo"
+        ],
+        "CAMPAIGN_COMPLETED": [
+          "final.preguntas",
+          "final.memoria"
+        ]
+      },
+      "lineCount": 8,
+      "kinds": {
+        "hecho": 0,
+        "lectura": 4,
+        "ficcion": 4
+      },
+      "passage": null
+    }
+  ]
+}

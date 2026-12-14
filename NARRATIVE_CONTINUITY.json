@@ -1,0 +1,275 @@
+{
+  "generatedBy": "tools/narrativa.mjs",
+  "motto": {
+    "es": "Esta tierra tiene memoria.",
+    "en": "This land remembers.",
+    "lines": [
+      "apertura.memoria",
+      "final.memoria"
+    ]
+  },
+  "narrator": {
+    "id": "memoria",
+    "name": {
+      "es": "La Memoria de Quisqueya",
+      "en": "Memory of Quisqueya"
+    },
+    "person": "third",
+    "tense": "past, retrospective",
+    "never": [
+      "quote a historical person",
+      "invent private thoughts of real people",
+      "describe what the player can see"
+    ]
+  },
+  "generations": [
+    {
+      "name": "Yaí",
+      "fromChapter": 1,
+      "toChapter": 2
+    },
+    {
+      "name": "Aroa",
+      "fromChapter": 3,
+      "toChapter": 3
+    },
+    {
+      "name": "Inés",
+      "fromChapter": 4,
+      "toChapter": 4
+    },
+    {
+      "name": "Tomás",
+      "fromChapter": 5,
+      "toChapter": 5
+    },
+    {
+      "name": "Catalina",
+      "fromChapter": 6,
+      "toChapter": 6
+    },
+    {
+      "name": "Simón",
+      "fromChapter": 7,
+      "toChapter": 7
+    },
+    {
+      "name": "Solange",
+      "fromChapter": 8,
+      "toChapter": 8
+    },
+    {
+      "name": "Jacinto",
+      "fromChapter": 9,
+      "toChapter": 10
+    },
+    {
+      "name": "Clara",
+      "fromChapter": 11,
+      "toChapter": 12
+    },
+    {
+      "name": "Julián",
+      "fromChapter": 13,
+      "toChapter": 14
+    },
+    {
+      "name": "Ana",
+      "fromChapter": 15,
+      "toChapter": 16
+    },
+    {
+      "name": "Berto",
+      "fromChapter": 17,
+      "toChapter": 18
+    },
+    {
+      "name": "Elena",
+      "fromChapter": 19,
+      "toChapter": 21
+    },
+    {
+      "name": "Luz",
+      "fromChapter": 22,
+      "toChapter": 23
+    },
+    {
+      "name": "Mar",
+      "fromChapter": 24,
+      "toChapter": 25
+    }
+  ],
+  "handoffs": [
+    {
+      "chapter": 2,
+      "from": "Yaí",
+      "to": "Aroa",
+      "line": "c02.relevo",
+      "consequence": "c02.cierre"
+    },
+    {
+      "chapter": 3,
+      "from": "Aroa",
+      "to": "Inés",
+      "line": "c03.relevo",
+      "consequence": "c03.cierre"
+    },
+    {
+      "chapter": 4,
+      "from": "Inés",
+      "to": "Tomás",
+      "line": "c04.relevo",
+      "consequence": "c04.cierre"
+    },
+    {
+      "chapter": 5,
+      "from": "Tomás",
+      "to": "Catalina",
+      "line": "c05.relevo",
+      "consequence": "c05.cierre"
+    },
+    {
+      "chapter": 6,
+      "from": "Catalina",
+      "to": "Simón",
+      "line": "c06.relevo",
+      "consequence": "c06.cierre"
+    },
+    {
+      "chapter": 7,
+      "from": "Simón",
+      "to": "Solange",
+      "line": "c07.relevo",
+      "consequence": "c07.cierre"
+    },
+    {
+      "chapter": 8,
+      "from": "Solange",
+      "to": "Jacinto",
+      "line": "c08.relevo",
+      "consequence": "c08.cierre"
+    },
+    {
+      "chapter": 9,
+      "from": "Jacinto",
+      "to": "Jacinto",
+      "line": "c09.relevo",
+      "consequence": "c09.cierre"
+    },
+    {
+      "chapter": 10,
+      "from": "Jacinto",
+      "to": "Clara",
+      "line": "c10.relevo",
+      "consequence": "c10.cierre"
+    },
+    {
+      "chapter": 11,
+      "from": "Clara",
+      "to": "Clara",
+      "line": "c11.relevo",
+      "consequence": "c11.cierre"
+    },
+    {
+      "chapter": 12,
+      "from": "Clara",
+      "to": "Julián",
+      "line": "c12.relevo",
+      "consequence": "c12.cierre"
+    },
+    {
+      "chapter": 13,
+      "from": "Julián",
+      "to": "Julián",
+      "line": "c13.relevo",
+      "consequence": "c13.cierre"
+    },
+    {
+      "chapter": 14,
+      "from": "Julián",
+      "to": "Ana",
+      "line": "c14.relevo",
+      "consequence": "c14.cierre"
+    },
+    {
+      "chapter": 15,
+      "from": "Ana",
+      "to": "Ana",
+      "line": "c15.relevo",
+      "consequence": "c15.cierre"
+    },
+    {
+      "chapter": 16,
+      "from": "Ana",
+      "to": "Berto",
+      "line": "c16.relevo",
+      "consequence": "c16.cierre"
+    },
+    {
+      "chapter": 17,
+      "from": "Berto",
+      "to": "Berto",
+      "line": "c17.relevo",
+      "consequence": "c17.cierre"
+    },
+    {
+      "chapter": 18,
+      "from": "Berto",
+      "to": "Elena",
+      "line": "c18.relevo",
+      "consequence": "c18.cierre"
+    },
+    {
+      "chapter": 19,
+      "from": "Elena",
+      "to": "Elena",
+      "line": "c19.relevo",
+      "consequence": "c19.cierre"
+    },
+    {
+      "chapter": 20,
+      "from": "Elena",
+      "to": "Elena",
+      "line": "c20.relevo",
+      "consequence": "c20.cierre"
+    },
+    {
+      "chapter": 21,
+      "from": "Elena",
+      "to": "Luz",
+      "line": "c21.relevo",
+      "consequence": "c21.cierre"
+    },
+    {
+      "chapter": 22,
+      "from": "Luz",
+      "to": "Luz",
+      "line": "c22.relevo",
+      "consequence": "c22.cierre"
+    },
+    {
+      "chapter": 23,
+      "from": "Luz",
+      "to": "Mar",
+      "line": "c23.relevo",
+      "consequence": "c23.cierre"
+    },
+    {
+      "chapter": 24,
+      "from": "Mar",
+      "to": "Mar",
+      "line": "c24.relevo",
+      "consequence": "c24.cierre"
+    }
+  ],
+  "islandNames": {
+    "line": "apertura.nombres",
+    "doubt": "apertura.dudas",
+    "note": "Ayití, Quisqueya and Bohío are presented as names recorded by chroniclers; «madre de todas las tierras» only as a traditional reading."
+  },
+  "storage": {
+    "heard": "quisqueya.voces.v1",
+    "density": "origen.narration",
+    "save": "quisqueya.origen.v1"
+  }
+}

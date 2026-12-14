@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QUISQUEYA narration line",
+  "description": "Shape of every entry in src/guion.js. The director (src/narrador.js) receives game events, picks eligible lines and plays them one at a time.",
+  "type": "object",
+  "required": [
+    "id",
+    "who",
+    "priority",
+    "on",
+    "es",
+    "en",
+    "kind",
+    "zone"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9.]+$",
+      "description": "Stable id shared by both languages, audio files and the archive transcript"
+    },
+    "who": {
+      "type": "string",
+      "description": "memoria (narrator), vecina, vecino, abuela or a fictional protagonist name"
+    },
+    "priority": {
+      "enum": [
+        100,
+        90,
+        80,
+        70,
+        60,
+        40,
+        20
+      ],
+      "description": "100 cinematic · 90 story · 80 character · 70 discovery · 60 environment · 40 optional · 20 ambient"
+    },
+    "on": {
+      "enum": [
+        "OPENING",
+        "CHAPTER_STARTED",
+        "ACT_STARTED",
+        "LOCATION_DISCOVERED",
+        "HISTORICAL_ARTIFACT_FOUND",
+        "SAFE_ZONE_ENTERED",
+        "HISTORICAL_CHARACTER_MET",
+        "BOSS_ENCOUNTER_STARTED",
+        "BOSS_DEFEATED",
+        "CHAPTER_COMPLETED",
+        "CAMPAIGN_COMPLETED"
+      ]
+    },
+    "es": {
+      "type": "string"
+    },
+    "en": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "hecho",
+        "lectura",
+        "ficcion"
+      ]
+    },
+    "review": {
+      "enum": [
+        "pendiente",
+        "cotejado"
+      ],
+      "description": "Only for hecho and lectura"
+    },
+    "zone": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 29
+    },
+    "at": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Tile range for LOCATION_DISCOVERED"
+    },
+    "role": {
+      "type": "string",
+      "description": "Guardian role for BOSS_* lines"
+    },
+    "boss": {
+      "type": "boolean",
+      "description": "May play during a boss fight"
+    },
+    "src": {
+      "type": "string"
+    }
+  },
+  "events": {
+    "OPENING": {
+      "source": "cinematica.js · opening",
+      "when": "Partida nueva, antes del primer control"
+    },
+    "CHAPTER_STARTED": {
+      "source": "antes.js · tarjeta de capítulo → juego",
+      "when": "Tras la tarjeta de capítulo de II–XXV"
+    },
+    "ACT_STARTED": {
+      "source": "cinematica.js · arrival / passage",
+      "when": "Plano de título de acto al cruzar su primer capítulo"
+    },
+    "LOCATION_DISCOVERED": {
+      "source": "narrador.js · rango de casillas (at)",
+      "when": "Yaí entra en el tramo de un lugar del capítulo I"
+    },
+    "HISTORICAL_ARTIFACT_FOUND": {
+      "source": "conuco.js emit(\"archive\")",
+      "when": "Se recoge el hallazgo del capítulo"
+    },
+    "SAFE_ZONE_ENTERED": {
+      "source": "conuco.js emit(\"checkpoint\")",
+      "when": "Se activa el punto de descanso"
+    },
+    "HISTORICAL_CHARACTER_MET": {
+      "source": "conuco.js emit(\"npc\")",
+      "when": "Se habla con la vecina o el vecino"
+    },
+    "BOSS_ENCOUNTER_STARTED": {
+      "source": "conuco.js emit(\"guardian\" | \"storm\" | \"scales\")",
+      "when": "Empieza un guardián o un jefe"
+    },
+    "BOSS_DEFEATED": {
+      "source": "conuco.js emit(\"guardianFree\" | \"calm\" | \"current\")",
+      "when": "Termina un guardián o un jefe"
+    },
+    "CHAPTER_COMPLETED": {
+      "source": "antes.js · fin del área → passage(z)",
+      "when": "Cinemática de relevo entre capítulos"
+    },
+    "CAMPAIGN_COMPLETED": {
+      "source": "cinematica.js · ending",
+      "when": "Fin de la campaña"
+    }
+  },
+  "priorities": {
+    "20": "ambient",
+    "40": "optional",
+    "60": "environment",
+    "70": "discovery",
+    "80": "character",
+    "90": "story",
+    "100": "cinematic"
+  },
+  "density": {
+    "Historia": "All lines (priority ≥ 20)",
+    "Equilibrada": "Default: priority ≥ 60",
+    "Juego": "Priority ≥ 80: story, characters and cinematics only"
+  },
+  "rules": [
+    "One line at a time; 1.2 s between lines; chatter below priority 70 waits 8 s after the previous line.",
+    "Lines below 80 do not start while airborne; during combat only lines ≥ 90 start; during a boss only boss lines.",
+    "A line that is speaking pauses during combat (unless boss or ≥ 90) and resumes after 0.7 s of calm.",
+    "Optional and location lines expire after 16 s or when the player leaves the place; story lines wait.",
+    "A line at least 20 above the current one interrupts it at the end of a subtitle.",
+    "Heard lines are stored in localStorage quisqueya.voces.v1 and never repeat, except when replaying chapters from the timeline or holding the action key on a neighbor.",
+    "Changing chapter drops the queue. New Game Plus forgets story lines only."
+  ]
+}
