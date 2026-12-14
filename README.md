@@ -1,8 +1,17 @@
 # Quisqueya · 1492–2026
 
-**[Jugar en el navegador](https://enzovezzaro.github.io/Quisqueya/)** · [Museo y catálogo](MUSEO.md) · [Fuentes históricas](HISTORICAL_SOURCES.md)
+**[Jugar en el navegador](https://enzovezzaro.github.io/Quisqueya/)** · [Museo y catálogo](MUSEO.md) · [Fuentes históricas](HISTORICAL_SOURCES.md) · [Apoyar el proyecto](#apoyar-el-proyecto)
 
 Aventura de plataformas en español e inglés sobre la historia de la isla y la República Dominicana. La campaña recorre 25 capítulos desde la vida taína anterior a 1492 hasta 2026. Las historias de los protagonistas son ficticias. El museo incluye 55 fichas con ilustraciones, audioguía y referencias.
+
+## Apoyar el proyecto
+
+Quisqueya sigue siendo gratis. Puedes [jugar en el navegador](https://enzovezzaro.github.io/Quisqueya/) o descargar la alpha para Windows de 64 bits.
+
+- **[itch.io](https://enzovezzaro.itch.io/quisqueya):** descarga gratuita, con un aporte opcional sugerido de **US$2.99**.
+- **[Payhip](https://payhip.com/b/HOQsb):** edición de apoyo de **US$2.99** con la misma build de Windows. La ficha ya está visible, pero los pagos aún no están habilitados.
+
+También puedes apoyar compartiendo el juego o [reportando un problema](https://github.com/EnzoVezzaro/Quisqueya/issues).
 
 ## Controles
 
