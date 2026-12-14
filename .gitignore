@@ -67,3 +67,6 @@ __pycache__/
 !/audicion/
 /audicion/*
 !/audicion/local/
+!/desktop/
+
+!/.gitattributes

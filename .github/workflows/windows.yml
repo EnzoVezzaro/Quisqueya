@@ -1,0 +1,66 @@
+name: Quisqueya Windows x64
+on:
+  push:
+    branches: ['desktop/windows-x64']
+    tags: ['v*-alpha.*']
+permissions:
+  contents: read
+
+jobs:
+  candidate:
+    if: github.ref_type == 'branch'
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run release:check
+      - run: ./desktop/build.ps1
+      - run: ./desktop/verify.ps1
+      - name: Save Windows evidence
+        if: always() && hashFiles('evidence/**') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: windows-evidence
+          path: evidence/
+          if-no-files-found: error
+      - name: Save the tested bytes
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: portable
+          path: out/
+          compression-level: 0
+          if-no-files-found: error
+
+  publish:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Publish the already tested ZIP on explicit version tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(jq -r .version desktop/package.json)
+          test "$GITHUB_REF_NAME" = "v$version"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-alpha\.[0-9]+$ ]]
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=desktop%2Fwindows-x64&event=push&status=success&head_sha=$GITHUB_SHA" --jq '[.workflow_runs[] | select(.path==".github/workflows/windows.yml")][0].id // empty')
+          test -n "$run"
+          gh run download "$run" -n portable -D out
+          zip="Quisqueya-$version-windows-x64.zip"
+          (cd out && sha256sum --check "$zip.sha256")
+          test "$(unzip -p "out/$zip" build.json | jq -r .commit)" = "$GITHUB_SHA"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "Quisqueya $version · Windows x64" --notes-file desktop/notes.md "out/$zip" "out/$zip.sha256"
