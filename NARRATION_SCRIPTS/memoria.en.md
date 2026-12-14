@@ -143,7 +143,7 @@ _The Met · 317825_
 Across the sea, though no one on the island knew it yet, someone was fitting out ships.
 
 **MEMORY** · `c01.tormenta` · Fiction · BOSS_ENCOUNTER_STARTED · P90  
-What follows is fiction: a way to tell how a village protected itself together.
+When the storm came, the village protected itself together.
 
 **MEMORY** · `c01.calma` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 The storm passed. No family could have weathered it alone.
@@ -204,7 +204,7 @@ Tribute was not paid just once: every three months the measure had to be filled 
 _Cassá · pp. 21–25_
 
 **MEMORY** · `c02.sellos` · Interpretation · BOSS_DEFEATED · P70 · to verify  
-Breaking the scales is fiction. The real burden lasted years and drove many families into the hills.
+The burden of tribute lasted years and drove many families into the hills.
 
 **MEMORY** · `c02.costa.0` · Fact · CHAPTER_INTRO · P100 · to verify  
 In December 1492, Columbus’s expedition reached an island inhabited by Indigenous communities.  
@@ -245,7 +245,7 @@ In 1503, the Spanish executed Anacaona, cacica of Jaragua. By the time peace cam
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.tribute` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The game invented this collector. The tribute he takes is in the chronicles.
+The tribute he takes is in the chronicles.
 
 **MEMORY** · `guardian.despues.tribute` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 One collector fell and another came. The system wore down as families took refuge in the hills and resisted.
@@ -274,7 +274,7 @@ In time, the island’s sugar lost its market and many mills closed. The colony 
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.overseer` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-This overseer is invented. The mills had many like him, hired to impose the work by force.
+The mills had many overseers like him, hired to impose the work by force.
 
 **MEMORY** · `guardian.despues.overseer` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 With another overseer, the mill kept grinding. The colony was changed, little by little, by those who fled to the hills and resisted.
@@ -348,7 +348,7 @@ While the west piled up plantations and enslaved people, the east remained a lan
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.customs` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The inspector is invented. The permits and stamps that changed with every government existed.
+The permits and stamps that changed with every government existed.
 
 **MEMORY** · `guardian.despues.customs` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 The border stayed where it was, with people living on both sides.
@@ -423,7 +423,7 @@ The 1821 independence lasted only a few weeks. In February 1822, Jean-Pierre Boy
 _Cassá · Historia de la RD_
 
 **MEMORY** · `guardian.rider` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-This boss is fiction. The montoneras, armed bands serving a strongman, marked decades of the country’s life.
+The montoneras, armed bands serving a strongman, marked decades of the country’s life.
 
 **MEMORY** · `guardian.despues.rider` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 Every feud between strongmen left fields unplanted, and the towns had to start over.
@@ -543,7 +543,7 @@ The occupation ended in 1924 with an elected government. But the weapons stayed 
 _Metz · Country Studies_
 
 **MEMORY** · `guardian.patrol` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-This patrol is invented. The surveillance and curfews of this period are documented.
+The surveillance and curfews of this period are documented.
 
 **MEMORY** · `guardian.despues.patrol` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 No patrol could watch every road. The letters kept arriving.
@@ -595,7 +595,7 @@ In November 1960, the regime murdered the Mirabal sisters, opponents of the dict
 _Metz · Country Studies_
 
 **MEMORY** · `guardian.agent` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-This chief informer is invented. The regime’s informer networks existed and destroyed many lives.
+The regime’s informer networks existed and destroyed many lives.
 
 **MEMORY** · `guardian.despues.agent` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 The informers counted on each person feeling alone. A network of trusted neighbors shut them out.
@@ -693,7 +693,7 @@ During the UN embargo on Haiti, the United States revoked the visas of Dominican
 _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
 
 **MEMORY** · `guardian.broker` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
-The fixer is fiction. Trading votes for favors has a name: patronage.
+Trading votes for favors has a name: patronage.
 
 **MEMORY** · `guardian.despues.broker` · Interpretation · BOSS_DEFEATED · P70 · to verify  
 Repeating a promise does not finish a building. Someone has to count, compare and ask.
@@ -782,7 +782,7 @@ Another live show! While everyone watches the screen, I’ll look for the hospit
 The show’s starting! Sit down, they’re giving away fridges today.
 
 **MEMORY** · `c25.hallazgo` · Fiction · HISTORICAL_ARTIFACT_FOUND · P70  
-This hospital does not exist, the scene is satire. One question remains: what happens to a promise when the cameras go off?
+One question remains: what happens to a promise when the cameras go off?
 
 **MEMORY** · `c25.descanso` · Interpretation · SAFE_ZONE_ENTERED · P40 · to verify  
 Bread and circuses: the Romans already knew the formula. A screen that is switched on does not always let you see what happens outside.  

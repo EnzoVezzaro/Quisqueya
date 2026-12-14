@@ -24,7 +24,7 @@ export function rows(str,max){
 }
 function label(h,line){
   const name=speakerName(line.who,h.lang);
-  const tag=line.who!=='memoria'?'':line.kind==='ficcion'?h.pick(' · FICCIÓN',' · FICTION'):line.kind==='lectura'?h.pick(' · INTERPRETACIÓN',' · INTERPRETATION'):'';
+  const tag=line.who!=='memoria'?'':line.kind==='lectura'?h.pick(' · INTERPRETACIÓN',' · INTERPRETATION'):'';
   return {name,tag,color:line.who==='memoria'?gold:sea};
 }
 const fighting=g=>g.boss||g.guardian&&g.guardian.state!=='free'||g.scales&&g.scales.state!=='free'||g.council&&!g.council.finished;

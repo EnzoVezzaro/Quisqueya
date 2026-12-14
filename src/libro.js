@@ -197,8 +197,8 @@ export const chapters = [
   {
     date:'2026',title:['Pan y circo','Bread and circuses'],
     body:[
-      'Sátira: El Sistema es inventado. Lo real: en 2026 se prorrogó el uso de San Isidro y Las Américas por EE. UU. y el país aceptó recibir a migrantes de otros países en tránsito.',
-      'Satire: El Sistema is fictional. What is real: in 2026, US use of San Isidro and Las Américas was extended, and the country agreed to take in migrants from other countries in transit.'
+      'En 2026 se prorrogó el uso de San Isidro y Las Américas por EE. UU. y el país aceptó recibir a migrantes de otros países en tránsito.',
+      'In 2026, US use of San Isidro and Las Américas was extended, and the country agreed to take in migrants from other countries in transit.'
     ],
     source:'Listín Diario · 13 de mayo de 2026',
     url:'https://listindiario.com/la-republica/gobierno/20260513/permiso-aeropuertos-eeuu-31-octubre_905604.html'

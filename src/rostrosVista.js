@@ -71,7 +71,7 @@ export function drawFaces(s,k){
     if(!s.facePage){
       put(p.summary[K],large?9:8,cream,large?8:7);
       y=Math.max(y+4,292);
-      put(p.depiction==='colectivo'?pick('Grupo real. Quienes lo representan en el juego son personajes de ficción.','Real group. The game characters who represent it are fictional.')
+      put(p.depiction==='colectivo'?pick('Grupo real.','Real group.')
         :pick('Persona real. No es jefe ni personaje jugable: ninguna partida cambia su historia.','Real person. Not a boss or playable: no playthrough changes their history.'),7,sea,5);
     }else{
       if(p.controversy){put(pick('DEBATE','DEBATE'),7,gold,5);put(p.controversy[K],7,cream,5);y+=4;}

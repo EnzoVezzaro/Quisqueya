@@ -429,7 +429,7 @@ function event(kind){
     case 'scales':playSong('boss');save();break;
     case 'guardian':
       playSong('boss');save();sfx.warning();
-      say(guardianName(g.zone,0)+' · ficción simbólica',guardianName(g.zone,1)+' · symbolic fiction',2.2);
+      say(guardianName(g.zone,0),guardianName(g.zone,1),2.2);
       break;
     case 'guardOpen':sfx.reflect();break;
     case 'ward':sfx.power();save();say('¡Una defensa menos! · Descanso guardado','One defense down! · Rest saved',1.6);break;

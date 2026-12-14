@@ -57,14 +57,14 @@ export const opening=[
   {art:'mangle',lines:['apertura.canoas'],label:['EL MAR','THE SEA']},
   {art:'batey',lines:['apertura.nombres'],label:['LOS NOMBRES DE LA ISLA','THE ISLAND’S NAMES']},
   {art:'cave',lines:['apertura.dudas'],label:['LO QUE NO SABEMOS','WHAT WE DON’T KNOW']},
-  {art:'game',lines:['apertura.yai','apertura.yai.voz'],label:['FICCIÓN · YAÍ','FICTION · YAÍ']},
-  {art:'game',lines:['apertura.relevo'],label:['FICCIÓN · EL RELEVO','FICTION · THE HANDOFF'],handoff:true,tail:1.4}
+  {art:'game',lines:['apertura.yai','apertura.yai.voz'],label:['YAÍ','YAÍ']},
+  {art:'game',lines:['apertura.relevo'],label:['EL RELEVO','THE HANDOFF'],handoff:true,tail:1.4}
 ];
 // Chapter I ends at dawn on the coast; Act II opens with the sails.
 export const arrival=[
   {art:'arrival',lines:['c01.cierre.velas'],label:['DICIEMBRE DE 1492','DECEMBER 1492'],lead:1},
   {art:'arrival',lines:['c01.cierre.memoria'],label:['DICIEMBRE DE 1492','DECEMBER 1492']},
-  {art:'arrival',lines:['c01.cierre.vasija'],label:['FICCIÓN · YAÍ','FICTION · YAÍ']},
+  {art:'arrival',lines:['c01.cierre.vasija'],label:['YAÍ','YAÍ']},
   {art:'act',zone:6,lines:['acto.II'],tail:1.2}
 ];
 // Between chapters: the protagonist closes, the narrator states the
@@ -78,7 +78,7 @@ export function passage(z){
   return shots;
 }
 export const ending=[
-  {art:'ending',label:['FICCIÓN · 2026 · LA ASAMBLEA','FICTION · 2026 · THE ASSEMBLY'],lines:['c25.relevo'],lead:1},
-  {art:'ending',label:['FICCIÓN · 2026 · LA ASAMBLEA','FICTION · 2026 · THE ASSEMBLY'],lines:['final.preguntas']},
+  {art:'ending',label:['2026 · LA ASAMBLEA','2026 · THE ASSEMBLY'],lines:['c25.relevo'],lead:1},
+  {art:'ending',label:['2026 · LA ASAMBLEA','2026 · THE ASSEMBLY'],lines:['final.preguntas']},
   {art:'cover',lines:['final.memoria'],title:true,lead:1.2,tail:2.4}
 ];

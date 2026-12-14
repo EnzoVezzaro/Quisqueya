@@ -453,7 +453,7 @@ function timeline(s){
 function coastIntro(s){
   const timing=s.coastCut??{cut:Math.min(3,Math.floor(s.time/7.5)),local:s.time%7.5,total:30};
   const t=s.reduced?0:s.time,cut=timing.cut,local=s.reduced?0:timing.local;
-  const heads=[['DICIEMBRE DE 1492','DECEMBER 1492'],['LA NAVIDAD','LA NAVIDAD'],['1493 · LA ISABELA','1493 · LA ISABELA'],['FICCIÓN · YAÍ','FICTION · YAÍ']];
+  const heads=[['DICIEMBRE DE 1492','DECEMBER 1492'],['LA NAVIDAD','LA NAVIDAD'],['1493 · LA ISABELA','1493 · LA ISABELA'],['YAÍ','YAÍ']];
   const said=byId.get(coastCards[cut]);
   const card=[...heads[cut],said.es,said.en];
   const offset=Math.round((1-Math.min(1,t/timing.total))*2700);
@@ -1218,7 +1218,7 @@ export function paint(ctx,s) {
     text(a.title[lang],320,89,15,gold);
     wrap(a.body[lang],320,130,504,10);
     text(a.source,320,224,9,sea);
-    text(pick('Ficción','Fiction')+' · '+eraCast[g.zone]+' · '+g.area.task[lang].split('|')[0],320,261,10);
+    text(eraCast[g.zone]+' · '+g.area.task[lang].split('|')[0],320,261,10);
     const met=chapterFaces(people,g.zone);
     if(met.total)text(pick('Rostros · ','Faces · ')+met.names.join(' · ')+(met.more?' +'+met.more:'')+'   G',320,284,8,gold);
     text(pick('ENTRAR  >','ENTER  >'),320,309,13,gold);

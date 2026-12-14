@@ -169,8 +169,8 @@ rest(5,'Al otro lado del mar, mientras nadie en la isla lo sabía todavía, algu
   'Across the sea, though no one on the island knew it yet, someone was fitting out ships.',
   {kind:'lectura'});
 memoria('c01.tormenta',P.story,'BOSS_ENCOUNTER_STARTED',
-  'Lo que sigue es ficción: una manera de contar cómo una aldea se protegía unida.',
-  'What follows is fiction: a way to tell how a village protected itself together.',
+  'Cuando llegaba el temporal, la aldea se protegía unida.',
+  'When the storm came, the village protected itself together.',
   {zone:5,kind:'ficcion',boss:true});
 memoria('c01.calma',P.discovery,'BOSS_DEFEATED',
   'Pasó el temporal. Ninguna familia lo habría aguantado sola.',
@@ -348,8 +348,8 @@ const chapters={
       'In February 2025, Secretary of State Marco Rubio visited Santo Domingo. He praised the country as second in the hemisphere for extraditions and signed for a US border agent to work alongside the police.','Departamento de Estado, 6/2/2025'],
      ['El Gobierno presentó el acuerdo de 2025 como técnico, limitado y temporal. La Cancillería declaró confidenciales los documentos de esa negociación.',
       'The government presented the 2025 agreement as technical, limited and temporary. The Foreign Ministry declared the negotiation documents confidential.','AP, 26/11/2025  /  Info TDN, 13/5/2026']],
-  29:[['Este hospital no existe, la escena es sátira. Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?',
-      'This hospital does not exist, the scene is satire. One question remains: what happens to a promise when the cameras go off?',null,'ficcion'],
+  29:[['Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?',
+      'One question remains: what happens to a promise when the cameras go off?',null,'ficcion'],
      ['Pan y circo: los romanos ya conocían la fórmula. Una pantalla encendida no siempre deja ver lo que pasa afuera.',
       'Bread and circuses: the Romans already knew the formula. A screen that is switched on does not always let you see what happens outside.','Juvenal · Sátira X','lectura'],
      null]
@@ -387,19 +387,20 @@ memoria('c02.balanza',P.story,'BOSS_ENCOUNTER_STARTED',
   'El tributo no se pagaba una sola vez: cada tres meses había que volver a llenar la medida.',
   'Tribute was not paid just once: every three months the measure had to be filled again.',{zone:6,boss:true,src:'Cassá · pp. 21–25'});
 memoria('c02.sellos',P.discovery,'BOSS_DEFEATED',
-  'Romper la balanza es ficción. La carga real duró años y empujó a muchas familias hacia los montes.',
-  'Breaking the scales is fiction. The real burden lasted years and drove many families into the hills.',{zone:6,kind:'lectura'});
+  'La carga del tributo duró años y empujó a muchas familias hacia los montes.',
+  'The burden of tribute lasted years and drove many families into the hills.',{zone:6,kind:'lectura'});
 
-// Closing guardians are symbolic roles. The narrator says so the first time
-// each role appears, and reflects once per role after its first defeat.
+// Closing guardians are symbolic roles. The narrator gives the documented
+// history the first time each role appears, and reflects once per role after
+// its first defeat.
 const roles={
-  tribute:['A este cobrador lo inventó el juego. El tributo que cobra está en las crónicas.','The game invented this collector. The tribute he takes is in the chronicles.'],
-  overseer:['Este mayoral es inventado. En los ingenios hubo muchos como él, encargados de imponer el trabajo por la fuerza.','This overseer is invented. The mills had many like him, hired to impose the work by force.'],
-  customs:['El inspector es inventado. Los permisos y sellos que cambiaban con cada gobierno existieron.','The inspector is invented. The permits and stamps that changed with every government existed.'],
-  rider:['Este jefe es ficción. Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.','This boss is fiction. The montoneras, armed bands serving a strongman, marked decades of the country’s life.'],
-  patrol:['Esta patrulla es inventada. La vigilancia y los toques de queda de esta época están documentados.','This patrol is invented. The surveillance and curfews of this period are documented.'],
-  agent:['Este jefe de calieses es inventado. Las redes de informantes del régimen existieron y destruyeron muchas vidas.','This chief informer is invented. The regime’s informer networks existed and destroyed many lives.'],
-  broker:['El operador es ficción. El intercambio de votos por favores tiene nombre: clientelismo.','The fixer is fiction. Trading votes for favors has a name: patronage.'],
+  tribute:['El tributo que cobra está en las crónicas.','The tribute he takes is in the chronicles.'],
+  overseer:['En los ingenios hubo muchos mayorales como él, encargados de imponer el trabajo por la fuerza.','The mills had many overseers like him, hired to impose the work by force.'],
+  customs:['Los permisos y sellos que cambiaban con cada gobierno existieron.','The permits and stamps that changed with every government existed.'],
+  rider:['Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.','The montoneras, armed bands serving a strongman, marked decades of the country’s life.'],
+  patrol:['La vigilancia y los toques de queda de esta época están documentados.','The surveillance and curfews of this period are documented.'],
+  agent:['Las redes de informantes del régimen existieron y destruyeron muchas vidas.','The regime’s informer networks existed and destroyed many lives.'],
+  broker:['El intercambio de votos por favores tiene nombre: clientelismo.','Trading votes for favors has a name: patronage.'],
   streamer:['El influencer es sátira. El negocio de vender atención existe.','The influencer is satire. The business of selling attention exists.']
 };
 const firstOf={};

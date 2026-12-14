@@ -143,7 +143,7 @@ _The Met · 317825_
 Al otro lado del mar, mientras nadie en la isla lo sabía todavía, alguien preparaba barcos.
 
 **LA MEMORIA** · `c01.tormenta` · Ficción · BOSS_ENCOUNTER_STARTED · P90  
-Lo que sigue es ficción: una manera de contar cómo una aldea se protegía unida.
+Cuando llegaba el temporal, la aldea se protegía unida.
 
 **LA MEMORIA** · `c01.calma` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Pasó el temporal. Ninguna familia lo habría aguantado sola.
@@ -204,7 +204,7 @@ El tributo no se pagaba una sola vez: cada tres meses había que volver a llenar
 _Cassá · pp. 21–25_
 
 **LA MEMORIA** · `c02.sellos` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
-Romper la balanza es ficción. La carga real duró años y empujó a muchas familias hacia los montes.
+La carga del tributo duró años y empujó a muchas familias hacia los montes.
 
 **LA MEMORIA** · `c02.costa.0` · Hecho · CHAPTER_INTRO · P100 · por cotejar  
 En diciembre de 1492, la expedición de Colón llegó a una isla habitada por comunidades indígenas.  
@@ -245,7 +245,7 @@ En 1503, los españoles ejecutaron a Anacaona, cacica de Jaragua. Cuando llegó 
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.tribute` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-A este cobrador lo inventó el juego. El tributo que cobra está en las crónicas.
+El tributo que cobra está en las crónicas.
 
 **LA MEMORIA** · `guardian.despues.tribute` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Caía un cobrador y llegaba otro. El sistema se fue desgastando con las familias que se refugiaron en el monte y resistieron.
@@ -274,7 +274,7 @@ Con el tiempo, el azúcar de la isla perdió mercado y muchos ingenios cerraron.
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.overseer` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-Este mayoral es inventado. En los ingenios hubo muchos como él, encargados de imponer el trabajo por la fuerza.
+En los ingenios hubo muchos mayorales como él, encargados de imponer el trabajo por la fuerza.
 
 **LA MEMORIA** · `guardian.despues.overseer` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Con otro mayoral, el ingenio siguió moliendo. A la colonia la fueron cambiando quienes huían al monte y resistían.
@@ -348,7 +348,7 @@ Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguí
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.customs` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-El inspector es inventado. Los permisos y sellos que cambiaban con cada gobierno existieron.
+Los permisos y sellos que cambiaban con cada gobierno existieron.
 
 **LA MEMORIA** · `guardian.despues.customs` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 La frontera seguía en su sitio, con gente viviendo a ambos lados.
@@ -423,7 +423,7 @@ La independencia de 1821 duró apenas unas semanas. En febrero de 1822, Jean-Pie
 _Cassá · Historia de la RD_
 
 **LA MEMORIA** · `guardian.rider` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-Este jefe es ficción. Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.
+Las montoneras, tropas armadas al servicio de un caudillo, marcaron décadas de la vida del país.
 
 **LA MEMORIA** · `guardian.despues.rider` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Cada pleito entre caudillos dejaba campos sin sembrar, y a los pueblos les tocaba volver a empezar.
@@ -543,7 +543,7 @@ La ocupación terminó en 1924 con un gobierno electo. Pero las armas quedaron e
 _Metz · Country Studies_
 
 **LA MEMORIA** · `guardian.patrol` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-Esta patrulla es inventada. La vigilancia y los toques de queda de esta época están documentados.
+La vigilancia y los toques de queda de esta época están documentados.
 
 **LA MEMORIA** · `guardian.despues.patrol` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Ninguna patrulla podía vigilar todos los caminos. Las cartas siguieron llegando.
@@ -595,7 +595,7 @@ En noviembre de 1960, el régimen asesinó a las hermanas Mirabal, opositoras a 
 _Metz · Country Studies_
 
 **LA MEMORIA** · `guardian.agent` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-Este jefe de calieses es inventado. Las redes de informantes del régimen existieron y destruyeron muchas vidas.
+Las redes de informantes del régimen existieron y destruyeron muchas vidas.
 
 **LA MEMORIA** · `guardian.despues.agent` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Los calieses contaban con que cada persona se sintiera sola. Una red de vecinos de confianza les cerraba el paso.
@@ -693,7 +693,7 @@ Durante el embargo de la ONU contra Haití, Estados Unidos retiró visas a ofici
 _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
 
 **LA MEMORIA** · `guardian.broker` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
-El operador es ficción. El intercambio de votos por favores tiene nombre: clientelismo.
+El intercambio de votos por favores tiene nombre: clientelismo.
 
 **LA MEMORIA** · `guardian.despues.broker` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Repetir una promesa no termina una obra. Alguien tiene que contar, comparar y preguntar.
@@ -782,7 +782,7 @@ Apagar la pantalla no levanta el hospital. Da un minuto para pensar en él.
 ¡Ya empieza el show! Siéntate, que hoy regalan neveras.
 
 **LA MEMORIA** · `c25.hallazgo` · Ficción · HISTORICAL_ARTIFACT_FOUND · P70  
-Este hospital no existe, la escena es sátira. Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?
+Queda una pregunta: ¿qué pasa con una promesa cuando se apagan las cámaras?
 
 **LA MEMORIA** · `c25.descanso` · Interpretación · SAFE_ZONE_ENTERED · P40 · por cotejar  
 Pan y circo: los romanos ya conocían la fórmula. Una pantalla encendida no siempre deja ver lo que pasa afuera.  

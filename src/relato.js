@@ -152,7 +152,7 @@ export const stories = [
   scene(
     ['Santo Domingo · Sátira', 'Santo Domingo · Satire'],
     ['¡Otra gala en vivo! Mientras el barrio mira la pantalla, voy a buscar las cuentas del hospital.', 'Another live show! While everyone watches the screen, I’ll look for the hospital accounts.'],
-    ['Sátira de 2026. El barrio publicó las cuentas del hospital ficticio. El edificio sigue en planos.', '2026 satire. The neighborhood published the fictional hospital accounts. The building is still on paper.'],
+    ['Sátira de 2026. El barrio publicó las cuentas del hospital. El edificio sigue en planos.', '2026 satire. The neighborhood published the hospital accounts. The building is still on paper.'],
     ['Apagué la pantalla. Mañana volvemos a reunirnos. ¿Qué harías tú con lo que sabemos?', 'I switched off the screen. Tomorrow we meet again. What would you do with what we know?']
   )
 ]

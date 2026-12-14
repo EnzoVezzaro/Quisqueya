@@ -240,9 +240,9 @@
   "chapter": 1
  },
  "public/voz/es/c01.tormenta.mp3": {
-  "key": "0341ebe9a86d6fbfa23c8f84d1f51d3f76613e3f57a00e54dc0629d733d8e5c1",
-  "sha256": "544ccddd326ce1a38a767f49243881d58b8e9077efbe9729b85d7b0f7a21a76f",
-  "seconds": 4.76,
+  "key": "c82510050c85e060e240ad24bb011dbf011135f5733b29111f0232c8c184e0d4",
+  "sha256": "6a4d8afa1ba2a223a16a510522041c4731ad958e2b6d45b9edd8931747975825",
+  "seconds": 3.43,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 1
@@ -1496,9 +1496,9 @@
   "chapter": 25
  },
  "public/voz/es/c25.hallazgo.mp3": {
-  "key": "0b4d04eeb5319cfbe528f62454eac5307fec0fc6a1b679b2585fe158e0c974a2",
-  "sha256": "e4e6d0aada2ac026a3bf071688332ef08fd09b87c529d9329d2a5c2f9988a5d1",
-  "seconds": 7.2,
+  "key": "4d1f9a2b1594a87992cd6240b2558680dc543f0314fe93aca0f95d31bcad0609",
+  "sha256": "39d4e7b62d85032e2a8b83970a44f443956add4c88b1b2e356c27f6bdd64a56e",
+  "seconds": 4.37,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 25
@@ -1528,65 +1528,65 @@
   "chapter": 2
  },
  "public/voz/es/c02.sellos.mp3": {
-  "key": "58611590481c320818d54e56facd4004762af1e2866508e1ecc7defe95fdb7b7",
-  "sha256": "fe330ed83770f01aa95ebeeadaae40c1e61eb5aff13f7e593de883682e4dc7af",
-  "seconds": 6.27,
+  "key": "ee0cd8c11c3b0eeb4a4f160569f07a9f6fa2591acf7f6c0b759d0ccfbeb378da",
+  "sha256": "b1b92ebc3a5ecf36fa6837e4d34fea1254443a1103dbe3350cc8e5788be99b39",
+  "seconds": 4.5,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 2
  },
  "public/voz/es/guardian.tribute.mp3": {
-  "key": "225e22a2d6b18ff286a179040a7774070d2987d9fff2dc9ac7f9431f189bf90a",
-  "sha256": "572758db5c19380cfa5afe295a9f297fd614e640df9ee4d67e848258aa452b64",
-  "seconds": 4.63,
+  "key": "67b3c0ef577ac372efdc344352dbe6d090c6e02faab5079065e83f53f53a3e42",
+  "sha256": "8419ff4aabb063867750c87370d8aa0559d6f583323eac8255a371e919855aec",
+  "seconds": 2.58,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 3
  },
  "public/voz/es/guardian.overseer.mp3": {
-  "key": "2bd361dcebe7abda9343f4733ded0c7fb7d73b11109782ddd9cad989635e4b03",
-  "sha256": "f7471b0ea4b6b979affb510abe71b864c5210ac1603ab48219dade05527e5820",
-  "seconds": 6.95,
+  "key": "081ff14b8fc5584c9a36c43b29add2f74c722d119e48ab47882e271062126258",
+  "sha256": "f06ee710e2590f163e82e095dc1849d593194f2b5238a8db168bb3915294f19c",
+  "seconds": 5.72,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 4
  },
  "public/voz/es/guardian.customs.mp3": {
-  "key": "040ff1df5ae12b9a2c884c4a40f8bbd5d7925ea03e4bf3946eb8d42958ddea97",
-  "sha256": "16e26644767ca04bce7bb5e54b8b7e136cb70c565a9a75cc3fff951c4f1df4fb",
-  "seconds": 5.87,
+  "key": "c339df06b603d5ef2110e9070c7250b763a9527fa991ae6cdb7e88064f47ae95",
+  "sha256": "bcd74f2a07dbbb6615532ae8c332587b251498982b0571f8f9dc53c3e8bd35e2",
+  "seconds": 4.26,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 7
  },
  "public/voz/es/guardian.rider.mp3": {
-  "key": "9f419b7675c2af231addf71ef40f9c541c8e646be6aeec8e76eafc0d62d755f1",
-  "sha256": "ac932bad788e8d36c17b34c7761c60ef482f8b9b2d1c07260b93a76be42fe85b",
-  "seconds": 7.35,
+  "key": "e49b1f10b633ae567b0195ff5cddba58dc2f92e6ff5451d42bf924fadef1a784",
+  "sha256": "406296152e1ceb8880c7cc208134707ee1c0880c49b59c959551e88a556de62b",
+  "seconds": 5.85,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 10
  },
  "public/voz/es/guardian.patrol.mp3": {
-  "key": "cb544d748fe5efef78f3db3095c6b8b6d6d7c47a87bd43bf4387b748f30a77b4",
-  "sha256": "352bc4e3a8ca78c1509b053f002bf8554b499ec9e2239e49fb8929176f87a7c1",
-  "seconds": 6.05,
+  "key": "d1c698292aa5315f7d520929df35687f7c8b40a97c63b27d02bb27ea55e43131",
+  "sha256": "f91f16da1519622095983178a7ba478cdf9fe310573f8618698110108f49c5f1",
+  "seconds": 4.3,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 15
  },
  "public/voz/es/guardian.agent.mp3": {
-  "key": "dd5dbb5581aae6014babca778fb3015b7c2b2283c82c200268a49b8ba6a6d3ae",
-  "sha256": "f02566cd91bbf18642d1607db49685d91e48456ca310a154e9863a4e1c46917a",
-  "seconds": 7.3,
+  "key": "1f62ec7f592f43bf241acdad237619b03b9466d8ae73e2a62fecc79eb05a22dc",
+  "sha256": "062d643bbc14977f17510a16f799b543127347cf03860063efb6db9b3e4b1953",
+  "seconds": 4.75,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 17
  },
  "public/voz/es/guardian.broker.mp3": {
-  "key": "138e9de7c90d16d97acec441d3ad1dadd1c16372cb5a129c48c9d7c1adf38696",
-  "sha256": "afd1ab9d25b8247bbd0d7f24146d1d615c482a50af369e19dbc698c305464267",
-  "seconds": 5.13,
+  "key": "a7d5f43352e1ad5dde1f525d00d66baca7019a1bb0d0ceff98986e69bc595a10",
+  "sha256": "1e0ff8c8dd6a6dd110a7fcefca9476b0665860c341dc4898363cec918701053b",
+  "seconds": 3.6,
   "who": "memoria",
   "voice": "em_alex",
   "chapter": 21
@@ -2360,9 +2360,9 @@
   "chapter": 1
  },
  "public/voz/en/c01.tormenta.mp3": {
-  "key": "b0ffcd33b833108d06080dfd63dc14ea1fd96aa03dd714f881be7148dad731bf",
-  "sha256": "740e1250f046f555cfb953b67550bf31d1255d1696ee7f9fa812f5e46aa5e52a",
-  "seconds": 5.17,
+  "key": "047eaddd89297c868ec95f0ccf0e885a66f9f50f0e486e47a55fbe831375211d",
+  "sha256": "d4e11982be65174bbb144a42153eaf7ca5d3e4093c551ca7411b0078daea727b",
+  "seconds": 3.68,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 1
@@ -3616,9 +3616,9 @@
   "chapter": 25
  },
  "public/voz/en/c25.hallazgo.mp3": {
-  "key": "49579cc9bbbd9ea1627df7f40bc4f2fbc5f3f967bdd1f97d278f245350e16f81",
-  "sha256": "69f011da58ce87b89109a40ea7d191ff5541e7436ce2563d53892262f9fa73d5",
-  "seconds": 8.7,
+  "key": "fcd14e95889eefec982c3f6fc4e14121ee3c4caff53e7bdc25d55790fb9aea35",
+  "sha256": "7c73e2274ca9a3a61387d6cfb758b88afa0dbeca313615c57b2cfce63049d830",
+  "seconds": 4.84,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 25
@@ -3648,65 +3648,65 @@
   "chapter": 2
  },
  "public/voz/en/c02.sellos.mp3": {
-  "key": "07540cd1ddbc968f8af3be5a1f4dfda84327ed2f09f07807c6f2bc7d5512c78a",
-  "sha256": "4f8e09e7cb228bbb24b3442d64b4887a7debd60a7732abb6eab2d040db222544",
-  "seconds": 7.02,
+  "key": "15ff2b59f7db15a2be966146b4b452702f20e27f56c9dca6b7a3e586fb07b5c0",
+  "sha256": "e3c206ea572c538750e62056faf2b16d5530d75f316b68a0e618a086ac46624f",
+  "seconds": 5.19,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 2
  },
  "public/voz/en/guardian.tribute.mp3": {
-  "key": "d29c6e71692c86697eed98ccb52d735f5111b030bf77f9ab58c9aa873d671ade",
-  "sha256": "e736f339aaeba1f8e4abdc5eea3501a5393b0c08342090e5be994e6b8c2c6e8d",
-  "seconds": 4.89,
+  "key": "8b4f1a9f903ac561fde67915f67ca88e482120fe281a779fd6893fbde884dbeb",
+  "sha256": "706ac1c76cd8a2f1ababe7968881bb76bcf83531a7bb8196cec19e4bb249ec82",
+  "seconds": 2.6,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 3
  },
  "public/voz/en/guardian.overseer.mp3": {
-  "key": "3db443b55340c7710cf83ce142e418c16c648d70cc0b0b1264d36494856cd561",
-  "sha256": "e4f9ed37e6ad380943a85f2788ec7d204c3c5e279ec4aa2e61c69261bb4cf007",
-  "seconds": 6.79,
+  "key": "f38a4592d6199368d8bdf2781795da6d6584a92fad6f39416c776571717bfc18",
+  "sha256": "3b6f0bd50cd88ac760850889b2760d7d9cd68ca58cf5d67df47950ab64da6a21",
+  "seconds": 5.19,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 4
  },
  "public/voz/en/guardian.customs.mp3": {
-  "key": "f7027a8b7a9e6a3519714d4e8489ffd8fc38d9aedf7a9b4000be9a40cc96512e",
-  "sha256": "992fba43eae9ce5c2b1aa1b5e19e495151a2d6b97c80b119ffde5378758b7a12",
-  "seconds": 6.28,
+  "key": "899d6f4011c59e8c69e1f7df67f1e5d9000c9ae0e6f2f3f8638a1131db8f2401",
+  "sha256": "335aa91b64c1a5c72be727a80caeb1bf05e26656151a1c928838349e711dc4db",
+  "seconds": 4.12,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 7
  },
  "public/voz/en/guardian.rider.mp3": {
-  "key": "5ce89031293dbf59a85b19406d33044c351a5d6ed978f6e9bcfd81384bf2478d",
-  "sha256": "61a8e240c13313dd8d35fc8b9c0c078ce10de8d248ae9f7330b0f09e2c7937ff",
-  "seconds": 7.44,
+  "key": "19ae989bd43f2d1f1ea31517fa67eb1653f597aebfd02d1466db46c1ff1411be",
+  "sha256": "7fb20ef7b811322b803642e2877074609c5dda1c57a0853d7645b968b9f61bf0",
+  "seconds": 5.67,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 10
  },
  "public/voz/en/guardian.patrol.mp3": {
-  "key": "9e3cb3d752e7b2b5677a54354e869c71537fa1953ad7f593a9a6d71ee00871b0",
-  "sha256": "fa176dedb17f90b8a3f6e924de861dc736dd2e6e58df66fb0edcce655c834a5b",
-  "seconds": 5.89,
+  "key": "6c0bc08ce93aca3f1595c5f42a819ac6714e4ad3e997003da52d850cfcc43808",
+  "sha256": "521e612fbf5e79bc70d037630a02257f0c40b2ac42fd615ab20fffc2f408645c",
+  "seconds": 3.8,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 15
  },
  "public/voz/en/guardian.agent.mp3": {
-  "key": "1d69bf517d74ccf8eb15502d6a0b5ba75e4380933dc072ed606743cc0aa2554c",
-  "sha256": "ed04ab97f55409371f9c9c7f0e8dfb54dbe56d272c88ae2e3a770e64486cd8ed",
-  "seconds": 7.28,
+  "key": "1439ff7521678253770b16efe8775867652111d33e80531fa12e2425c9b4fc00",
+  "sha256": "414598b265c15f0e0f35ad47ba6423b5c38eadfb061c0dfacd853c83a6aa0ac0",
+  "seconds": 4.73,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 17
  },
  "public/voz/en/guardian.broker.mp3": {
-  "key": "93eebc2661cb0bac33aef0ea496c1c8da4d11cbe863db31fde89655fbdd779d9",
-  "sha256": "1a1f21c8a08f5c417c645b82fce2bc67072fd370844355555b8cf9a020fee58f",
-  "seconds": 4.98,
+  "key": "a427bf0d36956417a1b6fb2fcb3efc01c5ff91c27b80b964a904a2b4a1fb08c9",
+  "sha256": "09396cc65e20b830fb6ad09870943f92c8f3741f96526730b488e29c49207f0a",
+  "seconds": 3.37,
   "who": "memoria",
   "voice": "am_michael",
   "chapter": 21

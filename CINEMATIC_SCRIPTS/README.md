@@ -15,8 +15,8 @@ ES 71.5 s · EN 77.2 s
 | 3 | mangle | EL MAR | 20.5 | 21.9 | `apertura.canoas` |
 | 4 | batey | LOS NOMBRES DE LA ISLA | 29.8 | 31.2 | `apertura.nombres` |
 | 5 | cave | LO QUE NO SABEMOS | 39.0 | 42.4 | `apertura.dudas` |
-| 6 | game | FICCIÓN · YAÍ | 50.1 | 54.2 | `apertura.yai` `apertura.yai.voz` |
-| 7 | game · relevo al juego | FICCIÓN · EL RELEVO | 62.1 | 67.4 | `apertura.relevo` |
+| 6 | game | YAÍ | 50.1 | 54.2 | `apertura.yai` `apertura.yai.voz` |
+| 7 | game · relevo al juego | EL RELEVO | 62.1 | 67.4 | `apertura.relevo` |
 
 ## Llegada · fin del capítulo I
 
@@ -26,7 +26,7 @@ ES 35.5 s · EN 35.8 s
 |---|---|---|---|---|---|
 | 1 | arrival | DICIEMBRE DE 1492 | 0.0 | 0.0 | `c01.cierre.velas` |
 | 2 | arrival | DICIEMBRE DE 1492 | 5.4 | 4.8 | `c01.cierre.memoria` |
-| 3 | arrival | FICCIÓN · YAÍ | 15.9 | 15.3 | `c01.cierre.vasija` |
+| 3 | arrival | YAÍ | 15.9 | 15.3 | `c01.cierre.vasija` |
 | 4 | act · zona 6 |  | 23.5 | 22.7 | `acto.II` |
 
 ## Relevo · capítulo II → III · Yaí → Aroa
@@ -247,6 +247,6 @@ ES 23.0 s · EN 23.7 s
 
 | # | Plano | Rótulo | Inicio ES | Inicio EN | Líneas |
 |---|---|---|---|---|---|
-| 1 | ending | FICCIÓN · 2026 · LA ASAMBLEA | 0.0 | 0.0 | `c25.relevo` |
-| 2 | ending | FICCIÓN · 2026 · LA ASAMBLEA | 6.9 | 6.7 | `final.preguntas` |
+| 1 | ending | 2026 · LA ASAMBLEA | 0.0 | 0.0 | `c25.relevo` |
+| 2 | ending | 2026 · LA ASAMBLEA | 6.9 | 6.7 | `final.preguntas` |
 | 3 | cover | título | 15.2 | 15.9 | `final.memoria` |

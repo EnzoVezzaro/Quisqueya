@@ -377,14 +377,14 @@
     {
       "id": "c01.tormenta",
       "es": {
-        "chars": 79,
+        "chars": 55,
         "cues": 1
       },
       "en": {
-        "chars": 79,
+        "chars": 59,
         "cues": 1
       },
-      "ratio": 1
+      "ratio": 1.07
     },
     {
       "id": "c01.calma",
@@ -2261,14 +2261,14 @@
     {
       "id": "c25.hallazgo",
       "es": {
-        "chars": 121,
-        "cues": 2
+        "chars": 75,
+        "cues": 1
       },
       "en": {
-        "chars": 123,
-        "cues": 2
+        "chars": 72,
+        "cues": 1
       },
-      "ratio": 1.02
+      "ratio": 0.96
     },
     {
       "id": "c25.descanso",
@@ -2309,98 +2309,98 @@
     {
       "id": "c02.sellos",
       "es": {
-        "chars": 98,
-        "cues": 2
+        "chars": 75,
+        "cues": 1
       },
       "en": {
-        "chars": 100,
-        "cues": 2
+        "chars": 74,
+        "cues": 1
       },
-      "ratio": 1.02
+      "ratio": 0.99
     },
     {
       "id": "guardian.tribute",
       "es": {
-        "chars": 79,
+        "chars": 42,
         "cues": 1
       },
       "en": {
-        "chars": 76,
+        "chars": 42,
         "cues": 1
       },
-      "ratio": 0.96
+      "ratio": 1
     },
     {
       "id": "guardian.overseer",
       "es": {
-        "chars": 111,
+        "chars": 94,
         "cues": 2
       },
       "en": {
-        "chars": 90,
-        "cues": 2
+        "chars": 73,
+        "cues": 1
       },
-      "ratio": 0.81
+      "ratio": 0.78
     },
     {
       "id": "guardian.customs",
       "es": {
-        "chars": 92,
-        "cues": 2
+        "chars": 65,
+        "cues": 1
       },
       "en": {
-        "chars": 93,
-        "cues": 2
+        "chars": 66,
+        "cues": 1
       },
-      "ratio": 1.01
+      "ratio": 1.02
     },
     {
       "id": "guardian.rider",
       "es": {
-        "chars": 118,
-        "cues": 3
+        "chars": 96,
+        "cues": 2
       },
       "en": {
-        "chars": 108,
-        "cues": 3
+        "chars": 86,
+        "cues": 2
       },
-      "ratio": 0.92
+      "ratio": 0.9
     },
     {
       "id": "guardian.patrol",
       "es": {
-        "chars": 97,
-        "cues": 2
-      },
-      "en": {
-        "chars": 84,
+        "chars": 69,
         "cues": 1
       },
-      "ratio": 0.87
+      "en": {
+        "chars": 59,
+        "cues": 1
+      },
+      "ratio": 0.86
     },
     {
       "id": "guardian.agent",
       "es": {
-        "chars": 111,
-        "cues": 2
+        "chars": 75,
+        "cues": 1
       },
       "en": {
-        "chars": 97,
-        "cues": 2
+        "chars": 64,
+        "cues": 1
       },
-      "ratio": 0.87
+      "ratio": 0.85
     },
     {
       "id": "guardian.broker",
       "es": {
-        "chars": 87,
-        "cues": 2
-      },
-      "en": {
-        "chars": 69,
+        "chars": 63,
         "cues": 1
       },
-      "ratio": 0.79
+      "en": {
+        "chars": 47,
+        "cues": 1
+      },
+      "ratio": 0.75
     },
     {
       "id": "guardian.streamer",
