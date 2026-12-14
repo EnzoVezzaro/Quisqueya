@@ -10,7 +10,7 @@ if ($build.commit -ne (git rev-parse HEAD)) { throw 'Bad commit' }
 foreach ($file in $build.web.entries) {
   if ((Get-FileHash "$dir/resources/app/dist/$($file.path)").Hash -ne $file.sha256) { throw $file.path }
 }
-$exe="$dir/Quisqueya.exe"
+$exe=(Get-Item -LiteralPath (Join-Path $dir "Quisqueya.exe")).FullName
 New-Item -ItemType Directory evidence | Out-Null
 "ZIP $hash commit $($build.commit) Windows $([Environment]::OSVersion.VersionString)" | Tee-Object evidence/environment.txt
 $rule="Quisqueya-offline-$([guid]::NewGuid())"
