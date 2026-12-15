@@ -9,6 +9,7 @@ const campaignArt = [
   'tanque','pasos','vecinos','museo','balanza','vortice','origen','yai','yucayeque','isla-cave','isla-mangle','isla-storm',
   'batey','bg_batey','generaciones',...sceneryPlan.map(([name])=>name),
   'terrain','ledges','era-icons','objetos','destellos','cornisas','bg_hills','armas',
+  'higuero','oro','remera',
 ];
 export default defineConfig({
   base: './',
