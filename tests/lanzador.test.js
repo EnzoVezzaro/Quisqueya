@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {chapters} from '../src/libro.js';
 import {campaign} from '../src/siglos.js';
 import {create,update} from '../src/conuco.js';
+import {explosive} from '../src/pasos.js';
 
 const stages=campaign(chapters);
 
@@ -29,7 +30,7 @@ function duel(step){
     update(g,1/60,held,new Set(),e=>events.push(e));
     if(events.includes('aim')&&aimAt===null)aimAt=tick;
     if(q.toss&&tossAt===null)tossAt=tick;
-    if(events.includes('thud'))break;
+    if(events.includes('blast'))break;
   }
   return {g,aimAt,tossAt,target,q,events};
 }
@@ -40,6 +41,21 @@ test('El lanzador avisa antes, marca donde cae y se esquiva caminando',()=>{
   assert.ok(Math.abs(still.target-still.g.p.x-9)<4,'apunta a donde estabas');
   assert.equal(still.g.health,4,'quedarse quieto cuesta un corazón');
   const moved=duel(true);
-  assert.ok(moved.events.includes('thud'));
+  assert.ok(moved.events.includes('blast'));
   assert.equal(moved.g.health,5,'apartarse lo evita');
+});
+
+test('Solo lanzan personas, nunca barriles ni motos',()=>{
+  const people=new Set(['tribute','overseer','customs','rider','patrol','agent','broker','streamer']);
+  for(const [i,area] of stages.entries()){
+    const z=i+6,g=create(area,z);
+    for(const q of g.threats.filter(q=>q.pattern===3))
+      assert.ok(people.has(q.role),`${area.name[0]}: lanza un ${q.role}`);
+  }
+});
+
+test('Lo que se lanza es un explosivo real de su época',()=>{
+  // Hand grenades in the colonial forts; dynamite only after its 1867 patent.
+  for(let z=6;z<18;z++)assert.equal(explosive(z),'grenade');
+  for(let z=18;z<30;z++)assert.equal(explosive(z),'dynamite');
 });

@@ -1,4 +1,5 @@
 import {courier,letterStep} from './carta.js';
+import {follow} from './seguidor.js';
 import {shoreline,coastalTasks} from "./costa.js";
 import {guarded,arenaLedges} from "./guardian.js";
 import {watched,lampPlan} from "./vigilancia.js";
@@ -197,14 +198,14 @@ export function assembly(g,dt,k,emit,harm) {
 export function beginLink(g){
   const kind=g.zone<12?'escort':g.zone<19?'relay':g.zone<26?'letter':'verify';
   g.link={kind,seconds:7,clean:true,exposure:0};
-  g.trail=[];
+  g.trail=[];g.friend=null;
 }
 export function linkTick(g,k,dt){
   const a=g.link;
   if(a?.kind==='escort'){
     // Followers use the actual path, including jumps and ledge drops. A
-    // crumb is laid every few pixels of travel, not every frame, so when
-    // the player stops the follower stays about 40 px behind, in view.
+    // crumb is laid every few pixels of travel, not every frame; when the
+    // player stops, the follower settles on the ground behind (seguidor.js).
     const trail=g.trail??=[];
     const here={x:g.p.x+9,y:g.p.y+40,face:g.p.face,jump:!g.p.onGround,water:g.p.boat||g.p.swim};
     const last=trail[trail.length-1];
@@ -212,6 +213,7 @@ export function linkTick(g,k,dt){
     if(trail.moving)trail.push(here);
     else last.face=here.face;
     if(trail.length>14)trail.shift();
+    g.friend=follow(g.friend,here,trail,dt);
   }
   if(a?.kind==='letter')return letterStep(g,k,dt);
   if(!a||!a.clean)return;

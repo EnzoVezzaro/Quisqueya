@@ -2,8 +2,8 @@ import {artFile} from './artFiles.js';
 // Stamps are anchored on the ground. Small effects sit on their center pixel.
 import {drawArt} from './ancestralArt.js';
 import {bikeLights} from './vehiculos.js';
-import {rows} from './pasos.js';
-import {enemyGear} from './ataquesArt.js';
+import {rows,explosive} from './pasos.js';
+import {enemyGear,lashing} from './ataquesArt.js';
 let stamps,effects,memories,cast,gourd,gold,paddler;
 export async function loadStamps(){
   stamps=new Image();effects=new Image();
@@ -144,11 +144,12 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
     }
     if(q.role==='moto'&&!q.falling){
       motorcycle(c,ax,feet,q.facing,q.stride,!!t&&!q.stun&&q.pattern!==3&&!q.bracing);
-    }else if(q.bracing){
-      c.save();c.translate(ax,feet);c.scale(1,.92);
-      figure(c,row*4+frame,0,0,q.facing);c.restore();
-    }else figure(c,row*4+frame,ax,feet,q.facing);
-    if(since<.1){
+    }else if(!lashing(q)){
+      // Braced against the wind: the standing cel set a pixel back, never
+      // squashed, so the figure keeps its size.
+      figure(c,row*4+frame,ax-(q.bracing?q.facing||1:0),feet,q.facing);
+    }
+    if(since<.1&&!lashing(q)){
       c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.75;
       figure(c,row*4+frame,ax,feet,q.facing);c.restore();
     }
@@ -162,7 +163,8 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
       const max=Math.floor(z/6)+4;
       for(let i=0;i<max;i++)bead(c,ax+(i-(max-1)/2)*9,y-57,'#d0543a',i<q.hp);
       if(q.pulse<.6)fx(c,14,2,ax,y-72,48);
-    }else if(!watching){
+    }else if(!watching&&!q.bracing&&!q.aiming&&!q.attack){
+      // The alarm marker drawn by the scene replaces this one.
       const top=row===rows.ratero?46:[41,36,35,51][row-8]??55;
       fx(c,15,1,ax,y-top);
     }
@@ -175,30 +177,89 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
   }
 }
 
-// The thrown bundle: overhead during the wind-up, then an arc with its
-// landing spot marked on the ground for the whole flight.
+// The thrown explosive: lifted overhead with its fuse lit during the
+// wind-up, then an arc with its landing spot marked for the whole flight,
+// and a real blast where it lands.
+const px=(c,color,x,y,w=1,h=1)=>{c.fillStyle=color;c.fillRect(Math.round(x),Math.round(y),w,h);};
+// Fuse spark: a flickering white-yellow point with a couple of embers.
+function spark(c,x,y,t){
+  const f=Math.floor((t||0)*24)%3;
+  px(c,'#fffbe0',x-1,y-1,2,2);
+  px(c,f?'#ffd34a':'#ff7a2e',x-2+f,y-3,1,1);
+  px(c,f===2?'#ff7a2e':'#ffd34a',x+1,y-2-f,1,1);
+}
+// Iron hand grenade with a wooden fuse plug, as kept in colonial forts.
+function grenade(c,x,y,turn,t){
+  c.save();c.translate(Math.round(x),Math.round(y));c.rotate(turn);
+  c.fillStyle='#0d0a12';c.beginPath();c.arc(0,0,7,0,Math.PI*2);c.fill();
+  c.fillStyle='#3a3742';c.beginPath();c.arc(0,0,6,0,Math.PI*2);c.fill();
+  c.fillStyle='#22202a';c.beginPath();c.arc(1,1,5,0,Math.PI*2);c.fill();
+  px(c,'#8f8a9c',-3,-4,2,2);px(c,'#c9c3d6',-3,-4,1,1);
+  px(c,'#0d0a12',-2,-10,4,4);px(c,'#8a5a2c',-1,-9,2,3);
+  px(c,'#6b4a2a',0,-12,1,2);
+  spark(c,0,-13,t);
+  c.restore();
+}
+// A stick of dynamite in red paper with a lit fuse.
+function dynamite(c,x,y,turn,t){
+  c.save();c.translate(Math.round(x),Math.round(y));c.rotate(turn);
+  px(c,'#1a0f1c',-4,-9,8,18);
+  px(c,'#c8281f',-3,-8,6,16);
+  px(c,'#e85a3c',-3,-8,2,16);
+  px(c,'#7d1712',2,-8,1,16);
+  px(c,'#e8d8b0',-3,-2,6,3);px(c,'#1a0f1c',-2,-1,4,1);
+  px(c,'#3a2a1a',0,-12,1,3);
+  spark(c,0,-13,t);
+  c.restore();
+}
+function charge(c,z,x,y,turn,t){
+  (explosive(z)==='dynamite'?dynamite:grenade)(c,x,y,turn,t);
+}
+// Blast over .6 s: white flash, a lumpy fireball that swells and burns
+// out, then rising smoke and flying debris. Pixel discs, like the art.
+function blast(c,x,y,u){
+  const disc=(cx,cy,r,color)=>{if(r<1)return;c.fillStyle=color;c.beginPath();c.arc(Math.round(cx),Math.round(cy),Math.round(r),0,Math.PI*2);c.fill();};
+  c.fillStyle='#1a0f1c88';c.fillRect(Math.round(x-14),Math.round(y-2),28,3);
+  const lobes=[[0,-10,1],[-9,-6,.7],[9,-7,.75],[-4,-18,.65],[6,-17,.6]];
+  if(u<.45){
+    const k=u/.45,size=(k<.35?k/.35:1-(k-.35)/.65*.7)*15;
+    for(const [lx,ly,s] of lobes)disc(x+lx*(.5+k),y+ly*(.5+k),size*s+2,k<.5?'#d8421f':'#8a2a1a');
+    for(const [lx,ly,s] of lobes)disc(x+lx*(.5+k),y+ly*(.5+k)-1,size*s,k<.45?'#ff9d2e':'#d8421f');
+    for(const [lx,ly,s] of lobes.slice(0,3))disc(x+lx*.5,y+ly*.5-2,size*s*.55,k<.3?'#ffe27a':'#ff7a2e');
+  }
+  if(u<.1)disc(x,y-10,8+u*80,'#fffbe0');
+  if(u>.12){
+    const k=(u-.12)/.88;
+    c.globalAlpha=Math.max(0,1-k*k);
+    for(let i=0;i<4;i++){
+      const sx=x+(i-1.5)*7*(1+k),sy=y-16-k*34-(i%2)*5;
+      disc(sx,sy,4+k*7,'#4a4250');disc(sx-1,sy-1,3+k*6,'#6e6676');
+    }
+    c.globalAlpha=1;
+  }
+  for(let i=0;i<8;i++){
+    const a=-Math.PI*(i+.5)/8,d=u*44;
+    px(c,i%2?'#1a0f1c':'#6b3d1f',x+Math.cos(a)*d,y-6+Math.sin(a)*d+u*u*70,2,2);
+  }
+}
 function tossArt(c,q,z,x,y,t,cam,ax,feet){
-  const kind=z>=18?9:2,size=z>=18?28:34;
   if(q.aiming&&!q.stun){
     const lift=Math.round(Math.min(1,(.7-(q.wind??.7))/.25)*8);
-    stamp(c,kind,ax,feet-50-lift,size);
+    charge(c,z,ax,feet-58-lift,0,t);
   }
   const a=q.toss;
   if(a){
     const u=Math.min(1,a.t/a.dur),mx=Math.round(a.x1-cam),grow=10+u*14;
-    // Shadow grows as the bundle falls; the ring flashes in the last third.
+    // Shadow grows as the charge falls; the ring flashes in the last third.
     c.fillStyle='#0a0c2370';
     c.beginPath();c.ellipse(mx,feet,grow,3+u*3,0,0,Math.PI*2);c.fill();
     c.strokeStyle=u>.66&&Math.floor(t*14)%2?'#ffe08a':'#ff5b4f';c.lineWidth=2;
     c.beginPath();c.ellipse(mx,feet,26,6,0,0,Math.PI*2);c.stroke();
     c.fillStyle=c.strokeStyle;
     for(const d of [-1,1])c.fillRect(mx+d*30-(d>0?0:3),feet-1,3,2);
-    c.save();c.translate(Math.round(a.x-cam),Math.round(a.y));
-    c.rotate(t?u*Math.PI*2*Math.sign(a.x1-a.x0||1):0);
-    stamp(c,kind,0,size/2,size);
-    c.restore();
+    charge(c,z,a.x-cam,a.y,t?u*Math.PI*3*Math.sign(a.x1-a.x0||1):0,t);
   }
-  if(q.landed&&t&&t-q.landed.at<.3)fx(c,10,Math.floor((t-q.landed.at)*24),q.landed.x-cam,feet-12,44);
+  if(q.landed&&t&&t-q.landed.at<.6)blast(c,q.landed.x-cam,feet,(t-q.landed.at)/.6);
 }
 
 // Catalog IDs are stable across game saves and museum pages.

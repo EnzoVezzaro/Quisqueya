@@ -1000,8 +1000,8 @@ function scene(s) {
   effects(c,g,cam,s.reduced);
   let passenger=0,rider=null;
   if(g.link?.kind==='escort'){
-    const friend=g.trail?.[0]&&{...g.trail[0],still:!g.trail.moving};
-    if(friend && Math.abs(friend.x-p.x-9)>14){
+    const friend=g.friend;
+    if(friend){
       const water=z===6?surface(g.area,friend.x):Infinity;
       if(friend.y>=water-5){
         const x=friend.x-cam,y=water-5+2*Math.sin(anim*5);

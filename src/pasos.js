@@ -33,6 +33,12 @@ export const rows={
   parrot:8,barrel:9,paper:10,moto:11,ratero:18
 };
 
+// What a thrower lobs: an iron hand grenade with a fuse, as kept in the
+// colonial forts, until dynamite (patented 1867) from the 1865 chapter on.
+export const explosive=zone=>zone>=18?'dynamite':'grenade';
+// Barrels, papers, birds and motorcycles have no hands to throw with.
+const objects=new Set(['barrel','paper','parrot','moto','ratero']);
+
 // The chapter's lead role also leads its closing encounter.
 export const leadRole=zone=>encounters[zone-6][0];
 
@@ -53,7 +59,7 @@ export function assignCast(threats,zone){
       // From 1930 the leaper is a street thief vaulting with a stolen bag.
       q.role=zone>=21?'ratero':'parrot';
     }else{
-      q.role=watch||count%2===0?lead:other;
+      q.role=watch||count%2===0||q.pattern===3&&objects.has(other)?lead:other;
       if(count===0)q.line=[es,en];
       count++;
     }

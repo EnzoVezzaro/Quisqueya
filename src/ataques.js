@@ -42,7 +42,7 @@ export function enemyAttack(g,q,dt,x,feet,emit,harm){
     // A guard chasing a seen courier keeps chasing; attacks are for patrols.
     if(q.cool>0||q.alert>0||q.returning||Math.abs(feet-q.floor)>40||!inRange(s,ahead))return false;
     q.attack={kind:s.kind,t:0,dir:Math.sign(ahead)||q.facing,phase:'wind',wind:s.wind*pace[d]};
-    q.facing=q.attack.dir;q.aiming=true;
+    q.facing=q.attack.dir;q.aiming=true;q.bracing=false;
     emit('aim');
     return true;
   }
@@ -59,7 +59,9 @@ export function enemyAttack(g,q,dt,x,feet,emit,harm){
     if(a.t>=active[a.kind]){a.phase='recover';a.t=0;}
     return true;
   }
-  if(a.t>=.32){q.attack=null;q.cool=s.cool*pace[d];}
+  // The patrol clock kept running during the attack: walk back to it
+  // instead of snapping across the street.
+  if(a.t>=.32){q.attack=null;q.cool=s.cool*pace[d];q.returning=true;}
   return !!q.attack;
 }
 
@@ -75,15 +77,17 @@ function start(g,q,a,s,x,emit){
   }else emit(a.kind==='flash'?'flash':'swing');
 }
 
-function strike(g,q,a,s,dt,x,feet,harm){
+function strike(g,q,a,s,dt,x,feet,harm,emit=()=>{}){
   const qx=q.x+q.offset,ahead=(x-qx)*a.dir,low=feet>q.floor-8&&feet<q.floor+10;
   switch(a.kind){
     case 'slash':
       if(ahead>-6&&ahead<s.reach&&feet>q.floor-52&&feet<q.floor+10)harm(qx);
       break;
     case 'whip':
-      // The lash cracks along the ground: jump it.
-      if(ahead>8&&ahead<s.reach&&feet>q.floor-26&&feet<q.floor+10)harm(qx);
+      // The lash cracks along the ground: jump it. It reaches only as far
+      // as the tip has travelled, and snaps once it is fully out.
+      if(a.t>=.12&&!a.cracked){a.cracked=true;emit('lash');}
+      if(ahead>8&&ahead<s.reach*Math.min(1,Math.max(0,(a.t-.03)/.1))&&feet>q.floor-26&&feet<q.floor+10)harm(qx);
       break;
     case 'lunge':{
       const step=a.dir*s.reach/active.lunge*dt;

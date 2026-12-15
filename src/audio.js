@@ -179,6 +179,7 @@ export const sfx = {
   bossDie: () => [196, 165, 131, 98, 65].forEach((f, i) => tone(f, 0.3, { type: 'sawtooth', vol: 0.08, at: ctx && ctx.currentTime + i * 0.18 })),
   pause: () => tone(660, 0.08, { vol: 0.05 }),
   select: () => tone(880, 0.08, { vol: 0.05, slide: 1320 }),
+  lash: () => { noise(0.05, { vol: 0.26, freq: 3200, type: 'highpass' }); noise(0.16, { vol: 0.08, freq: 1400, type: 'bandpass', q: 2 }); tone(2400, 0.04, { type: 'square', vol: 0.04, slide: 900 }); },
   swing: () => noise(0.12, { vol: 0.09, freq: 1700, type: 'bandpass', q: 1.4 }),
   gunshot: () => { noise(0.18, { vol: 0.2, freq: 900, type: 'lowpass' }); tone(140, 0.12, { type: 'square', vol: 0.07, slide: 50 }); },
   bowshot: () => tone(220, 0.14, { type: 'triangle', vol: 0.09, slide: 520 }),

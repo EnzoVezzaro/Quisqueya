@@ -98,3 +98,28 @@ test('El ratero salta de borde a borde del hoyo sin flotar sobre el vacío',()=>
   }
   assert.ok(checked>0,'hay rateros en hoyos');
 });
+
+test('Tras atacar, la patrulla vuelve caminando: no se teletransporta',()=>{
+  for(const pattern of [0,1]){
+    const {g,q,x,feet}=duel(9,'overseer',70);
+    q.pattern=pattern;
+    let time=3.1,last=null,jump=0;
+    for(let i=0;i<60*8;i++){
+      time+=1/60;
+      // The player walks away after the first lash, so the patrol resumes.
+      const px=i<60*1.5?x:x+900;
+      if(!enemyAttack(g,q,1/60,px,feet,quiet,quiet))patrol(q,time,9,px,1/60,g);
+      if(last!==null)jump=Math.max(jump,Math.abs(q.offset-last));
+      last=q.offset;
+    }
+    assert.ok(jump<8,`pattern ${pattern}: offset jumped ${jump.toFixed(1)} px in one frame`);
+  }
+});
+
+test('Al preparar un ataque deja de agacharse',()=>{
+  const {g,q,x,feet}=duel(9,'overseer',70);
+  q.bracing=true;
+  enemyAttack(g,q,1/60,x,feet,quiet,quiet);
+  assert.equal(q.attack?.phase,'wind');
+  assert.equal(q.bracing,false);
+});

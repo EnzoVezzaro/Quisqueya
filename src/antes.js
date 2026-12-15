@@ -479,6 +479,7 @@ function event(kind){
     case 'fall':sfx.die();break;
     case 'aim':sfx.throw();break;
     case 'thud':sfx.impact();break;
+    case 'blast':sfx.boom();break;
     case 'stolen':sfx.hit();say('¡El ratero se llevó tu ámbar! · Atrápalo','The thief took your amber! · Catch him',1.6);break;
     case 'recover':sfx.heal();say('Ámbar recuperado +1','Amber recovered +1',1.2);save();break;
     case 'clang':sfx.clang();say('Armadura · golpe absorbido','Armour · hit absorbed',1);break;

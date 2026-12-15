@@ -109,7 +109,7 @@ function plan(name,b,g,end){
     // The collector's tribute in gold rains into marked lanes.
     case 'coins':[px,px-96,px+96,px-192].slice(0,3).forEach((x,i)=>drop(i*.2,x,'coin'));break;
     // The overseer's whip cracks low along the yard, twice.
-    case 'whip':for(let i=0;i<2;i++)roll(i*.7,'crack',16,14,430);break;
+    case 'whip':for(let i=0;i<2;i++)roll(i*.7+.12,'crack',16,14,430);break;
     // The inspector's wax seal stamps down where the player stands.
     case 'seal':for(let i=0;i<2;i++)list.push({kind:'drop',look:'seal',delay:i*.7,aim:true,y:-30,vy:460*speed,answer:'move'});break;
     // The militia boss's riders hurl lances from the hill.
@@ -220,6 +220,7 @@ export function guardianStep(g,dt,emit,harm,keys){
     for(const h of b.pending.filter(h=>h.delay<=b.age)){
       if(h.look==='dust'){b.stompAt=b.age;emit('guardStomp');}
       if(h.look==='hat')emit('hatCast');
+      if(h.look==='crack')emit('lash');
       if(h.look==='letter')emit('paper');
       if(h.aim)h.x=Math.max(end-580,Math.min(end-180,px));
       if(h.kind==='roll'||h.kind==='shot')h.x=b.x-20;

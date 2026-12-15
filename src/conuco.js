@@ -97,7 +97,7 @@ function lob(g,q,dt,x,feet,dx,emit,harm,stunned=false){
     a.y=a.y0+(q.floor-a.y0)*u-150*4*u*(1-u);
     if(u>=1){
       if(Math.abs(x-a.x1)<26&&feet>q.floor-34)harm(a.x1);
-      q.toss=null;q.landed={x:a.x1,at:g.clock};emit('thud');
+      q.toss=null;q.landed={x:a.x1,at:g.clock};emit('blast');
     }
   }
   if(dx>320||q.toss||stunned){q.aiming=false;return;}
@@ -149,7 +149,7 @@ export function update(g,dt,k,e,emit) {
     g.respawn=Math.max(0,g.respawn-dt);
     if(g.respawn<=0) {
       g.echoEnds=[];
-      g.p=traveller(g.start);g.safe=null;if(g.blaze)g.blaze.embers=[];g.trail=[];g.council=null;g.power=0;g.cast=null;g.swing=null;g.blasts=[];g.shots=[];g.afterimages=[];g.health=maxHP(g);g.armor=armorPoints(g.gear,g.zone);g.wave=null;g.boss=null;g.storm=0;g.scales=null;g.guardian=null;
+      g.p=traveller(g.start);g.safe=null;if(g.blaze)g.blaze.embers=[];g.trail=[];g.friend=null;g.council=null;g.power=0;g.cast=null;g.swing=null;g.blasts=[];g.shots=[];g.afterimages=[];g.health=maxHP(g);g.armor=armorPoints(g.gear,g.zone);g.wave=null;g.boss=null;g.storm=0;g.scales=null;g.guardian=null;
       for(const boat of g.boats){boat.x=boat.home;boat.face=1;}
       g.canoe=closestBoat(g.boats,g.start.x+9);
     }
@@ -242,7 +242,7 @@ export function update(g,dt,k,e,emit) {
       q.stun=Math.max(0,q.stun-dt);
       if(z>=6)flyBolt(g,q,dt,x,p,harm);
       // A hit during the wind-up breaks the attack.
-      if(q.stun>0){q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
+      if(q.stun>0){if(q.attack)q.returning=true;q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
       if(z<6)q.offset=24*Math.sin(g.clock*2+q.x);
       else if(!enemyAttack(g,q,dt,x,feet,emit,harm))patrol(q,g.clock,z,x,dt,g);
       if(z>=6 && q.elite && dx<280){
@@ -350,7 +350,7 @@ export function update(g,dt,k,e,emit) {
     if(g.link?.kind==='escort')g.link.clean=false;
     const edge=g.safe??g.start;
     g.afterimages=[];Object.assign(p,{x:edge.x,y:edge.y,vx:0,vy:0,dash:0,runHold:0,sprint:0,wake:0,prime:false,charging:false,inv:1.5,hurt:0});
-    g.trail=[];g.flash=.17;
+    g.trail=[];g.friend=null;g.flash=.17;
     emit('pit');
     if(g.health>0)return;
   }

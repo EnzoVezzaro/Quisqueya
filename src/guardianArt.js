@@ -3,7 +3,7 @@ import {fx,loop,stamp,figure,bead,motorcycle} from './estampas.js';
 import {rows} from './pasos.js';
 import {guarded,needed} from './guardian.js';
 import {drawWeapon} from './armas.js';
-import {enemyGear} from './ataquesArt.js';
+import {enemyGear,lashing} from './ataquesArt.js';
 import {styles} from './ataques.js';
 
 // The leader and every prop come from the approved era cast (pasos.png) and
@@ -11,6 +11,13 @@ import {styles} from './ataques.js';
 const red='#ff5b4f',teal='#4ff7e0';
 const floor=320;
 const SCALE=1;
+// The overseer lashes twice, .7 s apart: lash, recover, quick re-wind, lash.
+function lashCycle(age){
+  const k=age<.7?age:age-.7;
+  if(k<.18)return {kind:'whip',phase:'strike',t:k,wind:.2};
+  if(k<.5||age>=.7)return {kind:'whip',phase:'recover',t:k-.18,wind:.2};
+  return {kind:'whip',phase:'wind',t:k-.5,wind:.2};
+}
 
 function lane(c,x,t){
   c.fillStyle='#ff4a3c30';c.fillRect(x-22,40,44,280);
@@ -147,17 +154,18 @@ export function guardianArt(c,g,cam,t,reduced){
     const jitter=b.flash>0&&!reduced?Math.round(3*Math.sin(b.flash*70)):0;
     const knock=(state==='open'?3:0)+Math.round((b.knock||0)*40);
     if(state==='open'&&Math.floor(t*8)%2){c.save();c.shadowColor=teal;c.shadowBlur=10;}
+    const kind=styles[b.role]?.kind;
+    const attack=!kind?null:state==='warn'?{kind,phase:'wind',t:b.age,wind:b.windup||1}:state==='attack'?(kind==='whip'?lashCycle(b.age):{kind,phase:'strike',t:Math.min(b.age,.15),wind:1}):null;
+    const lash=!posed&&lashing({role:b.role,attack});
     if(posed)guardPose(c,b,x+jitter+knock,floor);
-    else figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);
+    else if(!lash)figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);
     if(state==='open'&&Math.floor(t*8)%2)c.restore();
-    if(b.flash>.08&&!posed){
+    if(b.flash>.08&&!posed&&!lash){
       c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.7;
       figure(c,row*4+frame,x+jitter+knock,floor,b.face,SCALE);c.restore();
     }
     // The leader carries the role's period weapon and raises it on the tell.
     if(!posed&&styles[b.role]){
-      const kind=styles[b.role].kind;
-      const attack=state==='warn'?{kind,phase:'wind',t:b.age,wind:b.windup||1}:state==='attack'?{kind,phase:'strike',t:Math.min(b.age,.15),wind:1}:null;
       enemyGear(c,{role:b.role,facing:b.face,attack,floor},x+jitter+knock,floor,reduced?0:t,cam);
     }
     if(b.glance){
