@@ -1,7 +1,7 @@
 # Quisqueya · Créditos / Credits
 
-Edición de prueba gratuita para Windows x64. Conserva todos los archivos y avisos juntos.
-Free Windows x64 test edition. Keep the whole folder and its notices together.
+Edición de prueba gratuita para Windows x64, macOS y Linux x64. Conserva todos los archivos y avisos juntos.
+Free Windows x64, macOS and Linux x64 test edition. Keep the whole folder and its notices together.
 
 * Electron 45.7.0, MIT. See LICENSE and LICENSES.chromium.html for Electron,
   Chromium and bundled component notices, including media libraries.
@@ -19,7 +19,7 @@ Free Windows x64 test edition. Keep the whole folder and its notices together.
   https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
   Only the resulting audio is included. No model weights or synthesis engine.
 * Catálogo, créditos y referencias / Catalog, credits and references
-  https://github.com/EnzoVezzaro/Quisqueya/blob/v0.5.0-alpha.1/MUSEO.md
+  https://github.com/EnzoVezzaro/Quisqueya/blob/v0.5.0-alpha.2/MUSEO.md
 
 Las licencias de componentes no otorgan una licencia abierta sobre el juego.
 Component licenses do not grant an open license to the game.

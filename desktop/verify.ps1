@@ -18,7 +18,7 @@ try {
   New-NetFirewallRule -Name $rule -DisplayName $rule -Direction Outbound -Program $exe -Profile Any -Action Block | Out-Null
   if ((Get-NetFirewallProfile | Where-Object { -not $_.Enabled })) { throw 'Firewall disabled' }
   Get-NetFirewallRule -Name $rule | Select-Object Name,Enabled,Direction,Action | Out-File evidence/firewall.txt
-  node desktop/windows.mjs $exe
+  node desktop/drive.mjs $exe
 } finally {
   Remove-NetFirewallRule -Name $rule -ErrorAction SilentlyContinue
 }

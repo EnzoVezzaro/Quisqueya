@@ -1,4 +1,6 @@
-// Windows runner only. Drive the extracted production window through Chromium.
+// Drive the extracted production window through Chromium over the DevTools
+// protocol. Runs on every desktop platform; the caller passes the executable
+// and any runtime flags it needs (for example --no-sandbox under CI Linux).
 // This file and all test instrumentation stay outside the distributable.
 import {spawn} from 'node:child_process';
 import {once} from 'node:events';
@@ -8,7 +10,7 @@ import {setTimeout as sleep} from 'node:timers/promises';
 import assert from 'node:assert/strict';
 import {runKeys} from '../tests/recorrido.js';
 
-const exe=process.argv[2],profile=dirname(exe)+'-profile';
+const exe=process.argv[2],extra=process.argv.slice(3),profile=dirname(exe)+'-profile';
 const log=value=>{
   console.log(value);
   appendFileSync('evidence/result.jsonl',JSON.stringify(value)+'\n');
@@ -25,7 +27,7 @@ async function wait(fn,label,ms=15000){
 
 async function launch(attempt,play){
   const port=9441+attempt;
-  const child=spawn(exe,['--user-data-dir='+profile,'--remote-debugging-port='+port],
+  const child=spawn(exe,['--user-data-dir='+profile,'--remote-debugging-port='+port,...extra],
     {cwd:dirname(exe),stdio:'inherit'});
   const finished=once(child,'exit');
   let socket,send,capture;
@@ -169,7 +171,7 @@ await launch(1,async({js,tap,see,capture,save})=>{
     if(lang==='en'){await tap('l');await see('ISLAND MUSEUM');}
     await js('window.clip=null');
     await tap('e');
-    await wait(()=>js(`clip && clip.currentSrc.endsWith('/guia/${lang}0.mp3') && !clip.paused && clip.currentTime>.3`),'audio '+lang);
+    await wait(()=>js(`clip && clip.currentSrc.endsWith('/voz/${lang}/museo-0.mp3') && !clip.paused && clip.currentTime>.3`),'audio '+lang);
     const audio=await js(`(async()=>{
       const url=clip.currentSrc;
       const buffer=await (new OfflineAudioContext(1,1,22050)).decodeAudioData(await (await fetch(url)).arrayBuffer());
