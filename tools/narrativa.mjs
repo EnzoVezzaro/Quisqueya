@@ -162,7 +162,7 @@ function audio(){
     generatedBy:'tools/narrativa.mjs',
     status:'Voz sintética provisional (Kokoro-82M, Apache-2.0) generada con tools/voces.mjs. Se sustituirá por intérpretes dominicanos (CHARACTER_VOICE_DIRECTION.md).',
     format:{container:'mp3',codec:'mp3',sampleRate:24000,channels:1,bitRate:'48k',loudness:'-16 LUFS integrated, -1.5 dBTP',path:'public/voz/{lang}/{id}.mp3'},
-    lines:script.flatMap(l=>['es','en'].map((lang,i)=>({id:l.id,lang,voice:l.who,kokoro:casting(l.who,i).voice,file:`public/voz/${lang}/${l.id}.mp3`,
+    lines:script.flatMap(l=>['es','en'].map((lang,i)=>({id:l.id,lang,voice:l.voice??l.who,kokoro:casting(l.voice??l.who,i).voice,file:`public/voz/${lang}/${l.id}.mp3`,
       seconds:lengths[lang][l.id]??null,estimatedSeconds:seconds(l,i),status:lengths[lang][l.id]?'sintética':'sin generar',performer:null,synthetic:true})))
   };
 }

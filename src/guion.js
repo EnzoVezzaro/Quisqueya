@@ -11,7 +11,7 @@
 import {stories} from './relato.js';
 import {voices} from './conuco.js';
 import {dialogue} from './legado.js';
-import {eraCast} from './generaciones.js';
+import {eraCast,neighborCast} from './generaciones.js';
 import {leadRole} from './pasos.js';
 
 export const P={cinematic:100,story:90,character:80,discovery:70,environment:60,optional:40,ambient:20};
@@ -41,6 +41,12 @@ export const actOf=z=>[...acts].reverse().find(a=>z>=a.from);
 export const opensAct=z=>acts.some(a=>a.from===z&&z>0);
 
 const lines=[];
+// The neighbor who speaks in zone z: label by the drawn person's gender,
+// voice by gender and age (VOICE_REGISTRY.json profiles).
+export function neighborOf(z){
+  const c=neighborCast[z],who=c.toLowerCase()==='f'?'vecina':'vecino';
+  return {who,voice:c===c.toUpperCase()?who+'.mayor':who};
+}
 function line(id,who,priority,on,es,en,extra={}){
   const l={id,who,priority,on,es,en,kind:'ficcion',...extra};
   lines.push(l);return l;
@@ -178,7 +184,10 @@ memoria('c01.calma',P.discovery,'BOSS_DEFEATED',
   {zone:5,kind:'lectura'});
 
 // Neighbors speak to Yaí at the start of each area of chapter I.
-voices.forEach(([es,en],z)=>line('c01.vecina.'+z,'vecina',P.character,'HISTORICAL_CHARACTER_MET',es,en,{zone:z}));
+voices.forEach(([es,en],z)=>{
+  const {who,voice}=neighborOf(z);
+  line('c01.vecina.'+z,who,P.character,'HISTORICAL_CHARACTER_MET',es,en,{zone:z,voice});
+});
 
 // Chapter I closes on the coast. Act II opens with the sails.
 line('c01.cierre.velas','Yaí',P.cinematic,'CHAPTER_COMPLETED',
@@ -376,7 +385,8 @@ for(let z=6;z<30;z++){
   const story=stories[z-5],who=eraCast[z],c='c'+num(z);
   line(c+'.inicio',who,P.character,'CHAPTER_STARTED',...story.opening,{zone:z});
   const [es,en,kind]=neighbors[z]||[...dialogue(z),null];
-  line(c+'.vecino',kind||'vecino',P.character,'HISTORICAL_CHARACTER_MET',es,en,{zone:z});
+  const neighbor=kind?{who:kind,voice:kind}:neighborOf(z);
+  line(c+'.vecino',neighbor.who,P.character,'HISTORICAL_CHARACTER_MET',es,en,{zone:z,voice:neighbor.voice});
   const [find,pause,end]=chapters[z];
   memoria(c+'.hallazgo',P.discovery,'HISTORICAL_ARTIFACT_FOUND',find[0],find[1],{zone:z,src:find[2]||undefined,kind:find[3]||'hecho'});
   memoria(c+'.descanso',P.optional,'SAFE_ZONE_ENTERED',pause[0],pause[1],{zone:z,src:pause[2]||undefined,kind:pause[3]||'hecho'});

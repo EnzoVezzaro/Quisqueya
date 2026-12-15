@@ -40,15 +40,17 @@ if(models==='--check'){
       for(const [n,j] of todo.entries()){
         mkdirSync('public/voz/'+j.lang,{recursive:true});
         const tmp=j.file+'.tmp.mp3';
+        // pitch: semitones, shifted with the formants (asetrate) to separate voices.
+        const shift=j.pitch?`asetrate=${Math.round(24000*2**(j.pitch/12))},aresample=24000,atempo=${(2**(-j.pitch/12)).toFixed(5)},`:'';
         execFileSync('ffmpeg',['-loglevel','error','-y','-i',input[n].out,
-          '-af','silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=9',
+          '-af',shift+'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=9',
           '-ac','1','-ar','24000','-b:a','48k',tmp]);
         const seconds=+execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',tmp]);
         if(!(seconds>0))throw Error(j.file);
         writeFileSync('voice-masters/'+j.key+'.wav',readFileSync(input[n].out));
         renameSync(tmp,j.file);
         lengths[j.lang][j.id]=+seconds.toFixed(2);
-        records[j.file]={key:j.key,sha256:sha(readFileSync(j.file)),seconds:lengths[j.lang][j.id],who:j.who,voice:j.voice,chapter:j.chapter};
+        records[j.file]={key:j.key,sha256:sha(readFileSync(j.file)),seconds:lengths[j.lang][j.id],who:j.who,cast:j.cast,voice:j.voice,pitch:j.pitch||undefined,chapter:j.chapter};
       }
     }
   }finally{rmSync(work,{recursive:true,force:true});}

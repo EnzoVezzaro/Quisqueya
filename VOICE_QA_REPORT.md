@@ -9,6 +9,13 @@
 - En el conuco, la voz de la vecina permaneció en 0,72 s durante la pausa, avanzó a 1,22 s al continuar y reinició en inglés al cambiar de idioma. Se comprobó la lectura de la primera página del museo, el ajuste de personajes al 90 % con narración al 100 %, la llegada, el relevo V–VI y la asamblea de 2026.
 - La prueba de fichero ausente simula un error del reproductor. La comprobación de mezcla usa controles y estado del reproductor, sin escucha acústica.
 
+## Género y reparto (diciembre de 2026)
+
+- 13 vecinos tenían voz y rótulo del género contrario a la persona dibujada: las zonas 0 y 3 del capítulo I (hombres con «vecina») y los capítulos III, IV, VI, IX, XIV, XVI, XVIII, XX, XXI, XXIII y XXV (mujeres con «vecino»). Ahora el género sale del arte.
+- Antes, las 10 protagonistas compartían ef_dora y los 5 protagonistas em_santa. Ahora cada uno tiene mezcla propia. Se regeneraron 154 clips de personaje; el narrador y el museo no cambiaron.
+- `tools/voz-genero.py`: 538 clips, 0 fuera de rango. `tests/voces-genero.test.js` liga cada vecino al género dibujado y cada perfil al género del hablante.
+- Con Whisper tiny, una frase de prueba por perfil se transcribió con error de palabras entre 0 y 0,2; los fallos fueron homófonos (velas/belas, sails/sales) y una elisión. No sustituye la escucha humana.
+
 ## Criterios de dirección
 
 [Writing Bastion](https://www.supergiantgames.com/blog/in-depth-writing-bastion/) orienta la decisión de reservar la narración contextual para información que añade algo a la acción. El [sistema de diálogo de Firewatch](https://www.gdcvault.com/play/1024415/Do-You-Copy-Dialog-System) y [la charla de Smith y Worch](https://www.gdcvault.com/play/1012647/What-Happened-Here-Environmental-Storytelling) sirven de referencia para caducar conversaciones al alejarse y recuperar la mesa de la asamblea en el final. Se tomó [XAG 104](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104) como referencia para mantener hablante y subtítulo al silenciar. No se certificó conformidad.

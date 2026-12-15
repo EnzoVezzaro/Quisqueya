@@ -148,7 +148,7 @@ Cuando llegaba el temporal, la aldea se protegía unida.
 **LA MEMORIA** · `c01.calma` · Interpretación · BOSS_DEFEATED · P70 · por cotejar  
 Pasó el temporal. Ninguna familia lo habría aguantado sola.
 
-**VECINA** · `c01.vecina.0` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINO** · `c01.vecina.0` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Ayer perdimos la cosecha del río. Yaí, ¿me ayudas a plantar la próxima?
 
 **VECINA** · `c01.vecina.1` · Ficción · HISTORICAL_CHARACTER_MET · P80  
@@ -157,7 +157,7 @@ Jugamos hasta que baje el sol. Si alcanzas las seis pelotas, te enseño el paso 
 **VECINA** · `c01.vecina.2` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 El agua está turbia. Pesquemos solo lo que hace falta para la cena.
 
-**VECINA** · `c01.vecina.3` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINO** · `c01.vecina.3` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Cuando llueve, el agua tapa el sendero. Busca los ecos de las piedras que lo marcan.
 
 **VECINA** · `c01.vecina.4` · Ficción · HISTORICAL_CHARACTER_MET · P80  
@@ -226,7 +226,7 @@ Tengo que avisar a las familias. Por las lomas puedo recoger ámbar. Por la bah�
 **AROA** · `c03.inicio` · Ficción · CHAPTER_STARTED · P80  
 Mi madre me enseñó a leer las piedras. Hoy me toca marcar el paso para las familias.
 
-**VECINO** · `c03.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c03.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Hoy dormimos en el monte. Deja una señal donde cambia el camino.
 
 **LA MEMORIA** · `c03.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -255,7 +255,7 @@ Caía un cobrador y llegaba otro. El sistema se fue desgastando con las familias
 **INÉS** · `c04.inicio` · Ficción · CHAPTER_STARTED · P80  
 Mi hermana salió del ingenio. Bordé su nombre para poder preguntar por ella sin hablar.
 
-**VECINO** · `c04.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c04.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Cuidado con el mayoral. Si alguien pregunta, solo estamos remendando.
 
 **LA MEMORIA** · `c04.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -306,7 +306,7 @@ _Cassá · Historia de la RD_
 **CATALINA** · `c06.inicio` · Ficción · CHAPTER_STARTED · P80  
 La carta de navegación termina aquí. Pero mi familia recuerda otra entrada a la bahía.
 
-**VECINO** · `c06.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c06.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Los barcos franceses ya no se esconden. Fondean donde antes solo pescábamos.
 
 **LA MEMORIA** · `c06.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -381,7 +381,7 @@ _Moya Pons · Manual de historia dominicana_
 **JACINTO** · `c09.inicio` · Ficción · CHAPTER_STARTED · P80  
 Ayer pasé con este permiso. Hoy me exigen otro sello. ¿Quién manda en el puerto?
 
-**VECINO** · `c09.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c09.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Tres banderas en mi vida y ni un camino nuevo. A ver qué sello piden hoy.
 
 **LA MEMORIA** · `c09.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -501,7 +501,7 @@ _Cassá · Historia de la RD_
 **JULIÁN** · `c14.inicio` · Ficción · CHAPTER_STARTED · P80  
 Traigo un recibo del puerto. Si encuentro el libro de aduanas, podré seguir el dinero.
 
-**VECINO** · `c14.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c14.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Lo cobraron en el puerto. Busca quién recibió el dinero.
 
 **LA MEMORIA** · `c14.hallazgo` · Interpretación · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -553,7 +553,7 @@ Ninguna patrulla podía vigilar todos los caminos. Las cartas siguieron llegando
 **ANA** · `c16.inicio` · Ficción · CHAPTER_STARTED · P80  
 Cerraron el salón. Conozco un patio donde todavía cabe el barrio entero.
 
-**VECINO** · `c16.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c16.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Dicen que la reunión se suspende. Yo digo que se muda.
 
 **LA MEMORIA** · `c16.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -605,7 +605,7 @@ Los calieses contaban con que cada persona se sintiera sola. Una red de vecinos 
 **BERTO** · `c18.inicio` · Ficción · CHAPTER_STARTED · P80  
 Me faltan letras para armar la imprenta. Quiero que el barrio lea todas las propuestas.
 
-**VECINO** · `c18.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c18.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Ya podemos imprimir las propuestas. Reparte también las que no te gustan.
 
 **LA MEMORIA** · `c18.hallazgo` · Interpretación · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -651,7 +651,7 @@ _Metz · Country Studies_
 **ELENA** · `c20.inicio` · Ficción · CHAPTER_STARTED · P80  
 Al diario le falta una página. Tengo que encontrar el original para saber qué quitaron.
 
-**VECINO** · `c20.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c20.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 El periódico salió sin la última página. Tengo una copia.
 
 **LA MEMORIA** · `c20.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -674,7 +674,7 @@ _Metz · Country Studies_
 **ELENA** · `c21.inicio` · Ficción · CHAPTER_STARTED · P80  
 Dos actas de una misma mesa, y medio mundo mirando. Antes de salir al aire, voy a cotejar cada cifra.
 
-**VECINO** · `c21.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c21.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Yo fui testigo en esa mesa. Lo que firmé no es lo que dice el acta de arriba.
 
 **LA MEMORIA** · `c21.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -726,7 +726,7 @@ _NYU Law · Deportado, dominicano y humano_
 **LUZ** · `c23.inicio` · Ficción · CHAPTER_STARTED · P80  
 Traigo una carpeta a la marcha. Ayúdame a comparar lo contratado con lo que se pagó.
 
-**VECINO** · `c23.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c23.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 Vine con mi pañuelo verde. ¿Y tú qué trajiste, papeles o consignas?
 
 **LA MEMORIA** · `c23.hallazgo` · Hecho · HISTORICAL_ARTIFACT_FOUND · P70 · por cotejar  
@@ -778,7 +778,7 @@ Apagar la pantalla no levanta el hospital. Da un minuto para pensar en él.
 **MAR** · `c25.inicio` · Ficción · CHAPTER_STARTED · P80  
 ¡Otra gala en vivo! Mientras el barrio mira la pantalla, voy a buscar las cuentas del hospital.
 
-**VECINO** · `c25.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
+**VECINA** · `c25.vecino` · Ficción · HISTORICAL_CHARACTER_MET · P80  
 ¡Ya empieza el show! Siéntate, que hoy regalan neveras.
 
 **LA MEMORIA** · `c25.hallazgo` · Ficción · HISTORICAL_ARTIFACT_FOUND · P70  
