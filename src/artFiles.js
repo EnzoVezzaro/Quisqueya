@@ -4,6 +4,9 @@
 // them from the PNG sources in public/assets, which stay the editable masters.
 export const backdrops=['batey','colonia','patria','mill','tower','llegada',
   'isla-cave','isla-mangle','isla-storm','origen'];
-export const sheets=['terrain','ledges','yai','yucayeque','vortice'];
-const webp=new Set([...backdrops,...sheets,...'armas balanza cornisas destellos era-icons generaciones museo objetos pasos vecinos'.split(' ')]);
+export const sheets=['terrain','ledges','yai','yucayeque','vortice','yai-poses'];
+const webp=new Set([...backdrops,...sheets,...'armas balanza cornisas destellos era-icons generaciones museo objetos pasos vecinos vestuario'.split(' ')]);
 export const artFile=name=>name+(name.startsWith('bg_')?'.jpg':webp.has(name)?'.webp':'.png');
+
+// The style gallery and release build must ship the same sprite sources.
+export const spriteSheets=['pasos','generaciones','vestuario','yai-poses','yai','yucayeque','vecinos','mayoral','objetos','museo','era-icons','armas','balanza','remera','higuero','oro','tanque','estallido','destellos'];

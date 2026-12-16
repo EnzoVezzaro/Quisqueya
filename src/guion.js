@@ -393,6 +393,50 @@ for(let z=6;z<30;z++){
   line(c+'.relevo',who,P.cinematic,'CHAPTER_COMPLETED',...story.bridge,{zone:z});
   if(end)memoria(c+'.cierre',P.cinematic,'CHAPTER_COMPLETED',end[0],end[1],{zone:z,src:end[2]||undefined,kind:end[3]||'hecho'});
 }
+// Hemp (Cannabis sativa) came with the Spanish ships. One short note in each
+// chapter where De Cannabis Antillarum (2026) documents it on this island,
+// placed off the main beats. Checked as claims H01–H10 in HISTORICAL_CLAIMS.json.
+const hemp=(id,zone,at,es,en,src)=>here(id,zone,at,P.environment,es,en,{src,review:'cotejado'});
+hemp('c02.tributo.canamo',6,[62,74],
+  'En Jaragua, Bartolomé Colón pidió tributo a Bohechío y Anacaona. Pagaron en algodón, casabe y cáñamo, y mandaron sembrarlos en abundancia.',
+  'In Jaragua, Bartolomé Colón demanded tribute from Bohechío and Anacaona. They paid in cotton, cassava bread and hemp, and ordered them planted in abundance.',
+  'Pedro Mártir · Décadas  /  J. G. García · Historia de Santo Domingo');
+hemp('c02.canamo',6,[138,158],
+  'Las jarcias y la estopa de esos barcos eran de cáñamo, una planta traída de Europa. En La Isabela, desde 1494, ya se reparaban naves con esa fibra.',
+  'The rigging and oakum of those ships were hemp, a plant brought from Europe. At La Isabela, from 1494, ships were already being repaired with that fiber.',
+  'Memorial de Arévalo, 1494 (AGI)  /  Bueno Jiménez (2024)');
+hemp('c03.hospital.canamo',7,[52,62],
+  'En 1503 abrió en Santo Domingo San Nicolás de Bari, el primer hospital de América. En su botica, la semilla y el aceite de cáñamo eran remedios de uso común.',
+  'In 1503, Santo Domingo opened San Nicolás de Bari, the first hospital in the Americas. Its apothecary used hemp seed and hemp oil as common remedies.',
+  'Cedulario de Ovando  /  De Cannabis Antillarum, cap. 3');
+hemp('c03.canamo',7,[104,116],
+  'En 1520 llegaron a Santo Domingo familias de labradores con semillas de cáñamo. La Corona quería sogas, jarcias y velas hechas en la isla.',
+  'In 1520, farming families reached Santo Domingo with hemp seed to plant. The Crown wanted rope, rigging and sails made on the island.',
+  'Real Cédula, 30/6/1519 (AGI)  /  Del Río Moreno (2012)');
+hemp('c04.canamo',8,[106,118],
+  'En 1545, una ley de Carlos V mandó sembrar lino y cáñamo en todas las Indias. Los gobernadores debían procurar que se hilaran y tejieran allí.',
+  'In 1545, a law of Charles V ordered flax and hemp sown across the Indies. Governors were to see that they were spun and woven there.',
+  'Recopilación de Leyes de Indias, lib. IV, tít. XVIII, ley XX');
+hemp('c07.canamo',11,[102,114],
+  'En 1788, un informe colonial dijo que el cáñamo de esta isla se daba con gran fertilidad. Mejor, decía, «que en parte ninguna de la Europa».',
+  'In 1788, a colonial report said hemp grew on this island with great fertility. Better, it said, than anywhere in Europe.',
+  'Informe de 1788 · Boletín del AGN (1938)');
+hemp('c12.canamo',16,[100,112],
+  'En 1845, un agente británico recomendó a su gobierno el cáñamo dominicano. Lo llamó de «superiorísima calidad»: solo faltaba gente para cultivarlo.',
+  'In 1845, a British agent recommended Dominican hemp to his government. He called it of the most superior quality: only people to grow it were lacking.',
+  'T. S. Heneken · carta de 1845');
+hemp('c13.canamo',17,[132,144],
+  'En el Cibao, el andullo de tabaco se amarraba con cáñamo. Aún se le dice cáñamo a cualquier cordel: la palabra llegó con los barcos de 1492.',
+  'In the Cibao, tobacco andullos were bound with hemp cord. Any string is still called cáñamo there: the word arrived with the ships of 1492.',
+  'Tejeda Ortiz · El Carnaval Dominicano (2008)  /  De Cannabis Antillarum (2026)');
+hemp('c14.canamo',18,[108,120],
+  'El arancel de 1883 tenía partidas propias para cables, jarcias y cáñamo en rama. Seguirían en los aranceles dominicanos de 1920 y de 1960.',
+  'The 1883 tariff had its own entries for cables, rigging and raw hemp. They remained in the Dominican tariffs of 1920 and 1960.',
+  'Ley sobre Aranceles de 1883, párr. 280 y 464  /  aranceles de 1920 y 1960');
+hemp('c21.canamo',25,[114,126],
+  'En 1988, la Ley 50-88 llamó marihuana a todas las partes de la planta de cáñamo. Pero dejó fuera la fibra de los tallos maduros y el aceite de la semilla.',
+  'In 1988, Law 50-88 defined every part of the hemp plant as marijuana. But it left out fiber from mature stalks and oil from the seed.',
+  'Ley 50-88 (1988), acápite XXIX');
 memoria('c02.balanza',P.story,'BOSS_ENCOUNTER_STARTED',
   'El tributo no se pagaba una sola vez: cada tres meses había que volver a llenar la medida.',
   'Tribute was not paid just once: every three months the measure had to be filled again.',{zone:6,boss:true,src:'Cassá · pp. 21–25'});

@@ -189,7 +189,7 @@ export function guardianStep(g,dt,emit,harm,keys){
   else if(b.family.id==='vigilancia'){
     // Retreat to a fixed throwing mark. Both feet plant before the wind-up.
     if(b.state==='intro')b.x=end-140-54*Math.sin(Math.PI*Math.min(1,b.age/1.8));
-  }else if(b.state==='intro'||b.state==='rest'||b.state==='warn'||b.state==='attack'){
+  }else if(b.state==='intro'||b.state==='rest'||(b.family.id!=='colonia'&&(b.state==='warn'||b.state==='attack'))){
     // Pace the post, always ending each step facing the player.
     const [a,z]=post(end);
     b.x+=b.dir*55*dt;
@@ -247,7 +247,12 @@ export function guardianStep(g,dt,emit,harm,keys){
       return h.x>end-660;
     }
     if(h.kind==='drop'){
-      h.y+=h.vy*dt;
+      if(h.look==='bale'||h.look==='coin'){
+        if(h.impact){h.impact+=dt;return h.impact<.24;}
+        const stop=floor-(h.look==='bale'?10:6);
+        h.y=Math.min(stop,h.y+h.vy*dt);
+        if(h.y===stop)h.impact=dt;
+      }else h.y+=h.vy*dt;
       if(Math.abs(px-h.x)<22&&Math.abs(h.y-py)<28)harm(h.x);
       return h.y<floor+10;
     }

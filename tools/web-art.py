@@ -11,7 +11,7 @@ from PIL import Image
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', 'public', 'assets')
 BACKDROPS = 'batey colonia patria mill tower llegada isla-cave isla-mangle isla-storm origen'.split()
-SHEETS = 'terrain ledges yai yucayeque vortice armas balanza cornisas destellos era-icons generaciones museo objetos pasos vecinos'.split()
+SHEETS = 'terrain ledges yai yucayeque vortice yai-poses armas balanza cornisas destellos era-icons generaciones museo objetos pasos vecinos vestuario'.split()
 
 for name in (SHEETS if '--sprites' in sys.argv else BACKDROPS + SHEETS):
     src = os.path.join(ROOT, name + '.png')

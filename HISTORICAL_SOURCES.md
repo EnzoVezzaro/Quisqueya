@@ -18,6 +18,7 @@ Las claves corresponden al [guion de 25 capítulos](HISTORICAL_TIMELINE.md). La 
 
 - En el conuco, las pp. 14 y 16 de Cassá respaldan el cultivo y las labores familiares. El reparto exacto de materiales, los saltos y los efectos de equipo son decisiones de diseño. El número de cosechas y la duración del cultivo carecen de valor histórico.
 - El batey y las canoas remiten a JD y a los materiales C y D. Las reglas de rebote, los marcadores y la ruta de rescate se inventaron. Los cemíes se estudian en el archivo y quedan fuera de las recompensas.
+- Gestos del capítulo I (`src/gestos.js`). El golpe de cadera sigue a Oviedo, *Historia general*, libro VI, cap. 2 ("con la cadera lo más continuo", nunca con las manos), y a Las Casas ("con la punta de la nalga"). Las redes de pesca de algodón con flotador figuran en Ríos-Hernández (2018) y en el Taíno Museum. La figura de carbón sigue el estilo de Borbón: pinturas negras de carbón vegetal, con aves y figuras humanas (López Belando, Academia de Ciencias RD, C-14, 2021). El guamo o fotuto es un lambí (*Lobatus gigas*) con el ápice cortado (Centro León; L. Guitar, 2006). La figura dibujada concreta es una composición de diseño, no la copia de un panel.
 - Para la rebelión del ingenio de Diego Colón, Cassá (p. 60) todavía da 1522. La monografía K, de Anthony Stevens-Acevedo, distingue la rebelión de 1521 de las ordenanzas de 1522. El capítulo 4 trata la resistencia posterior y menciona ese episodio solo como antecedente.
 - El guion evita estimar las víctimas de 1937. Léanse CA, p. 211, y H, p. 74. Las fechas de la represión de las Mirabal se contrastan con Q. Las familias, los encargos, los objetos y las conversaciones del juego son ficción.
 - El Sistema representa una pregunta política de los autores. Ninguna fuente aquí citada documenta ese antagonista ni una trama delictiva de 2026.
@@ -129,3 +130,22 @@ Las líneas de la Memoria en [src/guion.js](src/guion.js) citan estas referencia
 | OEA · Auditoría del voto automatizado (2020) | 1 | [OEA · Auditoría de las elecciones municipales del 16 de febrero de 2020](https://oas.org/es/sap/deco/auditoria-voto-Automatizado-republica-dominicana.asp) |
 | Ley 200-04 | 1 | Ley General de Libre Acceso a la Información Pública |
 | Juvenal · Sátira X | 1 | Origen de «pan y circo», Acto VII |
+
+## El cáñamo
+
+Fuente: *De Cannabis Antillarum. Historia natural y cultural del cáñamo en las Antillas (1492–2026)* (ASFL Legal es Mejor, 2026), clave **DCA** en `HISTORICAL_CLAIMS.json` (registros H01–H10, cotejados con el libro). El cáñamo (*Cannabis sativa*) llegó con los barcos españoles: no aparece antes de 1492 ni en el capítulo taíno.
+
+Una nota de ambiente por capítulo donde el libro lo documenta en esta isla (`hemp(...)` en `src/guion.js`), fuera de los momentos principales:
+
+| Línea | Capítulo | Hecho | Referencia que cita el libro |
+|---|---|---|---|
+| `c02.tributo.canamo` | 1492–1502 | Tributo de Bohechío y Anacaona en algodón, casabe y cáñamo | Pedro Mártir, *Décadas*; J. G. García, *Historia de Santo Domingo* |
+| `c02.canamo` | 1492–1502 | Jarcia y estopa de cáñamo; astillero de La Isabela (1494) | AGI, Indiferente 418 (Memorial de Arévalo); Bueno Jiménez (2024) |
+| `c03.hospital.canamo` | 1502–1533 | San Nicolás de Bari (1503); semilla y aceite de cáñamo en la botica | Cedulario de Ovando; farmacopea galénica (cap. 3) |
+| `c03.canamo` | 1502–1533 | Labradores de Berrío con cañamones (1520) | Real Cédula 30/6/1519 (AGI); Del Río Moreno (2012) |
+| `c04.canamo` | 1533–1605 | Ley de Ponferrada (1545): sembrar lino y cáñamo en las Indias | *Recopilación de Leyes de Indias*, lib. IV, tít. XVIII, ley XX |
+| `c07.canamo` | 1697–1791 | Informe de 1788: «mejor que en parte ninguna de la Europa» | *Boletín del AGN* (1938) |
+| `c12.canamo` | 1844–1861 | Heneken (1845): cáñamo de «superiorísima calidad» | Carta de T. S. Heneken |
+| `c13.canamo` | 1861–1865 | Cordel del andullo; «cáñamo» como nombre del cordel | Tejeda Ortiz (2008); memoria lingüística |
+| `c14.canamo` | 1865–1916 | Partidas de cáñamo en los aranceles de 1883, 1920 y 1960 | Ley sobre Aranceles de 1883, párr. 280 y 464 |
+| `c21.canamo` | 1978–1996 | Ley 50-88: excluye la fibra de tallos maduros y el aceite de semilla | Ley 50-88, acápite XXIX |

@@ -1,0 +1,101 @@
+{
+ "frame": {
+  "w": 96,
+  "h": 72,
+  "cols": 4,
+  "rows": 1,
+  "count": 4,
+  "sole": 69,
+  "anchor": "feet centre at x = w/2"
+ },
+ "frames": [
+  {
+   "w": 53,
+   "h": 35,
+   "top": 35,
+   "sole": 69,
+   "colors": 420,
+   "halfAlpha": 0,
+   "name": "a1",
+   "strays": 1,
+   "clipped": false,
+   "source": [
+    35,
+    245,
+    439,
+    297
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 53,
+   "h": 47,
+   "top": 23,
+   "sole": 69,
+   "colors": 372,
+   "halfAlpha": 0,
+   "name": "a2",
+   "strays": 8,
+   "clipped": false,
+   "source": [
+    516,
+    153,
+    454,
+    390
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 69,
+   "h": 33,
+   "top": 37,
+   "sole": 69,
+   "colors": 387,
+   "halfAlpha": 0,
+   "name": "a3",
+   "strays": 8,
+   "clipped": false,
+   "source": [
+    1018,
+    161,
+    573,
+    281
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 52,
+   "h": 41,
+   "top": 29,
+   "sole": 69,
+   "colors": 445,
+   "halfAlpha": 0,
+   "name": "a4",
+   "strays": 5,
+   "clipped": false,
+   "source": [
+    1699,
+    207,
+    452,
+    336
+   ],
+   "offPalette": null
+  }
+ ],
+ "palette": null,
+ "source": ".ohmygame/media/generated/Pixel-art-sprite-strip-for-a-Spanish-col.png",
+ "sha256": "f0e4240e72249238341e0ed85d1506e6b036b5092ea33dd13c079ae2e6b8f926",
+ "size": [
+  2172,
+  724
+ ],
+ "keyRemoved": 1308991,
+ "grid": {
+  "detected": true,
+  "cell": [
+   6.35,
+   6.35
+  ]
+ },
+ "scale": 0.1178
+}

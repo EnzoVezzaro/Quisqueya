@@ -2295,6 +2295,126 @@
       "ratio": 1.05
     },
     {
+      "id": "c02.tributo.canamo",
+      "es": {
+        "chars": 138,
+        "cues": 2
+      },
+      "en": {
+        "chars": 156,
+        "cues": 2
+      },
+      "ratio": 1.13
+    },
+    {
+      "id": "c02.canamo",
+      "es": {
+        "chars": 147,
+        "cues": 2
+      },
+      "en": {
+        "chars": 153,
+        "cues": 2
+      },
+      "ratio": 1.04
+    },
+    {
+      "id": "c03.hospital.canamo",
+      "es": {
+        "chars": 157,
+        "cues": 2
+      },
+      "en": {
+        "chars": 149,
+        "cues": 3
+      },
+      "ratio": 0.95
+    },
+    {
+      "id": "c03.canamo",
+      "es": {
+        "chars": 138,
+        "cues": 2
+      },
+      "en": {
+        "chars": 133,
+        "cues": 2
+      },
+      "ratio": 0.96
+    },
+    {
+      "id": "c04.canamo",
+      "es": {
+        "chars": 142,
+        "cues": 2
+      },
+      "en": {
+        "chars": 132,
+        "cues": 2
+      },
+      "ratio": 0.93
+    },
+    {
+      "id": "c07.canamo",
+      "es": {
+        "chars": 140,
+        "cues": 3
+      },
+      "en": {
+        "chars": 120,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
+      "id": "c12.canamo",
+      "es": {
+        "chars": 147,
+        "cues": 2
+      },
+      "en": {
+        "chars": 150,
+        "cues": 2
+      },
+      "ratio": 1.02
+    },
+    {
+      "id": "c13.canamo",
+      "es": {
+        "chars": 140,
+        "cues": 2
+      },
+      "en": {
+        "chars": 139,
+        "cues": 2
+      },
+      "ratio": 0.99
+    },
+    {
+      "id": "c14.canamo",
+      "es": {
+        "chars": 138,
+        "cues": 2
+      },
+      "en": {
+        "chars": 126,
+        "cues": 2
+      },
+      "ratio": 0.91
+    },
+    {
+      "id": "c21.canamo",
+      "es": {
+        "chars": 154,
+        "cues": 2
+      },
+      "en": {
+        "chars": 133,
+        "cues": 2
+      },
+      "ratio": 0.86
+    },
+    {
       "id": "c02.balanza",
       "es": {
         "chars": 90,

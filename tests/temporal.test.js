@@ -23,7 +23,7 @@ function run(g,method,until=4){
   return {states,events};
 }
 
-for(const method of ['echo','paddle'])test('La Raya · cuatro rescates con '+method,()=>{
+for(const method of ['echo','paddle'])test('Rescate en la costa · cuatro rescates con '+method,()=>{
   const g=arena();
   const {states,events}=run(g,method);
   for(const key of ['sweep','bolt','fan','wave','open','break','calm'])assert.ok(states.has(key),key);
@@ -51,7 +51,7 @@ test('Mantener X desde antes de la ola no rescata por accidente',()=>{
   assert.ok(!events.includes('rescue'));
   assert.equal(g.round,0);
 });
-test('Malla GLB · movimiento, transparencia, centro y encuadre en ambos giros',()=>{
+test('Archivo fuera de la campaña · malla GLB · movimiento, transparencia, centro y encuadre en ambos giros',()=>{
   const bytes=readFileSync(new URL('../public/assets/temporal.glb',import.meta.url));
   const render=decodeRay(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.length));
   const pixels=new Uint8ClampedArray(364*256*4);
@@ -80,4 +80,66 @@ test('Una pulsación justo antes de que llegue la tortuga se conserva en el refu
   }
   assert.ok(tapped&&events.includes('rescue'));
   assert.equal(g.round,0);
+});
+
+import {groundY,surfY,canoeY,stormStep} from '../src/temporal.js';
+test('La cresta baja el escalón sin saltos y la canoa usa la repisa',()=>{
+  const g=arena(),end=g.area.cols*32,edge=end-14*32;
+  assert.equal(groundY(g,edge-1),256);
+  assert.equal(groundY(g,edge),288);
+  for(let x=edge-40;x<edge+40;x++){
+    const dy=surfY(g,x+1)-surfY(g,x);
+    assert.ok(dy>=0&&dy<=1);
+  }
+  for(const x of [end-330,end-61])assert.equal(canoeY(g,x),224);
+});
+test('Los siete granizos se rompen en la superficie y dejan de hacer daño',()=>{
+  const g=arena();
+  g.round=2;
+  const landed=new Set();
+  for(let i=0;i<300;i++){
+    stormStep(g,1/60,new Set(),()=>{},()=>{});
+    for(const a of g.boss.shots){
+      assert.ok(a.y+6<=groundY(g,a.x));
+      if(a.landed){
+        assert.equal(a.y+6,a.floor);
+        landed.add(a);
+      }
+    }
+  }
+  assert.equal(landed.size,7);
+});
+
+test('El rescate conserva el punto de recogida y el de ruptura al cambiar de fase',()=>{
+  const g=arena();
+  let last=new Set(),caught=false;
+  for(const held of battleKeys(g,'echo')){
+    const wave=g.wave,b=g.boss;
+    update(g,1/60,held,new Set([...held].filter(k=>!last.has(k))),()=>{});
+    last=held;
+    if(wave&&b.state==='open'){
+      assert.equal(b.catchX,wave.x);
+      assert.equal(b.catchTime,b.time);
+      caught=true;
+    }
+    if(b?.state==='break'){
+      assert.ok(caught);
+      assert.equal(b.breakX,b.x);
+      assert.equal(b.breakY,b.y);
+      assert.equal(b.releaseY,g.p.y+27);
+      return;
+    }
+  }
+  assert.fail('No se abrió la corriente');
+});
+
+import {releasePath} from '../src/temporal.js';
+test('La tortuga sale por un borde libre incluso junto al límite de la costa',()=>{
+  const g=arena(),end=g.area.cols*32;
+  for(const x of [end-351,end-283,end-61]){
+    const {edge,deck,delay}=releasePath(g,x,211,1);
+    assert.equal(deck,224);
+    assert.ok(edge<end-14&&delay>0);
+    for(const dx of [-14,0,14])assert.notEqual(g.area.tiles[7][Math.floor((edge+dx)/32)],'=');
+  }
 });

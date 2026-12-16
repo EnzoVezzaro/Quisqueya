@@ -1,26 +1,41 @@
+import {spriteSheet} from './tintas.js';
 import {artFile} from './artFiles.js';
 // Weapon combat and the weapon/armour layers drawn on every hero.
 // V strikes with the era's equipped weapon; X keeps the echo abilities.
-import {fanPose,strokes,ranged,weaponPose} from './cuchillos.js';
+import {fanPose,strokes,ranged,swingTime,weaponPose} from './cuchillos.js';
 import {duckFrame,drop} from './agacharse.js';
 import {aimOf,terrainContact,targetY,strikeThreat} from './forja.js';
-import {arms,armors,kinds,weaponOf,armorOf} from './equipo.js';
-import {weaponRects,armorRects,helmetRects} from './armasAtlas.js';
+import {arms,armors,kinds,weaponOf,armorOf,perkOf} from './equipo.js';
+import {wear} from './atuendos.js';
+import {hasDressed} from './eraArt.js';
+import {weaponRects,armorRects as steelRects,helmetRects} from './armasAtlas.js';
+import {outfitRects} from './atuendosAtlas.js';
+// Icons in catalogue order: the original five, then the Taíno and African outfits.
+const armorRects=[...steelRects,...outfitRects];
 
 // Where the hand closes on each sprite, as a fraction of its rectangle.
 const grips=[[.15,.5],[.12,.55],[.5,.5],[.15,.5],[.3,.6],[.3,.6],[.12,.5],[.3,.6],[.33,.33],[.3,.6],[.1,.45],[.3,.75],[.3,.6],[.4,.75],[.25,.75],[.12,.5],[.15,.5]];
-// Armour worn on the torso, and the helmet each piece adds (-1: none).
-const torso=[true,true,true,false,true],helmet=[-1,0,-1,1,-1];
 const blades=new Set(['melee','thrust']);
 
-let sheet=null,loading;
+let sheet=null,burst=null,loading;
 export function loadArms(){
   return loading??=(async()=>{
-    const img=new Image();
-    img.src='./assets/'+artFile('armas');
-    await img.decode();
-    sheet=img;
+    const load=async name=>{const img=new Image();img.src='./assets/'+artFile(name);await img.decode();return img;};
+    sheet=spriteSheet(await load('armas'));
+    // The blast sheet is optional: the drawn fallback covers a failed load.
+    burst=await load('estallido').then(img=>spriteSheet(img)).catch(err=>{console.warn('estallido.png did not load',err);return null;});
   })();
+}
+
+// Pixelbolt's fire-explosion (art/pixelbolt/estallido.pixel.json): 19 frames
+// of 96 px, 8 to a row. The fireball spans rows 28-82, so it is drawn
+// 70 px up: a blast set 6 px above the ground sits on it.
+const burstMs=[45,45,45,45,46,46,47,48,50,52,54,58,61,66,71,77,84,91,100];
+const burstEnds=burstMs.reduce((a,ms)=>[...a,(a.at(-1)||0)+ms/1000],[]);
+export const blastLife=burstEnds.at(-1);
+export function burstFrame(age){
+  const i=burstEnds.findIndex(end=>age<end);
+  return i<0?-1:i;
 }
 
 const ease=u=>1-(1-u)*(1-u);
@@ -34,8 +49,8 @@ function attack(g,id,keys,emit){
   const damage=w.dmg+Math.floor(g.zone/10),half=!!w.heavy;
   const x=p.x+9+ux*14,y=handBase(p)+uy*14;
   const face=ux?Math.sign(ux):p.face;
-  g.swing={age:0,duration:w.kind==='fan'?.30:(ranged[id]?.[0]??.26),face,aim:[ux,uy],id};
-  g.armCool=w.cool;
+  g.swing={age:0,duration:w.kind==='fan'?.30:(ranged[id]?.[0]??swingTime[id]??.26),face,aim:[ux,uy],id};
+  g.armCool=w.cool*(perkOf(g.gear,g.zone).pace||1);
   // Blend only the sprite into its world path, never the hit position.
   const origin=ranged[id]&&weaponPose(g.zone,g.swing,5,duckFrame(p),false);
   const shot=(angle,extra)=>{
@@ -58,7 +73,8 @@ function attack(g,id,keys,emit){
     case 'arrow':shot(0,{life:1.1,radius:5});emit('bowshot');break;
     case 'bolt':shot(0,{life:.9,radius:5});emit('bowshot');break;
     case 'shot':shot(0,{life:.7});emit('gunshot');break;
-    case 'spread':for(const a of [-.16,0,.16])shot(a,{life:.3,radius:5});emit('gunshot');break;
+    // The grenade leaves the muzzle rising, whichever way the hero faces.
+    case 'bomb':shot(-.75*(ux||(uy?0:face)||1),{life:1.4,radius:5,spin:face*14});emit('gunshot');break;
     case 'fan':{
       // Blend the rendered blades from the actual palm to their collision
       // paths. Keep the original input, terrain and damage timing.
@@ -97,6 +113,7 @@ function fly(g,a,dt,emit,spawned){
     a.x=p.x+9+a.ux*a.reach*k;a.y=handBase(p)+a.uy*a.reach*k;
   }else if(!a.still){
     if(a.kind==='arrow')a.vy+=520*dt;
+    if(a.kind==='bomb')a.vy+=820*dt;
     if(a.kind==='rocket'){
       const speed=Math.hypot(a.vx,a.vy),grow=Math.min(620,speed+dt*700)/speed;
       a.vx*=grow;a.vy*=grow;
@@ -106,7 +123,7 @@ function fly(g,a,dt,emit,spawned){
     a.x+=a.vx*dt;a.y+=a.vy*dt;
     const contact=terrainContact(g.area.tiles,a,oldX,oldY);
     if(contact){
-      if(a.kind==='rocket')boom(g,contact.x,contact.y-6,a.damage,emit,spawned);
+      if(a.kind==='rocket'||a.kind==='bomb')boom(g,contact.x,contact.y-6,a.damage,emit,spawned);
       else{
         for(let i=0;i<4;i++)g.particles.push({x:contact.x,y:contact.y,vx:(i-1.5)*40,vy:-60-i*15,color:'#ffe9a8',t:.18});
         emit('clink');
@@ -118,12 +135,12 @@ function fly(g,a,dt,emit,spawned){
     if(h.dead||a.hits.has(h))continue;
     if(Math.hypot(h.x+(h.offset||0)-a.x,targetY(h)-a.y)>a.radius+(a.melee?14:17))continue;
     a.hits.add(h);
-    if(a.kind==='rocket'){boom(g,a.x,a.y,a.damage,emit,spawned);return false;}
+    if(a.kind==='rocket'||a.kind==='bomb'){boom(g,a.x,a.y,a.damage,emit,spawned);return false;}
     strikeThreat(g,h,a.damage,a.half||a.full,emit);
     if(!a.melee&&!a.still)return false;
   }
   if(a.life>0)return true;
-  if(a.kind==='rocket')boom(g,a.x,a.y,a.damage,emit,spawned);
+  if(a.kind==='rocket'||a.kind==='bomb')boom(g,a.x,a.y,a.damage,emit,spawned);
   return false;
 }
 
@@ -135,7 +152,7 @@ export function strike(g,dt,keys,edges,emit){
     g.swing.age+=dt;
     if(g.swing.age>=g.swing.duration)g.swing=null;
   }
-  g.blasts=(g.blasts||[]).filter(b=>(b.age+=dt)<.45);
+  g.blasts=(g.blasts||[]).filter(b=>(b.age+=dt)<blastLife);
   const id=weaponOf(g.gear,g.zone);
   // Blades stay usable while swimming; firearms and bows need dry hands.
   if((keys.has('strike')||edges.has('strike'))&&!g.armCool&&!g.respawn&&(!p.swim||blades.has(kinds[id].kind)))
@@ -232,43 +249,126 @@ export function wielded(c,g,x,feet,hand,reduced,motionPose){
     angle=motionPose?.blade??(aim+keys[1][3]+(keys[3][3]-keys[1][3])*ease(u));
     if(!reduced&&u>start&&u<end+.1){
       const progress=Math.min(1,(u-start)/(end-start));
+      const base=c.globalAlpha;
       c.save();c.translate(hx,hy);c.scale(face,1);
       c.globalAlpha*=Math.sin(progress*Math.PI*.8)*Math.min(1,(end+.1-u)*10);
-      if(w.kind==='thrust'){
-        c.rotate(angle);c.fillStyle='#fff3bd';
+      const look=trails[id];
+      if(look.thrust){
+        // A straight streak along the point, and for the lance a second one.
+        c.rotate(angle);c.fillStyle=look.colors[0];
         c.fillRect(length-11,-3,12,1);c.fillRect(length-8,3,9,1);
+        if(look.wide){c.fillStyle=look.colors[1];c.fillRect(length-16,0,14,1);}
       }else{
         const from=aim+keys[1][3],back=angle+Math.max(-1.35,Math.min(1.35,from-angle));
-        for(let i=0;i<3;i++){
-          c.strokeStyle=['#fffde6','#ffe9b099','#ffcd7144'][i];c.lineWidth=2;
-          c.beginPath();c.arc(0,0,length-1-i*3,back+(angle-back)*i*.18,angle,back>angle);c.stroke();
-        }
+        look.colors.forEach((color,i)=>{
+          c.strokeStyle=color;c.lineWidth=look.width;
+          c.beginPath();c.arc(0,0,length-1-i*look.gap,back+(angle-back)*i*.18,angle,back>angle);c.stroke();
+        });
+      }
+      // Clubs and axes land with a jolt of dust at the head.
+      if(look.thud&&u>keys[2][0]&&u<keys[2][0]+.14){
+        const q=(u-keys[2][0])/.14;
+        if(!look.thrust)c.rotate(angle);
+        c.globalAlpha=base*Math.max(0,1-q);c.fillStyle=look.thud;
+        for(let i=-2;i<=2;i++)c.fillRect(Math.round(length-2+Math.abs(i)*q*3),Math.round(i*(2+q*4)),2,2);
       }
       c.restore();
     }
   }else angle=motionPose?.blade??aim;
   drawWeapon(c,id,hx,hy,face,angle);
-  if(!ranged[id]||s.age>.17)return;
-  const [,,,height]=weaponRects[id];
-  const offset=(.32-grips[id][1])*height;
+  if(ranged[id])fire(c,id,w,s,hx,hy,face,angle,length,reduced);
+}
+
+// Every blade leaves its own trail: the wooden macana a short warm blur,
+// the stone axe a grey one, steel a bright arc, the katana a long thin one.
+const trails={
+  0:{colors:['#f6dcae','#c9925588'],width:3,gap:4,thud:'#d9c3a0'},
+  1:{colors:['#efe6d2','#a8a29a99','#6e655c44'],width:3,gap:3,thud:'#cfc6b4'},
+  3:{colors:['#ffffff','#dfe8f2aa'],thrust:true},
+  6:{colors:['#fffde6','#e8f0c899'],width:2,gap:2},
+  8:{colors:['#fff3bd','#ffe9b099'],thrust:true,wide:true},
+  10:{colors:['#fffde6','#ffe9b099','#ffcd7144'],width:2,gap:3},
+  15:{colors:['#ffffff','#e6f2ffdd','#b8d4ff88','#7fa8e044'],width:1,gap:2}
+};
+
+// What each firearm and bow leaves in the air when it fires: black powder
+// throws a long flash and a cloud, the blunderbuss a cone of sparks, the
+// carbine and pistol a spent case, the bazooka a backblast, the bow a
+// string that snaps and shivers.
+const muzzles={
+  5:{flash:13,smoke:5},7:{flash:12,smoke:4},9:{flash:10,smoke:6,cone:true},
+  11:{flash:7,smoke:1},12:{flash:9,casing:.55},13:{flash:14,back:true},14:{flash:6,casing:.2}
+};
+function fire(c,id,w,s,hx,hy,face,angle,length,reduced){
+  const [,,width,height]=weaponRects[id];
+  const offset=(.32-grips[id][1])*height,u=Math.min(1,s.age/s.duration),age=s.age;
   c.save();c.translate(Math.round(hx),Math.round(hy));c.scale(face,1);c.rotate(angle);
+  if(id===2){
+    // The bowstring: pulled to the hand, then snapping straight and shivering.
+    const pull=u<.08?5:u<.3?Math.round(3*Math.sin(age*90)*(1-u/.3)):0;
+    const tip=-grips[2][0]*width+.5,top=-grips[2][1]*height,bottom=top+height-1;
+    c.strokeStyle='#f2ead2';c.lineWidth=1;c.beginPath();
+    c.moveTo(tip,top);c.lineTo(tip-pull,0);c.lineTo(tip,bottom);c.stroke();
+    if(!reduced&&age<.08){
+      c.globalAlpha*=1-age/.08;c.fillStyle='#fff4c2';
+      c.fillRect(length-2,offset,10,1);c.fillRect(length+3,offset-2,1,5);
+    }
+    c.restore();return;
+  }
   c.translate(Math.round(length),Math.round(offset));
-  if(w.kind==='arrow'||w.kind==='bolt'){
-    if(!reduced&&s.age<.08){
-      c.globalAlpha*=1-s.age/.08;
-      c.fillStyle='#fff4c2';c.fillRect(-4,0,10,1);
-      c.fillRect(1,-2,1,5);
+  if(w.kind==='bolt'){
+    // The crossbow string slaps forward: one bright line across the prod.
+    if(!reduced&&age<.08){
+      c.globalAlpha*=1-age/.08;c.fillStyle='#fff4c2';
+      c.fillRect(-4,0,10,1);c.fillRect(1,-2,1,5);
     }
-  }else{
-    const f=s.age/.085,large=w.heavy||w.kind==='spread';
-    if(f<1){
-      const r=reduced?3:Math.round((large?12:8)*(1-.55*f));
-      c.fillStyle='#ff912d';c.fillRect(0,-2,r,5);
-      c.fillStyle='#ffe68b';c.fillRect(2,-3,2,7);c.fillRect(0,-1,r+2,3);
-      c.fillStyle='#fffdeb';c.fillRect(0,0,r+3,1);
+    c.restore();return;
+  }
+  const m=muzzles[id]??{flash:8};
+  const f=age/.085;
+  if(f<1){
+    const r=reduced?3:Math.round(m.flash*(1-.55*f));
+    c.fillStyle='#ff912d';c.fillRect(0,-2,r,5);
+    c.fillStyle='#ffe68b';c.fillRect(2,-3,2,7);c.fillRect(0,-1,r+2,3);
+    c.fillStyle='#fffdeb';c.fillRect(0,0,r+3,1);
+  }
+  if(!reduced){
+    if(m.cone&&age<.12){
+      c.save();c.globalAlpha*=1-age/.12;c.fillStyle='#ffd36a';
+      for(let i=-2;i<=2;i++){
+        const a=i*.24,d=4+age*120;
+        for(let k=0;k<3;k++)c.fillRect(Math.round(Math.cos(a)*(d+k*2)),Math.round(Math.sin(a)*(d+k*2)),1,1);
+      }
+      c.restore();
     }
-    if(!reduced){
-      c.globalAlpha*=.65*(1-s.age/.17);
+    if(m.smoke){
+      // Grey puffs that swell, drift ahead and rise, fading over the clip.
+      c.save();c.globalAlpha*=.75*(1-u);
+      for(let i=0;i<m.smoke;i++){
+        const t=Math.min(1,age*2.2+i*.08),r=Math.round(2+t*(3+i%3));
+        const x=Math.round(3+i*3+t*(10+i*2)),y=Math.round((i%2?-1:1)*(1+i*.6)-t*(4+i));
+        c.fillStyle=i%2?'#a39d92':'#d6d0c2';c.fillRect(x-r,y-r,r*2,r*2);
+        c.fillStyle='#ece8dc';c.fillRect(x-r+1,y-r,r,1);
+      }
+      c.restore();
+    }
+    if(m.back&&age<.3){
+      // Backblast out of the rear of the tube.
+      const rear=-grips[id][0]*width-length,q=age/.3;
+      c.save();c.globalAlpha*=1-q;
+      c.fillStyle='#ff8a2a';c.fillRect(Math.round(rear-6-q*10),-2,Math.round(6+q*6),5);
+      c.fillStyle='#cfc8b8';
+      for(let i=0;i<4;i++){const r=2+Math.round(q*(3+i));c.fillRect(Math.round(rear-8-i*5-q*14)-r,Math.round((i%2?-2:2)-q*3)-r,r*2,r*2);}
+      c.restore();
+    }
+    if(m.casing!=null&&u>m.casing&&u<m.casing+.3){
+      // A spent brass case thrown up and back out of the breech.
+      const q=(u-m.casing)/.3,bx=-length+4-q*12,by=-3-q*14+q*q*20;
+      c.fillStyle='#e8c25a';c.fillRect(Math.round(bx),Math.round(by),2,1);
+      c.fillStyle='#fff0a8';c.fillRect(Math.round(bx),Math.round(by),1,1);
+    }
+    if(!m.smoke&&age<.17){
+      c.globalAlpha*=.65*(1-age/.17);
       c.fillStyle='#ffe6b6';
       for(let i=-1;i<=1;i++)c.fillRect(Math.round(5+f*(6+i)),Math.round(i*(2+f*4)-f*f),2,2);
     }
@@ -289,10 +389,10 @@ export function missile(c,a,x,t,reduced){
     c.moveTo(Math.round(x-dx*len),Math.round(y-dy*len));c.lineTo(Math.round(x),Math.round(y));c.stroke();
   };
   switch(a.kind){
-    case 'shot':case 'spread':
+    case 'shot':
       if(!reduced){
-        line(a.kind==='spread'?10:19,'#ffbc4388',2);
-        line(a.kind==='spread'?5:10,'#ffedac',1);
+        line(19,'#ffbc4388',2);
+        line(10,'#ffedac',1);
       }
       c.fillStyle='#fff4c2';c.fillRect(Math.round(x-2),Math.round(y-1),3,3);break;
     case 'arrow':case 'bolt':
@@ -318,6 +418,19 @@ export function missile(c,a,x,t,reduced){
       c.drawImage(sheet,sx,sy,w,h,-w/2,-h/2,w,h);
       c.restore();break;
     }
+    case 'bomb':{
+      // An iron ball with a wooden plug and a burning fuse that turns as it flies.
+      const px=Math.round(x),py=Math.round(y),spin=reduced?0:(1.4-a.life)*a.spin;
+      c.fillStyle='#120d16';c.fillRect(px-4,py-3,8,7);c.fillRect(px-3,py-4,6,9);
+      c.fillStyle='#2e3038';c.fillRect(px-3,py-3,6,6);
+      c.fillStyle='#545866';c.fillRect(px-2,py-2,2,2);
+      c.fillStyle='#8a8f9c';c.fillRect(px-2,py-2,1,1);
+      const fx=px+Math.round(Math.cos(spin-1.57)*4),fy=py+Math.round(Math.sin(spin-1.57)*4);
+      c.fillStyle='#7a4a24';c.fillRect(fx-1,fy-1,2,2);
+      if(reduced||Math.floor(t*24)%2){c.fillStyle='#ffe27a';c.fillRect(fx-1,fy-2,2,1);c.fillStyle='#fff8d8';c.fillRect(fx,fy-3,1,1);}
+      else{c.fillStyle='#ff7a2a';c.fillRect(fx-1,fy-2,3,2);}
+      break;
+    }
     case 'rocket':
       c.save();c.translate(Math.round(x),Math.round(y));c.rotate(Math.atan2(dy,dx));
       c.fillStyle='#5e6a2c';c.fillRect(-7,-2,9,5);c.fillStyle='#a8b45a';c.fillRect(-7,-2,9,1);
@@ -334,6 +447,13 @@ export function missile(c,a,x,t,reduced){
 // Rocket blasts drawn over the world.
 export function effects(c,g,cam,reduced=false){
   for(const b of g.blasts||[]){
+    if(burst){
+      // The opening white star is skipped when motion is reduced.
+      const i=Math.max(reduced?1:0,burstFrame(b.age));
+      if(i>=0)c.drawImage(burst,(i%8)*96,Math.floor(i/8)*96,96,96,Math.round(b.x-cam)-48,Math.round(b.y)-70,96,96);
+      continue;
+    }
+    if(b.age>=.45)continue;
     const u=b.age/.45,r=10+u*48,x=Math.round(b.x-cam),y=Math.round(b.y);
     c.save();
     c.globalAlpha=1-u;
@@ -349,9 +469,10 @@ export function effects(c,g,cam,reduced=false){
   }
 }
 
-// Armour is painted onto the hero's own pixels: the body is drawn into an
-// offscreen layer, the armour texture fills the torso band where there are
-// pixels, and a helmet sits on the detected crown.
+// Outfits are painted onto the hero's own pixels (atuendos.js): the body is
+// drawn into an offscreen layer, the garment recolours it there, and the
+// helmet of the steel pieces sits on the detected crown.
+const helmet=[-1,0,-1,1,-1];
 let layer,lk;
 export function armourLayer(){
   if(!layer){
@@ -361,41 +482,16 @@ export function armourLayer(){
   lk.clearRect(0,0,128,112);
   return lk;
 }
-function crown(){
-  const d=lk.getImageData(0,0,128,112).data;
-  for(let y=0;y<100;y++){
-    let sum=0,n=0;
-    for(let x=56;x<=72;x++)if(d[(y*128+x)*4+3]>40){sum+=x;n++;}
-    if(n){
-      for(let yy=y+1;yy<y+5;yy++)for(let x=52;x<=76;x++)if(d[(yy*128+x)*4+3]>40){sum+=x;n++;}
-      return [y,Math.round(sum/n)];
-    }
-  }
-  return null;
-}
 export function dress(c,g,x,feet,face){
   const i=armorOf(g.gear,g.zone);
-  if(i>=0&&sheet){
-    const top=crown();
-    if(top){
-      const [y,hx]=top;
-      lk.save();
-      lk.imageSmoothingEnabled=false;
-      if(torso[i]){
-        const [sx,sy,w,h]=armorRects[i];
-        lk.globalCompositeOperation='source-atop';
-        lk.globalAlpha=.9;
-        lk.translate(hx,0);if(face<0)lk.scale(-1,1);
-        lk.drawImage(sheet,sx,sy,w,h,-8,y+11,16,17);
-        lk.setTransform(1,0,0,1,0,0);
-        lk.globalAlpha=1;
-      }
-      if(helmet[i]>=0){
-        const [sx,sy,w,h]=helmetRects[helmet[i]];
-        lk.globalCompositeOperation='source-over';
-        lk.translate(hx,0);if(face<0)lk.scale(-1,1);
-        lk.drawImage(sheet,sx,sy,w,h,-Math.round(w/2),y-h+(helmet[i]?4:3),w,h);
-      }
+  if(i>=0){
+    // Drawn frames already wear it; the painted layer is the fallback.
+    const top=hasDressed(g.zone,i)?null:wear(lk,i,face);
+    if(top!=null&&helmet[i]>=0&&sheet){
+      const [sx,sy,w,h]=helmetRects[helmet[i]];
+      lk.save();lk.imageSmoothingEnabled=false;
+      lk.translate(64+face,0);if(face<0)lk.scale(-1,1);
+      lk.drawImage(sheet,sx,sy,w,h,-Math.round(w/2),top-h+(helmet[i]?4:3),w,h);
       lk.restore();
     }
   }

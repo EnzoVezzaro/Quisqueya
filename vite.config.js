@@ -1,15 +1,14 @@
 import {sceneryPlan} from './src/generaciones.js';
-import {artFile} from './src/artFiles.js';
+import {artFile,spriteSheets} from './src/artFiles.js';
 import { defineConfig } from 'vite';
 import { readFileSync, readdirSync } from 'node:fs';
 
 // Keep the original project art available in the editor. Only the playable
 // historical campaign's assets are shipped by the static export.
 const campaignArt = [
-  'tanque','pasos','vecinos','museo','balanza','vortice','origen','yai','yucayeque','isla-cave','isla-mangle','isla-storm',
-  'batey','bg_batey','generaciones',...sceneryPlan.map(([name])=>name),
-  'terrain','ledges','era-icons','objetos','destellos','cornisas','bg_hills','armas',
-  'higuero','oro','remera',
+  ...spriteSheets,'vortice','origen','isla-cave','isla-mangle','isla-storm',
+  'batey','bg_batey',...sceneryPlan.map(([name])=>name),
+  'terrain','ledges','cornisas','bg_hills',
 ];
 export default defineConfig({
   base: './',
@@ -24,7 +23,6 @@ export default defineConfig({
     generateBundle(){
       this.emitFile({type:'asset',fileName:'tuning.json',source:readFileSync('public/tuning.json')});
       this.emitFile({type:"asset",fileName:"fonts/PressStart2P-OFL.txt",source:readFileSync("public/fonts/PressStart2P-OFL.txt")});
-      this.emitFile({type:'asset',fileName:'assets/temporal.glb',source:readFileSync('public/assets/temporal.glb')});
       // Narration, dialogue and the Museum guide (tools/voces.mjs).
       for(const lang of ['es','en'])for(const name of readdirSync('public/voz/'+lang)){
         if(!name.endsWith('.mp3'))continue;

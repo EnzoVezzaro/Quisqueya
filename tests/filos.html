@@ -12,7 +12,7 @@ canvas{display:block;margin-top:6px;width:min(100%,960px);image-rendering:pixela
 import {loadEraArt,fanActor} from '../src/eraArt.js'
 import {loadArt} from '../src/ancestralArt.js'
 import {loadArms,wielded,missile,strike} from '../src/armas.js'
-import {ranged,strokes,weaponPose} from '../src/cuchillos.js'
+import {ranged,strokes,swingTime,weaponPose} from '../src/cuchillos.js'
 import {generations,eraCast} from '../src/generaciones.js'
 import {arms} from '../src/equipo.js'
 import {create} from '../src/conuco.js'
@@ -33,7 +33,7 @@ const rows=Array.from({length:15},(_,i)=>{
 function paint(now){
   if(!paused)time+=Math.min(50,now-last)/(slow.checked?4:1)
   last=now
-  const id=+select.value,duration=ranged[id]?.[0]??(id===16 ? .3 : .26)
+  const id=+select.value,duration=ranged[id]?.[0]??swingTime[id]??.3
   c.clearRect(0,0,640,1045)
   c.fillStyle='#ffe5a1';c.font='12px system-ui'
   for(const [i,label] of ['En vivo','Inicio','Extensión','Recogida','Salto','Carrera','Agachado'].entries())c.fillText(label,62+i*82,16)

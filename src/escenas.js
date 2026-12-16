@@ -5,7 +5,7 @@
 import {areas,drawWorld,drawArrival,drawVista} from './isla.js';
 import {drawArt} from './ancestralArt.js';
 import {eraActor,eraBackground,eraCast,eraNeighbor,eraPlatform} from './eraArt.js';
-import {memoryArt,fx,loop,stamp} from './estampas.js';
+import {remera,memoryArt,fx,loop,stamp} from './estampas.js';
 import {speakerName,actOf,linesFor,words} from './guion.js';
 import {chapters as chapterRecords} from './libro.js';
 import {current,DENSITY} from './narrador.js';
@@ -61,13 +61,18 @@ function art(h,s,shot,t,time,open=0){
     case 'mangle':{
       drawVista(c,'mangle',900+520*t,time);
       const x=-90+820*t,bob=s.reduced?0:2*Math.sin(time*4),y=Math.round(262+bob);
-      // On the water line above the subtitle band: a soft shadow where the
-      // hull meets the water, the paddler standing inside the hull (the near
-      // side covers her feet) and a short wake behind the stern.
-      c.save();c.fillStyle='#04262e59';
-      c.beginPath();c.ellipse(Math.round(x),y,68,4,0,0,Math.PI*2);c.fill();c.restore();
-      drawArt(c,'paddler',x-12,y-7,49);
-      drawArt(c,'canoe',x,y,21);
+      // Boat, hips and paddle share the swell. The near gunwale hides the knees.
+      const hullX=Math.round(x),rim=y-11,hip=rim-1;
+      const stroke=s.reduced?1:Math.floor(time*7)%4;
+      c.save();c.fillStyle='#04262e80';
+      c.beginPath();c.ellipse(hullX,y,62,4,0,0,Math.PI*2);c.fill();c.restore();
+      drawArt(c,'canoe',hullX,y,21);
+      remera(c,hullX-8,hip,1,stroke,'body');
+      c.save();c.beginPath();c.rect(hullX-80,rim,160,12);c.clip();
+      drawArt(c,'canoe',hullX,y,21);c.restore();
+      c.save();c.beginPath();c.rect(hullX-80,hip-60,160,74);c.clip();
+      remera(c,hullX-8,hip,1,stroke,'arms');c.restore();
+      if(stroke===2&&!s.reduced)fx(c,9,loop(time,14),hullX+10,y,20);
       if(!s.reduced){
         c.fillStyle='#fff6d070';
         for(let i=0;i<5;i++){

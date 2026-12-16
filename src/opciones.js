@@ -148,4 +148,7 @@ export function drawOptions(s, {panel, rect, text, pick, gold, sea, cream}) {
   rect(42,333,554,1,'#266275');
   text(s.binding ? pick('ESC  CANCELAR','ESC  CANCEL') :
     pick('< >  CAMBIAR     ·     ESC  VOLVER','< >  CHANGE     ·     ESC  BACK'),320,348,10,gold);
+  // Credit the licence asks for (ASSET_LICENSES.md).
+  text(pick('Alano con armadura · OhMyGame',
+            'Armored alano · OhMyGame'),320,363,7,sea);
 }

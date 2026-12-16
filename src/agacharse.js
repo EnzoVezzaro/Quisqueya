@@ -104,8 +104,11 @@ export function legs(c,hero,frame){
 
 // Cache each requested cel once. Source rows 0–14 contain the playable
 // cast. Yaí has a separate set of charge and open-palm frames.
-const cache=new Map();
+const caches=new WeakMap();
 export function duckActor(c,sheet,hero,x,feet,face,frame,release){
+  // One cache per sheet: an outfit's dressed sheet keeps its own cels.
+  if(!caches.has(sheet))caches.set(sheet,new Map());
+  const cache=caches.get(sheet);
   const key=hero*16+frame*2+Number(release);
   let tile=cache.get(key);
   if(!tile){

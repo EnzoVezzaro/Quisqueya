@@ -1,3 +1,4 @@
+import {spriteSheet} from './tintas.js';
 import {duckActor,legs} from './agacharse.js';
 import {drawMill} from './molinos.js';
 import {bridgeVehicle} from './vehiculos.js';
@@ -5,6 +6,7 @@ import {distantLife,flight} from './vida.js';
 import {stamp} from './estampas.js';
 import {artFile} from './artFiles.js';
 import {drawArt} from './ancestralArt.js';
+import {leanedSheet} from './carrera.js';
 
 import {atmosphere,terrain,ledge,dawnPanorama} from './isla.js';
 import {sceneryPlan as chapters,generations} from './generaciones.js';
@@ -13,7 +15,8 @@ export {eraCast} from './generaciones.js';
 const W=640,H=384;
 const scenery = new Map();
 const surfaces=[];
-let cast,icons,ledges,tank;
+import {dressedRows} from './vestuarioAtlas.js';
+let cast,rawCast,icons,ledges,tank,wardrobe;
 let loading;
 
 async function read(file) {
@@ -63,9 +66,12 @@ function panorama(zone){
 
 async function prepare() {
   const [walls,beams,actors,marks]=await Promise.all(['terrain','ledges','generaciones','era-icons'].map(name=>read(artFile(name))));
-  [ledges,tank]=await Promise.all([read(artFile('cornisas')),read('tanque.png')]);
-  cast=actors;
-  icons=marks;
+  [ledges,tank,wardrobe]=await Promise.all([read(artFile('cornisas')),read('tanque.png'),read(artFile('vestuario'))]);
+  rawCast=spriteSheet(actors);
+  wardrobe=spriteSheet(wardrobe);
+  cast=leanedSheet(rawCast);
+  icons=spriteSheet(marks);
+  tank=spriteSheet(tank);
   // Natural ground is supplied by the opening chapter.
   surfaces.push(null);
   for(const [wy,wh,by,bh] of [[240,230,289,164],[477,247,520,191]]){
@@ -78,6 +84,32 @@ async function prepare() {
   // marks the exact walkable row, including on the night stages.
   const masonry=crop(walls,0,346,144,93,50,34);
   surfaces.push({soil:masonry},{soil:masonry});
+}
+// Hand-drawn outfit frames (tools/vestuario.py): a copy of the cast sheet
+// with one hero's 11 cells redrawn wearing the outfit, built on first use.
+const dressedSheets=new Map();
+const heroCells=hero=>[...Array(8)].map((_,c)=>hero*8+c).concat([0,1,2].map(k=>18*8+(hero-1)*3+k));
+export function hasDressed(z,armor){return armor>=0&&dressedRows[generations[z]+':'+armor]!=null;}
+function dressedSheet(hero,armor){
+  const key=hero+':'+armor;
+  if(!dressedSheets.has(key)){
+    // Dress the untouched cells, then even the run lean as for the plain cast.
+    const sheet=document.createElement('canvas');sheet.width=rawCast.width;sheet.height=rawCast.height;
+    const k=sheet.getContext('2d');k.drawImage(rawCast,0,0);
+    heroCells(hero).forEach((i,n)=>{
+      k.clearRect(i%8*64,Math.floor(i/8)*52,64,52);
+      k.drawImage(wardrobe,n*64,dressedRows[key]*52,64,52,i%8*64,Math.floor(i/8)*52,64,52);
+    });
+    dressedSheets.set(key,leanedSheet(sheet));
+  }
+  return dressedSheets.get(key);
+}
+// Draw with the hero wearing that outfit, when it has drawn frames.
+export function wearing(z,armor,draw){
+  if(!cast||!wardrobe||!hasDressed(z,armor))return draw();
+  const plain=cast;
+  cast=dressedSheet(generations[z],armor);
+  try{return draw();}finally{cast=plain;}
 }
 export async function loadEraArt() {
   return loading ??= prepare();
@@ -112,8 +144,10 @@ export function crouchActor(c,z,x,y,face,frame,release){
 // from the shoulder. The arms are the pixels in the reaching band that lie
 // beyond the body's front edge: the idle pose's for the later generations,
 // the torso just below the band for Yaí, whose idle hands meet at the chest.
-const splits=new Map();
+const armSheets=new WeakMap();
 function armSplit(index,row){
+  if(!armSheets.has(cast))armSheets.set(cast,new Map());
+  const splits=armSheets.get(cast);
   if(splits.has(index))return splits.get(index);
   const sheet=document.createElement('canvas');
   sheet.width=64;sheet.height=104;
@@ -188,6 +222,8 @@ export function echoActor(c,z,x,y,face,frame,aim) {
   const row=generations[z]*8;
   const casting=(frame>=4&&frame<=6)||frame===8||frame>=17;
   const flying=frame===7||frame===8;
+  // Yaí's raised knee crosses the waist seam. Keep the whole charging pose.
+  if(row===0&&frame===7)return drawArt(c,'jump',x,y,48,face);
   const upper=row+(row===0?(frame<7?frame:casting?5:2):casting?7:6);
   const aimed=casting&&aims(aim);
   if(frame<7){
@@ -394,8 +430,10 @@ export function eraPlatform(c,z,x,y,width,ground) {
 
 // Cut each costume once. The overlap at the hinge closes the seam as
 // the forearm turns. Keep the original lower-body animation throughout.
-const fanCells=new Map();
+const fanSheets=new WeakMap();
 function fanLayers({hero,rig}){
+  if(!fanSheets.has(cast))fanSheets.set(cast,new Map());
+  const fanCells=fanSheets.get(cast);
   if(fanCells.has(hero))return fanCells.get(hero);
   const [px,,top,bottom]=rig;
   const tile=document.createElement('canvas');

@@ -50,7 +50,15 @@ export function goalInfo(g,q,lang){
   if(g.zone===6)return coastalTasks[i][lang];
   return g.zone===29?network[i][lang+2]:g.area.task[lang].split('|')[i%2];
 }
+// Only the envelope chapters before the automatic courier exchanges.
+const letterPickup=(g,q)=>g.zone>=16&&g.zone<19&&q.kind==='u';
+function withinLetterReach(g,q){
+  return Math.abs(g.p.y+40-q.y)<39 && Math.hypot(g.p.x+9-q.x,g.p.y+40-q.y)<=56;
+}
 export function hint(g,q,lang){
+  if(letterPickup(g,q))return withinLetterReach(g,q)
+    ?['Abajo + X para recoger la carta','Down + X to pick up the letter'][lang]
+    :['Acércate a la carta','Move closer to the letter'][lang];
   if(q.kind==='f'&&g.focus<35)return ['Suelta todo para recuperar atención','Let go to recover focus'][lang];
   return actions[q.kind][lang];
 }
@@ -155,6 +163,13 @@ export function interact(g,q,k,dt,near){
   if(courier(g.zone)){q.charge=q.duration=0;return near&&q===activeGoal(g);}
   const p=g.p;
   const still=Math.abs(p.vx)<18,action=g.action>0;
+  if(letterPickup(g,q)){
+    near=withinLetterReach(g,q);
+    if(k.has('down')){
+      q.charge=q.duration=0;
+      return near&&action&&q===activeGoal(g);
+    }
+  }
   const valid=near && q===activeGoal(g) && ({
     r:action,d:p.dash>0,x:action,u:k.has('up')&&action,
     s:k.has('down')&&action&&still,f:action&&still&&g.focus>=35

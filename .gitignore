@@ -3,6 +3,7 @@
 !/.gitignore
 !/.github/
 !/README.md
+!/CHANGELOG.md
 !/index.html
 !/package.json
 !/package-lock.json
@@ -70,3 +71,10 @@ __pycache__/
 !/desktop/
 
 !/.gitattributes
+
+# Sprite style references used by tools/ESTILO.md
+!/audicion/estilo.html
+!/audicion/reparto.html
+!/audicion/reparto.jpg
+!/audicion/estilo-objetos.jpg
+!/AGENTS.md

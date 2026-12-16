@@ -1,0 +1,54 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><base href="/">
+<title>Quisqueya · Colores y siluetas</title>
+<style>
+body{background:#160e26;color:#fff1ce;font:16px system-ui;margin:0}
+header{position:sticky;top:0;padding:10px;background:#291939}
+button,select{font:inherit;color:inherit;background:#492551;padding:5px;border:1px solid #837e8b}
+canvas{display:block;image-rendering:pixelated;background:var(--ground,#40566e)}
+main{overflow:auto;max-height:calc(100vh - 100px)}
+a{color:#96ffdb}#chips{display:flex;flex-wrap:wrap}#chips span{width:20px;height:18px}
+</style>
+<header><select aria-label="Hoja"></select> <button id="zoom">1×</button>
+<button id="back">Fondo</button> <button id="mode">Paleta de Yaí</button>
+<a href="audicion/reparto.html">Reparto</a> <output></output><div id="chips"></div></header>
+<main><canvas></canvas></main>
+<script type="module">
+import palette from '/src/paleta.json';
+import {artFile,spriteSheets as list} from '/src/artFiles.js';
+import {spriteSheet} from '/src/tintas.js';
+
+const picker=document.querySelector('select'),canvas=document.querySelector('canvas');
+const zoom=document.querySelector('#zoom'),mode=document.querySelector('#mode');
+for(const name of list)picker.add(new Option(name,name));
+for(const hex of palette){
+  const chip=document.createElement('span');chip.style.background=chip.title=hex;
+  chip.onclick=()=>document.querySelector('output').value=hex;
+  document.querySelector('#chips').append(chip);
+}
+let scale=1,index=0,original=false;
+function size(){canvas.style.width=canvas.width*scale+'px';zoom.textContent=scale+'×';}
+async function draw(){
+  const name=picker.value,img=new Image();
+  img.src='assets/'+artFile(name);await img.decode();
+  if(name!==picker.value)return;
+  canvas.width=img.width;canvas.height=img.height;
+  const c=canvas.getContext('2d');
+  c.drawImage(img,0,0);
+  if(!original){
+    if(['yai','yucayeque'].includes(name)){
+      const p=c.getImageData(0,0,img.width,img.height),d=p.data;
+      for(let i=0;i<d.length;i+=4)if(Math.min(d[i],d[i+2])-d[i+1]>85)d[i+3]=0;
+      c.putImageData(p,0,0);
+    }
+    const art=spriteSheet(canvas);
+    c.clearRect(0,0,img.width,img.height);c.drawImage(art,0,0);
+  }
+  size();document.querySelector('output').value=img.width+' × '+img.height;
+}
+zoom.onclick=()=>{scale=scale===4?1:scale*2;size()};
+mode.onclick=()=>{original=!original;mode.textContent=original?'Original':'Paleta de Yaí';draw()};
+document.querySelector('#back').onclick=()=>canvas.style.setProperty('--ground',['#40566e','#160e26','#ffdc98','#365634'][++index%4]);
+picker.onchange=draw;
+if(list.includes(location.hash.slice(1)))picker.value=location.hash.slice(1);
+await draw();
+</script></html>

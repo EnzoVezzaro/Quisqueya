@@ -1,3 +1,4 @@
+import {tintPixels} from './tintas.js';
 import {artFile} from './artFiles.js';
 // Small depth buffer at the game's native pixel scale. This lets the ray turn
 // and flex in depth without requiring WebGL in the editor's Canvas2D view.
@@ -82,6 +83,7 @@ export function drawRay(c,x,y,t,scale,turn,dive,reduced){
   if(last!==tick){
     const clock=tick/(reduced?8:24);
     render(image.data,clock*(reduced?2:4.6),turn*.44,.36+.095*Math.sin(clock*2)+dive*.34,turn*.21);
+    tintPixels(image.data);
     ctx.putImageData(image,0,0);
     last=tick;
   }

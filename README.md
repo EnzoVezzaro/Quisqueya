@@ -1,6 +1,6 @@
 # Quisqueya · 1492–2026
 
-**[Jugar en el navegador](https://enzovezzaro.github.io/Quisqueya/)** · [Museo y catálogo](MUSEO.md) · [Fuentes históricas](HISTORICAL_SOURCES.md) · [Apoyar el proyecto](#apoyar-el-proyecto)
+**[Jugar en el navegador](https://enzovezzaro.github.io/Quisqueya/)** · [Museo y catálogo](MUSEO.md) · [Fuentes históricas](HISTORICAL_SOURCES.md) · [Cambios por versión](CHANGELOG.md) · [Apoyar el proyecto](#apoyar-el-proyecto)
 
 Aventura de plataformas en español e inglés sobre la historia de la isla y la República Dominicana. La campaña recorre 25 capítulos desde la vida taína anterior a 1492 hasta 2026. Las historias de los protagonistas son ficticias. El museo incluye 55 fichas con ilustraciones, audioguía y referencias.
 

@@ -1,3 +1,4 @@
+import {spriteSheet} from './tintas.js';
 // Loads the sprite atlas and stage backdrops, and draws atlas frames.
 import atlasMeta from './atlas.json';
 
@@ -73,7 +74,7 @@ export function loadAssets() {
       const c = art.getContext('2d');
       c.drawImage(images[key], 0, 0);
       clearMagenta(c, art);
-      images[key] = art;
+      images[key] = ['motion','robots','guardians','charge'].includes(key)?spriteSheet(art):art;
     }
     if (images.cast) {
       for (let i=0;i<6;i++) {
@@ -83,9 +84,10 @@ export function loadAssets() {
         const c = art.getContext('2d');
         c.drawImage(images.cast,-512*(i%3),i<3 ? 0 : -494);
         clearMagenta(c, art);
-        images['rival'+i]=art;
+        images['rival'+i]=spriteSheet(art);
       }
     }
+    if(images.atlas)images.atlas=spriteSheet(images.atlas);
     ready = true;
   });
 }

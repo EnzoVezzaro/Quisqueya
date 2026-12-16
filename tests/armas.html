@@ -1,0 +1,39 @@
+<!doctype html><html lang="es"><base href="../"><meta charset="utf-8">
+<title>Quisqueya · Cada arma, fotograma a fotograma</title>
+<style>
+body{background:#0a162e;color:#fff2cc;font:13px system-ui;margin:0}
+canvas{display:block;width:100%;image-rendering:pixelated}
+</style>
+<canvas width="720" height="1080"></canvas>
+<script type="module">
+// Every weapon in its own row, sampled through its clip: the wind-up, the
+// strike or shot, the recoil and the recovery, with trails and smoke.
+// ?hero=3 picks the protagonist.
+import {loadEraArt,fanActor} from '../src/eraArt.js'
+import {loadArt} from '../src/ancestralArt.js'
+import {loadArms,wielded} from '../src/armas.js'
+import {ranged,swingTime,weaponPose} from '../src/cuchillos.js'
+import {generations} from '../src/generaciones.js'
+import {arms} from '../src/equipo.js'
+import {create} from '../src/conuco.js'
+import {areas} from '../src/isla.js'
+const c=document.querySelector('canvas').getContext('2d')
+await Promise.all([loadEraArt(),loadArt(),loadArms()])
+const hero=Number(new URLSearchParams(location.search).get('hero')??5)
+const z=generations.indexOf(hero),g=create(areas[0],z)
+const ids=[...arms.keys()].filter(id=>id!==16)
+const phases=[0,.08,.16,.24,.34,.46,.6,.8]
+c.fillStyle='#0a162e';c.fillRect(0,0,720,1080)
+for(const [r,id] of ids.entries()){
+  const y=r*67+62,duration=ranged[id]?.[0]??swingTime[id]
+  c.fillStyle=r%2?'#344865':'#263955';c.fillRect(0,y-60,720,67)
+  c.fillStyle='#ffe5a1';c.fillText(arms[id][0],4,y-44)
+  for(const [j,u] of phases.entries()){
+    const x=110+j*80
+    g.swing={id,face:1,aim:[1,0],duration,age:u*duration}
+    const p=weaponPose(z,g.swing,5,0,false)
+    fanActor(c,z,x,y,1,5,0,p)
+    wielded(c,g,x,y,p.hand,false,p)
+  }
+}
+</script></html>

@@ -115,7 +115,7 @@ test('El brillo de la siembra progresa con el objetivo mientras sigue cargándos
   const q=g.goals[0];
   assert.ok(q.charge>0&&q.charge<q.duration);
   assert.equal(g.bits,0);
-  hold(18,'throw');
+  hold(22,'throw'); // holding only X she plants in 0.55 s (siembra.js)
   assert.equal(g.bits,1);
   assert.ok(g.power<1);
   hold(30,'throw');

@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+const text = fs.readFileSync(process.argv[2],'utf8').trim();
+const tabs = await (await fetch('http://127.0.0.1:9222/json')).json();
+const tab = tabs.find(t => t.type==='page' && t.url.includes('flow.google.com/project'));
+const ws = new WebSocket(tab.webSocketDebuggerUrl);
+let id=0; const pend=new Map();
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend.has(m.id)){pend.get(m.id)(m);pend.delete(m.id);}};
+await new Promise(r=>ws.onopen=r);
+const send=(method,params={})=>new Promise(r=>{const i=++id;pend.set(i,r);ws.send(JSON.stringify({id:i,method,params}));});
+await send('Runtime.evaluate',{expression:`document.querySelector('[aria-label="What do you want to create?"]').focus()`});
+await send('Input.insertText',{text});
+await new Promise(r=>setTimeout(r,800));
+const r=await send('Runtime.evaluate',{expression:`(()=>{const b=document.querySelector('button[aria-label="Start generation"]'); if(!b||b.disabled) return 'disabled'; b.click(); return 'sent'})()`,returnByValue:true});
+console.log(r.result.result.value); ws.close();

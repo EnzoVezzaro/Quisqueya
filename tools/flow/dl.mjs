@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const out = process.argv[2], n = +process.argv[3] || 2;
+const tabs = await (await fetch('http://127.0.0.1:9222/json')).json();
+const tab = tabs.find(t => t.type==='page' && t.url.includes('flow.google.com/project'));
+const ws = new WebSocket(tab.webSocketDebuggerUrl);
+let id=0; const pend=new Map();
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend.has(m.id)){pend.get(m.id)(m);pend.delete(m.id);}};
+await new Promise(r=>ws.onopen=r);
+const send=(method,params={})=>new Promise(r=>{const i=++id;pend.set(i,r);ws.send(JSON.stringify({id:i,method,params}));});
+const expr = `(async()=>{const tiles=[...document.querySelectorAll('flow-image-tile img, img[alt="Tile displaying a user\\'s image"]')].filter(i=>i.naturalWidth>1000&&i.getBoundingClientRect().width>200);
+ const seen=new Set(), res=[]; for(const t of tiles){const u=t.src.replace(/=s\\d+[^/]*$/,'=s0'); if(seen.has(t.src))continue; seen.add(t.src);
+ const b=await (await fetch(t.src.replace(/=s\\d+-rw$/,'=s0'))).blob(); const buf=new Uint8Array(await b.arrayBuffer()); let s=''; for(let i=0;i<buf.length;i+=32768)s+=String.fromCharCode(...buf.subarray(i,i+32768)); res.push({type:b.type,data:btoa(s),y:t.getBoundingClientRect().y});} return res;})()`;
+const r = await send('Runtime.evaluate',{expression:expr,awaitPromise:true,returnByValue:true});
+const list = r.result.result.value ?? []; console.log('found', list.length, r.result.exceptionDetails?.text ?? '');
+list.sort((a,b)=>a.y-b.y).slice(0,n).forEach((it,i)=>{const ext=it.type.includes('png')?'png':it.type.includes('webp')?'webp':'jpg'; const f=`${out}-${i+1}.${ext}`; fs.writeFileSync(f,Buffer.from(it.data,'base64')); console.log(f, it.type);});
+ws.close();

@@ -1,0 +1,101 @@
+{
+ "frame": {
+  "w": 96,
+  "h": 72,
+  "cols": 4,
+  "rows": 1,
+  "count": 4,
+  "sole": 69,
+  "anchor": "feet centre at x = w/2"
+ },
+ "frames": [
+  {
+   "w": 34,
+   "h": 32,
+   "top": 38,
+   "sole": 69,
+   "colors": 358,
+   "halfAlpha": 0,
+   "name": "sit",
+   "strays": 0,
+   "clipped": false,
+   "source": [
+    52,
+    279,
+    226,
+    212
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 44,
+   "h": 28,
+   "top": 42,
+   "sole": 69,
+   "colors": 351,
+   "halfAlpha": 0,
+   "name": "run1",
+   "strays": 0,
+   "clipped": false,
+   "source": [
+    327,
+    295,
+    307,
+    190
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 45,
+   "h": 29,
+   "top": 41,
+   "sole": 69,
+   "colors": 305,
+   "halfAlpha": 0,
+   "name": "run2",
+   "strays": 2,
+   "clipped": false,
+   "source": [
+    669,
+    290,
+    312,
+    193
+   ],
+   "offPalette": null
+  },
+  {
+   "w": 40,
+   "h": 29,
+   "top": 41,
+   "sole": 69,
+   "colors": 321,
+   "halfAlpha": 0,
+   "name": "bite",
+   "strays": 1,
+   "clipped": false,
+   "source": [
+    1024,
+    298,
+    268,
+    193
+   ],
+   "offPalette": null
+  }
+ ],
+ "palette": null,
+ "source": ".ohmygame/local/estudio/flow-perro/perro-sheet-2026-12-15T19-54-11-1.jpg",
+ "sha256": "47f88947b392617a1fac7dd38a710d729ec1d21be7ba071967c019d161d006c3",
+ "size": [
+  1344,
+  756
+ ],
+ "keyRemoved": 919353,
+ "grid": {
+  "detected": true,
+  "cell": [
+   5.92,
+   5.92
+  ]
+ },
+ "scale": 0.1509
+}

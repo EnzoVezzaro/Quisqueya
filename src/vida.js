@@ -1,3 +1,4 @@
+import {tintPixels} from './tintas.js';
 import {artFile} from './artFiles.js';
 import {cascade} from './molinos.js';
 import {backdropLife} from './fondos.js';
@@ -68,6 +69,7 @@ function pose(img,row,col,height,light){
   g.drawImage(img,col*CELL_W,row*CELL_H,CELL_W,CELL_H,0,0,CELL_W*scale,CELL_H*scale);
   const px=g.getImageData(0,0,w,h);
   for(let i=3;i<px.data.length;i+=4)px.data[i]=px.data[i]>96?255:0;
+  tintPixels(px.data);
   g.putImageData(px,0,0);
   g.globalCompositeOperation='source-atop';
   g.globalAlpha=Math.max(.1,Math.min(.34,.44-height/90));

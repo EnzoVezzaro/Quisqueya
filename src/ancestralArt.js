@@ -1,3 +1,4 @@
+import {spriteSheet,tintPixels} from './tintas.js';
 import {artFile} from './artFiles.js';
 // Dedicated source sheets for Chapter I. Source rectangles are anchored to the
 // soles (object base for props), independently of transparent cell padding.
@@ -8,6 +9,7 @@ async function loadPage(file) {
   const image = new Image();
   image.src = './assets/' + file;
   await image.decode();
+  if(file===artFile('yai-poses'))return spriteSheet(image);
   const page = document.createElement('canvas');
   page.width = image.naturalWidth;
   page.height = image.naturalHeight;
@@ -45,8 +47,8 @@ function coralVariant(sheet) {
 }
 
 export function loadArt() {
-  return ready ??= Promise.all(['yai', 'yucayeque'].map(name => loadPage(artFile(name))))
-    .then(sheets => { pages.push(...sheets,coralVariant(sheets[1])); });
+  return ready ??= Promise.all(['yai', 'yucayeque', 'yai-poses'].map(name => loadPage(artFile(name))))
+    .then(sheets => { pages.push(sheets[0], sheets[1], coralVariant(sheets[1]), sheets[2]); });
 }
 
 export function drawArt(ctx, key, x, feet, height, face = 1, timeSeconds = 0) {
@@ -60,10 +62,33 @@ export function drawArt(ctx, key, x, feet, height, face = 1, timeSeconds = 0) {
   ctx.save();
   ctx.translate(Math.round(x), Math.round(feet));
   if (face < 0) ctx.scale(-1, 1);
-  ctx.imageSmoothingEnabled = true;
-  ctx.imageSmoothingQuality = 'medium';
-  ctx.drawImage(pages[page], sx, sy, w, h, -Math.round(dw * anchor), -dh, dw, dh);
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(reduced(page, frame, dw, dh), -Math.round(dw * anchor), -dh);
   ctx.restore();
+}
+
+// Each frame is filtered down once to the size it is drawn at, then given
+// hard, binary alpha edges like the painted 64 × 52 cast, instead of a
+// half-transparent fringe from smoothing at every draw.
+const reductions = new Map();
+function reduced(page, frame, dw, dh) {
+  const id = page + '/' + frame + '/' + dw + '/' + dh;
+  let tile = reductions.get(id);
+  if (tile) return tile;
+  const [sx, sy, w, h] = frames[page][frame];
+  tile = document.createElement('canvas');
+  tile.width = dw; tile.height = dh;
+  const k = tile.getContext('2d', {willReadFrequently: true});
+  k.imageSmoothingEnabled = true;
+  k.imageSmoothingQuality = 'medium';
+  k.drawImage(pages[page], sx, sy, w, h, 0, 0, dw, dh);
+  const pixels = k.getImageData(0, 0, dw, dh), data = pixels.data;
+  for (let i = 3; i < data.length; i += 4) data[i] = data[i] >= 128 ? 255 : 0;
+  tintPixels(data);
+  k.putImageData(pixels, 0, 0);
+  if (reductions.size > 400) reductions.delete(reductions.keys().next().value);
+  reductions.set(id, tile);
+  return tile;
 }
 
 // Crop x, y, width, height, horizontal foot anchor, pose height multiplier.
@@ -85,16 +110,25 @@ const frames = [
     [111,636,303,145], [610,595,264,193], [1114,659,294,144,.5,.67],
     [93,840,333,173], [571,845,915,151]
   ],
-  [[0,0,303,145]]
+  [[0,0,303,145]],
+  // Google Flow poses of Yaí on a 64 x 64 grid (public/assets/yai-poses.png),
+  // drawn at the standing height. Scale keeps her body the same size in every
+  // pose, since each crop is the pose's own bounding box.
+  [
+    [16,14,27,48], [66,20,36,42,.5,.875], [152,15,34,47,.5,.979],
+    [210,29,46,33,.5,.688], [270,4,32,58,.5,1.208], [336,14,33,48],
+    [398,18,29,44,.5,.917], [468,15,29,47,.5,.979]
+  ]
 ];
 
 // Atlas page, frames per second, indices. Jump phases are also selectable
 // from vertical velocity, so a long fall never loops into takeoff.
 const animations = {
-  idle:[0,1.5,[0,1]], run:[0,12,[4,5,6,7]], jump:[0,0,[2]],
-  fall:[0,0,[10]], land:[0,0,[11]], dash:[0,0,[3]],
+  idle:[0,1.5,[0,1]], run:[0,12,[4,5,6,7]], jump:[3,0,[2]],
+  fall:[0,0,[10]], land:[0,0,[11]], dash:[3,0,[3]],
   climb:[0,6,[8,9]], swim:[0,8,[12,13,14,15]],
-  focus:[0,0,[16]],
+  focus:[3,0,[5]],
+  hurt:[3,0,[6]], talk:[3,0,[7]], macana:[3,0,[4]],
   elder:[1,0,[0]], farmer:[1,0,[1]], paddler:[1,0,[2]],
   yuca:[1,0,[3]], stone:[1,0,[4]], pot:[1,0,[5]], fish:[1,0,[6]],
   coralFish:[2,0,[0]],

@@ -1,3 +1,4 @@
+import {spriteSheet} from './tintas.js';
 // Weapons and attack effects for the period roles: the weapon rides in the
 // hand, rises during the wind-up and sweeps, fires or lunges on the strike.
 import {drawWeapon} from './armas.js';
@@ -122,13 +123,15 @@ function coil(c,hx,hy,dir,t){
 // foot anchor, so he keeps his size. Like a 16-bit sprite, the lash is a few
 // held key poses: three for the wind-up (the last held as the tell), three
 // quick ones for the snap and two to recover. Only the thong is drawn here.
-let body;
+let body,inkedBody;
 const EIGHTH=Math.PI/8;
 const lashTime=a=>a.phase==='recover'?a.t<.27:true;
 export function lashing(q){
   if(q.role!=='overseer'||!q.attack||!lashTime(q.attack)||typeof Image==='undefined')return false;
   body??=Object.assign(new Image(),{src:'./assets/mayoral.png'});
-  return body.complete&&body.naturalWidth>0;
+  if(!body.complete||!body.naturalWidth)return false;
+  inkedBody??=spriteSheet(body);
+  return true;
 }
 // Key pose for an attack moment: whip clock, baked cel and smear.
 export function lashKey(a,W){
@@ -142,7 +145,7 @@ export function lashKey(a,W){
 }
 function cel(c,ax,feet,dir,k){
   c.save();c.translate(Math.round(ax),Math.round(feet));c.scale(dir,1);c.imageSmoothingEnabled=false;
-  c.drawImage(body,k*64,0,64,52,-32,-50,64,52);
+  c.drawImage(inkedBody,k*64,0,64,52,-32,-50,64,52);
   c.restore();
 }
 // A limb as stacked square stamps, so it stays on the pixel grid.

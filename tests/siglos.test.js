@@ -47,3 +47,22 @@ for(const [i,area] of areas.entries()){
     if(save.archive)assert.ok(!replay.events.has('archive'),'duplicate archive');
   });
 }
+
+test('Enlaza poblados · la última carta se recoge desde el borde visible del sobre',()=>{
+  function attempt(keys,offset=50,bits=31,frames=1){
+    const g=create(areas[11],17);
+    const q=g.goals[5];
+    g.bits=bits;
+    Object.assign(g.p,{x:q.x-9-offset,y:q.y-40,onGround:true});
+    const held=new Set(keys);
+    for(let i=0;i<frames;i++)update(g,1/60,held,i?new Set():held,()=>{});
+    return g.bits;
+  }
+  assert.equal(attempt(['down','throw']),63);
+  assert.equal(attempt(['down','throw'],-50),63);
+  assert.equal(attempt(['up','throw'],0,31,18),63);
+  assert.equal(attempt(['down']),31);
+  assert.equal(attempt(['throw']),31);
+  assert.equal(attempt(['down','throw'],70),31);
+  assert.equal(attempt(['down','throw'],50,15),15);
+});

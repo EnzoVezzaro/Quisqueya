@@ -12,7 +12,7 @@ export const arms=[
   ['Machete','Machete',8,29,[0,0,0],'Herramienta del campo y arma de los alzados.','Tool of the fields and weapon of every uprising.'],
   ['Mosquete','Musket',10,16,[6,4,2],'Fusil de chispa de las guerras del siglo XVIII.','Flintlock of the 18th-century wars.'],
   ['Lanza','Lance',12,18,[5,3,2],'Arma de los lanceros a caballo de la frontera.','Weapon of the mounted lancers of the border.'],
-  ['Trabuco','Blunderbuss',12,18,[6,5,2],'Boca ancha: tres balines a corta distancia.','Wide muzzle: three pellets at short range.'],
+  ['Trabuco','Blunderbuss',12,18,[6,5,2],'Boca ancha, como el mortero de mano: lanza una granada que estalla.','Wide-mouthed like a hand mortar: lobs a grenade that bursts.'],
   ['Sable','Sabre',14,21,[6,4,3],'Sable de caballería de la Independencia y la Restauración.','Cavalry sabre of Independence and the Restoration.'],
   ['Revólver','Revolver',18,29,[7,5,3],'Seis tiros, rápido y ligero.','Six shots, quick and light.'],
   ['Carabina','Carbine',19,24,[8,6,3],'Fusil de cerrojo, el de los gavilleros del Este.','Bolt-action rifle, as carried by the eastern gavilleros.'],
@@ -21,14 +21,31 @@ export const arms=[
   ['Katana','Katana',0,29,[12,10,9],'Fantasía: hoja curva japonesa, larga y rápida.','Fantasy: a long, quick, curved Japanese blade.'],
   ['Cuchillos','Knives',0,29,[10,8,8],'Fantasía: abanico de tres cuchillos arrojadizos.','Fantasy: a fan of three throwing knives.']
 ];
-// [es, en, firstZone, lastZone, hits absorbed, price, descEs, descEn]
+// [es, en, firstZone, lastZone, hits absorbed, price, descEs, descEn, perk]
+// New pieces go at the end: saves keep the worn outfit by index.
 export const armors=[
-  ['Escaupil','Escaupil',0,9,1,[3,1,0],'Sayo de algodón acolchado que los españoles copiaron de los taínos.','Quilted cotton jacket the Spaniards copied from the Taíno.'],
-  ['Coraza y morrión','Cuirass & morion',6,13,3,[7,5,3],'Peto de acero y casco de la conquista.','Steel breastplate and helmet of the conquest.'],
-  ['Cuera','Leather coat',10,18,2,[5,3,2],'Chaqueta de cuero de varias capas.','Coat of layered leather.'],
-  ['Casco de acero','Steel helmet',19,24,2,[6,4,3],'Casco militar del siglo XX.','20th-century army helmet.'],
-  ['Chaleco antibalas','Body armour',23,29,3,[9,7,5],'Chaleco moderno de placas.','Modern plate carrier.']
+  ['Escaupil','Escaupil',0,9,1,[3,1,0],'Sayo de algodón acolchado que los españoles copiaron de los taínos.','Quilted cotton jacket the Spaniards copied from the Taíno.','guard'],
+  ['Coraza y morrión','Cuirass & morion',6,13,3,[7,5,3],'Peto de acero y casco de la conquista.','Steel breastplate and helmet of the conquest.','guard'],
+  ['Cuera','Leather coat',10,18,3,[5,3,2],'Casaca sin mangas de siete capas de cuero, de lanceros de frontera.','Sleeveless coat of seven layers of hide, worn by border lancers.','hp'],
+  ['Casco de acero','Steel helmet',19,24,2,[6,4,3],'Casco militar del siglo XX.','20th-century army helmet.','guard'],
+  ['Chaleco antibalas','Body armour',23,29,3,[9,7,5],'Chaleco moderno de placas.','Modern plate carrier.','hp'],
+  ['Bija y jagua','Bija and jagua',0,7,0,[2,0,0],'Pintura roja de achiote y negra de jagua, para la guerra.','Red annatto and black genipap body paint, worn for war.','run'],
+  ['Guanín','Guanín',0,7,1,[3,2,1],'Disco de oro y cobre de los caciques, traído de tierra firme.','Gold-copper disk of the caciques, traded from the mainland.','charge'],
+  ['Cinturón de cemí','Cemí belt',0,7,1,[4,2,1],'Faja de algodón y conchas con rostro de cemí, como la de Viena.','Cotton and shell belt with a cemí face, like the one in Vienna.','hp'],
+  ['Penacho y ligas','Feathers and bands',0,7,1,[3,2,1],'Plumas de cotorra y guacamaya; ligas de algodón bajo la rodilla.','Parrot and macaw feathers; cotton bands below the knee.','jump'],
+  ['Camisa de amuletos','Amulet war shirt',7,13,2,[5,3,2],'Tiras de algodón con amuletos de cuero, de guerreros mandinga y wolof.','Strip cotton covered in leather amulets, of Mande and Wolof fighters.','guard'],
+  ['Amuletos de cuero','Leather amulets',7,18,1,[3,2,1],'Bolsas de mandinga al pecho y la cintura, del Caribe colonial.','Mandinga pouches at chest and hip, of the colonial Caribbean.','pace'],
+  ['Bandolera de cauris','Cowrie bandolier',7,17,1,[3,3,1],'Conchas de cauri, moneda y amparo en África occidental y central.','Cowrie shells, money and protection in West and Central Africa.','run']
 ];
+// What each outfit improves, and by how much.
+export const perks={
+  guard:{es:'Más tiempo a salvo',en:'Longer safety',inv:.6},
+  hp:{es:'+1 corazón',en:'+1 heart',hp:1},
+  run:{es:'Corre un 10 % más',en:'Runs 10% faster',run:1.1},
+  jump:{es:'Salta un 8 % más',en:'Jumps 8% higher',jump:1.08},
+  charge:{es:'El eco carga antes',en:'Faster echo charge',charge:.5},
+  pace:{es:'Arma un 20 % más rápida',en:'Weapon 20% faster',pace:.8}
+};
 // How each weapon attacks. dmg per hit, cool in seconds, reach in pixels
 // (melee) or speed in px/s (missiles).
 export const kinds=[
@@ -41,7 +58,7 @@ export const kinds=[
   {kind:'melee',dmg:2,cool:.3,reach:26},
   {kind:'shot',dmg:4,cool:.95,speed:780,heavy:true},
   {kind:'thrust',dmg:3,cool:.45,reach:46},
-  {kind:'spread',dmg:2,cool:1,speed:520},
+  {kind:'bomb',dmg:3,cool:1.1,speed:340,heavy:true},
   {kind:'melee',dmg:3,cool:.32,reach:30},
   {kind:'shot',dmg:2,cool:.3,speed:820},
   {kind:'shot',dmg:4,cool:.7,speed:860,heavy:true},
@@ -63,10 +80,12 @@ export const armorsFor=z=>armors.map((_,i)=>i).filter(i=>fits(armors,i,z));
 export const weaponOf=(gear,z)=>fits(arms,gear.arm,z)&&owns(gear,gear.arm)?gear.arm:starter(z);
 export const armorOf=(gear,z)=>fits(armors,gear.armor,z)&&wears(gear,gear.armor)?gear.armor:-1;
 export const armorPoints=(gear,z)=>{const i=armorOf(gear,z);return i<0?0:armors[i][4];};
+// The perk of the outfit worn in this era, or an empty one.
+export const perkOf=(gear,z)=>{const i=gear?armorOf(gear,z):-1;return i<0?{}:perks[armors[i][8]];};
 
 export function packArms(raw,zone){
   const owned=((raw?.arms>>>0)&0x1ffff)|1<<starter(zone);
-  const worn=(raw?.armors>>>0)&31;
+  const worn=(raw?.armors>>>0)&(1<<armors.length)-1;
   const gear={arms:owned,armors:worn,arm:Number.isInteger(raw?.arm)?raw.arm:-1,armor:Number.isInteger(raw?.armor)?raw.armor:-1};
   return {...gear,arm:weaponOf(gear,zone),armor:armorOf(gear,zone)};
 }

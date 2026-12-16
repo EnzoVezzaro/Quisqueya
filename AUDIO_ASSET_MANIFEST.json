@@ -4989,5 +4989,185 @@
   "who": "Yaí",
   "voice": "af_heart",
   "chapter": 2
+ },
+ "public/voz/es/c02.canamo.mp3": {
+  "key": "f8efb3caa59540262de8dcbcac1b6aaf28236ca0c86879d6400b2c6f4293a041",
+  "sha256": "63f79365296e8d5acca077a94d5232e22038f506ff76b350171451142421d05e",
+  "seconds": 10.82,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c03.canamo.mp3": {
+  "key": "f3f4fc655d7b3c109e52e1d5442f0da221bcb3c49b141f3949d514288518c252",
+  "sha256": "744edfbce5942eca7a66812817dda25c8e77a925a7250073412107a1dc341806",
+  "seconds": 9.55,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/c13.canamo.mp3": {
+  "key": "1c4bd799f8fc4bc4c45cb6951e0be39b337fcab17b56b53c5f57d8085ea723af",
+  "sha256": "0f35b9c704f9a772ec70f85f41ab3dca82ed77e6d30898c240f04df97c249b86",
+  "seconds": 9.95,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 13
+ },
+ "public/voz/en/c02.canamo.mp3": {
+  "key": "ca2e441e2d3efb5bfafee7c708c0f3bad9d5e9f8890325a18ea792c504126503",
+  "sha256": "1a90750c2174214d3b43e36b3daa359b7a0e9bf874ceaec696306d996850b372",
+  "seconds": 12.26,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c03.canamo.mp3": {
+  "key": "e1871e807e9386507b25fa0140c033a9ba1ff4ed6a22df7f9c961319caa7faa0",
+  "sha256": "7463a4a2fa35a5e0b4cf6d1fdfa45928a94ca8530e52551a81f050731102a0f9",
+  "seconds": 11.7,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/c13.canamo.mp3": {
+  "key": "3dc495ec7860ec1f9ee636dab629234a9504451b044aff318cdca9addd5e26d4",
+  "sha256": "4f341016b546e9eda4f74728b3a97ede48a418b950aa598f2b189d394096f6b5",
+  "seconds": 11.97,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 13
+ },
+ "public/voz/es/c02.tributo.canamo.mp3": {
+  "key": "fd02ea1416a13f93dc0f53a82c4e03d010b359838f0a9c64708baeb6b33b40ee",
+  "sha256": "b962554a1f3a37db19756d7f994c131453354b6f67136785c00a04e84a63bd6f",
+  "seconds": 8.92,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 2
+ },
+ "public/voz/es/c03.hospital.canamo.mp3": {
+  "key": "3467905fdbe897fb5a20c1759eb332699b90ce557234b61735f0016da559a550",
+  "sha256": "81f7b00dddb0f786489b5661083795d8f13e7ca280c51311f91e30f7cfccf661",
+  "seconds": 10.53,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 3
+ },
+ "public/voz/es/c04.canamo.mp3": {
+  "key": "9ed44c569cf27f98968ad660fc448fe7f925b5278cca908a7470269b99c954b2",
+  "sha256": "337849501ac56c550bed7c2344f95e89f24a766bc0d4a09fea98cec392b00545",
+  "seconds": 10.23,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 4
+ },
+ "public/voz/es/c07.canamo.mp3": {
+  "key": "2fbfe473b6395501410d6fae5bca8fdbdd1390de7f08a7af5f5b14a7966c35c5",
+  "sha256": "2c2da9b060404cd86340e1a4646013b99dab29b17ff6e05c479cd5dc39fb81cd",
+  "seconds": 9.81,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 7
+ },
+ "public/voz/es/c12.canamo.mp3": {
+  "key": "e1ce38e8fee69168a99993edff2205b83efe5c7bdb01914118c658298463c0cb",
+  "sha256": "3139dfb7db56c780ba3cb7a965c248fc0b2f7d69a43105bc4dc8869faa292e13",
+  "seconds": 10.67,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 12
+ },
+ "public/voz/es/c14.canamo.mp3": {
+  "key": "4f220e997bf0b5d181f03cdcfec445703ccc57ccae5a0017c8e3df038486487d",
+  "sha256": "960efe2667010cf15d6a68f19b573840554d69b9483572dcef74002f686f0fdb",
+  "seconds": 12.07,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 14
+ },
+ "public/voz/es/c21.canamo.mp3": {
+  "key": "780ac539cbad5a78374b21585676cea85ec583d9775a0942df7933f234522b5f",
+  "sha256": "d3391fb033290fce34f16b6b7a3a0229211ebd8e1c81b4a98c2f07d857a62072",
+  "seconds": 11.55,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "em_alex",
+  "chapter": 21
+ },
+ "public/voz/en/c02.tributo.canamo.mp3": {
+  "key": "3c40a7d831d7fe0d5bc196f43616d696fe66a912aaaff4b8533f6d13d497ef1c",
+  "sha256": "93ee0c2ebb59431ea8b68791c9ef7816f4cdd8e8d25f2b5422a996fbff1e7d7d",
+  "seconds": 12.19,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 2
+ },
+ "public/voz/en/c03.hospital.canamo.mp3": {
+  "key": "12139a52114f4d53112a856318b0003b5df9a7929a377d9ce3e984703241cca6",
+  "sha256": "5c9ab43d1c62dd9bd5907e7a8dec068f8fe3488ddba32d928364aa8ccb01f782",
+  "seconds": 13.88,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 3
+ },
+ "public/voz/en/c04.canamo.mp3": {
+  "key": "a4d9ddd352107907380d5f68a24cba72bc84df101ce83d54bd654852382115ed",
+  "sha256": "5932a9080056f08d0fbcb8afebc30ef19f941cca02470d6622083f251463e3aa",
+  "seconds": 11.23,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 4
+ },
+ "public/voz/en/c07.canamo.mp3": {
+  "key": "d2b8b115051334710dbfb3a015fe5b798cbb672e0f27494533190ab10cbfbb7c",
+  "sha256": "6f247e4cd99f82ded1472ac48f70df32952e9bae7786e74376d7989ee3d3517f",
+  "seconds": 10.69,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 7
+ },
+ "public/voz/en/c12.canamo.mp3": {
+  "key": "b45b25f4f4db91de42783bbfa4250a5448e86a7ec146194476f31a9ed07376ac",
+  "sha256": "14bd59cddcc5abaa48f7449d96ac75b24c40f2c771d3d29ef90a7b9bbbc5268c",
+  "seconds": 12.42,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 12
+ },
+ "public/voz/en/c14.canamo.mp3": {
+  "key": "7f5dec1db8ead3b555587c9cee6e1aa391d4e01d1bc1743be786e35eca5cc634",
+  "sha256": "bf1994ca2694b9effeb5863d8260c8d51403003a3f74ed858804bdf562b63d35",
+  "seconds": 13.77,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 14
+ },
+ "public/voz/en/c21.canamo.mp3": {
+  "key": "d1664f68b8777c35c2da840f66ed201944499a2d54efed2be3fddab6a5c0e707",
+  "sha256": "4f30685fb375e6284ff824495a3c0841ef0b655d26bfcad5c629ac9ed0d09104",
+  "seconds": 11.92,
+  "who": "memoria",
+  "cast": "memoria",
+  "voice": "am_michael",
+  "chapter": 21
  }
 }

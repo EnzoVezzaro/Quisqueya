@@ -103,3 +103,21 @@ test('Con el segundo impulso se puede volver a recorrer todo el primer capítulo
   }
   assert.equal(archive,63);
 });
+
+import {tributeStep} from '../src/costa.js';
+test('El tributo se detiene sobre la costa y el sello queda suspendido',()=>{
+  const g=create(coast,6,{goals:63,seals:1});
+  let landed=false;
+  for(let i=0;i<480;i++){
+    tributeStep(g,1/60,()=>{},()=>{});
+    const b=g.scales;
+    assert.ok(b.y+36<=320);
+    if(b.state==='falling'){
+      assert.ok(b.fallY+14<=320);
+      if(b.impact){assert.equal(b.fallY+14,320);landed=true;}
+    }
+    if(b.state==='open')break;
+  }
+  assert.ok(landed);
+  assert.equal(g.scales.state,'open');
+});

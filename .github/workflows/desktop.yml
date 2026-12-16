@@ -137,6 +137,7 @@ jobs:
               test "$(unzip -p "out/$os/$zip" build.json | jq -r .commit)" = "$GITHUB_SHA"
             done
           done
+          node tools/release-notes.mjs > "$RUNNER_TEMP/notes.md"
           gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease \
             --title "Quisqueya $version · Windows · macOS · Linux" \
-            --notes-file desktop/notes.md out/*/*.zip out/*/*.sha256
+            --notes-file "$RUNNER_TEMP/notes.md" out/*/*.zip out/*/*.sha256

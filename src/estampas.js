@@ -1,9 +1,12 @@
+import {spriteSheet} from './tintas.js';
 import {artFile} from './artFiles.js';
 // Stamps are anchored on the ground. Small effects sit on their center pixel.
 import {drawArt} from './ancestralArt.js';
 import {bikeLights} from './vehiculos.js';
 import {rows,explosive} from './pasos.js';
 import {enemyGear,lashing} from './ataquesArt.js';
+import {walkSheet} from './alano.js';
+let dogWalk;
 let stamps,effects,memories,cast,gourd,gold,paddler;
 export async function loadStamps(){
   stamps=new Image();effects=new Image();
@@ -20,6 +23,14 @@ export async function loadStamps(){
   paddler=new Image();
   paddler.src='./assets/'+artFile('remera');
   await Promise.all([stamps.decode(),effects.decode(),memories.decode(),cast.decode(),gourd.decode(),gold.decode(),paddler.decode()]);
+  cast=spriteSheet(cast);
+  dogWalk=walkSheet(cast);
+  stamps=spriteSheet(stamps);
+  effects=spriteSheet(effects);
+  memories=spriteSheet(memories);
+  gourd=spriteSheet(gourd);
+  gold=spriteSheet(gold);
+  paddler=spriteSheet(paddler);
 }
 // Yaí kneeling in a canoe (tools/remera.py). Cell 0 is her body cut at the
 // hips; cells 1-4 are her arms and nahe paddle through one stroke. hip is the
@@ -34,7 +45,7 @@ export function remera(c,x,hip,face=1,stroke=0,part='body'){
   c.save();
   c.translate(Math.round(x),Math.round(hip-PADDLER.hip*k));
   if(face<0)c.scale(-1,1);
-  c.imageSmoothingEnabled=true;c.imageSmoothingQuality='medium';
+  c.imageSmoothingEnabled=false;
   c.drawImage(paddler,cell*PADDLER.w,0,PADDLER.w,PADDLER.h,-Math.round(w*PADDLER.anchor),0,w,h);
   c.restore();
 }
@@ -51,7 +62,7 @@ export function higuero(c,x,y,size=40,t=0){
 // River gold for Chapter II (tools/oro.py), anchored on its base like stamp().
 export function oro(c,x,y,size=48){
   c.save();
-  c.imageSmoothingEnabled=size<96;
+  c.imageSmoothingEnabled=false;
   c.drawImage(gold,0,0,96,96,Math.round(x-size/2),Math.round(y-size+1),size,size);
   c.restore();
 }
@@ -59,7 +70,7 @@ export function stamp(c,id,x,y,size=96,face=1,height=size){
   c.save();
   c.translate(Math.round(x),Math.round(y));
   if(face<0)c.scale(-1,1);
-  c.imageSmoothingEnabled=size<96;
+  c.imageSmoothingEnabled=false;
   c.drawImage(stamps,id%8*96,(id>>3)*96,96,96,-Math.round(size/2),-height+1,size,height);
   c.restore();
 }
@@ -103,12 +114,13 @@ export function trim(c,x,y,w,h){
 export function actorHead(c,row,x,y){
   c.drawImage(cast,86,row*52+2,21,13,x-10,y,21,13);
 }
-export function figure(c,id,x,y,face,scale=1){
+export function figure(c,id,x,y,face,scale=1,sheet=cast){
   c.save();
   c.translate(Math.round(x),Math.round(y));
   c.scale(face*scale,scale);
   c.imageSmoothingEnabled=false;
-  c.drawImage(cast,id%4*64,Math.floor(id/4)*52,64,52,-32,-50,64,52);
+  const cols=sheet===cast?4:32;
+  c.drawImage(sheet,id%cols*64,Math.floor(id/cols)*52,64,52,-32,-50,64,52);
   c.restore();
 }
 
@@ -136,9 +148,12 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
   const ax=Math.round(x+q.offset+(since<.2?(q.knock||0)*7*(1-since/.2):0)),feet=Math.round(y);
   const row=rows[q.role];
   const lunging=q.attack?.kind==='lunge'&&q.attack.phase==='strike';
-  const frame=q.role==='ratero'?leap(q):lunging?2:!t||q.stun||q.bracing||q.aiming||q.attack||q.pattern===3?1:q.pattern===2?loop(t,8,4):Math.floor(q.stride/11)%4;
+  const frame=q.role==='ratero'||q.role==='perro'?leap(q):lunging?2:!t||q.stun||q.bracing||q.aiming||q.attack||q.pattern===3?1:q.pattern===2?loop(t,8,4):Math.floor(q.stride/11)%4;
+  const walking=q.role==='perro'&&q.y===q.floor&&!q.rims&&!q.stun&&!q.falling;
+  const pose=walking?Math.round(q.offset+31)%32:row*4+frame;
+  const sheet=walking?dogWalk:cast;
   if(ax>-48&&ax<688){
-    if(q.pattern!==2){
+    if(q.pattern!==2||walking){
       c.fillStyle='#0a0c2355';
       c.fillRect(ax-13,feet-2,26,3);
     }
@@ -147,11 +162,11 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
     }else if(!lashing(q)){
       // Braced against the wind: the standing cel set a pixel back, never
       // squashed, so the figure keeps its size.
-      figure(c,row*4+frame,ax-(q.bracing?q.facing||1:0),feet,q.facing);
+      figure(c,pose,ax-(q.bracing?q.facing||1:0),feet,q.facing,1,sheet);
     }
     if(since<.1&&!lashing(q)){
       c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.75;
-      figure(c,row*4+frame,ax,feet,q.facing);c.restore();
+      figure(c,pose,ax,feet,q.facing,1,sheet);c.restore();
     }
     if(z>=6&&!q.falling)enemyGear(c,q,ax,feet,t,cam);
     // Wounded patrols show what they have left.
@@ -165,7 +180,7 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
       if(q.pulse<.6)fx(c,14,2,ax,y-72,48);
     }else if(!watching&&!q.bracing&&!q.aiming&&!q.attack){
       // The alarm marker drawn by the scene replaces this one.
-      const top=row===rows.ratero?46:[41,36,35,51][row-8]??55;
+      const top=row===rows.ratero?46:row===rows.perro?[47,60,50,47][frame]:[41,36,35,51][row-8]??55;
       fx(c,15,1,ax,y-top);
     }
   }

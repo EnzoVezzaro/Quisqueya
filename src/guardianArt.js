@@ -1,3 +1,4 @@
+import {impact} from './tempestArt.js';
 import {guardPose,flyingHat,dustFront} from './ataquesVigilancia.js';
 import {fx,loop,stamp,figure,bead,motorcycle} from './estampas.js';
 import {rows} from './pasos.js';
@@ -36,11 +37,13 @@ function shadow(c,x,w=26){c.fillStyle='#0a0c2355';c.fillRect(Math.round(x-w/2),f
 
 function hazard(c,h,cam,t){
   const x=Math.round(h.x-cam);
+  if(h.impact)impact(c,x,floor,h.impact);
   switch(h.look){
     case 'barrel':
       shadow(c,x);figure(c,rows.barrel*4+((Math.floor(h.x/9)%4)+4)%4,x,floor,1);break;
     case 'bale':
-      lane(c,x,t);stamp(c,2,x,h.y+16,34);break;
+      if(!h.impact)lane(c,x,t);
+      stamp(c,2,x,h.y+10,34);break;
     case 'letter':
       lane(c,x,t);stamp(c,9,x,h.y+14,30);break;
     case 'ball':
@@ -67,7 +70,7 @@ function hazard(c,h,cam,t){
     case 'hat':if(!h.deflected)shadow(c,x,20);break;
     // Signature moves.
     case 'coin':
-      lane(c,x,t);
+      if(!h.impact)lane(c,x,t);
       for(let i=0;i<3;i++){
         const y=Math.round(h.y-i*9);
         c.fillStyle='#1a0f1c';c.beginPath();c.arc(x+(i-1)*4,y,6,0,7);c.fill();

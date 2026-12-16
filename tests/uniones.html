@@ -1,0 +1,44 @@
+<!doctype html><base href="/"><style>body{margin:0;background:#586584}canvas{width:100%;image-rendering:pixelated}</style>
+<canvas width="640" height="900"></canvas>
+<script type="module">
+import {loadArt} from '/src/ancestralArt.js';
+import {loadEraArt,echoActor,fanActor,wearing,crouchActor} from '/src/eraArt.js';
+import {dressedRows} from '/src/vestuarioAtlas.js';
+import {generations} from '/src/generaciones.js';
+import {weaponPose} from '/src/cuchillos.js';
+await Promise.all([loadArt(),loadEraArt()]);
+const c=document.querySelector('canvas').getContext('2d',{willReadFrequently:true});
+const errors=[];
+const dir=Number(location.hash.slice(1))||0;
+const aim=dir?[0,dir]:[1,0];
+const all=location.search.includes('all');
+const cases=Array.from({length:15},(_,i)=>[i,-1]);
+if(all)cases.push(...Object.keys(dressedRows).map(key=>key.split(':').map(Number)));
+const frames=[7,8,9,10,11,12,17,18,19,8,20,2,3,4,5,6];
+c.canvas.width=frames.length*64;
+c.canvas.height=cases.length*60;
+cases.forEach(([i,outfit],row)=>{
+ const z=generations.indexOf(i);
+ wearing(z,outfit,()=>frames.forEach((frame,j)=>{
+ const x=32+j*64,y=56+row*60;
+ if(j>=11)crouchActor(c,z,x,y,1,frame,false);
+ else if(j===9)fanActor(c,z,x,y,1,frame,0,weaponPose(z,{id:0,age:.12,duration:.3,face:1,aim},frame,0,false));
+ else echoActor(c,z,x,y,1,frame,aim);
+ const d=c.getImageData(x-32,y-50,64,52).data;
+ const groups=[];
+ for(let n=0;n<64*52;n++){
+  if(!d[4*n+3])continue;
+  const stack=[n];let size=0;
+  while(stack.length){
+   const p=stack.pop();
+   if(!d[p*4+3])continue;
+   d[p*4+3]=0;size++;
+   for(let k=-1;k<=1;k++)for(let l=-1;l<=1;l++)if(p%64+l>=0&&p%64+l<64)stack.push(p+64*k+l);
+  }
+  if(size>6)groups.push(size);
+ }
+ if(groups.length!==1){errors.push([i,outfit,j,groups]);c.strokeStyle='red';c.strokeRect(x-31,y-52,62,54);}
+ }));
+});
+document.title=JSON.stringify({count:cases.length*frames.length,errors});
+</script>

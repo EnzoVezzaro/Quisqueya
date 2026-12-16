@@ -166,6 +166,10 @@
           "c02.relevo",
           "c02.cierre"
         ],
+        "LOCATION_DISCOVERED": [
+          "c02.tributo.canamo",
+          "c02.canamo"
+        ],
         "BOSS_ENCOUNTER_STARTED": [
           "c02.balanza"
         ],
@@ -179,9 +183,9 @@
           "c02.costa.3"
         ]
       },
-      "lineCount": 13,
+      "lineCount": 15,
       "kinds": {
-        "hecho": 7,
+        "hecho": 9,
         "lectura": 2,
         "ficcion": 4
       },
@@ -216,6 +220,10 @@
           "c03.relevo",
           "c03.cierre"
         ],
+        "LOCATION_DISCOVERED": [
+          "c03.hospital.canamo",
+          "c03.canamo"
+        ],
         "BOSS_ENCOUNTER_STARTED": [
           "guardian.tribute"
         ],
@@ -223,9 +231,9 @@
           "guardian.despues.tribute"
         ]
       },
-      "lineCount": 8,
+      "lineCount": 10,
       "kinds": {
-        "hecho": 3,
+        "hecho": 5,
         "lectura": 2,
         "ficcion": 3
       },
@@ -260,6 +268,9 @@
           "c04.relevo",
           "c04.cierre"
         ],
+        "LOCATION_DISCOVERED": [
+          "c04.canamo"
+        ],
         "BOSS_ENCOUNTER_STARTED": [
           "guardian.overseer"
         ],
@@ -267,9 +278,9 @@
           "guardian.despues.overseer"
         ]
       },
-      "lineCount": 8,
+      "lineCount": 9,
       "kinds": {
-        "hecho": 3,
+        "hecho": 4,
         "lectura": 2,
         "ficcion": 3
       },
@@ -384,6 +395,9 @@
           "c07.relevo",
           "c07.cierre"
         ],
+        "LOCATION_DISCOVERED": [
+          "c07.canamo"
+        ],
         "BOSS_ENCOUNTER_STARTED": [
           "guardian.customs"
         ],
@@ -391,9 +405,9 @@
           "guardian.despues.customs"
         ]
       },
-      "lineCount": 8,
+      "lineCount": 9,
       "kinds": {
-        "hecho": 3,
+        "hecho": 4,
         "lectura": 2,
         "ficcion": 3
       },
@@ -589,11 +603,14 @@
         "CHAPTER_COMPLETED": [
           "c12.relevo",
           "c12.cierre"
+        ],
+        "LOCATION_DISCOVERED": [
+          "c12.canamo"
         ]
       },
-      "lineCount": 7,
+      "lineCount": 8,
       "kinds": {
-        "hecho": 3,
+        "hecho": 4,
         "lectura": 1,
         "ficcion": 3
       },
@@ -627,11 +644,14 @@
         "CHAPTER_COMPLETED": [
           "c13.relevo",
           "c13.cierre"
+        ],
+        "LOCATION_DISCOVERED": [
+          "c13.canamo"
         ]
       },
-      "lineCount": 6,
+      "lineCount": 7,
       "kinds": {
-        "hecho": 3,
+        "hecho": 4,
         "lectura": 0,
         "ficcion": 3
       },
@@ -669,11 +689,14 @@
         "CHAPTER_COMPLETED": [
           "c14.relevo",
           "c14.cierre"
+        ],
+        "LOCATION_DISCOVERED": [
+          "c14.canamo"
         ]
       },
-      "lineCount": 7,
+      "lineCount": 8,
       "kinds": {
-        "hecho": 2,
+        "hecho": 3,
         "lectura": 2,
         "ficcion": 3
       },
@@ -952,6 +975,9 @@
           "c21.relevo",
           "c21.cierre"
         ],
+        "LOCATION_DISCOVERED": [
+          "c21.canamo"
+        ],
         "BOSS_ENCOUNTER_STARTED": [
           "guardian.broker"
         ],
@@ -959,9 +985,9 @@
           "guardian.despues.broker"
         ]
       },
-      "lineCount": 9,
+      "lineCount": 10,
       "kinds": {
-        "hecho": 3,
+        "hecho": 4,
         "lectura": 3,
         "ficcion": 3
       },

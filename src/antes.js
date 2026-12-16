@@ -7,7 +7,6 @@ import {artFile} from './artFiles.js';
 import {loadScales} from './tributoArt.js';
 import {guardianName,guardianRole,guarded} from './guardian.js';
 import {destination,keepDiscovery} from './visitas.js';
-import {loadRay} from './raya.js';
 import {loadStamps} from './estampas.js';
 import {loadArt} from './ancestralArt.js';
 import {areas as ancestral,loadWorldArt,requestIsland} from './isla.js';
@@ -24,7 +23,7 @@ import {records,setupSources} from './fuentes.js';
 import {milestone} from './legado.js';
 import {chapters} from './libro.js';
 import {campaign} from './siglos.js';
-import {craft,chapter,pack,catalog} from './forja.js';
+import {craft,chapter,pack,catalog,maxHP} from './forja.js';
 import {arms,armors,shelf,forgeArm,weaponOf,armorOf,fits,armorPoints} from './equipo.js';
 import {loadArms} from './armas.js';
 import {loadEraArt,requestPanorama} from './eraArt.js';
@@ -223,7 +222,10 @@ function shelfTab(n){
 function smith(upgrade){
   if(s.visit){s.feedback='visit';sfx.tick();return;}
   const tab=s.tab|0,list=shelf(tab,s.g.zone);
+  const cap=maxHP(s.g);
   const result=tab?forgeArm(s.g,tab===1?arms:armors,list[s.cursor]):craft(s.g,s.cursor,upgrade);
+  // An outfit's extra heart arrives full and leaves with the outfit.
+  if(tab===2)s.g.health=Math.max(1,Math.min(maxHP(s.g),s.g.health+maxHP(s.g)-cap));
   s.feedback=result;
   if(result==='ready'||result==='off'){sfx.power();save(s.saved?.done);}
   else sfx.tick();
@@ -628,7 +630,7 @@ window.addEventListener('blur',pause);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
 document.body.classList.add('menu');
 s.cover.src='./assets/'+artFile('origen');
-const loaders=[loadTuning(),replayReady,s.cover.decode(),loadScales(),loadStamps(),loadRay(),loadArt(),loadWorldArt(),loadEraArt(),loadArms(),pixelFont.load()];
+const loaders=[loadTuning(),replayReady,s.cover.decode(),loadScales(),loadStamps(),loadArt(),loadWorldArt(),loadEraArt(),loadArms(),pixelFont.load()];
 if(preview)loaders.push(preloadZone(Number(query.get('area'))-1));
 s.loading={done:0,total:loaders.length};
 loaders.forEach(p=>Promise.resolve(p).then(()=>{s.loading.done++;},()=>{}));
@@ -650,14 +652,15 @@ Promise.all(loaders).then(()=>{
       // Development-only: equip an echo or charm of the workshop (?charm=9).
       const charm=Number(query.get('charm'));
       if(query.has('charm')&&charm>=6&&charm<catalog.length){b.rank[charm]||=1;b.charm=charm;}
-      if(query.has('guard')&&i>=7&&i<=28){s.g.bits=63;s.g.p.x=areas[i].cols*32-640;s.g.p.y=280;}
+      if(query.has('guard')&&i>=6&&i<=28){s.g.bits=63;s.g.p.x=areas[i].cols*32-640;s.g.p.y=280;}
       if(query.has('book')){
         const all=query.get('book')==='museum';
         s.g.archive=all?0x3fffffff:63;s.g.gallery=all?0x1ffffff:0;book();
       }
       // Development-only: play a cinematic of this area directly (arrival, passage, ending).
       const cut=query.get('reel');
-      if(cut==='arrival')cinema('arrival',arrival,()=>mode('play'));
+      if(cut==='opening'&&i===0)mode('title');
+      else if(cut==='arrival')cinema('arrival',arrival,()=>mode('play'));
       else if(cut==='passage'&&i>=6&&i<29)cinema('transition',passage(i),()=>mode('play'));
       else if(cut==='ending')cinema('ending',ending,()=>mode('title'));
       else if(cut==='chapter'&&i>=6)mode('chapter');

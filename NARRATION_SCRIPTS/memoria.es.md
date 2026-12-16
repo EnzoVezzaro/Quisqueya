@@ -199,6 +199,14 @@ Aroa, hija, guarda esta vasija. Te enseñaré la ruta que lleva al monte.
 El tributo continuó. Algunas comunidades buscaron refugio en las montañas. Otras dejaron de sembrar.  
 _Cassá · pp. 23–25_
 
+**LA MEMORIA** · `c02.tributo.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En Jaragua, Bartolomé Colón pidió tributo a Bohechío y Anacaona. Pagaron en algodón, casabe y cáñamo, y mandaron sembrarlos en abundancia.  
+_Pedro Mártir · Décadas  /  J. G. García · Historia de Santo Domingo_
+
+**LA MEMORIA** · `c02.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+Las jarcias y la estopa de esos barcos eran de cáñamo, una planta traída de Europa. En La Isabela, desde 1494, ya se reparaban naves con esa fibra.  
+_Memorial de Arévalo, 1494 (AGI)  /  Bueno Jiménez (2024)_
+
 **LA MEMORIA** · `c02.balanza` · Hecho · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 El tributo no se pagaba una sola vez: cada tres meses había que volver a llenar la medida.  
 _Cassá · pp. 21–25_
@@ -244,6 +252,14 @@ Dejo una señal al pie de la loma. Desde los cañaverales también se ve.
 En 1503, los españoles ejecutaron a Anacaona, cacica de Jaragua. Cuando llegó la paz del Bahoruco, la población taína se había reducido drásticamente y los colonos ya buscaban mano de obra en África.  
 _Cassá · Historia de la RD_
 
+**LA MEMORIA** · `c03.hospital.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1503 abrió en Santo Domingo San Nicolás de Bari, el primer hospital de América. En su botica, la semilla y el aceite de cáñamo eran remedios de uso común.  
+_Cedulario de Ovando  /  De Cannabis Antillarum, cap. 3_
+
+**LA MEMORIA** · `c03.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1520 llegaron a Santo Domingo familias de labradores con semillas de cáñamo. La Corona quería sogas, jarcias y velas hechas en la isla.  
+_Real Cédula, 30/6/1519 (AGI)  /  Del Río Moreno (2012)_
+
 **LA MEMORIA** · `guardian.tribute` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 El tributo que cobra está en las crónicas.
 
@@ -272,6 +288,10 @@ Voy a bordar los demás nombres. Si nos separan, sabremos a quién buscar.
 **LA MEMORIA** · `c04.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
 Con el tiempo, el azúcar de la isla perdió mercado y muchos ingenios cerraron. La colonia se empobreció y el comercio ilegal se volvió necesario.  
 _Cassá · Historia de la RD_
+
+**LA MEMORIA** · `c04.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1545, una ley de Carlos V mandó sembrar lino y cáñamo en todas las Indias. Los gobernadores debían procurar que se hilaran y tejieran allí.  
+_Recopilación de Leyes de Indias, lib. IV, tít. XVIII, ley XX_
 
 **LA MEMORIA** · `guardian.overseer` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 En los ingenios hubo muchos mayorales como él, encargados de imponer el trabajo por la fuerza.
@@ -346,6 +366,10 @@ La cuenta dice cuánto vale una res. ¿Dónde se escribe la historia de quien la
 **LA MEMORIA** · `c07.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
 Mientras el oeste acumulaba plantaciones y personas esclavizadas, el este seguía siendo tierra de hatos y pocos habitantes. Esa diferencia pesaría en las guerras que vinieron.  
 _Cassá · Historia de la RD_
+
+**LA MEMORIA** · `c07.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1788, un informe colonial dijo que el cáñamo de esta isla se daba con gran fertilidad. Mejor, decía, «que en parte ninguna de la Europa».  
+_Informe de 1788 · Boletín del AGN (1938)_
 
 **LA MEMORIA** · `guardian.customs` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 Los permisos y sellos que cambiaban con cada gobierno existieron.
@@ -473,6 +497,10 @@ Envío la última copia a la sierra. Allí también se decidirá el futuro de la
 Entre guerras y deudas, algunos dirigentes buscaron la protección de una potencia extranjera. En 1861, Santana la encontró en España.  
 _Moya Pons · Manual de historia dominicana_
 
+**LA MEMORIA** · `c12.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1845, un agente británico recomendó a su gobierno el cáñamo dominicano. Lo llamó de «superiorísima calidad»: solo faltaba gente para cultivarlo.  
+_T. S. Heneken · carta de 1845_
+
 ## Capítulo XIII · Acto IV · El nacimiento de una república · Julián
 
 **JULIÁN** · `c13.inicio` · Ficción · CHAPTER_STARTED · P80  
@@ -496,6 +524,10 @@ Volvemos a comerciar con el puerto. Quiero saber adónde van los cobros de la ad
 La Restauración devolvió la soberanía, pero dejó un país arruinado y dividido entre caudillos. Gregorio Luperón, joven general restaurador, sería presidente años después.  
 _Cassá · Historia de la RD_
 
+**LA MEMORIA** · `c13.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En el Cibao, el andullo de tabaco se amarraba con cáñamo. Aún se le dice cáñamo a cualquier cordel: la palabra llegó con los barcos de 1492.  
+_Tejeda Ortiz · El Carnaval Dominicano (2008)  /  De Cannabis Antillarum (2026)_
+
 ## Capítulo XIV · Acto V · Poder y resistencia · Julián
 
 **JULIÁN** · `c14.inicio` · Ficción · CHAPTER_STARTED · P80  
@@ -518,6 +550,10 @@ Le dejo las cuentas a Ana. Ella conoce a las familias que esperan noticias en el
 **LA MEMORIA** · `c14.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
 Con las aduanas en manos extranjeras y los gobiernos endeudados, Estados Unidos invadió el país en mayo de 1916.  
 _Metz · Country Studies_
+
+**LA MEMORIA** · `c14.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+El arancel de 1883 tenía partidas propias para cables, jarcias y cáñamo en rama. Seguirían en los aranceles dominicanos de 1920 y de 1960.  
+_Ley sobre Aranceles de 1883, párr. 280 y 464  /  aranceles de 1920 y 1960_
 
 ## Capítulo XV · Acto V · Poder y resistencia · Ana
 
@@ -691,6 +727,10 @@ Luz me pide que salgamos de la cabina. Hay barrios enteros que nunca salen al ai
 **LA MEMORIA** · `c21.cierre` · Hecho · CHAPTER_COMPLETED · P100 · por cotejar  
 Durante el embargo de la ONU contra Haití, Estados Unidos retiró visas a oficiales dominicanos de la frontera. Tras la elección de 1994, Balaguer aceptó militares estadounidenses en la línea fronteriza.  
 _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
+
+**LA MEMORIA** · `c21.canamo` · Hecho · LOCATION_DISCOVERED · P60 · cotejado  
+En 1988, la Ley 50-88 llamó marihuana a todas las partes de la planta de cáñamo. Pero dejó fuera la fibra de los tallos maduros y el aceite de la semilla.  
+_Ley 50-88 (1988), acápite XXIX_
 
 **LA MEMORIA** · `guardian.broker` · Interpretación · BOSS_ENCOUNTER_STARTED · P90 · por cotejar  
 El intercambio de votos por favores tiene nombre: clientelismo.

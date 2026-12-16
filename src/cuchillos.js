@@ -39,32 +39,60 @@ export function fanPose(zone,s,frame,duck,reduced){
 
 // Animation keys: fraction of the clip, torso lean in pixels, elbow
 // rotation and sprite rotation. Angles are local to the facing direction.
-// The contact key stays inside the existing 160 ms game event.
+// Key 1 is the wind-up, key 2 the contact (inside the 160 ms hit event)
+// and key 3 the end of the cut, where the trail stops.
 export const strokes={
-  0:[[0,-2,-.55,-1],[.16,-4,-.96,-1.62],[.46,4,.16,.02],[.69,4,.75,.88],[1,0,.42,-.46]], // macana
-  1:[[0,-3,-.67,-1.38],[.26,-5,-1.1,-1.88],[.54,5,.31,.22],[.74,5,1,1.15],[1,0,.58,.28]], // hacha
-  3:[[0,-2,.36,.42],[.14,-3,.79,.88],[.43,4,.15,0],[.68,3,-.68,-1.2],[1,0,.1,-.72]], // espada
-  6:[[0,-2,-.35,-.92],[.17,-4,-.92,-1.55],[.42,4,.12,0],[.64,5,.86,1.02],[1,0,.45,-.24]], // machete
-  8:[[0,-3,.5,.13],[.15,-5,.73,.09],[.41,6,.16,0],[.6,6,.16,0],[1,-1,.64,.14]], // lanza
-  10:[[0,-2,.51,.55],[.18,-4,.93,1.05],[.48,4,.12,0],[.74,2,-.84,-1.49],[1,0,.26,-.44]], // sable
-  15:[[0,-3,-.73,-1.23],[.12,-5,-1.02,-1.76],[.33,5,.1,0],[.51,4,.75,.83],[1,0,.32,-.73]] // katana
+  // Macana: a two-handed overhead smash that bounces off what it hits.
+  0:[[0,-2,-.6,-1.1],[.18,-5,-1.05,-1.9],[.46,5,.3,.35],[.62,6,.86,1.06],[.78,4,.62,.74],[1,0,.42,-.3]],
+  // Hacha: a slow, high wind-up and a chop that ends pointing at the ground.
+  1:[[0,-3,-.7,-1.4],[.3,-6,-1.15,-2.02],[.44,5,.35,.3],[.66,6,1.05,1.3],[1,0,.6,.3]],
+  // Espada: a lunge with the point first, then a short flick upward.
+  3:[[0,-1,.25,.1],[.14,-3,.45,.05],[.4,7,0,0],[.66,5,-.35,-.55],[1,0,.15,-.2]],
+  // Machete: a quick flat sweep at waist height, the way cane is cut.
+  6:[[0,-2,-.2,-.6],[.16,-4,-.45,-1],[.42,5,.05,.05],[.62,5,.35,.6],[1,0,.25,.1]],
+  // Lanza: drawn back along the shaft and driven straight out at full reach.
+  8:[[0,-3,.45,.1],[.16,-6,.6,.06],[.38,8,.12,0],[.58,7,.12,0],[1,-1,.55,.12]],
+  // Sable: a rising diagonal cut from below, the cavalry draw.
+  10:[[0,-2,.51,.55],[.18,-4,.93,1.05],[.48,4,.12,0],[.74,2,-.84,-1.49],[1,0,.26,-.44]],
+  // Katana: a fast, wide diagonal from high over the shoulder to low in front.
+  15:[[0,-3,-.85,-1.5],[.1,-5,-1.08,-2.1],[.3,6,.1,0],[.5,5,.85,1.3],[1,0,.35,.5]]
 };
-// Clip length, peak frame, shoulder travel, elbow and sprite angles.
-// Every costume uses the same timeline with its own elbow and palm.
+// How long each blade's stroke lasts: the heavy ones take longer.
+export const swingTime={0:.3,1:.34,3:.24,6:.2,8:.28,10:.26,15:.22};
+// Clip length and the key of the shot (the recoil peak).
 export const ranged={
-  2: [.36,.27, 3,.34,.12], // arco
-  4: [.32,.22,-2,-.08,-.07], // ballesta
-  5: [.46,.24,-5,-.32,-.28], // arcabuz
-  7: [.42,.20,-4,-.23,-.19], // mosquete
-  9: [.40,.19,-5,-.39,-.36], // trabuco
-  11:[.28,.23,-3,-.38,-.42], // revólver
-  12:[.34,.17,-3,-.17,-.13], // carabina
-  13:[.52,.28,-5,-.14,-.08], // bazuca
-  14:[.24,.19,-2,-.23,-.27] // pistola
+  2: [.36,.27], // arco
+  4: [.32,.22], // ballesta
+  5: [.46,.24], // arcabuz
+  7: [.42,.20], // mosquete
+  9: [.40,.19], // trabuco
+  11:[.28,.23], // revólver
+  12:[.34,.17], // carabina
+  13:[.52,.28], // bazuca
+  14:[.24,.19] // pistola
 };
-const shotKeys=Object.fromEntries(Object.entries(ranged).map(([id,[,peak,x,arm,rotation]])=>[
-  id,[[0,1,.17,0],[peak,x,arm,rotation],[.58,1,.19,0],[.78,0,.26,.04],[1,-2,.66,.33]]
-]));
+// Each firearm and bow moves its own way: [fraction, shoulder travel,
+// elbow, sprite]. The key at the shot fraction is the recoil.
+const shotKeys={
+  // Bow: already drawn to the cheek, the bow arm pushes out on the loose.
+  2:[[0,-3,.04,-.06],[.27,3,0,0],[.5,1,.08,0],[1,-1,.55,.3]],
+  // Crossbow: held level and still, then tipped down to span the string.
+  4:[[0,0,.05,0],[.22,-1,-.04,-.05],[.45,0,.05,0],[.75,-1,.6,.7],[1,-1,.5,.55]],
+  // Arquebus: braced, a heavy kick up and back and a slow recovery.
+  5:[[0,1,.1,0],[.12,1,.08,0],[.24,-6,-.35,-.45],[.55,-3,-.1,-.15],[1,-1,.5,.35]],
+  // Musket: the same powder kick, held on the aim a little longer.
+  7:[[0,1,.05,0],[.2,-5,-.28,-.3],[.5,-2,-.05,-.05],[.8,0,.2,.1],[1,-1,.55,.4]],
+  // Blunderbuss: fired from the hip, the bell kicks high to lob the charge.
+  9:[[0,0,.3,-.2],[.19,-6,-.45,-.6],[.45,-3,-.2,-.3],[1,-2,.6,.3]],
+  // Revolver: one hand, a sharp flip of the wrist.
+  11:[[0,1,.1,0],[.23,-2,-.45,-.6],[.5,0,-.05,-.05],[1,-1,.5,.4]],
+  // Carbine: a short kick, then a dip while the bolt is worked.
+  12:[[0,1,.1,0],[.17,-3,-.18,-.14],[.42,0,.02,0],[.6,-1,.18,.12],[.72,0,.05,0],[1,-1,.55,.35]],
+  // Bazooka: on the shoulder, level; the whole body rocks back.
+  13:[[0,0,-.25,0],[.28,-5,-.3,-.08],[.6,-3,-.25,-.03],[1,-1,.4,.25]],
+  // Pistol: a crisp snap and straight back on target.
+  14:[[0,1,.1,0],[.19,-2,-.22,-.3],[.4,1,.05,0],[1,-1,.5,.35]]
+};
 function sample(keys,u){
   let i=1;
   while(i<keys.length-1&&keys[i][0]<u)i++;

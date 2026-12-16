@@ -1,6 +1,6 @@
 import {duckFrame,drop} from './agacharse.js';
 import {tune} from './tuning.js';
-import {packArms} from './equipo.js';
+import {packArms,perkOf} from './equipo.js';
 // Fictional echoes. Only ordinary supplies enter the workshop.
 export const catalog=[
   ['Pulso','Pulse',0,[2,0,0],'Carga un eco que atraviesa obstáculos.','Charge a piercing echo.'],
@@ -26,7 +26,7 @@ export function pack(raw,zone) {
     charm:charm>=6&&rank[charm]&&zone>=catalog[charm][2]?charm:-1,food:clamp(raw?.food,9),...packArms(raw,zone)};
 }
 export const price=(gear,i)=>catalog[i][3].map(n=>n*(1+gear.rank[i])+gear.rank[i]);
-export const maxHP=g=>5+(g.gear.charm===6?g.gear.rank[6]:0);
+export const maxHP=g=>5+(g.gear.charm===6?g.gear.rank[6]:0)+(perkOf(g.gear,g.zone).hp||0);
 export function craft(g,i,upgrade=false) {
   const b=g.gear,slot=i<6?'weapon':'charm',before=b.rank[i];
   if(g.zone<catalog[i][2])return 'locked';
@@ -59,7 +59,7 @@ export function terrainContact(tiles,a,oldX,oldY){
       const u=Math.max(0,(top-r-oldY)/(a.y-oldY));
       const x=oldX+(a.x-oldX)*u;
       const tile=tiles[top/32]?.[Math.floor(x/32)];
-      if(tile==='#'||(tile==='='&&!a.pearlGuide))return {x,y:top,side:0};
+      if(tile==='#'||(tile==='='&&!a.currentGuide))return {x,y:top,side:0};
     }
   }
   // Rising shots stop under solid rock; ledges still let them through.
@@ -112,7 +112,7 @@ export function echoes(g,dt,held,emit,keys=new Set()) {
   if(b.charm===7)p.cool=Math.max(0,p.cool-dt*.3*b.rank[7]);
   if(held){
     const before=g.power;
-    g.power=Math.min(1,g.power+dt*(1/tune.charge+.15*(r-1)+(b.wind ? .3 : 0)+(b.charm===8 ? .55*b.rank[8]:0)));
+    g.power=Math.min(1,g.power+dt*(1/tune.charge+.15*(r-1)+(b.wind ? .3 : 0)+(b.charm===8 ? .55*b.rank[8]:0)+(perkOf(b,g.zone).charge||0)));
     if(before<.5&&g.power>=.5)emit('chargeHalf');
     if(before<1&&g.power===1)emit('charge');
   }else if(g.power>0){

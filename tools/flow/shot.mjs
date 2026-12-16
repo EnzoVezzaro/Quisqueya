@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const tabs = await (await fetch('http://127.0.0.1:9222/json')).json();
+const tab = tabs.find(t => t.type==='page' && t.url.includes('flow.google.com/project'));
+const ws = new WebSocket(tab.webSocketDebuggerUrl);
+let id=0; const pend=new Map();
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend.has(m.id)){pend.get(m.id)(m);pend.delete(m.id);}};
+await new Promise(r=>ws.onopen=r);
+const send=(method,params={})=>new Promise(r=>{const i=++id;pend.set(i,r);ws.send(JSON.stringify({id:i,method,params}));});
+const r=await send('Page.captureScreenshot',{format:'png'});
+fs.writeFileSync(process.argv[2], Buffer.from(r.result.data,'base64')); ws.close();

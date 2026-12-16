@@ -102,6 +102,12 @@
       "year": 2024,
       "edition": "8 de abril",
       "url": "https://www.diariolibre.com/usa/actualidad/2024/04/08/miguel-gutierrez-el-primer-diputado-condenado-por-narco/2666375"
+    },
+    "DCA": {
+      "author": "ASFL Legal es Mejor",
+      "title": "De Cannabis Antillarum. Historia natural y cultural del cáñamo en las Antillas (1492–2026)",
+      "year": 2026,
+      "edition": "Manuscrito aportado por el equipo (libro_completo.md)"
     }
   },
   "claims": [
@@ -578,6 +584,176 @@
       "status": "satire",
       "evidence": [],
       "limits": "El hospital, las cuentas y El Sistema son ficticios. JL solo contextualiza 2024."
+    },
+    {
+      "id": "H01",
+      "line": "c02.tributo.canamo",
+      "date": "1492–1502",
+      "text": [
+        "En Jaragua, Bartolomé Colón pidió tributo a Bohechío y Anacaona. Pagaron en algodón, casabe y cáñamo, y mandaron sembrarlos en abundancia.",
+        "In Jaragua, Bartolomé Colón demanded tribute from Bohechío and Anacaona. They paid in cotton, cassava bread and hemp, and ordered them planted in abundance."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, tributo de Jaragua (1496–1498)"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H02",
+      "line": "c02.canamo",
+      "date": "1492–1502",
+      "text": [
+        "Las jarcias y la estopa de esos barcos eran de cáñamo, una planta traída de Europa. En La Isabela, desde 1494, ya se reparaban naves con esa fibra.",
+        "The rigging and oakum of those ships were hemp, a plant brought from Europe. At La Isabela, from 1494, ships were already being repaired with that fiber."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 1.7; cap. 4, astillero de La Isabela"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H03",
+      "line": "c03.hospital.canamo",
+      "date": "1502–1533",
+      "text": [
+        "En 1503 abrió en Santo Domingo San Nicolás de Bari, el primer hospital de América. En su botica, la semilla y el aceite de cáñamo eran remedios de uso común.",
+        "In 1503, Santo Domingo opened San Nicolás de Bari, the first hospital in the Americas. Its apothecary used hemp seed and hemp oil as common remedies."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 3.5; cap. 4, Hospital San Nicolás de Bari"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H04",
+      "line": "c03.canamo",
+      "date": "1502–1533",
+      "text": [
+        "En 1520 llegaron a Santo Domingo familias de labradores con semillas de cáñamo. La Corona quería sogas, jarcias y velas hechas en la isla.",
+        "In 1520, farming families reached Santo Domingo with hemp seed to plant. The Crown wanted rope, rigging and sails made on the island."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, Real Cédula de 1519 y expedición de Berrío (1520)"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H05",
+      "line": "c04.canamo",
+      "date": "1533–1605",
+      "text": [
+        "En 1545, una ley de Carlos V mandó sembrar lino y cáñamo en todas las Indias. Los gobernadores debían procurar que se hilaran y tejieran allí.",
+        "In 1545, a law of Charles V ordered flax and hemp sown across the Indies. Governors were to see that they were spun and woven there."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, ley de Ponferrada (1545)"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H06",
+      "line": "c07.canamo",
+      "date": "1697–1791",
+      "text": [
+        "En 1788, un informe colonial dijo que el cáñamo de esta isla se daba con gran fertilidad. Mejor, decía, «que en parte ninguna de la Europa».",
+        "In 1788, a colonial report said hemp grew on this island with great fertility. Better, it said, than anywhere in Europe."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, informe de 1788"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H07",
+      "line": "c12.canamo",
+      "date": "1844–1861",
+      "text": [
+        "En 1845, un agente británico recomendó a su gobierno el cáñamo dominicano. Lo llamó de «superiorísima calidad»: solo faltaba gente para cultivarlo.",
+        "In 1845, a British agent recommended Dominican hemp to his government. He called it of the most superior quality: only people to grow it were lacking."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, carta de Heneken (1845)"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H08",
+      "line": "c13.canamo",
+      "date": "1861–1865",
+      "text": [
+        "En el Cibao, el andullo de tabaco se amarraba con cáñamo. Aún se le dice cáñamo a cualquier cordel: la palabra llegó con los barcos de 1492.",
+        "In the Cibao, tobacco andullos were bound with hemp cord. Any string is still called cáñamo there: the word arrived with the ships of 1492."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, memoria lingüística y carnaval"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H09",
+      "line": "c14.canamo",
+      "date": "1865–1916",
+      "text": [
+        "El arancel de 1883 tenía partidas propias para cables, jarcias y cáñamo en rama. Seguirían en los aranceles dominicanos de 1920 y de 1960.",
+        "The 1883 tariff had its own entries for cables, rigging and raw hemp. They remained in the Dominican tariffs of 1920 and 1960."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4, aranceles de 1883, 1920 y 1960"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
+    },
+    {
+      "id": "H10",
+      "line": "c21.canamo",
+      "date": "1978–1996",
+      "text": [
+        "En 1988, la Ley 50-88 llamó marihuana a todas las partes de la planta de cáñamo. Pero dejó fuera la fibra de los tallos maduros y el aceite de la semilla.",
+        "In 1988, Law 50-88 defined every part of the hemp plant as marijuana. But it left out fiber from mature stalks and oil from the seed."
+      ],
+      "status": "passage_checked",
+      "evidence": [
+        {
+          "source": "DCA",
+          "locator": "cap. 4 y 9, Ley 50-88"
+        }
+      ],
+      "limits": "El cáñamo es una planta europea: no aparece antes de 1492 ni en el capítulo taíno."
     }
   ],
   "archive": [

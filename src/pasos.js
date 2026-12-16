@@ -30,14 +30,15 @@ const encounters=[
 
 export const rows={
   tribute:0,overseer:1,customs:2,rider:3,patrol:4,agent:5,broker:6,streamer:7,
-  parrot:8,barrel:9,paper:10,moto:11,ratero:18
+  parrot:8,barrel:9,paper:10,moto:11,ratero:18,perro:19
 };
 
 // What a thrower lobs: an iron hand grenade with a fuse, as kept in the
 // colonial forts, until dynamite (patented 1867) from the 1865 chapter on.
 export const explosive=zone=>zone>=18?'dynamite':'grenade';
-// Barrels, papers, birds and motorcycles have no hands to throw with.
-const objects=new Set(['barrel','paper','parrot','moto','ratero']);
+// Barrels, papers, dogs and motorcycles have no hands to throw with. The
+// parrot row stays on the sheet for the friendly cotorra that flies along.
+const objects=new Set(['barrel','paper','parrot','moto','ratero','perro']);
 
 // The chapter's lead role also leads its closing encounter.
 export const leadRole=zone=>encounters[zone-6][0];
@@ -53,11 +54,13 @@ export function assignCast(threats,zone){
     q.stride=0;
     if(q.elite){
       q.role=lead;
-      // Only objects and birds follow the airborne path.
+      // Only objects, dogs and thieves follow the airborne path.
       if(q.pattern===2)q.pattern=0;
     }else if(q.pattern===2){
-      // From 1930 the leaper is a street thief vaulting with a stolen bag.
-      q.role=zone>=21?'ratero':'parrot';
+      // Until 1930 the leaper is a Spanish war dog (alano) set on the
+      // islanders, as the chroniclers report; from then on a street thief
+      // vaulting with a stolen bag. Native birds are never enemies.
+      q.role=zone>=21?'ratero':'perro';
     }else{
       q.role=watch||count%2===0||q.pattern===3&&objects.has(other)?lead:other;
       if(count===0)q.line=[es,en];
@@ -73,7 +76,7 @@ export function patrol(q,time,zone,player,dt,g){
     // Throwers hold their ground and keep the player in sight.
     q.offset=0;
     q.facing=player<q.x?-1:1;
-  }else if(q.role==='ratero'&&gap(q,g)){
+  }else if((q.role==='ratero'||q.role==='perro')&&gap(q,g)){
     vault(q,cycle,old);
   }else if(q.pattern===2){
     q.y=q.floor-82*Math.max(0,Math.sin(cycle));

@@ -63,7 +63,10 @@ export function tributeStep(g,dt,emit,harm){
   const phase=g.seals;
   b.age+=dt;b.flash=Math.max(0,b.flash-dt);
   p.x=Math.min(end-170,Math.max(end-604,p.x));
-  b.x=end-105;b.y=296-64*Math.min(phase,2);
+  b.x=end-105;// Hoist from the last broken seal to the next, never through the floor.
+  const level=Math.min(2,phase-(b.state==='break'?1:0));
+  const lift=b.state==='rise'&&level?1-Math.min(1,b.age/.65):0;
+  b.y=282-64*level+64*lift*lift*(3-2*lift);
   function enter(state){
     b.state=state;b.age=0;
   }
@@ -91,9 +94,11 @@ export function tributeStep(g,dt,emit,harm){
     }
   }
   if(b.state==='falling'){
-    b.fallY=55+Math.max(0,b.age-.92)*320;
-    for(const x of b.marks)if(Math.abs(x-p.x-9)<23&&Math.abs(b.fallY-p.y-20)<31)harm(x);
-    if(b.fallY>345){b.marks=[];enter('open');}
+    const fall=Math.max(0,b.age-.92);
+    b.fallY=Math.min(306,55+420*fall*fall);
+    b.impact=Math.max(0,fall-Math.sqrt(251/420));
+    if(!b.impact)for(const x of b.marks)if(Math.abs(x-p.x-9)<23&&Math.abs(b.fallY-p.y-20)<31)harm(x);
+    if(b.impact>.24){b.marks=[];enter('open');}
   }
   if(b.state==='open'){
     for(const a of g.shots){

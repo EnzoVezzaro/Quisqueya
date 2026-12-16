@@ -90,11 +90,12 @@ export function palms(c,x,feet,g,frame,color,reduced){
     const row=generations[g.zone];
     const offset=swim?18:!row&&frame===0?10:!row&&frame===1?0:grip[row];
     const px=x+offset*face,py=feet-(swim?12:!row&&frame===0?25:21);
-    const radius=2+5*power+.6*Math.sin(t*12);
+    const airborne=frame===7&&!swim;
+    const radius=(2+5*power+.6*Math.sin(t*12))*(airborne?.57:1);
     glow(c,px,py,radius*2.5,color);
     circle(c,px,py,radius,color);
     circle(c,px,py,radius*.65,white);
-    if(power>=1)spark(c,px,py,9);
+    if(power>=1)spark(c,px,py,airborne?5:9);
     if(!reduced)for(let i=0;i<7;i++){
       const f=(i/7+t*1.65)%1,angle=i*2.39+t*2;
       dot(c,px+Math.cos(angle)*f*23,py+Math.sin(angle)*f*23,2,i%2?color:white);

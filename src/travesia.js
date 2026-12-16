@@ -24,7 +24,8 @@ function ledgePop(p,dx){
   if(clear(p,dx,0))return;
   for(let k=1;k<=8;k++)if(clear(p,0,-k)&&clear(p,dx,-k)){p.y-=k;return;}
 }
-export function travel(p,dt,keys,edge,area,zone,sound,current=false,double=false) {
+export function travel(p,dt,keys,edge,area,zone,sound,current=false,double=false,perk={}) {
+  const lift=tune.jump*(perk.jump||1);
   for(const k of ['buffer','dashBuffer','grace','stick','dash','cool','inv','hurt']) p[k]=Math.max(0,p[k]-dt);
   const dir=+keys.has('right')-keys.has('left');
   const down=keys.has('down'),up=keys.has('up');
@@ -47,12 +48,12 @@ export function travel(p,dt,keys,edge,area,zone,sound,current=false,double=false
       if(p.wall) { p.vx=-p.wall*222;p.face=-p.wall;p.stick=.16;p.air=true; }
       // The swimming pose settles 19 px under the surface. Give a full
       // kick enough lift to reach the ledges three tiles above the river.
-      p.vy=p.swim?-650:-tune.jump;p.buffer=p.grace=p.dash=0;p.onGround=false;p.wall=0;
+      p.vy=p.swim?-650:-lift;p.buffer=p.grace=p.dash=0;p.onGround=false;p.wall=0;
       p.swim=p.boat=false;
       sound('jump');
     } else if(double && !p.doubled) {
       // The charm spends its one midair jump and comes back on landing.
-      p.doubled=true;p.buffer=0;p.vy=-tune.jump*.9;
+      p.doubled=true;p.buffer=0;p.vy=-lift*.9;
       sound('doubleJump');
     }
   }
@@ -88,7 +89,7 @@ export function travel(p,dt,keys,edge,area,zone,sound,current=false,double=false
   else if(p.onGround||p.dash)p.runHold=Math.min(1,p.runHold+dt);
   p.sprint=Math.max(0,(p.runHold-.2)/.8);
   const drive=dir||(p.sprint&&!p.onGround?p.face:0);
-  const speed=p.boat?224:p.swim?133:tune.run*(1+.55*p.sprint);
+  const speed=p.boat?224:p.swim?133:tune.run*(perk.run||1)*(1+.55*p.sprint);
   if(launch){
     p.vx=dir*speed;
     sound('launch');

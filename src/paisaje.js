@@ -1,3 +1,4 @@
+import {wash,wade} from './orilla.js';
 import {duckFrame,drop} from './agacharse.js';
 import {collection,owned,companionId,selected,countPieces,comparison} from './museo.js';
 import {present,reveal} from './vitrina.js';
@@ -7,7 +8,7 @@ import {drawCover} from './portada.js';
 import {scaleArt,scaleHint} from './tributoArt.js';
 import {destination} from './visitas.js';
 import {surface} from './travesia.js';
-import {stormArt,cue} from './tempestArt.js';
+import {stormArt,cue,calmLight,waveCrest,rescueFront} from './tempestArt.js';
 import {guardianArt,guardForeground} from './guardianArt.js';
 import {quemaArt} from './quemaArt.js';
 import {lampArt} from './vigilanciaArt.js';
@@ -16,16 +17,19 @@ import {memoryArt,stamp,fx,trim,loop,encounterArt,companion,bead,higuero,remera}
 import {pose,aura,palms,focusLight,drawEcho,echoEnd} from './eco.js';
 import {weaponPose} from './cuchillos.js';
 import {stowed,wielded,missile,effects,armourLayer,dress,weaponIcon,armorIcon,itemArt} from './armas.js';
-import {arms,armors,kinds,shelf,weaponOf,armorOf,owns,wears} from './equipo.js';
+import {arms,armors,perks,kinds,shelf,weaponOf,armorOf,owns,wears} from './equipo.js';
 import {weaponRects} from './armasAtlas.js';
 import {emblem} from './insignias.js';
 import {catalog,chapter,price,colors,maxHP,targetY} from './forja.js';
 import {records,sourceEntry} from './fuentes.js';
 import {finds,talents} from './legado.js';
-import {inReach,rescueX,rescueRadius} from './temporal.js';
-import {fanActor,handAt,crouchActor,echoActor,eraIcon,eraCast,eraActor,eraBackground,eraPlatform,eraNeighbor,eraScenery} from './eraArt.js';
+import {inReach,rescueX,rescueRadius,groundY} from './temporal.js';
+import {fanActor,handAt,crouchActor,echoActor,eraIcon,eraCast,eraActor,eraBackground,eraPlatform,eraNeighbor,eraScenery,wearing} from './eraArt.js';
 import {network,hint,goalInfo,challenge} from './siglos.js';
 import {drawArt} from './ancestralArt.js';
+import {friends,guasabara,remolino} from './amigos.js';
+import {sowPose,mound,cutting,entry,clods,planted} from './siembra.js';
+import {STRIKE,BLOW,HIP,ballArc,hipFlash,netFan,netBag,netLine,float,pictograph,dust,conch,rings,BLOW_MOUTH,BLOW_HAND} from './gestos.js';
 import {drawWorld,drawArrival,drawLand,islandScenery} from './isla.js';
 import {missions,nearest,canBoard} from './conuco.js';
 import {drawOptions} from './opciones.js';
@@ -329,7 +333,7 @@ function echoIcon(c,j,x,y,side=16){
   c.restore();
 }
 function forgeTabs(s){
-  [pick('ECOS','ECHOES'),pick('ARMAS','WEAPONS'),pick('ARMADURAS','ARMOUR')].forEach((label,j)=>{
+  [pick('ECOS','ECHOES'),pick('ARMAS','WEAPONS'),pick('ATUENDOS','OUTFITS')].forEach((label,j)=>{
     const x=40+j*82,on=j===(s.tab|0);
     rect(x,64,79,19,on?'#f6cd6a':'#0c2234');
     if(on)rect(x,82,79,1,'#9a4a24');
@@ -347,7 +351,7 @@ function forge(s){
   rect(41,59,557,1,'#266275');
   forgeTabs(s);
   const status={visit:pick('Visita · forja en la campaña','Visit · forge in story mode'),ready:pick('¡Equipado!','Equipped!'),short:pick('Faltan materiales','Missing materials'),
-    locked:pick('Sigue la historia','Advance the story'),max:pick('Al máximo','Max level'),off:pick('Armadura guardada','Armour removed')};
+    locked:pick('Sigue la historia','Advance the story'),max:pick('Al máximo','Max level'),off:pick('Atuendo guardado','Outfit removed')};
   rect(302,251,146,44,'#175960');rect(455,251,139,44,'#78452b');
   rect(42,328,554,1,'#266275');
   text(pick('E VOLVER  ·  < > PESTAÑAS  ·  X eco  ·  V arma','E BACK  ·  < > TABS  ·  X echo  ·  V weapon'),320,344,9,gold);
@@ -365,17 +369,18 @@ function forge(s){
   if(!list.length)text(pick('Nada de esta época','Nothing from this era'),160,100,9,cream);
   if(i===undefined)return;
   const item=table[i],mine=weapon?owns(b,i):wears(b,i);
-  text(weapon?pick('ARMA DE LA ÉPOCA','WEAPON OF THE ERA'):pick('ARMADURA DE LA ÉPOCA','ARMOUR OF THE ERA'),448,92,9,sea);
+  text(weapon?pick('ARMA DE LA ÉPOCA','WEAPON OF THE ERA'):pick('ATUENDO DE LA ÉPOCA','OUTFIT OF THE ERA'),448,92,9,sea);
   if(weapon){const [,,w,h]=weaponRects[i];itemArt(c,false,i,449,h>20?133:128,Math.max(w,h)>24?2:3);}else itemArt(c,true,i,449,129,2);
   text(item[lang],449,155,12,gold);
   wrap(item[(weapon?5:6)+lang],449,178,293,8);
-  const info=weapon?kindName[kinds[i].kind][lang]+' · '+pick('daño ','damage ')+(kinds[i].dmg+Math.floor(z/10)):pick('Absorbe ','Absorbs ')+item[4]+pick(' golpes',' hits');
-  text(info,449,210,9,cream);
+  const hits=item[4]===1?pick('Absorbe 1 golpe','Absorbs 1 hit'):pick('Absorbe ','Absorbs ')+item[4]+pick(' golpes',' hits');
+  const info=weapon?kindName[kinds[i].kind][lang]+' · '+pick('daño ','damage ')+(kinds[i].dmg+Math.floor(z/10)):(item[4]?hits+' · ':'')+perks[item[8]][lang?'en':'es'];
+  text(info,449,210,weapon?9:8,weapon?cream:sea);
   if(!mine)item[weapon?4:5].forEach((n,j)=>{gem(353+j*77,229,j,2);text('×'+n,382+j*77,225,10,n>b.stock[j]?red:cream);});
   else text(i===worn?pick('Equipada','Equipped'):pick('En tu inventario','In your inventory'),449,226,10,gold);
   text(!mine?pick('Z FORJAR','Z FORGE'):!weapon&&i===worn?pick('Z QUITAR','Z REMOVE'):pick('Z EQUIPAR','Z EQUIP'),375,268,10);
   text(pick('< > PESTAÑA','< > TAB'),524,268,10,gold);
-  text(status[s.feedback]||(s.visit?status.visit:null)||pick('* En uso · un arma y una armadura','* Equipped · one weapon, one armour'),448,306,8,sea);
+  text(status[s.feedback]||(s.visit?status.visit:null)||pick('* En uso · un arma y un atuendo','* Equipped · one weapon, one outfit'),448,306,8,sea);
 }
 function echoShelf(s,b,i,status){
   const item=catalog[i],rank=b.rank[i],cost=price(b,i);
@@ -642,17 +647,31 @@ function windLines(p,x,feet,t){
 // interior go behind whoever rides it, the near side goes in front, so the
 // rider stands inside the hull with the legs hidden below the gunwale.
 const HULL=20,RIDDEN=HULL,KEEL=7,WET=4,SEAT=3,GUNWALE=.51;
-function canoeLayer(x,bottom,face,t,height,part,cut=bottom){
-  // part: 'all' draws the whole hull, 'back' the same (the interior), and
-  // 'front' only the near side, from the gunwale down. cut clips the keel.
-  const top=part==='front'?Math.round(bottom-height*GUNWALE):bottom-height-2;
+function canoeLayer(x,bottom,face,t,height,part){
+  // Only mask the rider behind the near gunwale. Keep the curved keel intact.
+  const keel=Math.round(bottom),cx=Math.round(x);
   c.save();
-  c.beginPath();c.rect(Math.round(x-height*4),top,Math.round(height*8),Math.max(0,cut-top));c.clip();
+  if(part==='front'){
+    const depth=Math.round(height*GUNWALE);
+    c.beginPath();c.rect(cx-height*4,keel-depth,height*8,depth);c.clip();
+  }else{
+    c.fillStyle='#12364288';
+    for(let i=0;i<4;i++){
+      const radius=Math.round(height*(2.7-i*i*.12));
+      c.fillRect(cx-radius,keel-1+i,radius*2,1);
+    }
+    c.fillStyle='#96ffdb99';
+    for(const side of [-1,1]){
+      const drift=Math.round(2*Math.sin(t*4+side));
+      c.fillRect(cx+side*(height*2+drift)-6,keel,12,1);
+      c.fillRect(cx+side*(height+drift)-3,keel+2,6,1);
+    }
+  }
   drawArt(c,'canoe',x,bottom,height,face,t);
   c.restore();
 }
 function hull(x,water,face,t,height=HULL,part='all'){
-  canoeLayer(x,water+KEEL,face,t,height,part,water+WET);
+  canoeLayer(x,water+KEEL,face,t,height,part);
 }
 const bob=(t,reduced)=>reduced?0:Math.round(2*Math.sin(t*5));
 function actor(g,x,t,reduced,passenger=0,rider=null) {
@@ -688,8 +707,15 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
   const frame=pose(g),act=g.cast||g.swing,face=act?.face??p.face;
   const color=colors[g.cast?.id??g.gear.weapon];
   const swim=p.swim&&g.zone<=6;
+  const sowing=g.zone===0&&p.onGround&&!act&&(g.sow||g.sown&&g.clock<g.sown.until);
+  // Chapter I gestures (gestos.js): the hip strike in the air, and the
+  // raised arm that draws on the cave wall or lifts the guamo.
+  const striking=g.zone===1&&!act&&!p.onGround&&g.struck&&g.clock-g.struck.t0<STRIKE;
+  const blowing=g.zone===5&&!act&&p.onGround&&Math.abs(p.vx)<20&&g.blow&&g.clock-g.blow.t0<BLOW;
+  const reaching=blowing||g.zone===3&&!act&&p.onGround&&!!g.paint;
+  const gesture=sowing||striking||reaching;
   if(p.onGround)rect(x-12+lift,ground-2,24-lift*2,3,'#03142b71');
-  if(g.power)aura(c,x,feet+(swim?9:Math.round(drop[duck]/2)),g.power,t,color,reduced);
+  if(g.power&&!gesture)aura(c,x,feet+(swim?9:Math.round(drop[duck]/2)),g.power,t,color,reduced);
   if(ready)chargeUp(p,x,feet,t,reduced);
   const motion=p.dash?'dash':p.boat?'idle':p.wall?'climb':!p.onGround?p.vy>25?'fall':'jump':Math.abs(p.vx)>20?'run':'idle';
   const phase=motion==='run'?p.runStep/(16*12):t;
@@ -707,19 +733,34 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
   const k=armoured?armourLayer():c,bx=armoured?64+x-Math.round(x):x,bf=armoured?80+feet-Math.round(feet):feet;
   const motionPose=g.cast?null:weaponPose(g.zone,g.swing,frame,duck,reduced);
   const recoil=g.cast&&!reduced?Math.round(3*g.cast.power*Math.sin(Math.PI*g.cast.age/g.cast.duration)):0;
-  if(swim){
-    // Use the outstretched swimming stroke for the release.
-    drawArt(k,'swim',bx,bf,48,face,g.cast?0:t);
-  }else if(motionPose){
-    fanActor(k,g.zone,bx,bf,face,frame,duck,motionPose);
-  }else if(duck){
-    crouchActor(k,g.zone,bx,bf,face,duck,!!act&&act.age<act.duration*.78);
-  }else if(frame>=0){
-    echoActor(k,g.zone,bx-recoil*face,bf,face,frame,act?.aim);
-  }else{
-    // The atlas runs at 12 frames/sec, one frame per 16 pixels of travel.
-    eraActor(k,g.zone,bx,bf,bodyFace,motion,phase);
-  }
+  // A hand-drawn outfit swaps in the hero's dressed frames.
+  wearing(g.zone,armorOf(g.gear,g.zone),()=>{
+    if(sowing){
+      // Planting yuca: the crouched frame, whose front hand grips the
+      // cutting; on each push everything above her knees dips a pixel.
+      const dip=g.sow&&!reduced?sowPose(g.sow.k).dip:0;
+      k.save();k.beginPath();k.rect(bx-40,bf-70,80,60);k.clip();
+      drawArt(k,'land',bx,bf+dip,48,face,t);k.restore();
+      k.save();k.beginPath();k.rect(bx-40,bf-10,80,12);k.clip();
+      drawArt(k,'land',bx,bf,48,face,t);k.restore();
+    }else if(striking){
+      drawArt(k,'fall',bx,bf,48,face,0);
+    }else if(reaching){
+      drawArt(k,'climb',bx,bf,48,face,0);
+    }else if(swim){
+      // Use the outstretched swimming stroke for the release.
+      drawArt(k,'swim',bx,bf,48,face,g.cast?0:t);
+    }else if(motionPose){
+      fanActor(k,g.zone,bx,bf,face,frame,duck,motionPose);
+    }else if(duck){
+      crouchActor(k,g.zone,bx,bf,face,duck,!!act&&act.age<act.duration*.78);
+    }else if(frame>=0){
+      echoActor(k,g.zone,bx-recoil*face,bf,face,frame,act?.aim);
+    }else{
+      // The atlas runs at 12 frames/sec, one frame per 16 pixels of travel.
+      eraActor(k,g.zone,bx,bf,bodyFace,motion,phase);
+    }
+  });
   if(armoured)dress(c,g,x,feet,duck||frame>=0?face:bodyFace);
   stowed(c,g,x,feet,frame>=0?face:bodyFace,true);
   if(g.swing){
@@ -731,13 +772,31 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
   if(p.boat)hull(boatX,swell,p.face,t,boatH,'front');
   if(!reduced&&swim)fx(c,13,loop(t,9),x-18*p.face,feet-13,30);
   if(!reduced&&p.boat&&Math.abs(p.vx)>20)fx(c,9,loop(t,16),boatX-(passenger?72:60)*p.face,water-6,31);
-  if(frame>=0)palms(c,x,feet+drop[duck],g,duck?(g.cast?5:2):frame,color,reduced);
+  if(sowing&&g.sow&&!reduced)clods(c,x+g.sow.x-(p.x+9),ground,g.sow.k);
+  if(striking&&!reduced)hipFlash(c,x+face*(HIP[0]-3),feet+HIP[1],(g.clock-g.struck.t0)/STRIKE);
+  if(blowing){
+    const hx=x+face*BLOW_HAND[0],hy=feet+BLOW_HAND[1];
+    conch(c,x+face*BLOW_MOUTH[0],feet+BLOW_MOUTH[1],hx,hy);
+    if(!reduced)rings(c,hx+face*2,hy-2,(g.clock-g.blow.t0)/BLOW,face);
+  }
+  if(frame>=0&&!gesture)palms(c,x,feet+drop[duck],g,duck?(g.cast?5:2):frame,color,reduced);
   if(g.echo&&!reduced){
     c.strokeStyle=sea;c.lineWidth=2;c.beginPath();c.arc(x,feet-20,28+(1-g.echo)*119,0,7);c.stroke();
   }
 }
+// A netted fish hangs from its gourd float at the surface (gestos.js).
+function catchAt(q,x,y){
+  const sea=surface(g0.area,q.x),top=Number.isFinite(sea)?sea+1:y-60;
+  // Hung 10 px below where it swam, clear of the swimmer.
+  netLine(c,x,top+2,y-1,0);
+  float(c,x,top+1);
+  drawArt(c,'fish',x,y+5,18,-1,0);
+  netBag(c,x,y-1);
+}
+let g0=null;
 function scene(s) {
   const g=s.g,t=g.clock,z=g.zone,cam=Math.round(s.cam),p=g.p, mission=missions[z];
+  g0=g;
   if(z<6)drawWorld(c,g.area,cam,s.reduced?0:t,g.boss);
   else {
     eraBackground(c,z,cam,s.reduced?0:t,g.area.cols*32);
@@ -797,6 +856,8 @@ function scene(s) {
     stamp(c,4,2558-cam,124,38);
     stamp(c,5,2558-cam,311,44);
   }
+  const flooded=g.boss||weighing;
+  if(flooded)wash(c,g,cam,anim);
   if(weighing)scaleArt(c,g,cam,anim);
   guardianArt(c,g,cam,anim,s.reduced);
   quemaArt(c,g,cam,t,s.reduced);
@@ -854,19 +915,22 @@ function scene(s) {
           if(!s.reduced&&t-q.impact<.23)fx(c,10,Math.floor((t-q.impact)*32),x+q.offset,y-23,q.heavy?68:38);
           break;
         }
+        // Chapter I has no animal enemies: the danger is the land itself.
         if(q.aquatic){
-          const face=Math.cos(t*2+q.x)>0?1:-1;
-          drawArt(c,'coralFish',x+q.offset,targetY(q)+10+b,20,face,t);
-          pointer(x+q.offset,y-9,red);
+          remolino(c,x+q.offset,y+3+b,s.reduced?0:anim);
+          pointer(x+q.offset,y-16,red);
         } else {
-          drawArt(c,'bird',x+q.offset,y-3,24,Math.cos(t*2+q.x)>0?1:-1,t);
-          pointer(x+q.offset,y-36,red);
+          guasabara(c,x,y,anim);
+          pointer(x,y-30,red);
         }
         break;
       case 'fruit':
         if(!(g.picked&q.bit)){
           const kind=(z+Math.log2(q.bit)+1)%3;
-          stamp(c,2+kind,x,y-5+b,36);
+          const tile=g.area.tiles[y/32]?.[Math.floor(q.x/32)];
+          const supported=tile==='#'||tile==='=';
+          if(supported)rect(x-9,y-2,18,2,'#160e2677');
+          stamp(c,2+kind,x,supported?y:y-5+b,36);
           fx(c,7,loop(anim+q.x,8),x+10,y-24+b,18);
         }
         break;
@@ -891,13 +955,30 @@ function scene(s) {
       case 'goal': {
         if(g.bits&q.bit) {
           if(z===0) {
-            stamp(c,1,x,y,52);
-            if(g.crops&q.bit)gem(x,y-43,3,2);
+            planted(c,x,y);
+            if(g.crops&q.bit)gem(x,y-30,3,2);
           }
           else if(courier(z)){
             const side=g.goals.indexOf(q)%2?-1:1;
             const nod=s.reduced||g.exchange?.q!==q?0:Math.max(0,1-(t-g.exchange.start)*2);
             eraNeighbor(c,z,x+side*Math.round(nod*5),y+Math.round(nod*3),side,anim);
+          }
+          else if(z===1&&g.struck?.x===q.x&&t-g.struck.t0<1.2&&!s.reduced){
+            // The struck ball flies off behind her (gestos.js).
+            const {dx,dy}=ballArc(t-g.struck.t0,g.struck.face);
+            const hit=g.struck,age=t-hit.t0;
+            const u=Math.min(1,age/.075),squash=Math.max(0,1-age/.13);
+            const bx=x+(hit.hipX-q.x)*u+dx,by=y-24+(hit.hipY-y+24)*u+dy;
+            c.save();c.translate(Math.round(bx),Math.round(by));
+            c.rotate(-hit.face*age*7);
+            stamp(c,0,0,20-4*squash,40+6*squash,1,40-8*squash);
+            c.restore();
+          }
+          else if(z===2)catchAt(q,x,y);
+          else if(z===3){
+            drawArt(c,'stone',x,y,29,1,t);
+            const m=q.mark??{x:q.x-20,y:y-56};
+            pictograph(c,Math.round(m.x-cam),Math.round(m.y),1);
           }
           else fx(c,15,6,x,y-16,32);
           break;
@@ -918,14 +999,40 @@ function scene(s) {
             const variant=z===6?1+(g.goals.indexOf(q)===3?1:0):0;
             eraNeighbor(c,z,x,y,-1,anim,variant);
           }
-          else if(z===6&&g.goals.indexOf(q)===4)stamp(c,8,x,y+b,48);
-          else emblem(c,z,q.kind,x,y+b,target===q);
+          else if(z===6&&g.goals.indexOf(q)===4)stamp(c,8,x,y,48);
+          else emblem(c,z,q.kind,x,y+2,target===q);
           if(target!==q)break;
         }
-        if(z===0) {drawArt(c,'yuca',x,y,24,1,t);}
-        if(z===1)stamp(c,0,x,h+13,40);
+        if(z===0) {
+          // A bare mound; while Yaí plants it, the cutting sinks into it.
+          const depth=g.sow?.x===q.x?sowPose(g.sow.k).depth:-1;
+          if(depth>=0)cutting(c,x,y,depth);
+          mound(c,x,y);
+          if(depth>0)entry(c,x,y);
+        }
+        if(z===1){
+          const close=Math.hypot(p.x+9-q.x,p.y+30-h)<90;
+          if(close&&!s.reduced){
+            c.save();c.strokeStyle=gold;c.lineWidth=1;c.beginPath();
+            c.arc(x,h-7,21+Math.sin(t*10)*2,0,Math.PI*2);c.stroke();c.restore();
+          }
+          stamp(c,0,x,h+13,40);
+        }
         if(z===2)drawArt(c,'fish',x,y-5+b,18,-1,t);
-        if(z===3)drawArt(c,'stone',x,y,29,1,t);
+        if(z===3){
+          drawArt(c,'stone',x,y,29,1,t);
+          // The charcoal figure grows on the wall while she charges.
+          if(q.charge>0&&q.mark){
+            const mx=Math.round(q.mark.x-cam),my=Math.round(q.mark.y);
+            const tip=pictograph(c,mx,my,q.charge/q.duration);
+            if(tip&&!s.reduced)dust(c,mx+tip[0],my+tip[1],t);
+          }
+        }
+        if(z===2&&q.charge>0&&p.swim){
+          // The cotton net opens from her hand toward the fish.
+          const px0=Math.round(p.x+9-cam),pf=Math.round(p.y+40);
+          netFan(c,px0+p.face*18,pf-12,x,y-11,Math.min(1,q.charge/(q.duration||.18)));
+        }
         if(z===4){
           // The crossing marks are higüero net floats on the surface, never
           // another boardable hull.
@@ -934,7 +1041,8 @@ function scene(s) {
         }
         if(z===5)drawArt(c,'paddler',x,y,40,-1,t);
         pointer(x,y-(z===5||z>=6?57:45)+b,gold);
-        if(q.charge>0&&q.duration)focusLight(c,x,h,q.charge/q.duration,t,colors[g.gear.weapon],s.reduced);
+        // While Yaí plants, the sinking cutting shows the progress instead.
+        if(q.charge>0&&q.duration&&g.sow?.x!==q.x&&z!==3)focusLight(c,x,h,q.charge/q.duration,t,colors[g.gear.weapon],s.reduced);
         break;
       }
     }
@@ -945,24 +1053,17 @@ function scene(s) {
   // During a retry, show the same landing zone before the next crest arrives.
   if(g.wave||g.boss?.state==='miss'){
     const beacon=rescueX(g)-cam,r=rescueRadius(g);
-    c.save();c.globalAlpha=.18;
-    rect(beacon-r,172,r*2,116,sea);c.restore();
-    for(const side of [-1,1]){
-      const edge=beacon+side*r;
-      fx(c,7,loop(anim,10),edge,236,28);
-      rect(edge-1,180,2,108,sea);
-    }
+    calmLight(c,beacon,r,anim,s.reduced,groundY(g,rescueX(g)));
     pointer(beacon,163,sea);
   }
   if(g.wave){
     const x=g.wave.x-cam;
-    const waveFrame=[0,1,2,3,2,1][loop(anim,8,6)];
-    stamp(c,20+waveFrame,x-g.wave.dir*25,290,136,g.wave.dir,108);
-    if(!s.reduced)fx(c,9,loop(t,13),x,239,52);
-    drawArt(c,'turtle',x,242,23,g.wave.dir,t);
+    const lip=waveCrest(c,g,cam,g.wave.x,g.wave.dir,s.reduced?0:g.boss.time,s.reduced,136,108);
+    drawArt(c,'turtle',x,lip+8,21,g.wave.dir,t);
+    for(let i=-14;i<=14;i+=3)rect(Math.round(x)+i,lip+5+Math.round(2*Math.sin(i+anim*8)),3,2,i%2?'#96ffdb':'#fffafa');
     if(inReach(g)){
-      disk(x,202,12,navy);
-      text(touch?'B':'X',x,196,12,gold);
+      disk(x,lip-28,12,navy);
+      text(touch?'B':'X',x,lip-34,12,gold);
     }
   }
   const council=g.council;
@@ -1026,6 +1127,9 @@ function scene(s) {
     if(boat===g.canoe&&canBoard(g))pointer(x,boat.y-34,sea);
   }
   actor(g,px,t,s.reduced,passenger,rider);
+  if(flooded)wade(c,g,cam,anim);
+  if(g.boss)rescueFront(c,g,cam,s.reduced);
+  friends(c,g,px,py,anim,s.reduced);
   guardForeground(c,g.guardian,cam,s.reduced);
   // The courier keeps the letter hidden on her: only the exchange is drawn.
   handoff(c,g,px,py,cam,s.reduced);
@@ -1096,7 +1200,7 @@ function scene(s) {
     text(title,331,7,Math.min(10,Math.floor(270/title.length)),gold);
     for(let i=0;i<3;i++)bead(c,311+i*20,28,'#3fcfc0',i<g.wards);
   }else if(g.boss){
-    text(pick('RAYA DEL TEMPORAL','STORM RAY'),331,6,11,gold);
+    text(pick('RESCATE EN LA COSTA','COASTAL RESCUE'),331,6,11,gold);
     drawArt(c,'turtle',278,34,13);
     text(pick('Rescates ','Rescues ')+g.round+'/4',344,23,8,sea);
   }else{

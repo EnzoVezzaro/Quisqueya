@@ -22,7 +22,7 @@ test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el ratero s
       if(q.elite)assert.ok(rows[q.role]<8);
       for(let tick=0;tick<400;tick++){
         patrol(q,tick/60,z,g.p.x);
-        if(['paper','parrot','ratero'].includes(q.role))continue;
+        if(['paper','perro','ratero'].includes(q.role))continue;
         assert.equal(q.y,q.floor);
         const col=Math.floor((q.x+q.offset)/32);
         assert.equal(area.tiles[q.y/32][col],'#',area.name[0]);
@@ -32,12 +32,14 @@ test('Las patrullas y el tráfico pisan suelo firme. Solo las aves y el ratero s
     g.cleared=21;
     const copy=create(area,z,serialize(g));
     assert.deepEqual(copy.threats.map(q=>q.role),g.threats.map(q=>q.role));
-    const birds=g.threats.slice(6);
-    assert.ok(birds.every(q=>q.pit&&q.pattern===2&&area.tiles[10][Math.floor(q.x/32)]!=='#'),'los pájaros extra vuelan sobre un hueco');
-    assert.deepEqual(copy.threats.map(q=>q.dead),[true,false,true,false,true,false,...birds.map(()=>false)]);
+    const dogs=g.threats.slice(6);
+    assert.ok(dogs.every(q=>q.pit&&q.pattern===2&&area.tiles[10][Math.floor(q.x/32)]!=='#'),'los perros extra saltan sobre un hueco');
+    assert.deepEqual(copy.threats.map(q=>q.dead),[true,false,true,false,true,false,...dogs.map(()=>false)]);
   }
   // The paper row is only the guardian's thrown letters now; the thief replaces it on patrol.
-  assert.deepEqual(roles,new Set(Object.keys(rows).filter(r=>r!=='paper')));
+  // The parrot is a friend now: Spanish war dogs take its place as the leaper.
+  assert.deepEqual(roles,new Set(Object.keys(rows).filter(r=>r!=='paper'&&r!=='parrot')));
+  assert.ok(roles.has('perro'));
 });
 
 test('Cuatro poses por papel con el mismo anclaje de pies que el personaje jugable',()=>{
@@ -52,12 +54,12 @@ test('Cuatro poses por papel con el mismo anclaje de pies que el personaje jugab
     }
   };
   for(const role of Object.keys(rows))for(let i=0;i<4;i++){
-    const q={role,pattern:['parrot','paper','ratero'].includes(role)?2:0,offset:0,stride:11*i,facing:1};
+    const q={role,pattern:['parrot','paper','ratero','perro'].includes(role)?2:0,offset:0,stride:11*i,facing:1};
     // The thief's pose follows the height of his jump: take-off, tuck, top, landing.
-    if(role==='ratero')Object.assign(q,{floor:320,y:320-[2,20,60,5][i],lastHeight:[-1,2,20,60][i]});
+    if(role==='ratero'||role==='perro')Object.assign(q,{floor:320,y:320-[2,20,60,5][i],lastHeight:[-1,2,20,60][i]});
     encounterArt(ctx,q,6,100,320,1+i/8,0);
   }
-  assert.equal(frames.size,52);
+  assert.equal(frames.size,56);
 });
 
 test('La familia sigue la ruta a pie, en el aire y en canoa',()=>{
@@ -81,4 +83,24 @@ test('La familia sigue la ruta a pie, en el aire y en canoa',()=>{
     }
   }
   assert.equal(used.size,24);
+});
+
+import {paw} from '../src/alano.js';
+
+test('Alano: apoyo sin deslizamiento y cuatro tiempos por zancada',()=>{
+  const contacts=new Set();
+  for(let d=0;d<32;d++){
+    let grounded=0;
+    for(const front of [true,false])for(const far of [true,false]){
+      const a=paw(d,front,far),b=paw(d+1,front,far);
+      assert.ok(a.y+2<=49);
+      if(a.y===47){
+        grounded++;
+        if(b.y===47)assert.equal(d+a.x,d+1+b.x);
+        else contacts.add(d);
+      }
+    }
+    assert.ok(grounded>=2);
+  }
+  assert.equal(contacts.size,4);
 });

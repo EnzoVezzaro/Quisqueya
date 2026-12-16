@@ -199,6 +199,14 @@ Aroa, my daughter, keep this vessel. I’ll show you the trail into the hills.
 Tribute continued. Some communities sought refuge in the mountains. Others stopped planting.  
 _Cassá · pp. 23–25_
 
+**MEMORY** · `c02.tributo.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In Jaragua, Bartolomé Colón demanded tribute from Bohechío and Anacaona. They paid in cotton, cassava bread and hemp, and ordered them planted in abundance.  
+_Pedro Mártir · Décadas  /  J. G. García · Historia de Santo Domingo_
+
+**MEMORY** · `c02.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+The rigging and oakum of those ships were hemp, a plant brought from Europe. At La Isabela, from 1494, ships were already being repaired with that fiber.  
+_Memorial de Arévalo, 1494 (AGI)  /  Bueno Jiménez (2024)_
+
 **MEMORY** · `c02.balanza` · Fact · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 Tribute was not paid just once: every three months the measure had to be filled again.  
 _Cassá · pp. 21–25_
@@ -244,6 +252,14 @@ I’ll leave a sign at the foot of the hill. You can see it from the cane fields
 In 1503, the Spanish executed Anacaona, cacica of Jaragua. By the time peace came to Bahoruco, the Taíno population had fallen drastically and colonists were already looking to Africa for labor.  
 _Cassá · Historia de la RD_
 
+**MEMORY** · `c03.hospital.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1503, Santo Domingo opened San Nicolás de Bari, the first hospital in the Americas. Its apothecary used hemp seed and hemp oil as common remedies.  
+_Cedulario de Ovando  /  De Cannabis Antillarum, cap. 3_
+
+**MEMORY** · `c03.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1520, farming families reached Santo Domingo with hemp seed to plant. The Crown wanted rope, rigging and sails made on the island.  
+_Real Cédula, 30/6/1519 (AGI)  /  Del Río Moreno (2012)_
+
 **MEMORY** · `guardian.tribute` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 The tribute he takes is in the chronicles.
 
@@ -272,6 +288,10 @@ I’ll stitch the other names. If we’re torn apart, we’ll know who to look f
 **MEMORY** · `c04.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
 In time, the island’s sugar lost its market and many mills closed. The colony grew poorer and smuggling became a necessity.  
 _Cassá · Historia de la RD_
+
+**MEMORY** · `c04.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1545, a law of Charles V ordered flax and hemp sown across the Indies. Governors were to see that they were spun and woven there.  
+_Recopilación de Leyes de Indias, lib. IV, tít. XVIII, ley XX_
 
 **MEMORY** · `guardian.overseer` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 The mills had many overseers like him, hired to impose the work by force.
@@ -346,6 +366,10 @@ The ledger tells me what a cow is worth. Who writes down the herder’s story?
 **MEMORY** · `c07.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
 While the west piled up plantations and enslaved people, the east remained a land of ranches and few inhabitants. That difference would weigh on the wars that followed.  
 _Cassá · Historia de la RD_
+
+**MEMORY** · `c07.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1788, a colonial report said hemp grew on this island with great fertility. Better, it said, than anywhere in Europe.  
+_Informe de 1788 · Boletín del AGN (1938)_
 
 **MEMORY** · `guardian.customs` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 The permits and stamps that changed with every government existed.
@@ -473,6 +497,10 @@ I’ll send the last copy to the mountains. The Republic’s future will be deci
 Amid wars and debts, some leaders sought the protection of a foreign power. In 1861, Santana found it in Spain.  
 _Moya Pons · Manual de historia dominicana_
 
+**MEMORY** · `c12.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1845, a British agent recommended Dominican hemp to his government. He called it of the most superior quality: only people to grow it were lacking.  
+_T. S. Heneken · carta de 1845_
+
 ## Chapter XIII · Act IV · Birth of a republic · Julián
 
 **JULIÁN** · `c13.inicio` · Fiction · CHAPTER_STARTED · P80  
@@ -496,6 +524,10 @@ We’re trading with the port again. I want to know where the customs money goes
 The Restoration brought back sovereignty, but left a ruined country divided among strongmen. Gregorio Luperón, a young Restoration general, would become president years later.  
 _Cassá · Historia de la RD_
 
+**MEMORY** · `c13.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In the Cibao, tobacco andullos were bound with hemp cord. Any string is still called cáñamo there: the word arrived with the ships of 1492.  
+_Tejeda Ortiz · El Carnaval Dominicano (2008)  /  De Cannabis Antillarum (2026)_
+
 ## Chapter XIV · Act V · Power and resistance · Julián
 
 **JULIÁN** · `c14.inicio` · Fiction · CHAPTER_STARTED · P80  
@@ -518,6 +550,10 @@ I’ll leave the accounts with Ana. She knows the families waiting for news at t
 **MEMORY** · `c14.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
 With customs in foreign hands and governments deep in debt, the United States invaded the country in May 1916.  
 _Metz · Country Studies_
+
+**MEMORY** · `c14.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+The 1883 tariff had its own entries for cables, rigging and raw hemp. They remained in the Dominican tariffs of 1920 and 1960.  
+_Ley sobre Aranceles de 1883, párr. 280 y 464  /  aranceles de 1920 y 1960_
 
 ## Chapter XV · Act V · Power and resistance · Ana
 
@@ -691,6 +727,10 @@ Luz wants us to leave the studio. Whole neighborhoods never make it on air.
 **MEMORY** · `c21.cierre` · Fact · CHAPTER_COMPLETED · P100 · to verify  
 During the UN embargo on Haiti, the United States revoked the visas of Dominican border officers. After the 1994 election, Balaguer accepted US military personnel along the border.  
 _E. Sagás (2001)  /  Los Angeles Times, 3/8/1994_
+
+**MEMORY** · `c21.canamo` · Fact · LOCATION_DISCOVERED · P60 · verified  
+In 1988, Law 50-88 defined every part of the hemp plant as marijuana. But it left out fiber from mature stalks and oil from the seed.  
+_Ley 50-88 (1988), acápite XXIX_
 
 **MEMORY** · `guardian.broker` · Interpretation · BOSS_ENCOUNTER_STARTED · P90 · to verify  
 Trading votes for favors has a name: patronage.

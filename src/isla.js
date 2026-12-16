@@ -1,4 +1,3 @@
-import {hurricane} from './raya.js';
 import {distantLife,flight} from './vida.js';
 import {artFile} from './artFiles.js';
 import {fx,loop} from './estampas.js';
@@ -107,7 +106,7 @@ const art={};
 export const dawnPanorama=()=>art.dawn;
 const files=Object.fromEntries(Object.entries({batey:'batey',court:'bg_batey',falls:'bg_hills',
   cave:'isla-cave',mangle:'isla-mangle',storm:'isla-storm',
-  dawn:'llegada',soil:'terrain',bamboo:'ledges'}).map(([key,name])=>[key,artFile(name)]));
+  vortice:'vortice',dawn:'llegada',soil:'terrain',bamboo:'ledges'}).map(([key,name])=>[key,artFile(name)]));
 
 const pending=new Map(), retryAt=new Map();
 function loadScene(key){
@@ -141,7 +140,7 @@ function loadScene(key){
 
 export function loadWorldArt(){
   // The opening starts at the falls. Keep its first shot and the playable garden ready.
-  return Promise.all(['falls','batey','soil','bamboo','dawn'].map(loadScene));
+  return Promise.all(['falls','batey','soil','bamboo','dawn','vortice'].map(loadScene));
 }
 
 export function requestIsland(key){
@@ -241,14 +240,38 @@ export function ledge(c,x,y,w) {
 }
 
 export function atmosphere(c,cam,time,storm=false,cave=false) {
-  // Midground pollen, lights or driving rain on a plane behind the paths.
-  for(let i=0;i<(storm?110:34);i++) {
-    const x=Math.floor(((i*113-cam*.58-time*(storm?93:7))%682+682)%682)-18;
-    const y=Math.floor((i*47+time*(storm?348:9)+10*Math.sin(time+i))%H);
-    c.fillStyle=storm?'#beefff70':cave?'#84efffac':'#ffeaa79e';
-    if(storm) {
-      for(let k=0;k<5;k++)c.fillRect(x-k,y+k*3,1,3);
-    } else c.fillRect(x,y,2+i%2,2);
+  if(storm){
+    // Two sheets of driving rain: thin far streaks and heavier, longer near
+    // drops leaning with the wind, plus brief splashes on the shore line.
+    for(let i=0;i<132;i++){
+      const near=i%4===0;
+      const speed=near?420:300;
+      const x=Math.floor(((i*113-cam*.58-time*speed)%682+682)%682)-18;
+      const y=Math.floor((i*47+time*(near?392:332)+10*Math.sin(time+i))%H);
+      c.fillStyle=near?'#fffdfff2':'#b4dcff8a';
+      const len=near?6:4,thick=near?2:1;
+      for(let k=0;k<len;k++)c.fillRect(x-k,y+k*3,thick,2);
+    }
+    if(time){
+      for(let i=0;i<14;i++){
+        const u=(time*.9+i*.137)%1;
+        const x=Math.round(((i*97+13-time*60)%660+660)%660)-10;
+        const y=283+Math.round(u*6);
+        c.globalAlpha=(1-u)*.55;
+        c.fillStyle='#96ffdb';
+        c.fillRect(x-Math.round(u*5),y,Math.round(3+u*8),1);
+        c.fillRect(x-2,y-1,1,1);c.fillRect(x+1,y-2,1,1);
+      }
+      c.globalAlpha=1;
+    }
+    return;
+  }
+  // Midground pollen or cave lights on a plane behind the paths.
+  for(let i=0;i<34;i++) {
+    const x=Math.floor(((i*113-cam*.58-time*7)%682+682)%682)-18;
+    const y=Math.floor((i*47+time*9+10*Math.sin(time+i))%H);
+    c.fillStyle=cave?'#84efffac':'#ffeaa79e';
+    c.fillRect(x,y,2+i%2,2);
   }
 }
 
@@ -270,7 +293,11 @@ export function drawWorld(c,a,cam,time,boss) {
   const storm=a.art==='storm',cave=a.art==='cave';
   c.fillStyle=storm?'#04163325':cave?'#15133355':'#180d2c35';
   c.fillRect(0,0,W,H);
-  if(boss)hurricane(c,boss.state==='calm'?1-boss.age/2.4:boss.time*1.3);
+  if(boss&&art.vortice){
+    c.save();
+    c.globalAlpha=Math.max(0,Math.min(1,boss.state==='calm'?1-boss.age/2.4:boss.time*1.3));
+    c.drawImage(art.vortice,0,0);c.restore();
+  }
   atmosphere(c,cam,time,storm,cave);
   drawLand(c,a,cam,time,storm,cave);
   c.restore();

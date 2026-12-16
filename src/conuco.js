@@ -4,12 +4,14 @@ import {watched,vigilStep} from './vigilancia.js';
 import {burning,quemaStep} from './quema.js';
 import {assignCast,patrol} from './pasos.js';
 import {chooseRoute,landing,tributeStep} from './costa.js';
-import {stormStep,refuge} from './temporal.js';
+import {stormStep,refuge,groundY} from './temporal.js';
 import {finds} from './legado.js';
 import {pack,earn,maxHP,echoes,targetY} from './forja.js';
 import {strike,absorb} from './armas.js';
 import {enemyAttack,flyBolt,snatch} from './ataques.js';
-import {armorPoints} from './equipo.js';
+import {armorPoints,perkOf} from './equipo.js';
+import {SOW,REACH} from './siembra.js';
+import {REACH_HAND} from './gestos.js';
 import {interact,activeGoal,assembly,beginLink,linkTick} from './siglos.js';
 import {setWorld} from './world.js';
 import {guardianStep,guarded,arenaStart} from './guardian.js';
@@ -17,7 +19,7 @@ import {traveller,travel,surface} from './travesia.js';
 
 export const missions=[
  ['Siembra yuca','Plant cassava','En tierra suelta, mantén X para sembrar.','Hold X near loose soil to plant a cutting.'],
- ['Juego de pelota','Ball game','Toca la pelota en el aire. El rebote te eleva.','Touch the ball in midair for a bounce.'],
+ ['Juego de pelota','Ball game','Toca la pelota en el aire. Pulsa Z al rebotar para subir más.','Touch the ball in midair. Tap Z on the rebound to go higher.'],
  ['Pesca en el río','River fishing','Baja para bucear. Usa X cerca de los peces.','Dive with DOWN. Use X close to the fish.'],
  ['Ecos de la cueva','Cave echoes','Trepa con arriba y hacia la pared. Carga X.','Hold up against a wall to climb. Charge X.'],
  ['Guía las canoas','Guide the canoes','Cruza las marcas con impulso C sobre el agua.','Dash with C across the markers on the water.'],
@@ -82,7 +84,7 @@ export function create(area,zone=0,data={}) {
     q.hp=zone<6?1:Math.floor(zone/6)+(q.elite?4:1);q.maxHp=q.hp;
   });
   return {armor:armorPoints(gear,zone),armCool:0,swing:null,blasts:[],wards:data.wards||0,guardian:null,stop:0,quake:0,route:data.route||null,seals:data.seals||0,scales:null,link:data.link?{...data.link}:null,gear,threats,shots:[],power:0,cast:null,cleared:data.cleared||0,crops:data.crops||0,
-    focus:data.focus??100,buzz:data.buzz||0,area,zone,start,p:traveller(start),points,goals,clock:0,health:maxHP({gear}),gallery:data.gallery||0,archive:data.archive||0,
+    focus:data.focus??100,buzz:data.buzz||0,area,zone,start,p:traveller(start),points,goals,clock:0,health:maxHP({gear,zone}),gallery:data.gallery||0,archive:data.archive||0,
     bits:data.goals||0,fruit:data.fruit||0,picked:data.picked||0,checkpoint:!!data.checkpoint,
     arrival:!!data.arrival,action:0,notice:0,banner:2.1,flash:0,respawn:0,wave:null,storm:0,round:arena?data.round||0:0,boss:null,particles:[],boats,canoe:closestBoat(boats,start.x+9)};
 }
@@ -156,7 +158,20 @@ export function update(g,dt,k,e,emit) {
     return;
   }
   function sound(event) {
-    if(event==='footfall'||event==='sprint'||event==='launch'){
+    const step=event==='footfall'||event==='sprint'||event==='launch';
+    if((step||event==='land'||(event==='dash'&&p.onGround))&&
+      (g.boss||(g.scales&&g.scales.state!=='free'))&&p.y+40>=groundY(g,p.x+9)-2){
+      const landing=event==='land';
+      for(let i=0;i<(landing?12:5);i++){
+        const dir=landing?(i%2?1:-1):-p.face;
+        const lift=26+(i*17)%30+(landing?14:0);
+        g.particles.push({x:p.x+9+dir*6,y:p.y+35,vx:dir*(20+i*5),vy:-lift,
+          t:2*lift/300,color:i%2?'#96ffdb':'#fffafa'});
+      }
+      if(event!=='footfall')emit(event);
+      return;
+    }
+    if(step){
       const count=event==='launch'?10:event==='sprint'?7:p.sprint?3:2;
       for(let i=0;i<count;i++){
         const life=.16+.04*(i%3);
@@ -190,7 +205,14 @@ export function update(g,dt,k,e,emit) {
     p.boardPress=true;
   }
   if(!k.has('throw')&&!boarding)p.boardPress=false;
-  travel(p,dt,k,e,g.area,z,sound,g.gear.current,g.gear.charm===9);
+  // A fresh press after impact extends the bounce once, without spending a charm.
+  const rebound=z===1&&g.struck&&!g.struck.extra&&g.clock-g.struck.t0<=.18&&
+    e.has('jump')&&!p.onGround&&!p.hurt&&!p.dash&&p.vy<0;
+  if(rebound){
+    g.struck.extra=true;p.vy=-610;p.boost=.28;p.buffer=0;
+    scatter(g,p.x+9,p.y+38,'#ffc443',8);emit('jump');
+  }
+  travel(p,dt,k,rebound?new Set([...e].filter(key=>key!=='jump')):e,g.area,z,sound,g.gear.current,g.gear.charm===9,perkOf(g.gear,z));
   if(g.boats.length){
     const cx=p.x+9;
     if(p.boat&&surface(g.area,cx)===g.canoe.y){
@@ -215,12 +237,14 @@ export function update(g,dt,k,e,emit) {
   const casting=!p.boardPress&&(k.has('throw')||e.has('throw'));
   if(casting)g.action=.19;
   echoes(g,dt,casting,emit,k);
+  // The guamo is raised once X is let go and the eco release is over.
+  if(g.blow&&(g.cast||k.has('throw'))&&g.clock-g.blow.t0<.1)g.blow.t0=g.clock;
   strike(g,dt,k,e,emit);
   if(z>=26 && Math.abs(p.vx)<16 && !k.has('throw'))g.focus=Math.min(100,g.focus+dt*17);
   linkTick(g,k,dt);
   function harm(from) {
     if(p.inv || p.dash || g.respawn>0) return;
-    p.inv=[2.65,1.75,1.42][g.difficulty??1];p.hurt=.19;p.vx=x<from?-185:185;p.vy=-254;
+    p.inv=[2.65,1.75,1.42][g.difficulty??1]+(perkOf(g.gear,g.zone).inv||0);p.hurt=.19;p.vx=x<from?-185:185;p.vy=-254;
     if(g.link?.kind==='escort')g.link.clean=false;
     if(absorb(g,emit)){/* The armour took it. */}
     else if(g.gear.food>0){g.gear.food--;emit('eat');}else g.health=Math.max(0,g.health-1);
@@ -228,6 +252,8 @@ export function update(g,dt,k,e,emit) {
     scatter(g,x,feet-20,'#ff7954');
   }
 
+  // Planting yuca (chapter I): which mound Yaí is working and how far along.
+  g.sow=null;g.paint=null;
   for(const q of g.points) {
     const dx=Math.abs(x-q.x),dy=Math.abs(feet-q.y);
     if(q.type==='buzz' && !(g.buzz&q.bit) && dx<28 && dy<42 && e.has('throw')) {
@@ -243,7 +269,8 @@ export function update(g,dt,k,e,emit) {
       if(z>=6)flyBolt(g,q,dt,x,p,harm);
       // A hit during the wind-up breaks the attack.
       if(q.stun>0){if(q.attack)q.returning=true;q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
-      if(z<6)q.offset=24*Math.sin(g.clock*2+q.x);
+      // Whirlpools drift with the current; the guasábara stays rooted.
+      if(z<6)q.offset=q.aquatic?24*Math.sin(g.clock*2+q.x):0;
       else if(!enemyAttack(g,q,dt,x,feet,emit,harm))patrol(q,g.clock,z,x,dt,g);
       if(z>=6 && q.elite && dx<280){
         const interval=[3.4,2.8,2.1][g.difficulty??1];
@@ -266,7 +293,8 @@ export function update(g,dt,k,e,emit) {
       // The horizontal swimming pose is centered 12 px above the feet.
       const contact=q.aquatic
         ? p.swim && gap<26 && Math.abs(feet-12-targetY(q))<18
-        : !p.swim && gap<17 && dy<21;
+        // The guasábara of chapter I grows low: clearing it with a hop is safe.
+        : !p.swim && gap<17 && dy<(z<6?15:21);
       if(contact&&!snatch(g,q,emit))harm(q.x+q.offset);
       continue;
     }
@@ -278,10 +306,27 @@ export function update(g,dt,k,e,emit) {
       const near=dist< (z===3?86:z===2?51:39);
       const valid=z>=6?interact(g,q,k,dt,near):[near&&action&&p.onGround,near&&!p.onGround,near&&action&&p.swim,near&&action,near&&p.dash>0&&p.boat,near&&action][z];
       if(z<6){
-        q.duration=[.43,0,.18,.6,0,0][z];
+        // Holding only X, Yaí crouches and plants (siembra.js); on the move
+        // or ducking she drops the cutting in passing, as before.
+        const still=z===0&&!['left','right','up','down','jump'].some(key=>k.has(key));
+        q.duration=still?SOW:[.43,0,.18,.6,0,0][z];
         q.charge=valid?(q.charge||0)+dt:0;
       }
+      if(z===0&&valid&&q.duration===SOW){
+        // She faces the mound and settles so her hand is over it.
+        p.face=q.x>=x?1:-1;
+        const to=q.x-p.face*REACH-x;
+        p.x+=Math.max(-dt*90,Math.min(dt*90,to));
+        g.sow={x:q.x,k:Math.min(1,q.charge/q.duration)};
+      }
+      if(z===3&&valid){
+        // The charcoal figure goes where her raised hand reaches the wall
+        // (gestos.js); holding X alone she stands reaching up while it grows.
+        q.mark??={x:x+p.face*REACH_HAND[0]-5,y:feet+REACH_HAND[1]-9};
+        if(!['left','right','up','down','jump'].some(key=>k.has(key)))g.paint={q,k:Math.min(1,q.charge/q.duration)};
+      }
       if(valid && q.charge>=q.duration) {
+        if(z===0&&q.duration===SOW)g.sown={x:q.x,until:g.clock+.3};
         if(z===0 && k.has('up') && g.gear.food<9){
           g.crops|=q.bit;g.gear.food++;g.drop={material:3,count:1,time:1.5};
         }else earn(g,z===0?0:(g.goals.indexOf(q)+z)%3,z===0?2:1);
@@ -294,7 +339,11 @@ export function update(g,dt,k,e,emit) {
             g.link=null;
           }
         }
-        if(z===1) {p.vy=-510;p.boost=.25;p.air=true;}
+        if(z===1){
+          p.vy=-510;p.boost=.25;p.air=true;
+          g.struck={x:q.x,t0:g.clock,face:p.face,hipX:x-p.face*10,hipY:feet-10};
+        }
+        if(z===5)g.blow={t0:g.clock};
         if(z===3)g.echo=1;
         if(z>=6 && g.goals.indexOf(q)%2 && finds(g)>=15)g.health=Math.min(maxHP(g),g.health+1);
         if(!nearest(g)) {g.health=maxHP(g);emit('opened');} else emit('goal');

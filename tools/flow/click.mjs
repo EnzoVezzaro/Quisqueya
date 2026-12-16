@@ -1,0 +1,12 @@
+const sel = process.argv[2];
+const tabs = await (await fetch('http://127.0.0.1:9222/json')).json();
+const tab = tabs.find(t => t.type==='page' && t.url.includes('flow.google.com/project'));
+const ws = new WebSocket(tab.webSocketDebuggerUrl);
+let id=0; const pend=new Map();
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend.has(m.id)){pend.get(m.id)(m);pend.delete(m.id);}};
+await new Promise(r=>ws.onopen=r);
+const send=(method,params={})=>new Promise(r=>{const i=++id;pend.set(i,r);ws.send(JSON.stringify({id:i,method,params}));});
+const r=await send('Runtime.evaluate',{expression:`(()=>{const b=document.querySelector(${JSON.stringify(sel)}).getBoundingClientRect(); return [b.x+b.width/2,b.y+b.height/2]})()`,returnByValue:true});
+const [x,y]=r.result.result.value;
+for (const type of ['mouseMoved','mousePressed','mouseReleased']) await send('Input.dispatchMouseEvent',{type,x,y,button:'left',clickCount:1});
+console.log('clicked',x,y); ws.close();

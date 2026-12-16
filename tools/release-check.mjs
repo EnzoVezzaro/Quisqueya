@@ -21,6 +21,7 @@ const files=[];
 })(dist);
 
 const forbidden=[
+  ['retired storm creature',/RAYA DEL TEMPORAL|STORM RAY|temporal\.glb/i],
   ['test bridge','__OHMYGAME_PLAYTEST__'],['tuning hook','__OHMYGAME_TUNING__'],
   ['text snapshot hook','render_game_to_text'],['time-step hook','advanceTime'],
   ['bot replay','browserReplay'],['dev server client','/@vite/client'],
@@ -30,6 +31,15 @@ for(const f of files.filter(f=>/\.(js|html|json|css)$/.test(f.path))){
   const text=readFileSync(f.full,'utf8');
   for(const [label,pattern] of forbidden)
     if(typeof pattern==='string'?text.includes(pattern):pattern.test(text))problems.push(`${label} in ${f.path}`);
+}
+// Every art file the code names literally must ship (mayoral.png once did not).
+const shipped=new Set(files.map(f=>f.path.replace(/\\/g,'/')));
+for(const name of ['temporal.glb','robots.png','guardians.png','estampas.png']){
+  if(shipped.has('assets/'+name))problems.push('Retired campaign art: '+name);
+}
+for(const f of files.filter(f=>f.path.endsWith('.js'))){
+  for(const m of readFileSync(f.full,'utf8').matchAll(/assets\/([\w.-]+\.(?:png|webp|jpg|glb))/g))
+    if(!shipped.has('assets/'+m[1]))problems.push(`${f.path} loads assets/${m[1]}, which the build does not ship`);
 }
 const html=readFileSync(join(dist,'index.html'),'utf8');
 for(const m of html.matchAll(/(?:src|href)="(\/[^"]*)"/g))problems.push('absolute URL in index.html: '+m[1]);

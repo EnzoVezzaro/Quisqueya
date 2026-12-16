@@ -1,0 +1,24 @@
+<!doctype html><base href="/"><meta charset="utf-8"><title>Reparto · Quisqueya</title>
+<style>body{margin:0;background:#20344a}canvas{width:100%;image-rendering:pixelated}</style>
+<canvas width="512" height="320"></canvas>
+<script type="module">
+import {loadArt,drawArt} from '/src/ancestralArt.js';
+import {loadEraArt,eraActor,wearing} from '/src/eraArt.js';
+import {generations} from '/src/generaciones.js';
+import {loadStamps,figure} from '/src/estampas.js';
+await Promise.all([loadArt(),loadEraArt(),loadStamps()]);
+const c=document.querySelector('canvas').getContext('2d');
+c.imageSmoothingEnabled=false;
+for(let row=0;row<5;row++){
+  c.fillStyle=row%2?'#54657c':'#40566e';
+  c.fillRect(0,row*64,512,63);
+}
+['idle','run','jump','dash','macana','focus','hurt','talk'].forEach((pose,i)=>drawArt(c,pose,32+i*64,60,48));
+for(let i=0;i<15;i++)eraActor(c,generations.indexOf(i),32+i%8*64,124+64*Math.floor(i/8),1,'idle',0);
+for(let i=0;i<8;i++){
+  const z=generations.indexOf(i+1);
+  wearing(z,i<3?0:i<7?1:2,()=>eraActor(c,z,32+i*64,252,1,'run',.1));
+  figure(c,i<4?76+i:4*(i-4),32+i*64,316,1);
+}
+document.title='ready';
+</script>
