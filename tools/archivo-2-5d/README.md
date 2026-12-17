@@ -18,3 +18,9 @@ Desde la raíz del repo, `npm ci` y `npm run dev`. Abrir `/tools/archivo-2-5d/` 
 - Si la dirección funciona, el próximo paso es probar una sola transición narrativa con arte de Quisqueya, comparar legibilidad y coste con la escena equivalente, y decidir entonces si la técnica entra en campaña. No hay comparación de rendimiento en dispositivos físicos todavía.
 
 `node --test tests/archivo-2-5d.test.js` cubre proyección, límites y vistas. `npm run release:check` conserva las comprobaciones de la edición de producción.
+
+## Banco de animación: Yaí
+
+La segunda referencia, [el Short de @jpindiedev sobre Dead Cells](https://www.youtube.com/shorts/ud9rOfhxFE8), aporta un proceso distinto: posar una figura articulada en 3D, renderizarla a baja resolución y retocar los fotogramas que lo pidan. En `/tools/archivo-2-5d/personajes.html` se compara, cuadro a cuadro, la proyección de la malla con su salida de 64 × 64 a 12 cuadros por segundo. Hay reposo, carrera y salto (anticipación, vuelo y aterrizaje), tres ángulos y una tira PNG descargable por combinación. Las articulaciones y el compositor se pueden reutilizar; el único personaje probado es Yaí.
+
+La figura de prueba retoma el pelo, la cinta roja y el fajín turquesa de su hoja original. Es geometría propia, no un modelo de Dead Cells ni un reemplazo del sprite de producción. El render final usa la paleta compartida y alfa binario; la hoja conserva el ancla baja, con elevación en los cuadros aéreos. El atlas aún necesita limpieza a mano y comparación dentro del capítulo antes de importarlo. La herramienta no escribe ni modifica archivos de la campaña.
