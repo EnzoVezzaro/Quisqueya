@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco de Yaí · Quisqueya</title>
+<link rel="stylesheet" href="./lab.css">
+<style>
+.sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+figure{margin:0;background:#24221d;border:1px solid #716757;border-radius:8px;overflow:hidden}
+figure canvas{aspect-ratio:1;max-width:300px;margin:auto;background:linear-gradient(to bottom,#302925 96%,#716757 96.5%,#2a2420 97%);}
+#pixel,#atlas{image-rendering:pixelated}
+#atlas{max-width:none;margin-top:10px;width:100%;background:#302925}
+figcaption{padding:10px;font-size:.85rem;color:#e5d4c1;border-top:1px solid #716757}
+a{color:#ffed77}
+label{display:inline-flex;gap:8px;align-items:center}
+select{font:inherit;padding:8px;background:#292620;color:#f6efe1;border:1px solid #7a6f5e;border-radius:4px;min-height:44px}
+#frame{width:min(45vw,280px)}
+</style>
+<main>
+<header><span>QUISQUEYA / BANCO DE ANIMACIÓN</span><h1>Yaí, cuadro por cuadro</h1><p>Una figura 3D articulada. El mismo movimiento convertido en un sprite de 64 × 64.</p></header>
+<nav aria-label="Animación">
+<label>Movimiento <select id="clip"><option value="carrera">Carrera</option><option value="reposo">Reposo</option><option value="salto">Salto</option></select></label>
+<label>Vista <select id="angle"><option value="0.20">Perfil</option><option value="0.75">Tres cuartos</option><option value="1.38">Frente</option></select></label>
+<button id="play" aria-pressed="false">Reproducir</button><button id="prev" aria-label="Fotograma anterior">−1</button><button id="next" aria-label="Fotograma siguiente">+1</button><button id="download">Descargar atlas PNG</button>
+</nav>
+<div class="sheet">
+<figure><canvas id="model" width="320" height="320" aria-label="Malla 3D proyectada"></canvas><figcaption>Malla 3D · articulaciones reutilizables</figcaption></figure>
+<figure><canvas id="pixel" width="64" height="64" aria-label="Sprite rasterizado con píxeles duros"></canvas><figcaption>Sprite · paleta de Quisqueya, sin suavizado</figcaption></figure>
+</div>
+<label>Fotograma <input id="frame" type="range" min="0" max="7" value="0"><output id="counter">1 / 8</output></label>
+<canvas id="atlas" width="512" height="64" aria-label="Tira de fotogramas del movimiento seleccionado"></canvas>
+<p class="hint">Los dibujos son de prueba. No reemplazan el arte de la campaña. <a href="./">Volver a El cuarto de los mapas</a>.</p>
+</main>
+<script type="module" src="./personajes.js"></script>
+</html>

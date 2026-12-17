@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El cuarto de los mapas · Quisqueya</title>
+<link rel="stylesheet" href="./lab.css">
+<main>
+  <header><span>QUISQUEYA / PRUEBA DE DIRECCIÓN ARTÍSTICA</span><h1>El cuarto de los mapas</h1><p>Un cuarto en perspectiva, un personaje de tinta y una lámpara en tu mano.</p></header>
+  <section class="stage" aria-label="Escena interactiva">
+    <canvas id="scene" width="960" height="540" aria-label="Cuarto de mapas con un archivista dibujado"></canvas>
+    <span class="stamp">ENSAYO 01</span>
+    <div class="caption" id="status" role="status">Acércate al archivista y enciende la lámpara.</div>
+  </section>
+  <nav aria-label="Controles de la prueba">
+    <button data-key="ArrowLeft" aria-label="Izquierda">←</button><button data-key="ArrowUp" aria-label="Avanzar">↑</button><button data-key="ArrowDown" aria-label="Retroceder">↓</button><button data-key="ArrowRight" aria-label="Derecha">→</button>
+    <button id="lamp" aria-pressed="false">Lámpara</button><button id="color" aria-pressed="false">Ver color</button><button id="turn">Girar dibujo</button><button id="reset">Reiniciar</button>
+  </nav>
+  <p class="hint">Flechas o WASD para moverte. Espacio enciende la lámpara. «Girar dibujo» recorre las ocho vistas. <a style="color:#ffed77" href="./personajes.html">Banco de animación de Yaí</a>.</p>
+</main>
+<script type="module" src="./lab.js"></script>
+</html>
