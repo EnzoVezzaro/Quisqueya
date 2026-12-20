@@ -1,3 +1,4 @@
+import {surfaceBelow} from './travesia.js';
 // Each period role fights in its own way. Every attack has the same three
 // beats: a readable wind-up (the "!" and the raised weapon), a short active
 // window, and a recovery. A hit during the wind-up interrupts it.
@@ -72,7 +73,7 @@ function start(g,q,a,s,x,emit){
     emit('gunshot');
   }else if(a.kind==='toss'){
     const land=Math.max(qx-240,Math.min(qx+240,x));
-    a.toss={x0:qx,x1:land,y0:q.floor-50};
+    a.toss={x0:qx,x1:land,y0:q.floor-50,y1:g.area?surfaceBelow(g.area,land,q.floor-120):q.floor};
     emit('lob');
   }else emit(a.kind==='flash'?'flash':'swing');
 }
@@ -97,12 +98,14 @@ function strike(g,q,a,s,dt,x,feet,harm,emit=()=>{}){
       break;
     }
     case 'toss':{
-      const u=Math.min(1,a.t/active.toss);
+      // The bundle lands on the first plank or ground under the mark; over
+      // a gap it drops on through, harmless.
+      const u=Math.min(1,a.t/active.toss),y1=a.toss.y1===undefined?q.floor:a.toss.y1,land=y1??420;
       a.toss.x=a.toss.x0+(a.toss.x1-a.toss.x0)*u;
-      a.toss.y=a.toss.y0+(q.floor-a.toss.y0)*u-120*4*u*(1-u);
+      a.toss.y=a.toss.y0+(land-a.toss.y0)*u-120*4*u*(1-u);
       if(u>=1&&!a.toss.done){
         a.toss.done=true;
-        if(Math.abs(x-a.toss.x1)<24&&feet>q.floor-30)harm(a.toss.x1);
+        if(y1!==null&&Math.abs(x-a.toss.x1)<24&&feet>land-30&&feet<=land+2)harm(a.toss.x1);
       }
       break;
     }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {chapters} from '../src/libro.js';
 import {campaign} from '../src/siglos.js';
 import {create,update,serialize} from '../src/conuco.js';
-import {blazeTarget} from '../src/quema.js';
+import {blazeTarget,surfaceUnder} from '../src/quema.js';
 
 const area=campaign(chapters)[3]; // Chapter V, zone 9
 const fresh=data=>{
@@ -32,11 +32,20 @@ test('La quema solo empieza al guiar al primer vecino y nunca alcanza la meta ac
 
 test('Caminar siempre deja atrás el fuego; quedarse cerca atrae brasas con aviso',()=>{
   const g=fresh({goals:1});
-  Object.assign(g.p,{x:blazeTarget(g)+150,y:280});
+  // In the open, with nothing overhead between the player and the sky.
+  let open=blazeTarget(g)+150;
+  while(surfaceUnder(g.area,open+9)!==320)open-=8;
+  Object.assign(g.p,{x:open,y:280});
   g.blaze=undefined;
   const lingering=run(g,8);
   assert.ok(lingering.includes('ember'));
   assert.ok(g.health<5,'quedarse junto a la quema cuesta');
+  // Embers land on the first plank they meet, so a roof shelters.
+  const roofed=fresh({goals:1});
+  Object.assign(roofed.p,{x:blazeTarget(roofed)+150,y:280});
+  assert.equal(surfaceUnder(roofed.area,roofed.p.x+9),192,'a plank overhead');
+  run(roofed,8);
+  assert.equal(roofed.health,5,'un tablón encima protege de las brasas');
   const walker=fresh({goals:1});
   Object.assign(walker.p,{x:blazeTarget(walker)+150,y:280});
   const seen=[];

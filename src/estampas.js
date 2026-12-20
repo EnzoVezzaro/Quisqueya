@@ -266,15 +266,19 @@ function tossArt(c,q,z,x,y,t,cam,ax,feet){
   if(a){
     const u=Math.min(1,a.t/a.dur),mx=Math.round(a.x1-cam),grow=10+u*14;
     // Shadow grows as the charge falls; the ring flashes in the last third.
-    c.fillStyle='#0a0c2370';
-    c.beginPath();c.ellipse(mx,feet,grow,3+u*3,0,0,Math.PI*2);c.fill();
-    c.strokeStyle=u>.66&&Math.floor(t*14)%2?'#ffe08a':'#ff5b4f';c.lineWidth=2;
-    c.beginPath();c.ellipse(mx,feet,26,6,0,0,Math.PI*2);c.stroke();
-    c.fillStyle=c.strokeStyle;
-    for(const d of [-1,1])c.fillRect(mx+d*30-(d>0?0:3),feet-1,3,2);
+    // Both sit on the surface it will hit; over a gap there is none.
+    const land=a.y1===undefined?feet:a.y1;
+    if(land!==null){
+      c.fillStyle='#0a0c2370';
+      c.beginPath();c.ellipse(mx,land,grow,3+u*3,0,0,Math.PI*2);c.fill();
+      c.strokeStyle=u>.66&&Math.floor(t*14)%2?'#ffe08a':'#ff5b4f';c.lineWidth=2;
+      c.beginPath();c.ellipse(mx,land,26,6,0,0,Math.PI*2);c.stroke();
+      c.fillStyle=c.strokeStyle;
+      for(const d of [-1,1])c.fillRect(mx+d*30-(d>0?0:3),land-1,3,2);
+    }
     charge(c,z,a.x-cam,a.y,t?u*Math.PI*3*Math.sign(a.x1-a.x0||1):0,t);
   }
-  if(q.landed&&t&&t-q.landed.at<.6)blast(c,q.landed.x-cam,feet,(t-q.landed.at)/.6);
+  if(q.landed&&t&&t-q.landed.at<.6)blast(c,q.landed.x-cam,q.landed.y??feet,(t-q.landed.at)/.6);
 }
 
 // Catalog IDs are stable across game saves and museum pages.

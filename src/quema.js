@@ -1,3 +1,4 @@
+import {surfaceBelow} from './travesia.js';
 // Chapter V · Las devastaciones (1605–1606). Documented: soldiers burned
 // bohíos, ranches, churches and fields so the northern towns could not be
 // resettled (Clío 196, p. 56). Played: every neighbor you lead out leaves a
@@ -19,6 +20,8 @@ export function blazeTarget(g){
   return n?g.goals[n-1].x-BEHIND:-400;
 }
 
+// The first plank or ground an ember meets in its column, or null over a gap.
+export const surfaceUnder=(area,x)=>surfaceBelow(area,x);
 export function quemaStep(g,dt,emit,harm,visit=false){
   if(visit)return;
   const p=g.p,x=p.x+9,feet=p.y+40,target=blazeTarget(g);
@@ -43,13 +46,18 @@ export function quemaStep(g,dt,emit,harm,visit=false){
   b.wait-=dt;
   if(near&&b.wait<=0){
     b.wait=[3.4,2.6,2.1][g.difficulty??1];
-    b.embers.push({x:Math.max(b.x+40,x),t:0,dur:.95,seed:g.clock});
+    const ex=Math.max(b.x+40,x),land=surfaceUnder(g.area,ex);
+    b.embers.push({x:ex,t:0,dur:.95,seed:g.clock,solid:land!=null,land:land??384});
   }
+  // An ember breaks into sparks where it meets the ground. Over a gap there
+  // is nothing to strike, so it keeps falling out of sight.
+  b.sparks=(b.sparks||[]).filter(k=>(k.t+=dt)<.35);
   b.embers=b.embers.filter(e=>{
     e.t+=dt;
     if(e.t<e.dur)return true;
-    const solid=g.area.tiles[10][Math.floor(e.x/32)]==='#';
-    if(solid&&Math.abs(x-e.x)<24&&feet>296)harm(e.x);
+    if(!e.solid)return e.t<e.dur*1.5;
+    if(Math.abs(x-e.x)<24&&feet>e.land-24&&feet<=e.land+2)harm(e.x);
+    b.sparks.push({x:e.x,y:e.land,t:0});
     emit('ember');
     return false;
   });

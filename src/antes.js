@@ -652,7 +652,7 @@ Promise.all(loaders).then(()=>{
       // Development-only: equip an echo or charm of the workshop (?charm=9).
       const charm=Number(query.get('charm'));
       if(query.has('charm')&&charm>=6&&charm<catalog.length){b.rank[charm]||=1;b.charm=charm;}
-      if(query.has('guard')&&i>=6&&i<=28){s.g.bits=63;s.g.p.x=areas[i].cols*32-640;s.g.p.y=280;}
+      if(query.has('guard')&&i>=6&&i<=29){s.g.bits=63;s.g.p.x=areas[i].cols*32-640;s.g.p.y=280;s.g.wards=Math.max(0,Math.min(2,Number(query.get('ward'))|0));}
       if(query.has('book')){
         const all=query.get('book')==='museum';
         s.g.archive=all?0x3fffffff:63;s.g.gallery=all?0x1ffffff:0;book();

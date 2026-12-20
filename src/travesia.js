@@ -12,6 +12,14 @@ export function surface(area,x) {
   const row=area.tiles.findIndex(line=>line[col]==='~');
   return row===-1?Infinity:row*32;
 }
+// The first plank or ground in a column at or below a height, where a falling
+// thing comes to rest; null over a gap, where it falls on out of sight.
+export function surfaceBelow(area,x,from=-Infinity){
+  const col=Math.floor(x/32);
+  for(let row=0;row<area.tiles.length;row++)
+    if(row*32>=from&&'#='.includes(area.tiles[row][col]))return row*32;
+  return null;
+}
 // Forgiveness at corners: a rising jump that clips a ceiling edge by a few
 // pixels slides around it, and a dash that clips a ledge top pops onto it.
 const clear=(p,dx,dy)=>!hitsSolid({x:p.x+dx,y:p.y+dy,w:p.w,h:p.h});

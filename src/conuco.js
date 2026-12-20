@@ -15,7 +15,7 @@ import {REACH_HAND} from './gestos.js';
 import {interact,activeGoal,assembly,beginLink,linkTick} from './siglos.js';
 import {setWorld} from './world.js';
 import {guardianStep,guarded,arenaStart} from './guardian.js';
-import {traveller,travel,surface} from './travesia.js';
+import {traveller,travel,surface,surfaceBelow} from './travesia.js';
 
 export const missions=[
  ['Siembra yuca','Plant cassava','En tierra suelta, mantén X para sembrar.','Hold X near loose soil to plant a cutting.'],
@@ -91,15 +91,20 @@ export function create(area,zone=0,data={}) {
 // A thrower winds up for .7 s with the bundle overhead, then lobs it in a
 // one-second arc to where the player stood. A marker shows the landing spot,
 // so stepping away is the answer; standing still or jumping in place is not.
-function lob(g,q,dt,x,feet,dx,emit,harm,stunned=false){
+// It lands on the first plank or ground under the mark: a ledge catches it,
+// and over a gap it drops out of sight without a blast.
+export function lob(g,q,dt,x,feet,dx,emit,harm,stunned=false){
   if(q.toss){
     const a=q.toss;a.t+=dt;
-    const u=Math.min(1,a.t/a.dur);
+    const u=Math.min(1,a.t/a.dur),land=a.y1===undefined?q.floor:a.y1??420;
     a.x=a.x0+(a.x1-a.x0)*u;
-    a.y=a.y0+(q.floor-a.y0)*u-150*4*u*(1-u);
+    a.y=a.y0+(land-a.y0)*u-150*4*u*(1-u);
     if(u>=1){
-      if(Math.abs(x-a.x1)<26&&feet>q.floor-34)harm(a.x1);
-      q.toss=null;q.landed={x:a.x1,at:g.clock};emit('blast');
+      if(a.y1===null)q.toss=null;
+      else{
+        if(Math.abs(x-a.x1)<26&&feet>land-34&&feet<=land+2)harm(a.x1);
+        q.toss=null;q.landed={x:a.x1,y:land,at:g.clock};emit('blast');
+      }
     }
   }
   if(dx>320||q.toss||stunned){q.aiming=false;return;}
@@ -110,7 +115,7 @@ function lob(g,q,dt,x,feet,dx,emit,harm,stunned=false){
   if(q.wind<=0){
     q.wind=period;
     const reach=Math.max(q.x-250,Math.min(q.x+250,x));
-    q.toss={x0:q.x,y0:q.floor-62,x1:reach,x:q.x,y:q.floor-62,t:0,dur:[1.15,1,.9][g.difficulty??1]};
+    q.toss={x0:q.x,y0:q.floor-62,x1:reach,y1:surfaceBelow(g.area,reach,q.floor-150),x:q.x,y:q.floor-62,t:0,dur:[1.15,1,.9][g.difficulty??1]};
     q.aiming=false;
   }
 }

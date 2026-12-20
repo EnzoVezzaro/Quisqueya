@@ -71,7 +71,7 @@ function plan(name,b,g,end){
   const list=[];
   const roll=(delay,look,h=34,r=20,v=250)=>list.push({kind:'roll',look,delay,x:b.x-20,y:floor,vx:-(v+28*phase)*speed,h,r,answer:'jump'});
   const shot=(delay,high,look)=>list.push({kind:'shot',look,delay,high,x:b.x-24,y:high?262:302,vx:-(300+24*phase)*speed,answer:high?'stay':'jump'});
-  const drop=(delay,x,look)=>list.push({kind:'drop',look,delay,x:clamp(x),y:-30,vy:390*speed,answer:'move'});
+  const drop=(delay,x,look)=>list.push({kind:'drop',look,delay,x:settle(g,clamp(x),look),y:-30,vy:390*speed,answer:'move'});
   const sweep=(look,delay=0)=>list.push({kind:'sweep',look,delay,x:look==='caravan'?end+40:b.x,y:floor,
     vx:-(look==='caravan'?380:340)*speed,back:look==='rush',h:48,r:20,answer:'ledge'});
   switch(name){
@@ -128,6 +128,59 @@ function plan(name,b,g,end){
     case 'ring':for(let i=0;i<2;i++)roll(i*.6,'ring',14,16,380);break;
   }
   return list;
+}
+
+// Where a falling prop comes to rest: the planks of an arena ledge under it,
+// or the yard. Thin ledges catch what falls on them, so they also shelter.
+export function restY(g,x){
+  const row=g.area?.tiles?.[8];
+  return row&&row[Math.floor(x/32)]==='='?256:floor;
+}
+// Half the width of each prop, for keeping it whole on a ledge or off it.
+const half={bale:17,coin:10,letter:15,ball:11,seal:14,lance:6};
+// A prop aimed at a ledge's end would balance on the corner. Move its lane
+// just past the end, so it lands wholly on the planks or wholly beside them.
+export function settle(g,x,look){
+  const row=g.area?.tiles?.[8],w=half[look]??0;
+  if(!row||!w)return x;
+  const c=Math.floor(x/32);
+  for(const edge of [c*32,(c+1)*32]){
+    const left=row[edge/32-1]==='=',right=row[edge/32]==='=';
+    if(left===right||Math.abs(x-edge)>=w)continue;
+    // Keep the side the aim was already on.
+    return x<edge?edge-w:edge+w;
+  }
+  return x;
+}
+// Distance from each prop's drawing anchor to the point that touches the
+// ground (guardianArt.js). The lance's iron tip goes 5 px into the soil.
+export const sole={bale:10,coin:6,letter:14,ball:11,seal:13,lance:19,flyer:26,cash:5};
+// How long a prop stays where it landed before it is cleared away.
+export const linger={bale:.3,coin:.35,letter:.5,ball:.7,seal:.6,lance:.75,flyer:.9,cash:.9};
+const thud={bale:'thud',coin:'clink',letter:'paper',ball:'thud',seal:'clink',lance:'clink'};
+// Drops accelerate under gravity but keep the old arrival time at the yard,
+// so the warning still matches the moment of impact. A cannonball bounces
+// once. Nothing hurts after its first contact with the ground.
+function fall(h,g,dt,px,py,harm,emit){
+  if(h.impact!=null)h.impact+=dt;
+  if(h.landed!=null)return (h.landed+=dt)<linger[h.look];
+  if(h.gravity==null){
+    const distance=floor-sole[h.look]-h.y,time=distance/h.vy;
+    h.vy*=.4;h.gravity=2*(distance-h.vy*time)/(time*time);
+    h.ground=restY(g,h.x);
+  }
+  h.vy+=h.gravity*dt;h.y+=h.vy*dt;
+  const rest=h.ground-sole[h.look];
+  if(h.y>=rest){
+    h.y=rest;
+    if(!h.spent){h.impact=0;emit(thud[h.look]);g.quake=Math.max(g.quake||0,h.look==='ball'?.12:0);}
+    h.spent=true;
+    if(h.look==='ball'&&!h.bounced){h.bounced=true;h.vy=-Math.min(150,h.vy*.22);return true;}
+    h.vy=0;h.landed=0;
+    return true;
+  }
+  if(!h.spent&&Math.abs(px-h.x)<22&&Math.abs(h.y-py)<28)harm(h.x);
+  return true;
 }
 
 // A full echo trades the stored charge for an early opening and one free hit.
@@ -222,7 +275,7 @@ export function guardianStep(g,dt,emit,harm,keys){
       if(h.look==='hat')emit('hatCast');
       if(h.look==='crack')emit('lash');
       if(h.look==='letter')emit('paper');
-      if(h.aim)h.x=Math.max(end-580,Math.min(end-180,px));
+      if(h.aim)h.x=settle(g,Math.max(end-580,Math.min(end-180,px)),h.look);
       if(h.kind==='roll'||h.kind==='shot')h.x=b.x-20;
       if(h.look==='rush')h.x=b.x;
       b.hazards.push(h);
@@ -246,20 +299,17 @@ export function guardianStep(g,dt,emit,harm,keys){
       if(h.back&&h.vx>0)return h.x<end-140;
       return h.x>end-660;
     }
-    if(h.kind==='drop'){
-      if(h.look==='bale'||h.look==='coin'){
-        if(h.impact){h.impact+=dt;return h.impact<.24;}
-        const stop=floor-(h.look==='bale'?10:6);
-        h.y=Math.min(stop,h.y+h.vy*dt);
-        if(h.y===stop)h.impact=dt;
-      }else h.y+=h.vy*dt;
-      if(Math.abs(px-h.x)<22&&Math.abs(h.y-py)<28)harm(h.x);
-      return h.y<floor+10;
-    }
+    if(h.kind==='drop')return fall(h,g,dt,px,py,harm,emit);
     if(h.kind==='flutter'){
+      if(h.landed!=null)return (h.landed+=dt)<linger[h.look];
+      const above=h.y+sole[h.look];
       h.t+=dt;h.y+=h.vy*dt;h.x=h.x0+30*Math.sin(h.t*2.6);
+      // A sheet drifting over a ledge settles on it; one already below glides under.
+      const ledge=restY(g,h.x);
+      h.ground=above<=ledge?ledge:floor;
+      if(h.y+sole[h.look]>=h.ground){h.y=h.ground-sole[h.look];h.landed=0;emit('paper');return true;}
       if(Math.hypot(px-h.x,py-h.y)<22)harm(h.x);
-      return h.y<floor+10;
+      return true;
     }
     if(h.kind==='hat')return flyHat(h,b,g,dt,emit,harm,keys);
     return false;

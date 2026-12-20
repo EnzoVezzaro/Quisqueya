@@ -227,7 +227,8 @@ function cash(c,q,a,hx,feet,cam,t){
   if(a.toss&&!a.toss.done&&a.phase==='strike'){
     const mx=Math.round(a.toss.x1-cam);
     c.strokeStyle=t&&Math.floor(t*14)%2?'#ffe08a':'#ff5b4f';c.lineWidth=2;
-    c.beginPath();c.ellipse(mx,q.floor,24,5,0,0,Math.PI*2);c.stroke();
+    const land=a.toss.y1===undefined?q.floor:a.toss.y1;
+    if(land!==null){c.beginPath();c.ellipse(mx,land,24,5,0,0,Math.PI*2);c.stroke();}
     bundle(c,a.toss.x-cam,a.toss.y);
   }
 }

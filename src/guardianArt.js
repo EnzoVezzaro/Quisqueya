@@ -2,7 +2,7 @@ import {impact} from './tempestArt.js';
 import {guardPose,flyingHat,dustFront} from './ataquesVigilancia.js';
 import {fx,loop,stamp,figure,bead,motorcycle} from './estampas.js';
 import {rows} from './pasos.js';
-import {guarded,needed} from './guardian.js';
+import {guarded,needed,sole,linger,restY} from './guardian.js';
 import {drawWeapon} from './armas.js';
 import {enemyGear,lashing} from './ataquesArt.js';
 import {styles} from './ataques.js';
@@ -20,11 +20,12 @@ function lashCycle(age){
   return {kind:'whip',phase:'wind',t:k-.5,wind:.2};
 }
 
-function lane(c,x,t){
-  c.fillStyle='#ff4a3c30';c.fillRect(x-22,40,44,280);
+// The red lane ends on the surface the prop will hit: the yard or a ledge.
+function lane(c,x,t,ground=floor){
+  c.fillStyle='#ff4a3c30';c.fillRect(x-22,40,44,ground-40);
   c.fillStyle=red;
-  c.fillRect(x-22,316,44,4);
-  if(Math.floor(t*10)%2){c.fillRect(x-3,300,6,10);c.fillRect(x-3,313,6,3);}
+  c.fillRect(x-22,ground-4,44,4);
+  if(Math.floor(t*10)%2){c.fillRect(x-3,ground-20,6,10);c.fillRect(x-3,ground-7,6,3);}
 }
 function chevrons(c,x,y,t){
   for(let i=0;i<3;i++){
@@ -33,21 +34,31 @@ function chevrons(c,x,y,t){
     c.beginPath();c.moveTo(ax,y-7);c.lineTo(ax-9,y);c.lineTo(ax,y+7);c.lineTo(ax-3,y);c.closePath();c.fill();
   }
 }
-function shadow(c,x,w=26){c.fillStyle='#0a0c2355';c.fillRect(Math.round(x-w/2),floor-2,w,3);}
+function shadow(c,x,w=26,y=floor){c.fillStyle='#0a0c2355';c.fillRect(Math.round(x-w/2),y-2,w,3);}
+// A falling prop's shadow sharpens and widens as it nears the surface below.
+function castShadow(c,h,x,w){
+  if(h.spent||h.landed!=null||h.ground==null)return;
+  const k=Math.max(0,Math.min(1,1-(h.ground-sole[h.look]-h.y)/260));
+  c.globalAlpha=.25+.75*k;shadow(c,x,Math.round(w*(.45+.55*k)),h.ground);c.globalAlpha=1;
+}
 
-function hazard(c,h,cam,t){
-  const x=Math.round(h.x-cam);
-  if(h.impact)impact(c,x,floor,h.impact);
+function hazard(c,h,cam,t,g,reduced){
+  const x=Math.round(h.x-cam),ground=h.ground??restY(g,h.x),live=!h.spent&&h.landed==null;
+  if(h.impact!=null)impact(c,x,ground,h.impact);
+  if(h.kind==='drop')castShadow(c,h,x,h.look==='bale'?32:22);
+  // Once a prop has rested a while, it fades instead of popping out.
+  const fade=h.landed!=null?Math.max(0,Math.min(1,(linger[h.look]-h.landed)/.25)):1;
+  c.save();c.globalAlpha=fade;
   switch(h.look){
     case 'barrel':
       shadow(c,x);figure(c,rows.barrel*4+((Math.floor(h.x/9)%4)+4)%4,x,floor,1);break;
     case 'bale':
-      if(!h.impact)lane(c,x,t);
+      if(live)lane(c,x,t,ground);
       stamp(c,2,x,h.y+10,34);break;
     case 'letter':
-      lane(c,x,t);stamp(c,9,x,h.y+14,30);break;
+      if(live)lane(c,x,t,ground);stamp(c,9,x,h.y+14,30);break;
     case 'ball':
-      if(h.kind==='drop')lane(c,x,t);
+      if(h.kind==='drop'&&live)lane(c,x,t,ground);
       {
         const r=h.kind==='drop'?10:6;
         c.fillStyle='#1b1440';c.beginPath();c.arc(x,h.y,r+1,0,7);c.fill();
@@ -57,8 +68,9 @@ function hazard(c,h,cam,t){
       }
       break;
     case 'flyer':
-      c.fillStyle='#ff5b4f2e';c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
-      figure(c,rows.paper*4+loop(t+h.x0,8,4),x,h.y+24,1);break;
+      if(h.landed==null)c.fillStyle='#ff5b4f2e',c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
+      // Settled, the sheet lies in its flattest frame.
+      figure(c,rows.paper*4+(h.landed!=null?0:loop(t+h.x0,8,4)),x,h.y+24,1);break;
     case 'caravan':
       shadow(c,x,44);motorcycle(c,x,floor,-1,-h.x,!!t);break;
     case 'rush':break;
@@ -70,7 +82,7 @@ function hazard(c,h,cam,t){
     case 'hat':if(!h.deflected)shadow(c,x,20);break;
     // Signature moves.
     case 'coin':
-      if(!h.impact)lane(c,x,t);
+      if(live)lane(c,x,t,ground);
       for(let i=0;i<3;i++){
         const y=Math.round(h.y-i*9);
         c.fillStyle='#1a0f1c';c.beginPath();c.arc(x+(i-1)*4,y,6,0,7);c.fill();
@@ -86,16 +98,33 @@ function hazard(c,h,cam,t){
       break;
     }
     case 'seal':
-      lane(c,x,t);
+      if(h.landed!=null){
+        // Stamped flat: the wax disc spreads into a low, wide blot.
+        const y=Math.round(ground-5);
+        c.fillStyle='#1a0f1c';c.beginPath();c.ellipse(x,y,15,6,0,0,7);c.fill();
+        c.fillStyle='#b3261e';c.beginPath();c.ellipse(x,y,14,5,0,0,7);c.fill();
+        c.fillStyle='#e2574c';c.beginPath();c.ellipse(x-2,y-1,8,2,0,0,7);c.fill();
+        c.fillStyle='#7d1712';c.fillRect(x-4,y,8,1);
+        break;
+      }
+      if(live)lane(c,x,t,ground);
       c.fillStyle='#1a0f1c';c.beginPath();c.arc(x,h.y,13,0,7);c.fill();
       c.fillStyle='#b3261e';c.beginPath();c.arc(x,h.y,12,0,7);c.fill();
       c.fillStyle='#e2574c';c.beginPath();c.arc(x-2,h.y-2,7,0,7);c.fill();
       c.fillStyle='#7d1712';c.fillRect(x-4,h.y-1,8,2);c.fillRect(x-1,h.y-4,2,8);
       break;
-    case 'lance':lane(c,x,t);drawWeapon(c,8,x,h.y,1,Math.PI/2);break;
+    case 'lance':{
+      if(live)lane(c,x,t,ground);
+      // The tip bites into the soil and the shaft quivers to a stop.
+      const quiver=h.landed!=null&&!reduced?.16*Math.sin(h.landed*38)*Math.max(0,1-h.landed/.45):0;
+      drawWeapon(c,8,x,h.y,1,Math.PI/2+quiver);
+      if(h.landed!=null){c.fillStyle='#3a2617';c.fillRect(x-4,Math.round(ground)-1,8,2);}
+      break;
+    }
     case 'baton':
       shadow(c,x,18);
-      c.save();c.translate(x,floor-10);c.rotate(t*18);
+      // Tumbling end over end, the 24 px baton just grazes the floor.
+      c.save();c.translate(x,floor-12);c.rotate(t*18);
       c.fillStyle='#1a0f1c';c.fillRect(-12,-3,24,6);c.fillStyle='#3a3046';c.fillRect(-11,-2,22,4);
       c.fillStyle='#8a7aa0';c.fillRect(-11,-2,4,4);c.restore();
       break;
@@ -104,8 +133,8 @@ function hazard(c,h,cam,t){
       c.fillStyle='#fff4c2';c.fillRect(x-3,h.y-2,5,4);
       break;
     case 'cash':
-      c.fillStyle='#ff5b4f2e';c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
-      c.save();c.translate(x,h.y);c.rotate(Math.sin(t*6+h.x0)*.6);
+      if(h.landed==null)c.fillStyle='#ff5b4f2e',c.fillRect(Math.round(h.x0-cam)-52,40,104,280);
+      c.save();c.translate(x,h.y);c.rotate(h.landed!=null?0:Math.sin(t*6+h.x0)*.6);
       c.fillStyle='#1a0f1c';c.fillRect(-9,-5,18,10);c.fillStyle='#5fa35a';c.fillRect(-8,-4,16,8);
       c.fillStyle='#d8e8b0';c.fillRect(-2,-4,4,8);c.restore();
       break;
@@ -115,6 +144,7 @@ function hazard(c,h,cam,t){
       c.strokeStyle='#fff4c2';c.lineWidth=2;c.beginPath();c.ellipse(x,floor-3,14,4,0,0,7);c.stroke();
       break;
   }
+  c.restore();
 }
 
 // The charged echo's aura would hide the brim just as it clears the player.
@@ -194,9 +224,9 @@ export function guardianArt(c,g,cam,t,reduced){
       c.fillStyle=teal;
       for(const lx of [end-480-cam,end-304-cam]){c.beginPath();c.moveTo(lx-7,240);c.lineTo(lx+7,240);c.lineTo(lx,232);c.fill();}
     }
-    if(h.kind==='drop'&&h.x!==undefined)lane(c,Math.round(h.x-cam),t);
+    if(h.kind==='drop'&&h.x!==undefined)lane(c,Math.round(h.x-cam),t,restY(g,h.x));
     if(h.kind==='flutter'){c.fillStyle=red;c.fillRect(Math.round(h.x0-cam)-3,44,6,6);}
   }
-  for(const h of b.hazards)hazard(c,h,cam,t);
+  for(const h of b.hazards)hazard(c,h,cam,t,g,reduced);
   healthBar(c,g,b);
 }
