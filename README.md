@@ -26,3 +26,7 @@ GitHub Actions publica el contenido de `dist/` en GitHub Pages después de compr
 ## Créditos
 
 Proyecto creado con OhMyGame. La ilustración de la campaña combina recursos generados para el proyecto con animaciones programadas y dibujos originales. La música y los efectos se sintetizan en el navegador. El [catálogo](MUSEO.md) documenta las fuentes visuales y las voces sintéticas. La tipografía Press Start 2P se distribuye con su [licencia OFL](public/fonts/PressStart2P-OFL.txt).
+
+## Videos y devlogs
+
+[Guía de aprendizaje para videos y devlogs](docs/VIDEO-DEVLOG.md) para investigación, producción original y revisión de capturas.
