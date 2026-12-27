@@ -14,6 +14,7 @@ El personaje de prueba fue Solange con la cuera (64x52, 11 cuadros).
 | Efectos: explosiones, fuego, humo, agua, chispas, hechizos | **Pixelbolt** (`npx pixelbolt`, MCP `pixelbolt`) | Presets simulados y horneados en píxeles, hoja + atlas JSON, revisión automática. El estallido del trabuco sale de aquí. |
 | Tiles y terreno, iconos simples, PNG de modelos de imagen a píxeles reales | **Pixelbolt** (`autotile`, `import --pixelize`) | Recetas JSON editables, reconstruibles y verificables con `pixelbolt build --check`. |
 | Archivos maestros editables `.ase`, retoque píxel a píxel por MCP | **LibreSprite** (MCP `libresprite`, Docker) | Abre PNG, edita píxeles, paleta, capas y cuadros; exporta `.ase`, hoja PNG y atlas JSON compatible con Aseprite. |
+| Empaquetar poses y comparar bucles, o probar una animación nueva | **Agent Sprite Forge v1.0.0** (opcional, [ciclo y prueba real](AGENT_SPRITE_FORGE.md)) | Empaquetado offline de Solange verificado; nueva generación y admisión visual todavía pendientes. Mantener las reglas de este atlas. |
 | Comprobar las hojas antes de publicar | `npm run check:sprites` | Celdas vacías o sobrantes, pies fuera de la fila 50, figuras descentradas, cabeza movida en cuadros vestidos, cuadros vacíos del estallido. |
 
 ## Resultado del banco de pruebas

@@ -21,6 +21,8 @@ Usa las flechas para moverte, **Z** para saltar, **X** para actuar y **C** para 
 
 Con Node.js 22 y npm, ejecuta `npm ci` y luego `npm run dev`. Para ejecutar las pruebas usa `npm test`. El comando `npm run release:check` compila, ejecuta las pruebas y comprueba la exportación estática.
 
+Para elaborar y comprobar sprites, animaciones y mapas, consultar [el ciclo de arte de Quisqueya](tools/AGENT_SPRITE_FORGE.md), con Agent Sprite Forge opcional, las reglas de Yaí y pruebas en el juego.
+
 GitHub Actions publica el contenido de `dist/` en GitHub Pages después de comprobar cada actualización de `main`.
 
 ## Créditos

@@ -1,0 +1,94 @@
+{
+  "source_sha256": "d700c9caaacf3f9a1701397717634f8ea6534534b99c21f8d330878afa85f263",
+  "palette_sha256": "c87b6fa256d0596cfa6c21b17b8ffefe45340ad36cb55d4fbb539b6a4519ba7e",
+  "upstream_commit": "5375f7d274acc40ef20638d9bcc9777dc6eba599",
+  "art_source": "existing, no generation or API",
+  "frames": [
+    {
+      "name": "idle",
+      "bounds": [
+        23,
+        2,
+        41,
+        50
+      ],
+      "binary_alpha": true,
+      "unique_visible_colors": 629,
+      "off_palette_colors": 629,
+      "sha256": "636cb4e2353323704374acdccd69c71766de684c2c924ffb93ee71ac551c3a78"
+    },
+    {
+      "name": "run-1",
+      "bounds": [
+        17,
+        5,
+        53,
+        50
+      ],
+      "binary_alpha": true,
+      "unique_visible_colors": 655,
+      "off_palette_colors": 655,
+      "sha256": "cef38a9cfd17a1dbc5489ec9efb75062df18b15ec96cedeb5bb27ede7bbd00c9"
+    },
+    {
+      "name": "run-2",
+      "bounds": [
+        24,
+        5,
+        42,
+        50
+      ],
+      "binary_alpha": true,
+      "unique_visible_colors": 472,
+      "off_palette_colors": 472,
+      "sha256": "fcbb01248165c638a907db88f13ba537a7a94d28f82c284dd52f84a7ec0dabcf"
+    },
+    {
+      "name": "run-3",
+      "bounds": [
+        15,
+        4,
+        55,
+        50
+      ],
+      "binary_alpha": true,
+      "unique_visible_colors": 730,
+      "off_palette_colors": 730,
+      "sha256": "ddc7184adf13be7c8f4b2ae04f860e33238653e5c1b919c84ad895b40044a4cc"
+    },
+    {
+      "name": "run-4",
+      "bounds": [
+        23,
+        5,
+        45,
+        50
+      ],
+      "binary_alpha": true,
+      "unique_visible_colors": 475,
+      "off_palette_colors": 475,
+      "sha256": "f040dfcab3ee8a4dc9e6de4dd1e4d3b1901b81b3511be40a44ad45a44a0567ba"
+    }
+  ],
+  "copy_bytes_exact": true,
+  "run_timing_ms": [
+    83,
+    84,
+    83,
+    83
+  ],
+  "run_preview_verified": true,
+  "visible_rgb_alpha_exact": true,
+  "packaging_elapsed_s": 0.385,
+  "output_bytes": 152195,
+  "upstream_result": {
+    "status": "ok",
+    "schema": "generate2dsprite.animation_clips.v2",
+    "clips": 2,
+    "frames": 5,
+    "warnings": 0,
+    "qa": "needs-visual-review"
+  },
+  "new_asset_admitted": false,
+  "gameplay_validation": "not executed; candidate packaging only"
+}
