@@ -1,5 +1,6 @@
 import {wash,wade} from './orilla.js';
 import {duckFrame,drop} from './agacharse.js';
+import {actorLight,contactShadow} from './actorLight.js';
 import {collection,owned,companionId,selected,countPieces,comparison} from './museo.js';
 import {present,reveal} from './vitrina.js';
 import {speakingPiece} from './vozMuseo.js';
@@ -714,7 +715,7 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
   const blowing=g.zone===5&&!act&&p.onGround&&Math.abs(p.vx)<20&&g.blow&&g.clock-g.blow.t0<BLOW;
   const reaching=blowing||g.zone===3&&!act&&p.onGround&&!!g.paint;
   const gesture=sowing||striking||reaching;
-  if(p.onGround)rect(x-12+lift,ground-2,24-lift*2,3,'#03142b71');
+  contactShadow(c,g,Math.round(p.x+9-x));
   if(g.power&&!gesture)aura(c,x,feet+(swim?9:Math.round(drop[duck]/2)),g.power,t,color,reduced);
   if(ready)chargeUp(p,x,feet,t,reduced);
   const motion=p.dash?'dash':p.boat?'idle':p.wall?'climb':!p.onGround?p.vy>25?'fall':'jump':Math.abs(p.vx)>20?'run':'idle';
@@ -729,8 +730,8 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
   const bodyFace=p.wall||face;
   stowed(c,g,x,feet,frame>=0?face:bodyFace,false);
   // Armour is painted onto the body in its own layer, then composited.
-  const armoured=!swim&&armorOf(g.gear,g.zone)>=0;
-  const k=armoured?armourLayer():c,bx=armoured?64+x-Math.round(x):x,bf=armoured?80+feet-Math.round(feet):feet;
+  const armoured=!swim&&armorOf(g.gear,g.zone)>=0,light=actorLight(g),layered=armoured||light;
+  const k=layered?armourLayer():c,bx=layered?64+x-Math.round(x):x,bf=layered?80+feet-Math.round(feet):feet;
   const motionPose=g.cast?null:weaponPose(g.zone,g.swing,frame,duck,reduced);
   const recoil=g.cast&&!reduced?Math.round(3*g.cast.power*Math.sin(Math.PI*g.cast.age/g.cast.duration)):0;
   // A hand-drawn outfit swaps in the hero's dressed frames.
@@ -761,7 +762,7 @@ function actor(g,x,t,reduced,passenger=0,rider=null) {
       eraActor(k,g.zone,bx,bf,bodyFace,motion,phase);
     }
   });
-  if(armoured)dress(c,g,x,feet,duck||frame>=0?face:bodyFace);
+  if(layered)dress(c,g,x,feet,duck||frame>=0?face:bodyFace,light,armoured);
   stowed(c,g,x,feet,frame>=0?face:bodyFace,true);
   if(g.swing){
     const hand=swim?[face*18,-12]:motionPose?motionPose.hand:duck?[face*15,-23+drop[duck]]:handAt(g.zone,frame,face,g.swing.aim)??[face*16,-25];
@@ -909,10 +910,12 @@ function scene(s) {
           break;
         }
         if(z>=6){
-          const watching=g.link?.kind==='letter'&&lookout(c,g,q,x,y,anim);
+          const ax=x+q.offset;
+          // Sight shafts extend beyond the actor; cull only when the entire beam is outside the frame.
+          const watching=g.link?.kind==='letter'&&ax>-200&&ax<840&&lookout(c,g,q,x,y,anim);
           encounterArt(c,q,z,x,y,anim,cam,watching);
-          if(q.bracing||q.aiming)pointer(x+q.offset,y-(q.aiming&&!q.attack?106:q.attack?66:56),red);
-          if(!s.reduced&&t-q.impact<.23)fx(c,10,Math.floor((t-q.impact)*32),x+q.offset,y-23,q.heavy?68:38);
+          if((q.bracing||q.aiming)&&ax>-40&&ax<680)pointer(ax,y-(q.aiming&&!q.attack?106:q.attack?66:56),red);
+          if(!s.reduced&&t-q.impact<.23&&ax>-68&&ax<708)fx(c,10,Math.floor((t-q.impact)*32),ax,y-23,q.heavy?68:38);
           break;
         }
         // Chapter I has no animal enemies: the danger is the land itself.
@@ -1219,8 +1222,9 @@ function scene(s) {
   }
   if(z>=26&&!s.reel)focusPlate(g.focus,lang,s.reduced?0:t);
   if(g.drop?.time>0){
-    rect(12,74,117,29,veil);gem(25,86,g.drop.material,2);
-    text('+'+g.drop.count+' '+material(g.drop.material),81,84,8,jewel[g.drop.material]);
+    // Keep the short loot receipt entirely above the bonus plate (y=94).
+    rect(12,73,117,18,veil);stamp(c,2+g.drop.material,25,90,17);
+    text('+'+g.drop.count+' '+material(g.drop.material),81,78,8,jewel[g.drop.material]);
   }
   const guide=target?target.x:g.area.cols*32-15;
   if(!g.boss&&!weighing&&!(g.guardian&&g.guardian.state!=='free')&&(!g.council||g.council.finished)&&(guide<cam+26 || guide>cam+614)) {

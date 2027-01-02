@@ -41,6 +41,9 @@ export function setupSources(dialog){
   // never reach the game; X and Esc still close it (antes.js).
   const order=[back,link,copy];
   dialog.onkeydown=e=>{
+    if(e.key==='Escape'||e.key.toLowerCase()==='x'){
+      e.preventDefault();e.stopPropagation();dialog.close();return;
+    }
     const at=order.indexOf(document.activeElement);
     const step={ArrowLeft:-1,ArrowUp:-1,ArrowRight:1,ArrowDown:1}[e.key];
     if(step){

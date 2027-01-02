@@ -14,6 +14,7 @@ El personaje de prueba fue Solange con la cuera (64x52, 11 cuadros).
 | Efectos: explosiones, fuego, humo, agua, chispas, hechizos | **Pixelbolt** (`npx pixelbolt`, MCP `pixelbolt`) | Presets simulados y horneados en píxeles, hoja + atlas JSON, revisión automática. El estallido del trabuco sale de aquí. |
 | Tiles y terreno, iconos simples, PNG de modelos de imagen a píxeles reales | **Pixelbolt** (`autotile`, `import --pixelize`) | Recetas JSON editables, reconstruibles y verificables con `pixelbolt build --check`. |
 | Archivos maestros editables `.ase`, retoque píxel a píxel por MCP | **LibreSprite** (MCP `libresprite`, Docker) | Abre PNG, edita píxeles, paleta, capas y cuadros; exporta `.ase`, hoja PNG y atlas JSON compatible con Aseprite. |
+| Revisar poses, anclas y tiempos; exportar hoja editable sin motor | [Wet Pixels](WET-PIXELS.md) (MIT, fuente fijada) | Prueba en Cloud con Solange: 12 cuadros de carrera, 39.936 píxeles RGBA comparados sin diferencias. No necesita Godot ni se integra al runtime. |
 | Comprobar las hojas antes de publicar | `npm run check:sprites` | Celdas vacías o sobrantes, pies fuera de la fila 50, figuras descentradas, cabeza movida en cuadros vestidos, cuadros vacíos del estallido. |
 
 ## Resultado del banco de pruebas

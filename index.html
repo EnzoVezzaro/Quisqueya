@@ -106,6 +106,18 @@
       .actions [data-key="strike"] { background: rgba(255, 179, 71, 0.32) !important; margin-bottom: calc(var(--pad) * 1.1); }
       .actions [data-key="jump"] { background: rgba(255, 210, 63, 0.3) !important; }
       #pad button.on { background: rgba(255, 255, 255, 0.6) !important; transform: scale(0.94); }
+      /* Portrait phones have room vertically, not for seven button columns.
+         Keep both thumbs on full-size controls without covering the game. */
+      @media (orientation: portrait) and (pointer: coarse), (orientation: portrait) and (max-width: 600px) {
+        body.touch { --pad: clamp(44px, 12vmin, 64px); }
+        body.touch:not(.menu) #app { padding-bottom: calc(var(--pad) * 3 + 24px + env(safe-area-inset-bottom)); }
+        #pad .actions { display: grid; grid-template-columns: repeat(2, calc(var(--pad) * 1.2)); gap: 7px; }
+        #pad .actions button { width: calc(var(--pad) * 1.2); height: calc(var(--pad) * 1.2); margin: 0; }
+      }
+      @media (orientation: landscape) and (max-width: 440px) {
+        body.touch { --pad: min(44px, calc((100vw - 48px) / 8)); }
+      }
+
       #source {
         --gold: #ffcf59;
         --sea: #82fce3;
@@ -169,7 +181,7 @@
         <canvas id="game" width="640" height="384" aria-label="Quisqueya · 1492–2026, juego de plataformas"></canvas>
         <button id="pause-btn" aria-label="Pausa">II</button>
       </div>
-      <div id="pad" aria-hidden="true">
+      <div id="pad" aria-label="Controles táctiles">
         <div class="dpad">
           <button class="diag" data-key="up left" aria-label="Arriba izquierda"></button>
           <button data-key="up" aria-label="Arriba">&#9650;</button>

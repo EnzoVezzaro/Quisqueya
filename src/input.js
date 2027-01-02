@@ -1,5 +1,6 @@
 // Keyboard, on-screen touch pad and pointer input, merged into one set of actions.
 import { unlockAudio } from './audio.js';
+import {createInputState} from './inputState.js';
 
 const KEY_ACTIONS = {
   ArrowLeft: 'left', KeyA: 'left',
@@ -16,26 +17,19 @@ const KEY_ACTIONS = {
   KeyM: 'music',
 };
 
-export const held = new Set();
-export const pressed = new Set(); // pressed since the last frame
+const state=createInputState();
+export const {held,pressed,heldBy}=state;
 export const isTouch =
   window.matchMedia('(pointer: coarse)').matches ||
   'ontouchstart' in window ||
   new URLSearchParams(location.search).has('touch'); // ?touch=1 previews the pad on desktop
 
-export function press(action) {
-  if (!held.has(action)) pressed.add(action);
-  held.add(action);
+export function press(action,source=action) {
+  state.press(action,source);
   unlockAudio();
 }
-
-export function release(action) {
-  held.delete(action);
-}
-
-export function endFrame() {
-  pressed.clear();
-}
+export function release(action,source=action) {state.release(action,source);}
+export function endFrame() {pressed.clear();}
 
 // Fallback by character for browsers or tools that send no physical key code.
 const CHAR_ACTIONS = {
@@ -102,23 +96,36 @@ export function captureExtraKey(action, finish, invalid) {
 function actionFor(e) {
   const base = KEY_ACTIONS[e.code] || CHAR_ACTIONS[e.key] || CHAR_ACTIONS[(e.key || '').toLowerCase()];
   if (base) return base;
-  if (e.type === 'keydown' && (e.metaKey || e.ctrlKey || e.altKey)) return;
   const key = buttonLabel(e);
   for (const [action, alias] of aliases) if (alias === key) return action;
 }
 
-window.addEventListener('keydown', (e) => {
-  const action = actionFor(e);
-  if (!action) return;
+const activeKeys=new Map();
+const keySource=e=>e.code&&e.code!=='Unidentified'?e.code:e.key;
+window.addEventListener('keydown', e=>{
+  // Leave browser/OS shortcuts alone, including Ctrl/Cmd+letter and Alt+Tab.
+  // Shift remains a game control, so it is intentionally not filtered.
+  if(e.metaKey||e.ctrlKey||e.altKey||e.defaultPrevented||document.querySelector('dialog[open]'))return;
+  const action=actionFor(e);
+  if(!action)return;
   e.preventDefault();
-  if (e.repeat) return;
-  press(action);
+  const key=keySource(e);
+  if(e.repeat||activeKeys.has(key))return;
+  activeKeys.set(key,action);
+  press(action,'key:'+key);
 });
-window.addEventListener('keyup', (e) => {
-  const action = actionFor(e);
-  if (action) release(action);
+window.addEventListener('keyup',e=>{
+  const key=keySource(e),action=activeKeys.get(key);
+  if(!action)return;
+  activeKeys.delete(key);
+  release(action,'key:'+key);
 });
-window.addEventListener('blur', () => held.clear());
+function resetInputs(){
+  activeKeys.clear();state.reset();
+  for(const button of document.querySelectorAll('#pad .on'))button.classList.remove('on');
+}
+window.addEventListener('blur',resetInputs);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)resetInputs();});
 
 // The game runs inside an iframe: it only hears the keyboard once it has focus.
 export function hasKeyboardFocus() {
@@ -134,16 +141,22 @@ export function bindTouchPad(pad) {
   if (isTouch) pad.classList.add('show');
   for (const btn of pad.querySelectorAll('[data-key]')) {
     const actions = btn.dataset.key.split(' ');
-    const down = (e) => {
+    const pointers=new Set();
+    const down=e=>{
       e.preventDefault();
+      if(pointers.has(e.pointerId))return;
+      pointers.add(e.pointerId);
       btn.classList.add('on');
-      if (btn.setPointerCapture) btn.setPointerCapture(e.pointerId);
-      actions.forEach(press);
+      try{btn.setPointerCapture?.(e.pointerId);}catch{/* Pointer already ended. */}
+      actions.forEach(action=>press(action,'touch:'+e.pointerId));
     };
-    const up = () => {
-      btn.classList.remove('on');
-      actions.forEach(release);
+    const up=e=>{
+      if(!pointers.delete(e.pointerId))return;
+      if(!pointers.size)btn.classList.remove('on');
+      actions.forEach(action=>release(action,'touch:'+e.pointerId));
     };
+    window.addEventListener('blur',()=>pointers.clear());
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)pointers.clear();});
     btn.addEventListener('pointerdown', down);
     btn.addEventListener('pointerup', up);
     btn.addEventListener('pointercancel', up);

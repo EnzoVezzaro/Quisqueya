@@ -135,8 +135,7 @@ export function companion(c,z,x,y,friend,t){
 // The thief's pose follows his jump: crouch on the ground, tuck while
 // rising, stretch at the top, crouch again to land.
 function leap(q){
-  const h=q.floor-q.y,rising=h>(q.lastHeight??0);
-  q.lastHeight=h;
+  const h=q.floor-q.y,rising=q.rising;
   if(q.stun)return 0;
   return h<10?(rising?0:3):h<48?(rising?1:3):2;
 }
@@ -185,7 +184,7 @@ export function encounterArt(c,q,z,x,y,t,cam,watching=false){
     }
   }
   tossArt(c,q,z,x,y,t,cam,ax,feet);
-  if(q.orb){
+  if(q.orb&&q.orb.x-cam>-40&&q.orb.x-cam<680){
     const ox=q.orb.x-cam,oy=q.orb.y;
     fx(c,6,loop(t,14),ox,oy,30);
     stamp(c,z>=28?12:z>=19?9:8,ox,oy+8,20,q.orb.dir);
@@ -258,7 +257,7 @@ function blast(c,x,y,u){
   }
 }
 function tossArt(c,q,z,x,y,t,cam,ax,feet){
-  if(q.aiming&&!q.stun){
+  if(q.aiming&&!q.stun&&ax>-48&&ax<688){
     const lift=Math.round(Math.min(1,(.7-(q.wind??.7))/.25)*8);
     charge(c,z,ax,feet-58-lift,0,t);
   }
@@ -268,7 +267,7 @@ function tossArt(c,q,z,x,y,t,cam,ax,feet){
     // Shadow grows as the charge falls; the ring flashes in the last third.
     // Both sit on the surface it will hit; over a gap there is none.
     const land=a.y1===undefined?feet:a.y1;
-    if(land!==null){
+    if(land!==null&&mx>-42&&mx<682){
       c.fillStyle='#0a0c2370';
       c.beginPath();c.ellipse(mx,land,grow,3+u*3,0,0,Math.PI*2);c.fill();
       c.strokeStyle=u>.66&&Math.floor(t*14)%2?'#ffe08a':'#ff5b4f';c.lineWidth=2;
@@ -276,9 +275,9 @@ function tossArt(c,q,z,x,y,t,cam,ax,feet){
       c.fillStyle=c.strokeStyle;
       for(const d of [-1,1])c.fillRect(mx+d*30-(d>0?0:3),land-1,3,2);
     }
-    charge(c,z,a.x-cam,a.y,t?u*Math.PI*3*Math.sign(a.x1-a.x0||1):0,t);
+    if(a.x-cam>-32&&a.x-cam<672)charge(c,z,a.x-cam,a.y,t?u*Math.PI*3*Math.sign(a.x1-a.x0||1):0,t);
   }
-  if(q.landed&&t&&t-q.landed.at<.6)blast(c,q.landed.x-cam,q.landed.y??feet,(t-q.landed.at)/.6);
+  if(q.landed&&t&&t-q.landed.at<.6&&q.landed.x-cam>-64&&q.landed.x-cam<704)blast(c,q.landed.x-cam,q.landed.y??feet,(t-q.landed.at)/.6);
 }
 
 // Catalog IDs are stable across game saves and museum pages.

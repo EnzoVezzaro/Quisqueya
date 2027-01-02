@@ -1,0 +1,470 @@
+{
+  "route": "ridge",
+  "areas": [
+    {
+      "area": 1,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 1,
+      "health": 5,
+      "simulatedSeconds": 26,
+      "timing": {
+        "frameGapMs": {
+          "n": 112,
+          "p50": 33.3,
+          "p95": 100,
+          "p99": 116.7,
+          "max": 133.3
+        },
+        "workMs": {
+          "n": 112,
+          "p50": 1.5,
+          "p95": 12.3,
+          "p99": 16.5,
+          "max": 67.2
+        },
+        "assets": {
+          "count": 27,
+          "kib": 0,
+          "readyMs": 1475
+        }
+      }
+    },
+    {
+      "area": 2,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 3,
+      "health": 5,
+      "simulatedSeconds": 28,
+      "timing": {
+        "frameGapMs": {
+          "n": 218,
+          "p50": 33.3,
+          "p95": 83.3,
+          "p99": 116.7,
+          "max": 200
+        },
+        "workMs": {
+          "n": 218,
+          "p50": 1.6,
+          "p95": 11,
+          "p99": 41.4,
+          "max": 67.2
+        },
+        "assets": {
+          "count": 28,
+          "kib": 597,
+          "readyMs": 4682
+        }
+      }
+    },
+    {
+      "area": 3,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 7,
+      "health": 5,
+      "simulatedSeconds": 25,
+      "timing": {
+        "frameGapMs": {
+          "n": 311,
+          "p50": 16.7,
+          "p95": 66.7,
+          "p99": 200,
+          "max": 216.7
+        },
+        "workMs": {
+          "n": 311,
+          "p50": 1.5,
+          "p95": 9.9,
+          "p99": 23.1,
+          "max": 67.2
+        },
+        "assets": {
+          "count": 28,
+          "kib": 597,
+          "readyMs": 4682
+        }
+      }
+    },
+    {
+      "area": 4,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 15,
+      "health": 5,
+      "simulatedSeconds": 32,
+      "timing": {
+        "frameGapMs": {
+          "n": 429,
+          "p50": 33.3,
+          "p95": 100.1,
+          "p99": 200,
+          "max": 233.4
+        },
+        "workMs": {
+          "n": 429,
+          "p50": 1.9,
+          "p95": 13.8,
+          "p99": 41.4,
+          "max": 67.2
+        },
+        "assets": {
+          "count": 29,
+          "kib": 1039,
+          "readyMs": 11066
+        }
+      }
+    },
+    {
+      "area": 5,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 31,
+      "health": 5,
+      "simulatedSeconds": 25,
+      "timing": {
+        "frameGapMs": {
+          "n": 524,
+          "p50": 33.3,
+          "p95": 100.1,
+          "p99": 200,
+          "max": 233.4
+        },
+        "workMs": {
+          "n": 524,
+          "p50": 1.9,
+          "p95": 15.6,
+          "p99": 41,
+          "max": 67.2
+        },
+        "assets": {
+          "count": 30,
+          "kib": 1800,
+          "readyMs": 17550
+        }
+      }
+    },
+    {
+      "area": 6,
+      "mode": "arrival",
+      "goals": 63,
+      "archive": 63,
+      "health": 5,
+      "simulatedSeconds": 61,
+      "timing": {
+        "frameGapMs": {
+          "n": 688,
+          "p50": 33.3,
+          "p95": 100.1,
+          "p99": 200,
+          "max": 233.4
+        },
+        "workMs": {
+          "n": 688,
+          "p50": 1.9,
+          "p95": 16.5,
+          "p99": 46.2,
+          "max": 113
+        },
+        "assets": {
+          "count": 31,
+          "kib": 2153,
+          "readyMs": 21780
+        }
+      }
+    },
+    {
+      "area": 7,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 127,
+      "health": 2,
+      "simulatedSeconds": 61,
+      "timing": {
+        "frameGapMs": {
+          "n": 860,
+          "p50": 33.3,
+          "p95": 100.1,
+          "p99": 200,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 860,
+          "p50": 1.8,
+          "p95": 17.7,
+          "p99": 46.2,
+          "max": 113
+        },
+        "assets": {
+          "count": 31,
+          "kib": 2153,
+          "readyMs": 21780
+        }
+      }
+    },
+    {
+      "area": 8,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 255,
+      "health": 5,
+      "simulatedSeconds": 70,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 100.1,
+          "p99": 216.6,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.8,
+          "p95": 18.1,
+          "p99": 47,
+          "max": 164.1
+        },
+        "assets": {
+          "count": 32,
+          "kib": 2634,
+          "readyMs": 37329
+        }
+      }
+    },
+    {
+      "area": 9,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 511,
+      "health": 5,
+      "simulatedSeconds": 72,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 116.6,
+          "p99": 216.7,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.8,
+          "p95": 15.7,
+          "p99": 43.7,
+          "max": 164.1
+        },
+        "assets": {
+          "count": 34,
+          "kib": 3121,
+          "readyMs": 46388
+        }
+      }
+    },
+    {
+      "area": 10,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 1023,
+      "health": 5,
+      "simulatedSeconds": 67,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 116.7,
+          "p99": 216.7,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.5,
+          "p95": 14.2,
+          "p99": 65.2,
+          "max": 186.4
+        },
+        "assets": {
+          "count": 35,
+          "kib": 3506,
+          "readyMs": 51795
+        }
+      }
+    },
+    {
+      "area": 11,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 2047,
+      "health": 5,
+      "simulatedSeconds": 67,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.2,
+          "p95": 116.7,
+          "p99": 233.3,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.4,
+          "p95": 13.6,
+          "p99": 65.2,
+          "max": 186.4
+        },
+        "assets": {
+          "count": 36,
+          "kib": 4296,
+          "readyMs": 63312
+        }
+      }
+    },
+    {
+      "area": 12,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 4095,
+      "health": 5,
+      "simulatedSeconds": 65,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.2,
+          "p95": 133.3,
+          "p99": 216.7,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.3,
+          "p95": 13.7,
+          "p99": 81.6,
+          "max": 372.4
+        },
+        "assets": {
+          "count": 37,
+          "kib": 4794,
+          "readyMs": 69594
+        }
+      }
+    },
+    {
+      "area": 13,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 8191,
+      "health": 5,
+      "simulatedSeconds": 71,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 133.4,
+          "p99": 233.3,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.5,
+          "p95": 17.6,
+          "p99": 87.7,
+          "max": 372.4
+        },
+        "assets": {
+          "count": 38,
+          "kib": 5151,
+          "readyMs": 83841
+        }
+      }
+    },
+    {
+      "area": 14,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 16383,
+      "health": 5,
+      "simulatedSeconds": 67,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 133.3,
+          "p99": 216.7,
+          "max": 249.9
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.4,
+          "p95": 18.2,
+          "p99": 87.7,
+          "max": 372.4
+        },
+        "assets": {
+          "count": 39,
+          "kib": 5630,
+          "readyMs": 99778
+        }
+      }
+    },
+    {
+      "area": 15,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 32767,
+      "health": 5,
+      "simulatedSeconds": 73,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 133.3,
+          "p99": 200.1,
+          "max": 233.4
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.3,
+          "p95": 17.8,
+          "p99": 76.1,
+          "max": 372.4
+        },
+        "assets": {
+          "count": 40,
+          "kib": 6198,
+          "readyMs": 106694
+        }
+      }
+    },
+    {
+      "area": 16,
+      "mode": "transition",
+      "goals": 63,
+      "archive": 65535,
+      "health": 5,
+      "simulatedSeconds": 72,
+      "timing": {
+        "frameGapMs": {
+          "n": 900,
+          "p50": 33.3,
+          "p95": 116.7,
+          "p99": 200,
+          "max": 233.4
+        },
+        "workMs": {
+          "n": 900,
+          "p50": 1.2,
+          "p95": 15.1,
+          "p99": 60.6,
+          "max": 372.4
+        },
+        "assets": {
+          "count": 41,
+          "kib": 6743,
+          "readyMs": 113390
+        }
+      }
+    }
+  ],
+  "errors": []
+}

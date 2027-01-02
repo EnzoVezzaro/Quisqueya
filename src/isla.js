@@ -1,3 +1,4 @@
+import {drawWaterCrest} from './waterSurface.js';
 import {distantLife,flight} from './vida.js';
 import {artFile} from './artFiles.js';
 import {fx,loop} from './estampas.js';
@@ -184,20 +185,7 @@ function water(c,x,y,w,time,storm) {
     fx(c,7,loop(time+i*.73,8),xx+55,y+12+Math.round(4*Math.sin(i)),15);
   }
   c.restore();
-  const first=Math.max(0,Math.floor(-x/4)*4);
-  for(let i=first;i<w && x+i<W;i+=4) {
-    // The collision surface is the crest. Ripples only recede below it.
-    const wave=3+Math.round(2*Math.sin(i*.085+time*3)+Math.sin(i*.17-time*4));
-    c.fillStyle=storm?'#1b829f':'#26bfcd';
-    c.fillRect(x+i,y+wave,4,7-wave);
-    c.fillStyle='#c5fffb';c.fillRect(x+i,y+wave,4,2);
-    if(i%16===0) {
-      c.fillStyle='#aaf6ff6b';
-      c.fillRect(x+i+Math.round(Math.sin(time*3+i)*3),y+9+(i*7)%43,7+i%11,2);
-      c.fillStyle='#03235372';
-      c.fillRect(x+i,y+30+(i*31)%53,8,2);
-    }
-  }
+  drawWaterCrest(c,x,y,w,time,storm,W);
 }
 
 const cached=new WeakMap();
