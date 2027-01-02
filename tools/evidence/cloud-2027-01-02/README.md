@@ -1,6 +1,6 @@
 # Cloud playtest · 2 January 2027
 
-Baseline: `0ddc48644ece6855c579d1d4494a4c1e4c493b82` (main). Actual Chromium Canvas captures accompany the private review, not this public change. The boat run used the exact runtime before the final compact HUD and water batching; the ridge run uses both final runtime fixes.
+Baseline: `0ddc48644ece6855c579d1d4494a4c1e4c493b82` (main). Actual Chromium Canvas captures accompany the private review, not this public change. The boat run used the exact runtime before the final compact HUD and water batching; the ridge browser run used both final runtime fixes but stopped at area 16 of 30 when the Cloud session was interrupted. The final deterministic headless campaign completed both routes (30 of 30 areas each).
 
 ## Reproduced and repaired
 
@@ -20,11 +20,15 @@ Wet Pixels is pinned and tested as an optional offline art workflow, not as a ne
 
 Actual game captures were reviewed in the cave, surveillance encounter and mobile layout. The images were delivered privately; they are not part of this public repository change.
 
+## Campaign proof
+
+The final release check passed 312 tests. [Boat](campaign-final-boat-headless.json) and [ridge](campaign-final-ridge-headless.json) each complete 30 areas and all 180 objectives in deterministic headless runs. The [final ridge browser receipt](campaign-final-ridge-browser-partial.json) records 16 areas with no reported script errors before the session ended; it is not a completed browser run. The [earlier boat browser receipt](campaign-boat-before-hud-water.json) completes all 30 areas before the final HUD and water batching changes.
+
 ## Performance
 
 The water crest is rendered with two opaque path fills, rather than two fills per 4 px column. Reflections remain in their original order. At 640 px width: 400 → 82 draw fills (4.88× fewer fills, not 4.88× faster gameplay). A Chromium RGBA comparison of 40 daylight/storm/clipped scenarios compared 9,830,400 pixels with zero differences. The separate 24-round software-raster benchmark measured median 242.45 → 167.60 ms for 180 crest renders plus readback (~1.45× scoped speedup). Other concurrent Cloud work added noise. Those measurements describe this operation, not whole-game FPS.
 
-The [earlier A/B receipt](renderer-before-water-batch.json) records real `requestAnimationFrame` intervals and Canvas counts in five matched scenes before batching. The shared Cloud has no physical GPU; whole-frame results varied, including regressions. No 60 FPS or general FPS improvement is asserted.
+The [earlier A/B receipt](renderer-before-water-batch.json) records real `requestAnimationFrame` intervals and Canvas counts in five matched scenes before batching. The shared Cloud has no physical GPU; whole-frame results varied, including regressions. The [final moving-render receipt](renderer-final.json) contains 12 measured runs. No 60 FPS or general FPS improvement is asserted.
 
 ## Reproduce
 
