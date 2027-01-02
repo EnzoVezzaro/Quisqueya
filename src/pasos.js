@@ -51,7 +51,7 @@ export function assignCast(threats,zone){
     if(watch&&q.pattern===2)q.pattern=0;
     q.floor=q.y;
     q.facing=-1;
-    q.stride=0;
+    q.stride=0;q.rising=false;
     if(q.elite){
       q.role=lead;
       // Only objects, dogs and thieves follow the airborne path.
@@ -71,7 +71,7 @@ export function assignCast(threats,zone){
 
 export function patrol(q,time,zone,player,dt,g){
   const cycle=time*(2+zone*.02)+q.x;
-  const old=q.offset;
+  const old=q.offset,oldY=q.y;
   if(q.pattern===3){
     // Throwers hold their ground and keep the player in sight.
     q.offset=0;
@@ -111,6 +111,7 @@ export function patrol(q,time,zone,player,dt,g){
     if(Math.abs(distance)>.05)q.facing=Math.sign(distance);
     q.stride+=Math.abs(distance);
   }
+  if(q.role==='ratero'||q.role==='perro')q.rising=q.y<oldY;
   if(q.line&&q.spokeAt===undefined&&Math.abs(player-q.x-q.offset)<213)q.spokeAt=time;
 }
 

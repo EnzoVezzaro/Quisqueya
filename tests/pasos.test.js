@@ -56,8 +56,11 @@ test('Cuatro poses por papel con el mismo anclaje de pies que el personaje jugab
   for(const role of Object.keys(rows))for(let i=0;i<4;i++){
     const q={role,pattern:['parrot','paper','ratero','perro'].includes(role)?2:0,offset:0,stride:11*i,facing:1};
     // The thief's pose follows the height of his jump: take-off, tuck, top, landing.
-    if(role==='ratero'||role==='perro')Object.assign(q,{floor:320,y:320-[2,20,60,5][i],lastHeight:[-1,2,20,60][i]});
+    if(role==='ratero'||role==='perro')Object.assign(q,{floor:320,y:320-[2,20,60,5][i],rising:i<3});
+    const before=structuredClone(q);
     encounterArt(ctx,q,6,100,320,1+i/8,0);
+    encounterArt(ctx,q,6,100,320,1+i/8,0);
+    assert.deepEqual(q,before,'repeated rendering cannot mutate a simulated patrol');
   }
   assert.equal(frames.size,56);
 });

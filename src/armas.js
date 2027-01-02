@@ -1,4 +1,5 @@
 import {spriteSheet} from './tintas.js';
+import {tintActor} from './actorLight.js';
 import {artFile} from './artFiles.js';
 // Weapon combat and the weapon/armour layers drawn on every hero.
 // V strikes with the era's equipped weapon; X keeps the echo abilities.
@@ -482,8 +483,8 @@ export function armourLayer(){
   lk.clearRect(0,0,128,112);
   return lk;
 }
-export function dress(c,g,x,feet,face){
-  const i=armorOf(g.gear,g.zone);
+export function dress(c,g,x,feet,face,light=null,wearArmor=true){
+  const i=wearArmor?armorOf(g.gear,g.zone):-1;
   if(i>=0){
     // Drawn frames already wear it; the painted layer is the fallback.
     const top=hasDressed(g.zone,i)?null:wear(lk,i,face);
@@ -495,6 +496,7 @@ export function dress(c,g,x,feet,face){
       lk.restore();
     }
   }
+  tintActor(lk,light);
   c.drawImage(layer,Math.round(x)-64,Math.round(feet)-80);
 }
 export const armorName=(i,lang)=>armors[i]?.[lang]??'';

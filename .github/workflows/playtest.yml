@@ -1,0 +1,48 @@
+name: Quisqueya pull request playtest
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: playtest-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  campaign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run release:check
+      - run: |
+          mkdir -p evidence
+          node tools/campaign-run.mjs --json > evidence/boat.json
+          node tools/campaign-run.mjs --ridge --json > evidence/ridge.json
+      - name: Install isolated Chromium test tooling
+        run: |
+          python3 -m venv .playtest-venv
+          .playtest-venv/bin/pip install playwright==1.62.0
+          .playtest-venv/bin/python -m playwright install --with-deps chromium
+      - name: Exercise the game in Chromium
+        run: |
+          npm run dev -- --host 127.0.0.1 --port 5173 > /tmp/quisqueya-vite.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:5173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          .playtest-venv/bin/python tools/cloud-playtest.py --out evidence/browser --route boat
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: cloud-campaign-evidence
+          path: evidence/
+          if-no-files-found: ignore

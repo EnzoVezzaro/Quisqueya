@@ -1,4 +1,4 @@
-import {held,pressed,press,release,bindTouchPad,isTouch} from './input.js';
+import {heldBy,pressed,press,release,bindTouchPad,isTouch} from './input.js';
 const map=['jump','throw','dash','next','prev','strike',null,null,'pause','start',null,null,'up','down','left','right'];
 let last=new Set(),blocked=false;
 export function setup(canvas,tap) {
@@ -11,6 +11,7 @@ export function setup(canvas,tap) {
     tap((e.clientX-r.left)*640/r.width,(e.clientY-r.top)*384/r.height);
   };
   window.addEventListener('keydown',e=>{
+    if(e.metaKey||e.ctrlKey||e.altKey||e.defaultPrevented||document.querySelector('dialog[open]'))return;
     if(!e.repeat && (e.code==='KeyL'||e.key?.toLowerCase()==='l')) pressed.add('language');
     if(!e.repeat && (e.code==='KeyI'||e.key?.toLowerCase()==='i')) pressed.add('next');
     if(!e.repeat && (e.code==='KeyO'||e.key?.toLowerCase()==='o')) pressed.add('options');
@@ -27,7 +28,7 @@ function fullscreen(){
 }
 export function pollPad() {
   let p;
-  if(!blocked) {
+  if(!blocked&&!document.hidden&&document.hasFocus()) {
     try {p=Array.from(navigator.getGamepads?.()||[]).find(p=>p?.connected);}
     catch {blocked=true;} // The embedding page may disallow gamepads.
   }
@@ -39,7 +40,7 @@ export function pollPad() {
       if(p.axes[i]>.42) now.add(b);
     }
   }
-  for(const key of last) if(!now.has(key))release(key);
-  for(const key of now) if(!last.has(key)||!held.has(key))press(key);
+  for(const key of last) if(!now.has(key))release(key,'gamepad:'+key);
+  for(const key of now) if(!heldBy(key,'gamepad:'+key))press(key,'gamepad:'+key);
   last=now;
 }

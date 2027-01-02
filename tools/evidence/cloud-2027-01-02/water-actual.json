@@ -1,0 +1,102 @@
+{
+  "total": 9830400,
+  "changed": 0,
+  "rounds": [
+    {
+      "label": "baseline",
+      "ms": 88.39999999990687
+    },
+    {
+      "label": "batched",
+      "ms": 91.39999999990687
+    },
+    {
+      "label": "batched",
+      "ms": 110.60000000009313
+    },
+    {
+      "label": "baseline",
+      "ms": 116.5
+    },
+    {
+      "label": "baseline",
+      "ms": 118
+    },
+    {
+      "label": "batched",
+      "ms": 267.89999999990687
+    },
+    {
+      "label": "batched",
+      "ms": 143.30000000004657
+    },
+    {
+      "label": "baseline",
+      "ms": 252.20000000018626
+    },
+    {
+      "label": "baseline",
+      "ms": 448.39999999990687
+    },
+    {
+      "label": "batched",
+      "ms": 521.5
+    },
+    {
+      "label": "batched",
+      "ms": 446.80000000004657
+    },
+    {
+      "label": "baseline",
+      "ms": 131.69999999995343
+    },
+    {
+      "label": "baseline",
+      "ms": 279.69999999995343
+    },
+    {
+      "label": "batched",
+      "ms": 156.69999999995343
+    },
+    {
+      "label": "batched",
+      "ms": 125.80000000004657
+    },
+    {
+      "label": "baseline",
+      "ms": 338.60000000009313
+    },
+    {
+      "label": "baseline",
+      "ms": 391.20000000018626
+    },
+    {
+      "label": "batched",
+      "ms": 372.69999999995343
+    },
+    {
+      "label": "batched",
+      "ms": 178.5
+    },
+    {
+      "label": "baseline",
+      "ms": 232.69999999995343
+    },
+    {
+      "label": "baseline",
+      "ms": 442.19999999995343
+    },
+    {
+      "label": "batched",
+      "ms": 551.1999999999534
+    },
+    {
+      "label": "batched",
+      "ms": 122.80000000004657
+    },
+    {
+      "label": "baseline",
+      "ms": 122.30000000004657
+    }
+  ]
+}

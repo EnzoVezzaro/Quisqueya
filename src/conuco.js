@@ -257,6 +257,20 @@ export function update(g,dt,k,e,emit) {
     scatter(g,x,feet-20,'#ff7954');
   }
 
+  function advanceOrb(q,interval){
+    if(!q.orb)return;
+    q.orb.life=(q.orb.life??interval)-dt;
+    q.orb.x+=dt*205*q.orb.dir;
+    const distance=Math.hypot(x-q.orb.x,feet-19-q.orb.y);
+    if(q.orb.life<=0||q.orb.x<0||q.orb.x>max)q.orb=null;
+    else if(g.gear.undertow&&p.dash&&distance<35){
+      const dir=q.x+q.offset>x?1:-1;
+      g.shots.push({x,y:q.orb.y,vx:dir*480,vy:0,id:0,full:true,
+        life:.85,radius:16,damage:5+g.gear.rank[g.gear.weapon],hits:new Set()});
+      q.orb=null;scatter(g,x,feet-19,'#82fce3');emit('reflect');
+    }else if(distance<21)harm(q.orb.x);
+  }
+
   // Planting yuca (chapter I): which mound Yaí is working and how far along.
   g.sow=null;g.paint=null;
   for(const q of g.points) {
@@ -273,25 +287,20 @@ export function update(g,dt,k,e,emit) {
       q.stun=Math.max(0,q.stun-dt);
       if(z>=6)flyBolt(g,q,dt,x,p,harm);
       // A hit during the wind-up breaks the attack.
-      if(q.stun>0){if(q.attack)q.returning=true;q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);continue;}
+      if(q.stun>0){if(q.attack)q.returning=true;q.attack=null;q.aiming=false;if(q.toss)lob(g,q,dt,x,feet,dx,emit,harm,true);if(q.orb)advanceOrb(q,[3.4,2.8,2.1][g.difficulty??1]);continue;}
       // Whirlpools drift with the current; the guasábara stays rooted.
       if(z<6)q.offset=q.aquatic?24*Math.sin(g.clock*2+q.x):0;
       else if(!enemyAttack(g,q,dt,x,feet,emit,harm))patrol(q,g.clock,z,x,dt,g);
-      if(z>=6 && q.elite && dx<280){
+      if(z>=6 && q.elite){
         const interval=[3.4,2.8,2.1][g.difficulty??1];
-        q.pulse=(q.pulse??1.22)-dt;
-        if(q.pulse<.6&&q.pulse+dt>=.6)emit('warning');
-        if(q.pulse<=0){q.fired=true;q.pulse=interval;q.orb={x:q.x+q.offset,y:q.y-17,dir:x<q.x?-1:1};}
-        if(q.orb){
-          q.orb.x+=dt*205*q.orb.dir;
-          const distance=Math.hypot(x-q.orb.x,feet-19-q.orb.y);
-          if(g.gear.undertow&&p.dash&&distance<35){
-            const dir=q.x+q.offset>x?1:-1;
-            g.shots.push({x,y:q.orb.y,vx:dir*480,vy:0,id:0,full:true,
-              life:.85,radius:16,damage:5+g.gear.rank[g.gear.weapon],hits:new Set()});
-            q.orb=null;scatter(g,x,feet-19,'#82fce3');emit('reflect');
-          }else if(distance<21)harm(q.orb.x);
+        if(dx<280){
+          q.pulse=(q.pulse??1.22)-dt;
+          if(q.pulse<.6&&q.pulse+dt>=.6)emit('warning');
+          if(q.pulse<=0){q.fired=true;q.pulse=interval;q.orb={x:q.x+q.offset,y:q.y-17,dir:x<q.x?-1:1,life:interval};}
         }
+        // Once emitted, the orb continues in world space even if the player
+        // leaves the firing range. A retreat must not freeze an airborne hit.
+        advanceOrb(q,interval);
       }
       if(z>=6&&q.pattern===3)lob(g,q,dt,x,feet,dx,emit,harm);
       const gap=Math.abs(x-q.x-q.offset);
@@ -299,7 +308,7 @@ export function update(g,dt,k,e,emit) {
       const contact=q.aquatic
         ? p.swim && gap<26 && Math.abs(feet-12-targetY(q))<18
         // The guasábara of chapter I grows low: clearing it with a hop is safe.
-        : !p.swim && gap<17 && dy<(z<6?15:21);
+        : !p.swim && gap<17 && Math.abs(feet-q.y)<(z<6?15:21);
       if(contact&&!snatch(g,q,emit))harm(q.x+q.offset);
       continue;
     }
